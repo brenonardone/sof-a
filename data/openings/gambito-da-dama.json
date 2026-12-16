@@ -1,0 +1,22 @@
+{
+  "id": "gambito-da-dama",
+  "name": "Gambito da Dama",
+  "eco": "D06–D69",
+  "side": "white",
+  "level": "intermediario",
+  "description": "As brancas oferecem o peão c para afastar o peão de d5 do centro. Não é um gambito de verdade: o peão costuma ser recuperado.",
+  "lines": [
+    {
+      "name": "Recusado, Ortodoxa (Tartakower)",
+      "pgn": "1. d4 d5 2. c4 {O Gambito da Dama: ataca d5 pelo lado.} e6 {Gambito Recusado: as pretas mantêm o centro sólido.} 3. Nc3 {Aumenta a pressão sobre d5.} Nf6 4. Bg5 {Prende o cavalo que defende d5.} Be7 {Desfaz a cravada.} 5. e3 O-O 6. Nf3 h6 {Pergunta ao bispo: trocar ou recuar?} 7. Bh4 b6 {Tartakower: o bispo de c8 vai para b7, resolvendo o problema da peça \"presa\" atrás dos peões.} 8. cxd5 Nxd5 {As pretas trocam peças para aliviar o espaço.}"
+    },
+    {
+      "name": "Aceito",
+      "pgn": "1. d4 d5 2. c4 dxc4 {Gambito Aceito: as pretas pegam o peão, mas não tentam mantê-lo.} 3. Nf3 {Impede ...e5 antes de recuperar o peão.} Nf6 4. e3 {Abre o bispo para recapturar em c4.} e6 5. Bxc4 {Peão recuperado, com bom centro para as brancas.} c5 {Ataque típico ao centro das brancas.} 6. O-O a6 {Prepara ...b5 ganhando espaço com tempo sobre o bispo.} 7. a4 {Impede ...b5.}"
+    },
+    {
+      "name": "Defesa Eslava",
+      "pgn": "1. d4 d5 2. c4 c6 {Defesa Eslava: protege d5 sem fechar o bispo de c8.} 3. Nf3 Nf6 4. Nc3 dxc4 {Agora sim as pretas pegam o peão, ameaçando ...b5 para segurá-lo.} 5. a4 {Impede ...b5.} Bf5 {O bispo de casas claras sai antes de ...e6: essa é a grande vantagem da Eslava.} 6. e3 e6 7. Bxc4 Bb4 8. O-O {Posição equilibrada e clássica.}"
+    }
+  ]
+}

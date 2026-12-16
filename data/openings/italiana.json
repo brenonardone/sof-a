@@ -1,0 +1,22 @@
+{
+  "id": "italiana",
+  "name": "Abertura Italiana",
+  "eco": "C50–C55",
+  "side": "white",
+  "level": "iniciante",
+  "description": "Uma das aberturas mais antigas. As brancas desenvolvem rápido, miram o ponto fraco f7 com o bispo em c4 e preparam o avanço d4.",
+  "lines": [
+    {
+      "name": "Giuoco Piano com c3 e d4",
+      "pgn": "1. e4 {Ocupa o centro e libera a dama e o bispo de f1.} e5 {As pretas também disputam o centro.} 2. Nf3 {Desenvolve o cavalo atacando o peão de e5.} Nc6 {Defende e5 desenvolvendo uma peça.} 3. Bc4 {O bispo mira f7, a casa mais fraca das pretas, defendida só pelo rei.} Bc5 {Giuoco Piano: as pretas copiam a ideia e miram f2.} 4. c3 {Prepara d4 para construir um centro forte de peões.} Nf6 {Contra-ataca o peão de e4.} 5. d4 {O avanço central planejado.} exd4 6. cxd4 {Agora as brancas têm dois peões no centro.} Bb4+ {Xeque para ganhar tempo.} 7. Bd2 {Bloqueia o xeque oferecendo a troca dos bispos.} Bxd2+ 8. Nbxd2 {Recaptura desenvolvendo e protegendo e4.} d5 {As pretas atacam o centro antes que ele fique forte demais.} 9. exd5 Nxd5 10. Qb3 {A dama ataca d5 e pressiona b7 e f7.}"
+    },
+    {
+      "name": "Giuoco Pianissimo",
+      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 {Versão tranquila: protege e4 e mantém a estrutura sólida. Plano lento, muito jogado por grandes mestres.} d6 6. O-O {Rei em segurança antes de abrir o jogo.} O-O 7. Re1 {A torre apoia o centro e um futuro d4.} a6 {Prepara um recuo do bispo para a7 caso as brancas joguem b4 ou d4.} 8. Bb3 {Recua o bispo de forma preventiva, evitando ...Na5 ou ...d5 com ganho de tempo.}"
+    },
+    {
+      "name": "Defesa dos Dois Cavalos (linha calma com d3)",
+      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 {Defesa dos Dois Cavalos: as pretas atacam e4 em vez de desenvolver o bispo.} 4. d3 {Protege e4 com calma, evitando as complicações de 4.Ng5.} Be7 5. O-O O-O 6. Re1 d6 7. c3 {Mesma ideia de sempre: preparar d4 com uma estrutura sólida.}"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ruy-lopez",
+  "name": "Ruy López (Abertura Espanhola)",
+  "eco": "C60–C99",
+  "side": "white",
+  "level": "intermediario",
+  "description": "As brancas atacam o cavalo que defende e5, criando pressão duradoura. É uma das aberturas mais ricas e estudadas do xadrez.",
+  "lines": [
+    {
+      "name": "Fechada",
+      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 {O bispo ataca o defensor do peão de e5. Não é uma ameaça imediata, mas cria pressão.} a6 {Defesa Morphy: pergunta ao bispo o que ele quer.} 4. Ba4 {Mantém a pressão sobre o cavalo.} Nf6 {Desenvolve e ataca e4.} 5. O-O {Roca: e4 está indiretamente protegido, pois ...Nxe4 abre a coluna e para a torre.} Be7 {Linha Fechada: as pretas cuidam do próprio rei.} 6. Re1 {Agora e4 está defendido de verdade.} b5 {Afasta o bispo para liberar o cavalo de c6.} 7. Bb3 d6 8. c3 {Abre uma casa de retirada para o bispo (c2) e prepara d4.} O-O 9. h3 {Impede ...Bg4, que prenderia o cavalo de f3. Prepara d4.}"
+    },
+    {
+      "name": "Aberta",
+      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 {Variante Aberta: as pretas pegam o peão e buscam jogo ativo.} 6. d4 {Abre o centro enquanto o rei preto ainda está no meio.} b5 7. Bb3 d5 {Devolve a estrutura ao centro, protegendo o cavalo de e4.} 8. dxe5 Be6 {Posição típica: peças ativas para as pretas, estrutura melhor para as brancas.}"
+    },
+    {
+      "name": "Defesa Berlinense",
+      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 {Defesa Berlinense: muito sólida, famosa por levar a finais.} 4. O-O Nxe4 5. d4 {Ataca e5 e abre linhas contra o rei preto.} Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 {O \"muro de Berlim\": sem damas, as pretas perderam o roque mas têm o par de bispos.}"
+    },
+    {
+      "name": "Variante das Trocas",
+      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 {Troca o bispo pelo cavalo e estraga a estrutura de peões das pretas.} dxc6 {Recapturar com o peão d abre linhas para o bispo de c8.} 5. O-O f6 {Protege e5 com um peão.} 6. d4 exd4 7. Nxd4 c5 8. Nb3 Qxd1 9. Rxd1 {Final em que a maioria de peões das brancas no lado do rei pode ser decisiva.}"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "siciliana",
+  "name": "Defesa Siciliana",
+  "eco": "B20–B99",
+  "side": "black",
+  "level": "intermediario",
+  "description": "A resposta mais combativa a 1.e4. As pretas trocam um peão lateral (c) por um central (d), criando posições desequilibradas.",
+  "lines": [
+    {
+      "name": "Najdorf, Ataque Inglês",
+      "pgn": "1. e4 c5 {Siciliana: controla d4 pelo lado e desequilibra o jogo.} 2. Nf3 d6 {Controla e5 e abre o bispo de c8.} 3. d4 cxd4 {Troca o peão c pelo peão d: as pretas ficam com mais peões centrais.} 4. Nxd4 Nf6 {Ataca e4, obrigando as brancas a defendê-lo.} 5. Nc3 a6 {Najdorf: controla b5 e prepara ...e5 ou ...b5. Flexível e profunda.} 6. Be3 e5 {Expulsa o cavalo do centro.} 7. Nb3 Be6 {Desenvolve e controla d5, a casa-chave.} 8. f3 Be7 9. Qd2 O-O 10. O-O-O {Roques opostos: corrida de ataques. As pretas jogarão ...b5 rumo ao rei branco.}"
+    },
+    {
+      "name": "Najdorf, 6.Bg5",
+      "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 {Prende o cavalo de f6 e prepara f4.} e6 {Desfaz a ameaça de Bxf6 estragando os peões.} 7. f4 Be7 8. Qf3 Qc7 9. O-O-O Nbd7 {Posição clássica: as pretas se preparam para ...b5.}"
+    },
+    {
+      "name": "Moscou (3.Bb5+)",
+      "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ {Variante Moscou: as brancas evitam a teoria principal.} Bd7 {A resposta mais simples: oferece a troca de bispos.} 4. Bxd7+ Qxd7 5. O-O Nc6 6. c3 Nf6 {Desenvolvimento normal, posição sólida.}"
+    },
+    {
+      "name": "Alapin (2.c3)",
+      "pgn": "1. e4 c5 2. c3 {Alapin: prepara d4 para recapturar com peão.} Nf6 {Ataca e4 imediatamente.} 3. e5 Nd5 {O cavalo fica bem centralizado.} 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 {Ataca o peão avançado de e5.}"
+    },
+    {
+      "name": "Gambito Smith-Morra",
+      "pgn": "1. e4 c5 2. d4 cxd4 3. c3 {Gambito Smith-Morra: as brancas dão um peão por desenvolvimento rápido.} dxc3 {Aceitar é o teste mais direto.} 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 {Fecha a diagonal do bispo de c4, que mirava f7.} 7. O-O Nf6 {As pretas têm um peão a mais; precisam terminar o desenvolvimento com cuidado.}"
+    },
+    {
+      "name": "Fechada (2.Nc3)",
+      "pgn": "1. e4 c5 2. Nc3 Nc6 3. g3 g6 {Contra o fianqueto, as pretas também fianquetam.} 4. Bg2 Bg7 5. d3 d6 {Estrutura simétrica e calma.}"
+    }
+  ]
+}

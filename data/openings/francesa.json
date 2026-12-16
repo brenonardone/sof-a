@@ -1,0 +1,30 @@
+{
+  "id": "francesa",
+  "name": "Defesa Francesa",
+  "eco": "C00–C19",
+  "side": "black",
+  "level": "iniciante",
+  "description": "Defesa sólida: as pretas preparam ...d5 com ...e6 e contra-atacam o centro branco com ...c5 e ...f6. O problema típico é o bispo de c8, preso atrás dos peões.",
+  "lines": [
+    {
+      "name": "Avanço",
+      "pgn": "1. e4 e6 {Prepara ...d5 com o peão protegido.} 2. d4 d5 {Desafia o peão de e4.} 3. e5 {Variante do Avanço: ganha espaço, mas a cadeia de peões pode ser atacada pela base.} c5 {Ataca a base da cadeia (d4). Regra: ataque a cadeia de peões pela base.} 4. c3 Nc6 {Mais pressão sobre d4.} 5. Nf3 Qb6 {A dama ataca d4 e b2 ao mesmo tempo.} 6. a3 {Prepara b4 para ganhar espaço na ala da dama.} c4 {Fecha a ala da dama e impede b4 com ganho de espaço.} 7. Nbd2 Na5 {O cavalo mira b3, uma casa enfraquecida.}"
+    },
+    {
+      "name": "Trocas",
+      "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 {Estrutura simétrica: agora o bispo de c8 está livre.} 4. Bd3 Nc6 5. c3 Bd6 6. Nf3 Nge7 {O cavalo vai a e7 para não ser cravado em f6 por Bg5.} 7. O-O Bg4 {Desenvolve com pressão sobre o cavalo de f3.}"
+    },
+    {
+      "name": "Tarrasch (3.Nd2)",
+      "pgn": "1. e4 e6 2. d4 d5 3. Nd2 {Tarrasch: evita a cravada ...Bb4 e mantém o peão c livre.} Nf6 4. e5 Nfd7 5. Bd3 c5 {O contragolpe típico contra a base da cadeia.} 6. c3 Nc6 7. Ne2 cxd4 8. cxd4 f6 {Agora ataca a ponta da cadeia (e5), abrindo a coluna f para a torre.}"
+    },
+    {
+      "name": "Clássica (3.Nc3 Nf6)",
+      "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 {Variante Clássica: ataca e4 de novo.} 4. Bg5 {Prende o cavalo que ataca e4.} Be7 {Desfaz a cravada.} 5. e5 Nfd7 6. Bxe7 Qxe7 7. f4 {Apoia e5 e prepara Nf3.} O-O {Rei seguro; o plano é ...c5 e ...f6.}"
+    },
+    {
+      "name": "Steinitz (4.e5)",
+      "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 {Steinitz: avança logo, expulsando o cavalo.} Nfd7 5. f4 c5 6. Nf3 Nc6 7. Be3 cxd4 8. Nxd4 Bc5 {Troca no centro e aproveita a cravada na diagonal até o rei branco.} 9. Qd2 O-O"
+    }
+  ]
+}
