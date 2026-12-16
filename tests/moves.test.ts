@@ -100,3 +100,22 @@ describe('ptNotation', () => {
     expect(ptNotation('Bispo em Bb5, Rocar, Rei, O-O e Nbd2.')).toBe('Bispo em Bb5, Rocar, Rei, O-O e Cbd2.');
   });
 });
+
+import { ambiguousMoves } from '../src/core/moves';
+import { Chess as Chess2 } from 'chess.js';
+
+describe('lances ambíguos', () => {
+  const pos = new Chess2('4k3/8/8/R7/8/8/8/R3K3 w - - 0 1');
+  it('"Ta4" com duas torres não é aceito e lista as opções', () => {
+    expect(parseMoveText('Ta4', pos)).toBeNull();
+    expect(ambiguousMoves('Ta4', pos).map((m) => m.san).sort()).toEqual(['R1a4', 'R5a4']);
+  });
+  it('"T5a4" e "R1a4" escolhem a torre certa', () => {
+    expect(parseMoveText('T5a4', pos)?.from).toBe('a5');
+    expect(parseMoveText('R1a4', pos)?.from).toBe('a1');
+  });
+  it('sem ambiguidade devolve lista vazia', () => {
+    expect(ambiguousMoves('Tb5', pos)).toEqual([]);
+    expect(ambiguousMoves('e4', pos)).toEqual([]);
+  });
+});

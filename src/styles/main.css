@@ -1569,3 +1569,9 @@ fieldset.field legend {
   white-space: nowrap;
   flex-shrink: 0;
 }
+.field-error {
+  color: var(--bad);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  margin: var(--s-2) 0 0;
+}

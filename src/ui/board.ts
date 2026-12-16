@@ -3,7 +3,7 @@ import type { Api } from 'chessground/api';
 import type { Key } from 'chessground/types';
 import type { DrawShape } from 'chessground/draw';
 import { Chess, type Move, type Square } from 'chess.js';
-import { describeSquare, legalDests, parseMoveText, speakMove, uciToMove } from '../core/moves';
+import { ambiguousMoves, describeSquare, legalDests, parseMoveText, sanToPt, speakMove, uciToMove } from '../core/moves';
 import { t } from '../i18n';
 import { reducedMotion, store } from '../state';
 import { announce } from './announce';
@@ -42,6 +42,7 @@ export class Board {
   private focused = false;
   private promoBox: HTMLElement;
   private input?: HTMLInputElement;
+  private inputError?: HTMLElement;
   private resizeObserver?: ResizeObserver;
   private lastMove?: [Square, Square];
   private movable?: Color;
@@ -115,7 +116,7 @@ export class Board {
       autocomplete: 'off',
       autocapitalize: 'off',
       spellcheck: 'false',
-      'aria-describedby': hintId,
+      'aria-describedby': `${hintId} ${hintId}-err`,
       enterkeyhint: 'send',
     });
     return h(
@@ -129,6 +130,7 @@ export class Board {
       },
       h('label', { for: inputId }, t('board.inputLabel')),
       h('div', { class: 'move-form-row' }, this.input, h('button', { type: 'submit', class: 'btn' }, t('board.play'))),
+      (this.inputError = h('p', { id: `${hintId}-err`, class: 'field-error', hidden: true })),
       h('small', { id: hintId }, t('board.inputHint')),
     );
   }
@@ -143,13 +145,29 @@ export class Board {
     }
     const move = parseMoveText(text, this.chess);
     if (!move) {
-      announce(t('board.invalid', { text }), { assertive: true });
-      this.input.setAttribute('aria-invalid', 'true');
+      const options = ambiguousMoves(text, this.chess);
+      const msg = options.length
+        ? t('board.ambiguous', {
+            text: text.trim(),
+            options: options.map((m) => sanToPt(m.san)).join(' ou '),
+          })
+        : t('board.invalid', { text: text.trim() });
+      this.showInputError(msg);
       return;
     }
-    this.input.removeAttribute('aria-invalid');
+    this.showInputError('');
     this.input.value = '';
     this.opts.onMove?.(move);
+  }
+
+  private showInputError(msg: string): void {
+    if (!this.input || !this.inputError) return;
+    this.inputError.textContent = msg;
+    this.inputError.hidden = !msg;
+    if (msg) {
+      this.input.setAttribute('aria-invalid', 'true');
+      announce(msg, { assertive: true });
+    } else this.input.removeAttribute('aria-invalid');
   }
 
   private canMove(): boolean {

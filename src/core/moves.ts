@@ -74,6 +74,20 @@ export function parseMoveText(text: string, chess: Chess): Move | null {
   return null;
 }
 
+/**
+ * Quando o texto não basta para escolher o lance (ex.: "Ta4" com duas torres que vão para a4),
+ * devolve os lances possíveis. Lista vazia se não houver ambiguidade.
+ */
+export function ambiguousMoves(text: string, chess: Chess): Move[] {
+  const input = clean(text);
+  if (!input) return [];
+  const m = /^([NBRQK])x?([a-h][1-8])$/.exec(canon(ptToEn(input)));
+  if (!m) return [];
+  const piece = m[1].toLowerCase();
+  const found = chess.moves({ verbose: true }).filter((mv) => mv.piece === piece && mv.to === m[2]);
+  return found.length > 1 ? found : [];
+}
+
 export function moveToUci(m: Pick<Move, 'from' | 'to' | 'promotion'>): string {
   return m.from + m.to + (m.promotion ?? '');
 }
