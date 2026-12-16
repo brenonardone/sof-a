@@ -23,7 +23,7 @@ export function go(hash: string): void {
 
 export async function render(): Promise<void> {
   const main = document.getElementById('main')!;
-  const path = location.hash.replace(/^#/, '') || '/';
+  const path = location.hash.replace(/^#/, '').split('?')[0] || '/';
   const match = routes.find((r) => r.pattern.test(path)) ?? routes[0];
   const params = (match.pattern.exec(path) ?? []).slice(1).map((p) => decodeURIComponent(p ?? ''));
   if (typeof cleanup === 'function') cleanup();

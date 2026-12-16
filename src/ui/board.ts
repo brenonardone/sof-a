@@ -288,8 +288,9 @@ export class Board {
   }
 
   /** Seta (ex.: resposta certa) ou círculo (ex.: dica). */
-  showShapes(shapes: { from: Square; to?: Square }[]): void {
-    const list: DrawShape[] = shapes.map((s) => ({ orig: s.from as Key, dest: s.to as Key | undefined, brush: 'blue' }));
+  /** Setas e casas destacadas (as ideias do lance). Lista vazia limpa. */
+  showShapes(shapes: { from: Square | string; to?: Square | string; brush?: 'green' | 'red' | 'blue' | 'yellow' }[]): void {
+    const list: DrawShape[] = shapes.map((s) => ({ orig: s.from as Key, dest: s.to as Key | undefined, brush: s.brush ?? 'blue' }));
     this.cg.setAutoShapes(list);
   }
 

@@ -92,8 +92,13 @@ export function recordPuzzle(
 
 /** Registra um lance de treino de abertura e atualiza o cartão daquela posição. */
 export function recordOpeningMove(state: AppState, today: DateStr, key: string, result: { correct: boolean; firstTry: boolean; usedHint?: boolean }): void {
+  const ok = result.correct && result.firstTry && !result.usedHint;
   const day = (state.activity[today] ??= emptyDay());
   day.moves++;
-  if (result.correct && result.firstTry && !result.usedHint) day.movesOk++;
+  if (ok) day.movesOk++;
+  const opId = key.split('|')[0].split(':')[0];
+  const tally = ((state.openingStats ??= {})[opId] ??= { attempts: 0, correct: 0 });
+  tally.attempts++;
+  if (ok) tally.correct++;
   state.openingCards[key] = review(state.openingCards[key] ?? newCard(today), qualityFrom(result), today);
 }

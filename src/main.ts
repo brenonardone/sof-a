@@ -67,6 +67,7 @@ const v = {
 route(/^\/$/, 'home', async () => (await v.home()).homeView);
 route(/^\/aberturas$/, 'openings', async () => (await v.openings()).openingsListView);
 route(/^\/aberturas\/revisar$/, 'openings', async () => (await v.openings()).openingsReviewView);
+route(/^\/aberturas\/importar$/, 'openings', async () => (await v.openings()).importPgnView);
 route(/^\/aberturas\/([\w-]+)\/aprender$/, 'openings', async () => (await v.openings()).learnView);
 route(/^\/aberturas\/([\w-]+)\/treinar$/, 'openings', async () => (await v.openings()).trainView);
 route(/^\/taticas$/, 'tactics', async () => (await v.tactics()).tacticsListView);
