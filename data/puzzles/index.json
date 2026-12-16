@@ -22,65 +22,95 @@
   ],
   "themes": {
     "mateIn1": {
-      "iniciante": 160,
-      "intermediario": 160,
-      "avancado": 160
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
     },
     "mateIn2": {
-      "iniciante": 160,
-      "intermediario": 160,
-      "avancado": 160
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
     },
     "mateIn3": {
-      "iniciante": 160,
-      "intermediario": 160,
-      "avancado": 160
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
     },
     "backRankMate": {
-      "iniciante": 160,
-      "intermediario": 160,
-      "avancado": 160
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
     },
     "fork": {
-      "iniciante": 160,
-      "intermediario": 160,
-      "avancado": 160
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
     },
     "pin": {
-      "iniciante": 160,
-      "intermediario": 160,
-      "avancado": 160
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
     },
     "skewer": {
-      "iniciante": 160,
-      "intermediario": 160,
-      "avancado": 160
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
     },
     "discoveredAttack": {
-      "iniciante": 160,
-      "intermediario": 160,
-      "avancado": 160
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
     },
     "doubleCheck": {
-      "iniciante": 160,
-      "intermediario": 160,
-      "avancado": 160
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
     },
     "deflection": {
-      "iniciante": 160,
-      "intermediario": 160,
-      "avancado": 160
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
     },
     "attraction": {
-      "iniciante": 160,
-      "intermediario": 160,
-      "avancado": 160
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
     },
     "hangingPiece": {
-      "iniciante": 160,
-      "intermediario": 160,
-      "avancado": 160
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
+    },
+    "sacrifice": {
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
+    },
+    "capturingDefender": {
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
+    },
+    "anastasiaMate": {
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 82
+    },
+    "promotion": {
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
+    },
+    "rookEndgame": {
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
+    },
+    "discoveredCheck": {
+      "iniciante": 110,
+      "intermediario": 110,
+      "avancado": 110
     }
   },
-  "uniquePuzzles": 5077
+  "uniquePuzzles": 4794
 }

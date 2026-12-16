@@ -18,6 +18,12 @@ export const THEMES = [
   'deflection',
   'attraction',
   'hangingPiece',
+  'sacrifice',
+  'capturingDefender',
+  'anastasiaMate',
+  'promotion',
+  'rookEndgame',
+  'discoveredCheck',
 ] as const;
 export type Theme = (typeof THEMES)[number];
 

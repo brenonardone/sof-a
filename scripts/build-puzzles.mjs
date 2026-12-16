@@ -3,7 +3,7 @@
  * Gera data/puzzles/*.json a partir da Lichess Puzzle Database (CC0).
  *
  * Uso:
- *   node scripts/build-puzzles.mjs <arquivo.csv | arquivo.csv.zst> [--per-bucket 160] [--out data/puzzles]
+ *   node scripts/build-puzzles.mjs <arquivo.csv | arquivo.csv.zst> [--per-bucket 110] [--out data/puzzles]
  *
  * Baixe o arquivo em https://database.lichess.org/#puzzles
  * (lichess_db_puzzle.csv.zst). Arquivos .zst são lidos via comando `zstd`,
@@ -32,6 +32,12 @@ export const THEMES = [
   'deflection',
   'attraction',
   'hangingPiece',
+  'sacrifice',
+  'capturingDefender',
+  'anastasiaMate',
+  'promotion',
+  'rookEndgame',
+  'discoveredCheck',
 ];
 
 export const LEVELS = [
@@ -124,10 +130,10 @@ async function main() {
     return i >= 0 ? args[i + 1] : def;
   };
   if (!file) {
-    console.error('Uso: node scripts/build-puzzles.mjs <lichess_db_puzzle.csv[.zst]> [--per-bucket 160] [--out data/puzzles]');
+    console.error('Uso: node scripts/build-puzzles.mjs <lichess_db_puzzle.csv[.zst]> [--per-bucket 110] [--out data/puzzles]');
     process.exit(1);
   }
-  const perBucket = Number(opt('per-bucket', 160));
+  const perBucket = Number(opt('per-bucket', 110));
   const outDir = opt('out', 'data/puzzles');
 
   const lines = createInterface({ input: openInput(file), crlfDelay: Infinity });

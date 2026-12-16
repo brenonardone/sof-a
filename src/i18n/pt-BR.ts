@@ -209,6 +209,12 @@ const ptBR = {
   'empty.puzzles': 'Você ainda não resolveu puzzles.',
   'empty.errors': 'Nenhum erro para revisar. Quando errar um puzzle, ele aparece aqui.',
   'empty.progress': 'Ainda sem dados. Resolva alguns puzzles ou treine uma abertura.',
+  'theme.sacrifice': 'Sacrifício',
+  'theme.capturingDefender': 'Remoção do defensor',
+  'theme.anastasiaMate': 'Mate de Anastasia',
+  'theme.promotion': 'Promoção',
+  'theme.rookEndgame': 'Final de torres',
+  'theme.discoveredCheck': 'Xeque descoberto',
 };
 
 export default ptBR;
