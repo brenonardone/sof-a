@@ -62,7 +62,7 @@ const ptBR = {
   'speak.promotion': 'promove a {piece}',
   'speak.check': 'xeque',
   'speak.mate': 'xeque-mate',
-  'speak.by': '{color}: {move}',
+  'speak.by': '{move} ({color})',
 
   'tactics.title': 'Táticas',
   'tactics.intro': 'Escolha um tema e um nível. Os puzzles vêm da base aberta do Lichess.',
