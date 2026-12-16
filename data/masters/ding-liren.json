@@ -1,0 +1,93 @@
+{
+ "slug": "ding-liren",
+ "name": "Ding Liren",
+ "born": 1992,
+ "died": null,
+ "country": "China",
+ "era": "contemporaneos",
+ "title": "Campeão mundial: 2023–2024.",
+ "summary": [
+  "Primeiro campeão mundial (absoluto) da China.",
+  "Venceu Nepomniachtchi em 2023, no desempate rápido.",
+  "Estilo profundo e posicional, com grande técnica."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Profundidade",
+  "Técnica",
+  "Defesa paciente"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 3,
+  "dinamico": 1,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "catala",
+   "side": "white"
+  },
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "black"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Paciência é uma arma",
+  "text": "Nem toda posição pede ação imediata. Melhore suas peças, espere o momento certo e só então abra o jogo."
+ },
+ "games": [],
+ "famous": [
+  "Nepomniachtchi x Ding, Astana 2023: título decidido no desempate rápido."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Contra quem Ding conquistou o título em 2023?",
+   "options": [
+    "Nepomniachtchi",
+    "Carlsen",
+    "Gukesh"
+   ],
+   "answer": 0,
+   "explain": "Carlsen não quis defender o título."
+  },
+  {
+   "type": "text",
+   "q": "Ding foi o primeiro campeão mundial absoluto de qual país?",
+   "options": [
+    "China",
+    "Japão",
+    "Índia"
+   ],
+   "answer": 0,
+   "explain": "A China já tinha campeãs mundiais femininas."
+  },
+  {
+   "type": "text",
+   "q": "Qual é um traço do estilo de Ding?",
+   "options": [
+    "Paciência e técnica",
+    "Sacrifícios a cada lance",
+    "Abertura sempre igual"
+   ],
+   "answer": 0,
+   "explain": "Ele joga com calma e profundidade."
+  }
+ ],
+ "themes": [
+  "pin",
+  "rookEndgame",
+  "deflection"
+ ],
+ "verify": [
+  "Datas do título (2023–2024)",
+  "Aberturas favoritas"
+ ]
+}

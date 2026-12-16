@@ -1,0 +1,92 @@
+{
+ "slug": "petrosian",
+ "name": "Tigran Petrosian",
+ "born": 1929,
+ "died": 1984,
+ "country": "União Soviética (Armênia)",
+ "era": "moderna",
+ "title": "Campeão mundial: 1963–1969.",
+ "summary": [
+  "Mestre da profilaxia: impedir os planos do adversário antes de eles surgirem.",
+  "Muito difícil de vencer; famoso pelo sacrifício posicional de qualidade.",
+  "Venceu Botvinnik em 1963 e defendeu o título contra Spassky em 1966."
+ ],
+ "style": "Defensivo/Prático",
+ "traits": [
+  "Profilaxia",
+  "Segurança acima de tudo",
+  "Sacrifício de qualidade posicional"
+ ],
+ "profile": {
+  "tatico": 1,
+  "posicional": 3,
+  "dinamico": 1,
+  "pratico": 3
+ },
+ "openings": [
+  {
+   "id": "india-da-dama",
+   "side": "white"
+  },
+  {
+   "id": "caro-kann",
+   "side": "black"
+  },
+  {
+   "id": "francesa",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Pergunte sempre: o que o adversário quer?",
+  "text": "Antes de fazer seu plano, descubra o plano do adversário e impeça-o. Um lance preventivo hoje evita uma defesa difícil amanhã."
+ },
+ "games": [],
+ "famous": [
+  "Match pelo título contra Botvinnik, 1963 (vitória de Petrosian)."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "O que é profilaxia?",
+   "options": [
+    "Impedir o plano do adversário antes que aconteça",
+    "Atacar o rei logo",
+    "Trocar a dama cedo"
+   ],
+   "answer": 0,
+   "explain": "A pergunta-chave: o que ele quer jogar?"
+  },
+  {
+   "type": "text",
+   "q": "Qual variante da Índia da Dama leva o nome de Petrosian?",
+   "options": [
+    "4.a3",
+    "4.g3",
+    "4.e3"
+   ],
+   "answer": 0,
+   "explain": "A Variante Petrosian impede ...Bb4."
+  },
+  {
+   "type": "text",
+   "q": "Qual \"sacrifício\" ficou famoso com Petrosian?",
+   "options": [
+    "De qualidade (torre por peça menor)",
+    "De dama no 1º lance",
+    "De rei"
+   ],
+   "answer": 0,
+   "explain": "Ele entregava a qualidade para ganhar casas e segurança."
+  }
+ ],
+ "themes": [
+  "pin",
+  "capturingDefender",
+  "rookEndgame"
+ ],
+ "verify": [
+  "Datas do título (1963–1969)"
+ ]
+}

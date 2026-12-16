@@ -1,0 +1,93 @@
+{
+ "slug": "kramnik",
+ "name": "Vladimir Kramnik",
+ "born": 1975,
+ "died": null,
+ "country": "Rússia",
+ "era": "contemporaneos",
+ "title": "Campeão mundial clássico: 2000–2006; campeão unificado: 2006–2007.",
+ "summary": [
+  "Venceu Kasparov em Londres (2000) sem perder nenhuma partida.",
+  "Popularizou a Defesa Berlinense da Ruy López como arma de elite.",
+  "Estilo sólido, profundo e muito difícil de derrotar."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Solidez",
+  "Preparação profunda",
+  "Finais de alta técnica"
+ ],
+ "profile": {
+  "tatico": 1,
+  "posicional": 3,
+  "dinamico": 1,
+  "pratico": 3
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "black"
+  },
+  {
+   "id": "catala",
+   "side": "white"
+  },
+  {
+   "id": "petrov",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Uma posição sólida não perde",
+  "text": "Às vezes o melhor é uma estrutura segura em que o adversário não consegue atacar. Depois de neutralizar, você pode jogar pela vitória."
+ },
+ "games": [],
+ "famous": [
+  "Kasparov x Kramnik, Londres 2000: a \"Muralha de Berlim\" neutralizou o 1.e4 de Kasparov."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual defesa Kramnik usou contra Kasparov em 2000?",
+   "options": [
+    "Berlinense (Ruy López)",
+    "Siciliana Dragão",
+    "Holandesa"
+   ],
+   "answer": 0,
+   "explain": "Ficou conhecida como \"Muralha de Berlim\"."
+  },
+  {
+   "type": "text",
+   "q": "Como Kramnik venceu o match de 2000?",
+   "options": [
+    "Sem perder nenhuma partida",
+    "Com 10 vitórias seguidas",
+    "No desempate rápido"
+   ],
+   "answer": 0,
+   "explain": "Venceu duas e empatou as outras."
+  },
+  {
+   "type": "text",
+   "q": "Qual é o estilo de Kramnik?",
+   "options": [
+    "Sólido e profundo",
+    "Aventureiro",
+    "Caótico"
+   ],
+   "answer": 0,
+   "explain": "Ele neutralizava a iniciativa adversária."
+  }
+ ],
+ "themes": [
+  "rookEndgame",
+  "pin",
+  "skewer"
+ ],
+ "verify": [
+  "Datas dos títulos",
+  "Placar do match de 2000"
+ ]
+}

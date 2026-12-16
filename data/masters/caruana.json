@@ -1,0 +1,92 @@
+{
+ "slug": "caruana",
+ "name": "Fabiano Caruana",
+ "born": 1992,
+ "died": null,
+ "country": "Estados Unidos / Itália",
+ "era": "contemporaneos",
+ "title": "Sem título mundial; desafiante em 2018 (empatou as 12 partidas clássicas contra Carlsen).",
+ "summary": [
+  "Um dos jogadores mais bem preparados da era moderna.",
+  "Em 2014 fez 7 vitórias seguidas na Sinquefield Cup.",
+  "Representou a Itália e depois os Estados Unidos."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Preparação de aberturas",
+  "Cálculo preciso",
+  "Consistência"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 3,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "petrov",
+   "side": "black"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "catala",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Prepare-se de verdade",
+  "text": "Conheça bem as suas aberturas: as ideias, não só os lances. Assim você chega ao meio-jogo com tempo e confiança."
+ },
+ "games": [],
+ "famous": [
+  "Match pelo título contra Carlsen, Londres 2018: 12 empates nas partidas clássicas."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "O que aconteceu no match de 2018?",
+   "options": [
+    "12 empates nas partidas clássicas",
+    "Caruana venceu fácil",
+    "Não houve partidas"
+   ],
+   "answer": 0,
+   "explain": "Carlsen venceu no desempate rápido."
+  },
+  {
+   "type": "text",
+   "q": "Qual é um ponto forte de Caruana?",
+   "options": [
+    "Preparação de aberturas",
+    "Só jogar blitz",
+    "Ignorar a teoria"
+   ],
+   "answer": 0,
+   "explain": "Ele é famoso pelo estudo profundo."
+  },
+  {
+   "type": "text",
+   "q": "Por quais países Caruana já jogou?",
+   "options": [
+    "Itália e Estados Unidos",
+    "Brasil e Portugal",
+    "Rússia e Índia"
+   ],
+   "answer": 0,
+   "explain": "Ele nasceu nos EUA e tem dupla cidadania."
+  }
+ ],
+ "themes": [
+  "pin",
+  "fork",
+  "deflection"
+ ],
+ "verify": [
+  "Sequência de 7 vitórias (Sinquefield 2014)"
+ ]
+}

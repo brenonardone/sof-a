@@ -1,0 +1,91 @@
+{
+ "slug": "mekhitarian",
+ "name": "Krikor Mekhitarian",
+ "born": 1986,
+ "died": null,
+ "country": "Brasil",
+ "era": "brasileiros",
+ "title": "Sem título mundial; grande mestre e campeão brasileiro.",
+ "summary": [
+  "Grande mestre brasileiro, várias vezes campeão nacional.",
+  "Representou o Brasil em Olimpíadas de Xadrez.",
+  "Também é treinador e comentarista."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Equilíbrio",
+  "Preparação",
+  "Didática"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Revise seus erros",
+  "text": "Guarde as posições em que errou e revise-as depois. É exatamente o que a \"Revisão de erros\" do Sofía faz."
+ },
+ "games": [],
+ "famous": [
+  "Ainda não incluímos partidas: as fontes precisam ser conferidas (veja docs/fontes.md)."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Krikor Mekhitarian é de qual país?",
+   "options": [
+    "Brasil",
+    "Armênia",
+    "Argentina"
+   ],
+   "answer": 0,
+   "explain": "GM brasileiro (de família armênia)."
+  },
+  {
+   "type": "text",
+   "q": "Qual hábito ajuda a melhorar?",
+   "options": [
+    "Revisar os próprios erros",
+    "Esquecer as derrotas",
+    "Jogar só contra fracos"
+   ],
+   "answer": 0,
+   "explain": "Erros revisados não se repetem."
+  },
+  {
+   "type": "text",
+   "q": "Além de jogar, o que Mekhitarian faz?",
+   "options": [
+    "Treina e comenta xadrez",
+    "Fabrica tabuleiros",
+    "Nada"
+   ],
+   "answer": 0,
+   "explain": "Ele é treinador e comentarista."
+  }
+ ],
+ "themes": [
+  "pin",
+  "fork",
+  "rookEndgame"
+ ],
+ "verify": [
+  "Ano de nascimento",
+  "Ano do título de GM",
+  "Títulos brasileiros",
+  "Aberturas"
+ ]
+}

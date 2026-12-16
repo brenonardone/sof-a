@@ -1,0 +1,93 @@
+{
+ "slug": "smyslov",
+ "name": "Vasily Smyslov",
+ "born": 1921,
+ "died": 2010,
+ "country": "União Soviética",
+ "era": "moderna",
+ "title": "Campeão mundial: 1957–1958.",
+ "summary": [
+  "Venceu Botvinnik em 1957 e perdeu a revanche em 1958.",
+  "Buscava a harmonia das peças: cada uma no seu melhor lugar.",
+  "Grande técnico de finais; também foi cantor de ópera (barítono)."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Harmonia das peças",
+  "Finais precisos",
+  "Lances naturais"
+ ],
+ "profile": {
+  "tatico": 1,
+  "posicional": 3,
+  "dinamico": 1,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "grunfeld",
+   "side": "black"
+  },
+  {
+   "id": "eslava",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Procure o lugar ideal de cada peça",
+  "text": "Antes de calcular, pergunte: qual peça está pior? Melhorar a peça mais fraca costuma ser o melhor plano."
+ },
+ "games": [],
+ "famous": [
+  "Match pelo título contra Botvinnik, 1957 (vitória de Smyslov)."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual palavra resume o estilo de Smyslov?",
+   "options": [
+    "Harmonia",
+    "Caos",
+    "Pressa"
+   ],
+   "answer": 0,
+   "explain": "Peças bem coordenadas e lances naturais."
+  },
+  {
+   "type": "text",
+   "q": "Quem Smyslov venceu para ser campeão em 1957?",
+   "options": [
+    "Botvinnik",
+    "Tal",
+    "Petrosian"
+   ],
+   "answer": 0,
+   "explain": "Botvinnik recuperou o título na revanche de 1958."
+  },
+  {
+   "type": "text",
+   "q": "Qual é um bom hábito no estilo de Smyslov?",
+   "options": [
+    "Melhorar a pior peça",
+    "Mover sempre a dama",
+    "Avançar todos os peões"
+   ],
+   "answer": 0,
+   "explain": "Peça ruim melhorada vale um bom plano."
+  }
+ ],
+ "themes": [
+  "rookEndgame",
+  "promotion",
+  "skewer"
+ ],
+ "verify": [
+  "Datas do título (1957–1958)",
+  "Carreira de cantor (barítono)"
+ ]
+}

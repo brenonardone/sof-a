@@ -1,0 +1,111 @@
+{
+ "slug": "carlsen",
+ "name": "Magnus Carlsen",
+ "born": 1990,
+ "died": null,
+ "country": "Noruega",
+ "era": "contemporaneos",
+ "title": "Campeão mundial: 2013–2023 (não defendeu o título em 2023).",
+ "summary": [
+  "GM aos 13 anos; campeão ao vencer Anand em 2013.",
+  "Técnica universal: extrai vitórias de posições quase iguais.",
+  "Dono do maior rating clássico já registrado."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Técnica de finais",
+  "Pressão constante",
+  "Flexibilidade de aberturas"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 3,
+  "dinamico": 2,
+  "pratico": 3
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "inglesa",
+   "side": "white"
+  },
+  {
+   "id": "londres",
+   "side": "white"
+  },
+  {
+   "id": "siciliana",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Continue jogando em posições iguais",
+  "text": "Uma posição \"igual\" ainda tem vida. Faça lances úteis, crie pequenos problemas e espere: o adversário cansado comete erros."
+ },
+ "games": [
+  {
+   "id": "carlsen-ernst",
+   "white": "Magnus Carlsen",
+   "black": "Sipke Ernst",
+   "year": 2004,
+   "event": "Wijk aan Zee (grupo C)",
+   "result": "1-0",
+   "why": "Carlsen, com 13 anos, sacrifica peças contra a Caro-Kann e dá mate com a dama e a torre.",
+   "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7 8. h5 Bh7 9. Bd3 Bxd3 10. Qxd3 e6 11. Bf4 Ngf6 12. O-O-O Be7 13. Ne4 Qa5 14. Kb1 O-O 15. Nxf6+ Nxf6 16. Ne5 Rad8 17. Qe2 c5 18. Ng6 {Sacrifício de cavalo para abrir a coluna f e o rei.} fxg6 19. Qxe6+ Kh8 20. hxg6 Ng8 21. Bxh6 {Mais um sacrifício: abre a coluna h. [%cal Gh1h8]} gxh6 22. Rxh6+ Nxh6 23. Qxe7 Nf7 24. gxf7 Kg7 25. Rd3 Rd6 26. Rg3+ Rg6 27. Qe5+ Kxf7 28. Qf5+ Rf6 29. Qd7# 1-0"
+  }
+ ],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "position",
+   "game": "carlsen-ernst",
+   "moveNo": 18,
+   "color": "w",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "Ng6",
+    "Nxf7",
+    "Qf3"
+   ],
+   "answer": 0,
+   "explain": "Cg6! O sacrifício abre a coluna f e a ala do rei."
+  },
+  {
+   "type": "text",
+   "q": "Contra quem Carlsen ganhou o título em 2013?",
+   "options": [
+    "Anand",
+    "Kramnik",
+    "Caruana"
+   ],
+   "answer": 0,
+   "explain": "O match foi em Chennai, na Índia."
+  },
+  {
+   "type": "text",
+   "q": "Qual é a marca de Carlsen?",
+   "options": [
+    "Vencer posições quase iguais com técnica",
+    "Só aberturas agudas",
+    "Evitar finais"
+   ],
+   "answer": 0,
+   "explain": "Ele pressiona até o fim."
+  }
+ ],
+ "themes": [
+  "rookEndgame",
+  "promotion",
+  "skewer",
+  "fork"
+ ],
+ "verify": [
+  "Datas do título",
+  "Idade em que virou GM (13)",
+  "Rating recorde"
+ ]
+}

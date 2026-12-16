@@ -1,0 +1,87 @@
+{
+ "slug": "vera-menchik",
+ "name": "Vera Menchik",
+ "born": 1906,
+ "died": 1944,
+ "country": "Rússia / Tchecoslováquia / Reino Unido",
+ "era": "mulheres",
+ "title": "1ª campeã mundial feminina: 1927–1944.",
+ "summary": [
+  "Primeira campeã mundial feminina, invicta no título até morrer.",
+  "Jogou torneios contra os melhores homens da época e venceu vários deles.",
+  "Morreu num bombardeio em Londres, em 1944."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Jogo sólido",
+  "Estratégia clássica",
+  "Pioneirismo"
+ ],
+ "profile": {
+  "tatico": 1,
+  "posicional": 3,
+  "dinamico": 1,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "white"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Bases sólidas primeiro",
+  "text": "Desenvolvimento, centro e rei seguro: dominar os princípios clássicos permite enfrentar qualquer adversário."
+ },
+ "games": [],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Quem foi a primeira campeã mundial feminina?",
+   "options": [
+    "Vera Menchik",
+    "Judit Polgár",
+    "Hou Yifan"
+   ],
+   "answer": 0,
+   "explain": "Ela ganhou o título em 1927."
+  },
+  {
+   "type": "text",
+   "q": "Até quando Menchik foi campeã?",
+   "options": [
+    "Até 1944",
+    "Até 1930",
+    "Até 1960"
+   ],
+   "answer": 0,
+   "explain": "Morreu ainda campeã."
+  },
+  {
+   "type": "text",
+   "q": "O que tornava Menchik pioneira?",
+   "options": [
+    "Competir com os melhores homens da época",
+    "Inventar o roque",
+    "Criar o relógio"
+   ],
+   "answer": 0,
+   "explain": "Ela jogou grandes torneios mistos."
+  }
+ ],
+ "themes": [
+  "pin",
+  "rookEndgame",
+  "hangingPiece"
+ ],
+ "verify": [
+  "Países (nascimento e cidadanias)",
+  "Datas do título"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "slug": "hou-yifan",
+ "name": "Hou Yifan",
+ "born": 1994,
+ "died": null,
+ "country": "China",
+ "era": "mulheres",
+ "title": "Campeã mundial feminina: 2010–2012, 2013–2015 e 2016–2017.",
+ "summary": [
+  "Campeã mundial feminina aos 16 anos, a mais jovem da história.",
+  "Grande mestre muito jovem; depois se dedicou também à carreira acadêmica.",
+  "Estilo universal e técnico."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Versatilidade",
+  "Técnica",
+  "Preparação"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Equilibre estudo e jogo",
+  "text": "Estudar com método (aberturas, táticas e finais) e jogar partidas longas é a combinação que faz o nível subir."
+ },
+ "games": [],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Com que idade Hou Yifan foi campeã mundial feminina?",
+   "options": [
+    "16 anos",
+    "30 anos",
+    "12 anos"
+   ],
+   "answer": 0,
+   "explain": "Em 2010, a mais jovem da história."
+  },
+  {
+   "type": "text",
+   "q": "Em quantos anos diferentes Hou Yifan conquistou o título feminino (sem contar defesas)?",
+   "options": [
+    "Três: 2010, 2013 e 2016",
+    "Uma",
+    "Nenhuma"
+   ],
+   "answer": 0,
+   "explain": "Ela também defendeu o título em 2011."
+  },
+  {
+   "type": "text",
+   "q": "Qual é o estilo de Hou Yifan?",
+   "options": [
+    "Universal",
+    "Só gambitos",
+    "Só defesa"
+   ],
+   "answer": 0,
+   "explain": "Ela joga bem todo tipo de posição."
+  }
+ ],
+ "themes": [
+  "fork",
+  "pin",
+  "rookEndgame"
+ ],
+ "verify": [
+  "Datas dos títulos",
+  "Número de títulos",
+  "Aberturas favoritas"
+ ]
+}

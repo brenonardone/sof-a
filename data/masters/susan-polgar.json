@@ -1,0 +1,87 @@
+{
+ "slug": "susan-polgar",
+ "name": "Susan Polgar",
+ "born": 1969,
+ "died": null,
+ "country": "Hungria / Estados Unidos",
+ "era": "mulheres",
+ "title": "Campeã mundial feminina: 1996–1999.",
+ "summary": [
+  "Irmã mais velha de Judit e Sofia Polgár.",
+  "Uma das primeiras mulheres a ganhar o título de GM jogando torneios.",
+  "Depois se tornou treinadora e promotora do xadrez nos EUA."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Versatilidade",
+  "Didática",
+  "Disciplina"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Aprenda com método",
+  "text": "Estudo diário, curto e constante rende mais do que maratonas. Táticas todos os dias e revisão dos próprios erros."
+ },
+ "games": [],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Quem são as irmãs de Susan Polgar?",
+   "options": [
+    "Judit e Sofia",
+    "Hou e Ding",
+    "Vera e Nona"
+   ],
+   "answer": 0,
+   "explain": "As três irmãs Polgár ficaram famosas."
+  },
+  {
+   "type": "text",
+   "q": "Quando Susan foi campeã mundial feminina?",
+   "options": [
+    "1996–1999",
+    "1927–1944",
+    "2010–2012"
+   ],
+   "answer": 0,
+   "explain": "Venceu Xie Jun em 1996."
+  },
+  {
+   "type": "text",
+   "q": "O que Susan fez depois da carreira de jogadora?",
+   "options": [
+    "Treinou e promoveu o xadrez",
+    "Virou piloto",
+    "Parou de jogar xadrez"
+   ],
+   "answer": 0,
+   "explain": "Ela fundou programas de ensino."
+  }
+ ],
+ "themes": [
+  "fork",
+  "pin",
+  "mateIn1"
+ ],
+ "verify": [
+  "Datas do título",
+  "Aberturas favoritas"
+ ]
+}

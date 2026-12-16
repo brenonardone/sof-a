@@ -1,0 +1,92 @@
+{
+ "slug": "nakamura",
+ "name": "Hikaru Nakamura",
+ "born": 1987,
+ "died": null,
+ "country": "Estados Unidos",
+ "era": "contemporaneos",
+ "title": "Sem título mundial clássico; um dos maiores jogadores de blitz da história.",
+ "summary": [
+  "Nascido no Japão, criado nos Estados Unidos.",
+  "Criativo, prático e muito rápido; popularizou o xadrez em transmissões ao vivo.",
+  "Várias vezes campeão dos EUA."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Velocidade (blitz)",
+  "Criatividade",
+  "Luta prática"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 1,
+  "dinamico": 3,
+  "pratico": 3
+ },
+ "openings": [
+  {
+   "id": "india-do-rei",
+   "side": "black"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "black"
+  },
+  {
+   "id": "inglesa",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "No relógio curto, seja prático",
+  "text": "Em partidas rápidas, o lance bom e seguro feito a tempo vale mais do que o perfeito sem tempo. Treine padrões para jogar rápido."
+ },
+ "games": [],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Em que formato Nakamura é mais famoso?",
+   "options": [
+    "Blitz",
+    "Por correspondência",
+    "Às cegas"
+   ],
+   "answer": 0,
+   "explain": "Ele é um dos melhores do mundo no xadrez rápido."
+  },
+  {
+   "type": "text",
+   "q": "O que significa jogar de forma \"prática\"?",
+   "options": [
+    "Escolher lances bons a tempo",
+    "Pensar 1 hora por lance",
+    "Sempre trocar tudo"
+   ],
+   "answer": 0,
+   "explain": "O relógio faz parte do jogo."
+  },
+  {
+   "type": "text",
+   "q": "Como Nakamura ajudou a popularizar o xadrez?",
+   "options": [
+    "Com transmissões ao vivo",
+    "Com filmes de cinema",
+    "Proibindo blitz"
+   ],
+   "answer": 0,
+   "explain": "Suas lives atraíram milhões de fãs."
+  }
+ ],
+ "themes": [
+  "fork",
+  "hangingPiece",
+  "mateIn1",
+  "discoveredAttack"
+ ],
+ "verify": [
+  "Títulos de campeão dos EUA",
+  "Aberturas favoritas"
+ ]
+}

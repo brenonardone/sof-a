@@ -1,0 +1,88 @@
+{
+ "slug": "gaprindashvili",
+ "name": "Nona Gaprindashvili",
+ "born": 1941,
+ "died": null,
+ "country": "União Soviética (Geórgia)",
+ "era": "mulheres",
+ "title": "Campeã mundial feminina: 1962–1978; primeira mulher grande mestre (1978).",
+ "summary": [
+  "Dominou o xadrez feminino por 16 anos.",
+  "Primeira mulher a receber o título de grande mestre absoluto.",
+  "Estilo agressivo; jogava muito contra homens."
+ ],
+ "style": "Tático",
+ "traits": [
+  "Agressividade",
+  "Coragem",
+  "Pioneirismo"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "gambito-do-rei",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Jogue com coragem",
+  "text": "Não tenha medo de adversários com nome. Jogue lances ativos e confie na sua preparação."
+ },
+ "games": [],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Quem foi a primeira mulher grande mestre?",
+   "options": [
+    "Nona Gaprindashvili",
+    "Vera Menchik",
+    "Susan Polgar"
+   ],
+   "answer": 0,
+   "explain": "Recebeu o título em 1978."
+  },
+  {
+   "type": "text",
+   "q": "Por quanto tempo Nona foi campeã mundial feminina?",
+   "options": [
+    "16 anos",
+    "2 anos",
+    "30 anos"
+   ],
+   "answer": 0,
+   "explain": "De 1962 a 1978."
+  },
+  {
+   "type": "text",
+   "q": "De qual país Nona é?",
+   "options": [
+    "Geórgia",
+    "Hungria",
+    "Brasil"
+   ],
+   "answer": 0,
+   "explain": "Na época, parte da União Soviética."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "fork",
+  "mateIn2"
+ ],
+ "verify": [
+  "Datas do título",
+  "Ano do título de GM (1978)",
+  "Aberturas favoritas"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "botvinnik",
+ "name": "Mikhail Botvinnik",
+ "born": 1911,
+ "died": 1995,
+ "country": "União Soviética",
+ "era": "moderna",
+ "title": "Campeão mundial: 1948–1957, 1958–1960 e 1961–1963.",
+ "summary": [
+  "Patriarca da escola soviética e professor de Karpov, Kasparov e Kramnik.",
+  "Tratava o xadrez como ciência: preparação, análise e treino físico.",
+  "Também foi engenheiro elétrico e pioneiro em programas de xadrez."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Preparação científica",
+  "Planos estratégicos claros",
+  "Autocrítica rigorosa"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 3,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "francesa",
+   "side": "black"
+  },
+  {
+   "id": "semi-eslava",
+   "side": "black"
+  },
+  {
+   "id": "inglesa",
+   "side": "white"
+  },
+  {
+   "id": "nimzo-india",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Analise suas próprias partidas",
+  "text": "Depois de cada partida, encontre o momento em que errou e por quê. Escrever a análise transforma derrotas em aprendizado."
+ },
+ "games": [
+  {
+   "id": "botvinnik-capablanca",
+   "white": "Mikhail Botvinnik",
+   "black": "José Raúl Capablanca",
+   "year": 1938,
+   "event": "AVRO (Holanda)",
+   "result": "1-0",
+   "why": "Plano estratégico claro (centro e4-e5, f4-f5) coroado por um sacrifício de bispo (30.Ba3!).",
+   "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 d5 5. a3 Bxc3+ 6. bxc3 c5 7. cxd5 exd5 8. Bd3 O-O 9. Ne2 b6 10. O-O Ba6 11. Bxa6 Nxa6 12. Bb2 Qd7 13. a4 Rfe8 14. Qd3 c4 {As pretas ganham a ala da dama; as brancas jogarão no centro e na ala do rei.} 15. Qc2 Nb8 16. Rae1 Nc6 17. Ng3 Na5 18. f3 Nb3 19. e4 {A ruptura planejada. [%cal Ge3e4]} Qxa4 20. e5 Nd7 21. Qf2 g6 22. f4 f5 23. exf6 Nxf6 24. f5 Rxe1 25. Rxe1 Re8 26. Re6 Rxe6 27. fxe6 Kg7 28. Qf4 Qe8 29. Qe5 Qe7 30. Ba3 {Sacrifício que desvia a dama da defesa. [%cal Gb2a3]} Qxa3 31. Nh5+ gxh5 32. Qg5+ Kf8 33. Qxf6+ Kg8 34. e7 Qc1+ 35. Kf2 Qc2+ 36. Kg3 Qd3+ 37. Kh4 Qe4+ 38. Kxh5 Qe2+ 39. Kh4 Qe4+ 40. g4 Qe1+ 41. Kh5 1-0"
+  }
+ ],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "position",
+   "game": "botvinnik-capablanca",
+   "moveNo": 30,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Ba3",
+    "Qxf6",
+    "Qg5"
+   ],
+   "answer": 0,
+   "explain": "Ba3! desvia a dama preta da defesa de f6 e da ala do rei."
+  },
+  {
+   "type": "text",
+   "q": "Botvinnik foi professor de qual futuro campeão?",
+   "options": [
+    "Kasparov",
+    "Fischer",
+    "Tal"
+   ],
+   "answer": 0,
+   "explain": "Karpov, Kasparov e Kramnik passaram pela escola de Botvinnik."
+  },
+  {
+   "type": "text",
+   "q": "O que marcava o método de Botvinnik?",
+   "options": [
+    "Preparação e análise sérias",
+    "Improviso total",
+    "Só jogar blitz"
+   ],
+   "answer": 0,
+   "explain": "Ele estudava aberturas e a própria forma física."
+  }
+ ],
+ "themes": [
+  "deflection",
+  "pin",
+  "rookEndgame"
+ ],
+ "verify": [
+  "Datas dos três períodos como campeão"
+ ]
+}

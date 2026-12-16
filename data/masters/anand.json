@@ -1,0 +1,94 @@
+{
+ "slug": "anand",
+ "name": "Viswanathan Anand",
+ "born": 1969,
+ "died": null,
+ "country": "Índia",
+ "era": "contemporaneos",
+ "title": "Campeão da FIDE: 2000–2002; campeão mundial: 2007–2013.",
+ "summary": [
+  "Primeiro grande mestre da Índia e inspiração do boom do xadrez no país.",
+  "Famoso pela velocidade de cálculo e pela intuição.",
+  "Campeão em vários formatos: torneio, match, rápido."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Velocidade",
+  "Intuição",
+  "Preparação moderna"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 3
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "semi-eslava",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Confie na intuição treinada",
+  "text": "Quanto mais padrões você conhece, mais rápido acha bons lances. Treine táticas todo dia: a intuição é memória de padrões."
+ },
+ "games": [],
+ "famous": [
+  "Match pelo título contra Kramnik, Bonn 2008 (vitória de Anand)."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual era um ponto forte marcante de Anand?",
+   "options": [
+    "Velocidade de jogo",
+    "Jogar só com as pretas",
+    "Evitar o cálculo"
+   ],
+   "answer": 0,
+   "explain": "Ele era temido no xadrez rápido."
+  },
+  {
+   "type": "text",
+   "q": "Anand foi o primeiro GM de qual país?",
+   "options": [
+    "Índia",
+    "China",
+    "Brasil"
+   ],
+   "answer": 0,
+   "explain": "Tornou-se grande mestre em 1988."
+  },
+  {
+   "type": "text",
+   "q": "Como treinar a intuição?",
+   "options": [
+    "Resolver muitos puzzles e ver padrões",
+    "Jogar sem pensar",
+    "Decorar só aberturas"
+   ],
+   "answer": 0,
+   "explain": "Intuição é reconhecimento de padrões."
+  }
+ ],
+ "themes": [
+  "fork",
+  "pin",
+  "discoveredAttack",
+  "mateIn2"
+ ],
+ "verify": [
+  "Datas dos títulos",
+  "Ano em que virou GM (1988)"
+ ]
+}

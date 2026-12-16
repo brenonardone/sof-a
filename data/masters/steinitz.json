@@ -1,0 +1,104 @@
+{
+ "slug": "steinitz",
+ "name": "Wilhelm Steinitz",
+ "born": 1836,
+ "died": 1900,
+ "country": "Áustria-Hungria / Estados Unidos",
+ "era": "classicos",
+ "title": "1º campeão mundial oficial: 1886–1894.",
+ "summary": [
+  "Nascido em Praga, venceu Zukertort no primeiro match oficial pelo título.",
+  "Criou a base do jogo posicional: pequenas vantagens se acumulam.",
+  "Ensinou que o ataque só funciona quando a posição o justifica."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Acúmulo de pequenas vantagens",
+  "Defesa sólida",
+  "Avaliação de estruturas"
+ ],
+ "profile": {
+  "tatico": 1,
+  "posicional": 3,
+  "dinamico": 1,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "italiana",
+   "side": "white"
+  },
+  {
+   "id": "francesa",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "O ataque precisa de motivo",
+  "text": "Só ataque quando tiver uma vantagem na posição (mais espaço, melhor desenvolvimento, rei inimigo fraco). Sem isso, junte pequenas vantagens primeiro."
+ },
+ "games": [
+  {
+   "id": "steinitz-bardeleben",
+   "white": "Wilhelm Steinitz",
+   "black": "Curt von Bardeleben",
+   "year": 1895,
+   "event": "Hastings",
+   "result": "1-0",
+   "why": "Steinitz mantém o rei adversário no centro e termina com uma série famosa de xeques de torre.",
+   "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Nc3 d5 8. exd5 Nxd5 9. O-O Be6 10. Bg5 Be7 11. Bxd5 Bxd5 12. Nxd5 Qxd5 13. Bxe7 Nxe7 14. Re1 {O rei preto ainda está no centro. [%csl Te8]} f6 15. Qe2 Qd7 16. Rac1 c6 17. d5 {Ruptura que abre a coluna e. [%cal Gd4d5]} cxd5 18. Nd4 Kf7 19. Ne6 Rhc8 20. Qg4 g6 21. Ng5+ Ke8 22. Rxe7+ {A torre não pode ser capturada sem perder material.} Kf8 23. Rf7+ Kg8 24. Rg7+ Kh8 25. Rxh7+ {Von Bardeleben abandonou o torneio; o mate é forçado.}"
+  }
+ ],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "position",
+   "game": "steinitz-bardeleben",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "Rxe7+",
+    "Qf4",
+    "Nf3"
+   ],
+   "answer": 0,
+   "explain": "Txe7+! A torre não pode ser capturada: Dxe7 perde a dama para Txc8+."
+  },
+  {
+   "type": "text",
+   "q": "Qual ideia Steinitz deixou para o xadrez?",
+   "options": [
+    "Somar pequenas vantagens posicionais",
+    "Sempre sacrificar na abertura",
+    "Evitar trocas a todo custo"
+   ],
+   "answer": 0,
+   "explain": "É a base da estratégia moderna."
+  },
+  {
+   "type": "text",
+   "q": "Quem Steinitz venceu no primeiro match oficial pelo título mundial (1886)?",
+   "options": [
+    "Zukertort",
+    "Lasker",
+    "Morphy"
+   ],
+   "answer": 0,
+   "explain": "Steinitz venceu Johannes Zukertort."
+  }
+ ],
+ "themes": [
+  "pin",
+  "deflection",
+  "rookEndgame"
+ ],
+ "verify": [
+  "Datas do título (1886–1894)"
+ ]
+}

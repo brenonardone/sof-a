@@ -1,0 +1,93 @@
+{
+ "slug": "alekhine",
+ "name": "Alexander Alekhine",
+ "born": 1892,
+ "died": 1946,
+ "country": "Rússia / França",
+ "era": "classicos",
+ "title": "Campeão mundial: 1927–1935 e 1937–1946.",
+ "summary": [
+  "Venceu Capablanca em 1927 e morreu ainda campeão.",
+  "Criava posições complexas e ataques de muitas camadas.",
+  "Deu nome a uma defesa: 1.e4 Cf6."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Ataques complexos",
+  "Imaginação combinativa",
+  "Preparação profunda"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 1
+ },
+ "openings": [
+  {
+   "id": "alekhine",
+   "side": "black"
+  },
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "white"
+  },
+  {
+   "id": "francesa",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Crie complicações quando a iniciativa é sua",
+  "text": "Se suas peças estão mais ativas, mantenha a tensão e abra novas frentes. O adversário precisa resolver vários problemas ao mesmo tempo."
+ },
+ "games": [],
+ "famous": [
+  "Réti x Alekhine, Baden-Baden 1925: combinação longa e famosa com as pretas."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual defesa leva o nome de Alekhine?",
+   "options": [
+    "1.e4 Cf6",
+    "1.e4 c6",
+    "1.d4 f5"
+   ],
+   "answer": 0,
+   "explain": "Na Defesa Alekhine, o cavalo provoca os peões brancos a avançar."
+  },
+  {
+   "type": "text",
+   "q": "Qual o estilo de Alekhine?",
+   "options": [
+    "Ataque complexo e dinâmico",
+    "Defesa passiva",
+    "Trocas rápidas"
+   ],
+   "answer": 0,
+   "explain": "Ele buscava posições ricas em possibilidades."
+  },
+  {
+   "type": "text",
+   "q": "Quantas vezes Alekhine conquistou o título mundial?",
+   "options": [
+    "Duas (1927 e 1937)",
+    "Uma",
+    "Nenhuma"
+   ],
+   "answer": 0,
+   "explain": "Perdeu para Euwe em 1935 e recuperou o título em 1937."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "discoveredAttack",
+  "attraction"
+ ],
+ "verify": [
+  "Datas do título",
+  "Dados da partida Réti x Alekhine 1925"
+ ]
+}

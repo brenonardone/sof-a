@@ -1,0 +1,116 @@
+{
+ "slug": "spassky",
+ "name": "Boris Spassky",
+ "born": 1937,
+ "died": 2025,
+ "country": "União Soviética / França",
+ "era": "moderna",
+ "title": "Campeão mundial: 1969–1972.",
+ "summary": [
+  "Jogador universal: atacava, defendia e jogava finais com a mesma qualidade.",
+  "Venceu Petrosian em 1969 e perdeu o título para Fischer em 1972, em Reykjavík.",
+  "Conhecido pelo espírito esportivo e pelo Gambito do Rei."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Versatilidade",
+  "Ataque no Gambito do Rei",
+  "Espírito esportivo"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "gambito-do-rei",
+   "side": "white"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Seja completo",
+  "text": "Não dependa de um só tipo de posição. Treine ataque, defesa e finais: assim você joga bem qualquer partida que aparecer."
+ },
+ "games": [
+  {
+   "id": "spassky-bronstein",
+   "white": "Boris Spassky",
+   "black": "David Bronstein",
+   "year": 1960,
+   "event": "Campeonato Soviético, Leningrado",
+   "result": "1-0",
+   "why": "Um Gambito do Rei brilhante, com sacrifício de torre; a posição final aparece no filme \"Moscou contra 007\".",
+   "pgn": "1. e4 e5 2. f4 {Gambito do Rei.} exf4 3. Nf3 d5 4. exd5 Bd6 5. Nc3 Ne7 6. d4 O-O 7. Bd3 Nd7 8. O-O h6 9. Ne4 Nxd5 10. c4 Ne3 11. Bxe3 fxe3 12. c5 Be7 13. Bc2 Re8 14. Qd3 e2 15. Nd6 {Spassky ignora a ameaça de promoção e ataca. [%cal Gd3h7]} Nf8 16. Nxf7 exf1=Q+ 17. Rxf1 Bf5 18. Qxf5 Qd7 19. Qf4 Bf6 20. N3e5 Qe7 21. Bb3 Bxe5 22. Nxe5+ Kh7 23. Qe4+ 1-0"
+  },
+  {
+   "id": "fischer-spassky-6",
+   "white": "Bobby Fischer",
+   "black": "Boris Spassky",
+   "year": 1972,
+   "event": "Reykjavík, partida 6 do Mundial",
+   "result": "1-0",
+   "why": "Fischer abre com 1.c4 pela primeira vez e vence com controle posicional perfeito; Spassky aplaudiu.",
+   "pgn": "1. c4 e6 2. Nf3 d5 3. d4 Nf6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 8. cxd5 Nxd5 9. Bxe7 Qxe7 10. Nxd5 exd5 11. Rc1 Be6 12. Qa4 c5 13. Qa3 Rc8 14. Bb5 a6 15. dxc5 bxc5 {Peões pendentes em c5 e d5: alvos.} 16. O-O Ra7 17. Be2 Nd7 18. Nd4 Qf8 19. Nxe6 fxe6 20. e4 {Ataca a cadeia central.} d4 21. f4 Qe7 22. e5 {Fixa a estrutura; agora o ataque vai à ala do rei. [%csl Ge5]} Rb8 23. Bc4 Kh8 24. Qh3 Nf8 25. b3 a5 26. f5 exf5 27. Rxf5 Nh7 28. Rcf1 Qd8 29. Qg3 Re7 30. h4 Rbb7 31. e6 Rbc7 32. Qe5 Qe8 33. a4 Qd8 34. R1f2 Qe8 35. R2f3 Qd8 36. Bd3 Qe8 37. Qe4 Nf6 38. Rxf6 {Sacrifício de qualidade que encerra a partida.} gxf6 39. Rxf6 Kg8 40. Bc4 Kh8 41. Qf4 1-0"
+  }
+ ],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "position",
+   "game": "spassky-bronstein",
+   "moveNo": 15,
+   "color": "w",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Nd6",
+    "Qxe2",
+    "Nc3"
+   ],
+   "answer": 0,
+   "explain": "Cd6! ignora o peão que vai promover e ataca f7 e e8."
+  },
+  {
+   "type": "text",
+   "q": "Contra quem Spassky perdeu o título em 1972?",
+   "options": [
+    "Fischer",
+    "Karpov",
+    "Tal"
+   ],
+   "answer": 0,
+   "explain": "O \"Match do Século\", em Reykjavík."
+  },
+  {
+   "type": "text",
+   "q": "Como se descreve o estilo de Spassky?",
+   "options": [
+    "Universal",
+    "Só defensivo",
+    "Só tático"
+   ],
+   "answer": 0,
+   "explain": "Ele se adaptava a qualquer posição."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "fork",
+  "rookEndgame"
+ ],
+ "verify": [
+  "Ano de falecimento (2025)",
+  "Datas do título (1969–1972)",
+  "Dados da partida Spassky x Bronstein 1960"
+ ]
+}

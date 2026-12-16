@@ -1,0 +1,94 @@
+{
+ "slug": "gukesh",
+ "name": "Gukesh Dommaraju",
+ "born": 2006,
+ "died": null,
+ "country": "Índia",
+ "era": "contemporaneos",
+ "title": "Campeão mundial desde 2024 (venceu Ding Liren em Singapura).",
+ "summary": [
+  "Tornou-se o campeão mundial mais jovem da história, aos 18 anos.",
+  "Venceu o Torneio de Candidatos de 2024 em Toronto.",
+  "Calmo, resistente e muito bem preparado."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Frieza sob pressão",
+  "Cálculo",
+  "Resistência em partidas longas"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 3
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "italiana",
+   "side": "white"
+  },
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Mantenha a calma até o último lance",
+  "text": "Partidas longas são decididas por quem erra por último. Controle as emoções, use o tempo e continue procurando chances."
+ },
+ "games": [],
+ "famous": [
+  "Ding x Gukesh, Singapura 2024, partida 14: a vitória decisiva no último jogo clássico."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Com que idade Gukesh se tornou campeão mundial?",
+   "options": [
+    "18 anos",
+    "25 anos",
+    "14 anos"
+   ],
+   "answer": 0,
+   "explain": "O mais jovem campeão da história."
+  },
+  {
+   "type": "text",
+   "q": "Contra quem Gukesh jogou o match pelo título?",
+   "options": [
+    "Ding Liren",
+    "Carlsen",
+    "Nepomniachtchi"
+   ],
+   "answer": 0,
+   "explain": "O match foi em Singapura, em 2024."
+  },
+  {
+   "type": "text",
+   "q": "Qual lição vem da final de 2024?",
+   "options": [
+    "Lutar até o fim, com calma",
+    "Aceitar empate cedo",
+    "Jogar sempre rápido"
+   ],
+   "answer": 0,
+   "explain": "A partida decisiva foi a última."
+  }
+ ],
+ "themes": [
+  "rookEndgame",
+  "fork",
+  "pin"
+ ],
+ "verify": [
+  "Ano de nascimento (2006)",
+  "Título em dezembro de 2024",
+  "Aberturas favoritas"
+ ]
+}

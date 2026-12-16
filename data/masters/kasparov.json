@@ -1,0 +1,133 @@
+{
+ "slug": "kasparov",
+ "name": "Garry Kasparov",
+ "born": 1963,
+ "died": null,
+ "country": "União Soviética / Rússia",
+ "era": "contemporaneos",
+ "title": "Campeão mundial: 1985–2000 (desde 1993 pelo título clássico da PCA).",
+ "summary": [
+  "Campeão aos 22 anos, venceu Karpov em 1985.",
+  "Dinamismo, iniciativa e preparação de aberturas revolucionária.",
+  "Liderou o ranking mundial por cerca de 20 anos."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Iniciativa a qualquer custo",
+  "Preparação profunda de aberturas",
+  "Energia no ataque"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "grunfeld",
+   "side": "black"
+  },
+  {
+   "id": "india-do-rei",
+   "side": "black"
+  },
+  {
+   "id": "nimzo-india",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Iniciativa: faça o adversário reagir",
+  "text": "Jogue lances que criam ameaças. Quem está sempre respondendo não tem tempo para executar seus planos."
+ },
+ "games": [
+  {
+   "id": "kasparov-topalov",
+   "white": "Garry Kasparov",
+   "black": "Veselin Topalov",
+   "year": 1999,
+   "event": "Wijk aan Zee",
+   "result": "1-0",
+   "why": "\"A Imortal de Kasparov\": um sacrifício de torre (24.Txd4!!) leva o rei preto numa caçada pelo tabuleiro.",
+   "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Be3 Bg7 5. Qd2 c6 6. f3 b5 7. Nge2 Nbd7 8. Bh6 Bxh6 9. Qxh6 Bb7 10. a3 e5 11. O-O-O Qe7 12. Kb1 a6 13. Nc1 O-O-O 14. Nb3 exd4 15. Rxd4 c5 16. Rd1 Nb6 17. g3 Kb8 18. Na5 Ba8 19. Bh3 d5 20. Qf4+ Ka7 21. Rhe1 d4 22. Nd5 Nbxd5 23. exd5 Qd6 24. Rxd4 {O sacrifício famoso: abre caminho para o rei preto. [%cal Gd4d6]} cxd4 25. Re7+ Kb6 26. Qxd4+ Kxa5 27. b4+ Ka4 28. Qc3 Qxd5 29. Ra7 Bb7 30. Rxb7 Qc4 31. Qxf6 Kxa3 32. Qxa6+ Kxb4 33. c3+ Kxc3 34. Qa1+ Kd2 35. Qb2+ Kd1 36. Bf1 Rd2 37. Rd7 Rxd7 38. Bxc4 bxc4 39. Qxh8 Rd3 40. Qa8 c3 41. Qa4+ Ke1 42. f4 f5 43. Kc1 Rd2 44. Qa7 1-0"
+  },
+  {
+   "id": "karpov-kasparov-16",
+   "white": "Anatoly Karpov",
+   "black": "Garry Kasparov",
+   "year": 1985,
+   "event": "Moscou, partida 16 do Mundial",
+   "result": "0-1",
+   "why": "O \"polvo\" de Kasparov: um cavalo em d3 paralisa as peças brancas. Partida-chave do título de 1985.",
+   "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nb5 d6 6. c4 Nf6 7. N1c3 a6 8. Na3 d5 {Gambito para ganhar atividade.} 9. cxd5 exd5 10. exd5 Nb4 11. Be2 Bc5 12. O-O O-O 13. Bf3 Bf5 14. Bg5 Re8 15. Qd2 b5 16. Rad1 Nd3 {O \"polvo\" em d3. [%csl Gd3]} 17. Nab1 h6 18. Bh4 b4 19. Na4 Bd6 20. Bg3 Rc8 21. b3 g5 22. Bxd6 Qxd6 23. g3 Nd7 24. Bg2 Qf6 25. a3 a5 26. axb4 axb4 27. Qa2 Bg6 28. d6 g4 29. Qd2 Kg7 30. f3 Qxd6 31. fxg4 Qd4+ 32. Kh1 Nf6 33. Rf4 Ne4 34. Qxd3 Nf2+ 35. Rxf2 Bxd3 36. Rfd2 Qe3 37. Rxd3 Rc1 38. Nb2 Qf2 39. Nd2 Rxd1+ 40. Nxd1 Re1+ 0-1"
+  },
+  {
+   "id": "polgar-kasparov",
+   "white": "Judit Polgár",
+   "black": "Garry Kasparov",
+   "year": 2002,
+   "event": "Moscou, Rússia x Resto do Mundo (rápida)",
+   "result": "1-0",
+   "why": "Judit vence o número 1 do mundo no final da Berlinense, com técnica paciente e torres ativas.",
+   "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 {O final da Berlinense: as pretas têm o par de bispos, as brancas a maioria na ala do rei.} 9. Nc3 h6 10. Rd1+ Ke8 11. h3 Be7 12. Ne2 Nh4 13. Nxh4 Bxh4 14. Be3 Bf5 15. Nd4 Bh7 16. g4 Be7 17. Kg2 h5 18. Nf5 Bf8 19. Kf3 Bg6 20. Rd2 hxg4+ 21. hxg4 Rh3+ 22. Kg2 Rh7 23. Kg3 f6 24. Bf4 Bxf5 25. gxf5 fxe5 26. Re1 Bd6 27. Bxe5 Kd7 28. c4 c5 29. Bxd6 cxd6 30. Re6 {Torre ativa contra o peão fraco de d6.} Rah8 31. Rexd6+ Kc8 32. R2d5 Rh3+ 33. Kg2 Rh2+ 34. Kf3 R2h3+ 35. Ke4 b6 36. Rc6+ Kb8 37. Rd7 Rh2 38. Ke3 Rf8 39. Rcc7 Rxf5 40. Rb7+ Kc8 41. Rdc7+ Kd8 42. Rxg7 Kc8 1-0"
+  }
+ ],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kasparov-topalov",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Rxd4",
+    "Qxd6",
+    "Nb3"
+   ],
+   "answer": 0,
+   "explain": "Txd4!! O sacrifício de torre começa a caçada ao rei preto."
+  },
+  {
+   "type": "position",
+   "game": "karpov-kasparov-16",
+   "moveNo": 16,
+   "color": "b",
+   "q": "Qual lance Kasparov (pretas) jogou aqui?",
+   "options": [
+    "Nd3",
+    "Nc2",
+    "Bd3"
+   ],
+   "answer": 0,
+   "explain": "Cd3! O \"polvo\": o cavalo paralisa as peças brancas."
+  },
+  {
+   "type": "text",
+   "q": "Quem Kasparov venceu para ser campeão em 1985?",
+   "options": [
+    "Karpov",
+    "Spassky",
+    "Anand"
+   ],
+   "answer": 0,
+   "explain": "Foi o segundo match entre os dois."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "attraction",
+  "discoveredAttack",
+  "mateIn3"
+ ],
+ "verify": [
+  "Datas do título",
+  "Período como nº 1"
+ ]
+}

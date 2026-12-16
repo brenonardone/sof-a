@@ -1,0 +1,92 @@
+{
+ "slug": "mequinho",
+ "name": "Henrique Mecking (Mequinho)",
+ "born": 1952,
+ "died": null,
+ "country": "Brasil",
+ "era": "brasileiros",
+ "title": "Sem título mundial; foi candidato ao título (Torneio de Candidatos de 1974 e 1977) e chegou ao 3º lugar do ranking mundial.",
+ "summary": [
+  "O maior nome da história do xadrez brasileiro.",
+  "Grande mestre em 1972 e vencedor de dois torneios Interzonais.",
+  "Estilo combativo e muito bem preparado."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Combatividade",
+  "Preparação",
+  "Ambição"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Ambição com preparo",
+  "text": "Mire alto, mas prepare-se: conhecer bem suas aberturas e seus planos dá confiança para jogar pela vitória."
+ },
+ "games": [],
+ "famous": [
+  "Ainda não incluímos partidas: as fontes precisam ser conferidas (veja docs/fontes.md)."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual foi a melhor posição de Mequinho no ranking mundial?",
+   "options": [
+    "3º lugar",
+    "100º lugar",
+    "1º lugar"
+   ],
+   "answer": 0,
+   "explain": "No fim dos anos 1970."
+  },
+  {
+   "type": "text",
+   "q": "De que país é Mequinho?",
+   "options": [
+    "Brasil",
+    "Argentina",
+    "Portugal"
+   ],
+   "answer": 0,
+   "explain": "Nasceu em Santa Cruz do Sul (RS)."
+  },
+  {
+   "type": "text",
+   "q": "Mequinho participou de qual fase do ciclo do título mundial?",
+   "options": [
+    "Torneio/matches de Candidatos",
+    "Nenhuma",
+    "Final contra Fischer"
+   ],
+   "answer": 0,
+   "explain": "Ele chegou aos Candidatos em 1974 e 1977."
+  }
+ ],
+ "themes": [
+  "fork",
+  "discoveredAttack",
+  "sacrifice"
+ ],
+ "verify": [
+  "Ano do título de GM (1972)",
+  "Interzonais vencidos (Petrópolis 1973, Manila 1976)",
+  "Ranking máximo (3º)",
+  "Cidade natal",
+  "Aberturas favoritas"
+ ]
+}

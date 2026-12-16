@@ -1,0 +1,95 @@
+{
+ "slug": "rafael-leitao",
+ "name": "Rafael Leitão",
+ "born": 1979,
+ "died": null,
+ "country": "Brasil",
+ "era": "brasileiros",
+ "title": "Sem título mundial; grande mestre e várias vezes campeão brasileiro.",
+ "summary": [
+  "Um dos grandes mestres mais fortes da história do Brasil.",
+  "Destacou-se ainda jovem em campeonatos mundiais de base.",
+  "Conhecido também pelo trabalho como professor e divulgador."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Técnica",
+  "Solidez",
+  "Didática"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 3,
+  "dinamico": 1,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "caro-kann",
+   "side": "black"
+  },
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Entenda antes de decorar",
+  "text": "Saber o porquê de cada lance de abertura vale mais do que decorar sequências. Quando o adversário sai da teoria, as ideias guiam você."
+ },
+ "games": [],
+ "famous": [
+  "Ainda não incluímos partidas: as fontes precisam ser conferidas (veja docs/fontes.md)."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Rafael Leitão é de qual país?",
+   "options": [
+    "Brasil",
+    "Chile",
+    "Espanha"
+   ],
+   "answer": 0,
+   "explain": "Um dos principais GMs brasileiros."
+  },
+  {
+   "type": "text",
+   "q": "Além de jogar, Rafael Leitão é conhecido por quê?",
+   "options": [
+    "Ensinar xadrez",
+    "Criar motores de xadrez",
+    "Organizar a FIDE"
+   ],
+   "answer": 0,
+   "explain": "Ele é professor e divulgador."
+  },
+  {
+   "type": "text",
+   "q": "Qual é a melhor forma de estudar aberturas?",
+   "options": [
+    "Entender as ideias",
+    "Decorar sem entender",
+    "Ignorar a abertura"
+   ],
+   "answer": 0,
+   "explain": "As ideias ajudam quando a teoria acaba."
+  }
+ ],
+ "themes": [
+  "pin",
+  "rookEndgame",
+  "fork"
+ ],
+ "verify": [
+  "Ano de nascimento",
+  "Títulos brasileiros",
+  "Resultados em mundiais de base",
+  "Aberturas"
+ ]
+}

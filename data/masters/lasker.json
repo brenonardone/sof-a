@@ -1,0 +1,100 @@
+{
+ "slug": "lasker",
+ "name": "Emanuel Lasker",
+ "born": 1868,
+ "died": 1941,
+ "country": "Alemanha",
+ "era": "classicos",
+ "title": "Campeão mundial: 1894–1921 (o reinado mais longo).",
+ "summary": [
+  "Matemático e filósofo, foi campeão por 27 anos.",
+  "Escolhia lances que criavam problemas práticos para cada adversário.",
+  "Grande defensor e jogador de finais."
+ ],
+ "style": "Defensivo/Prático",
+ "traits": [
+  "Psicologia na escolha de lances",
+  "Defesa tenaz",
+  "Luta até o fim"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 1,
+  "pratico": 3
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Jogue contra o adversário, não só contra o tabuleiro",
+  "text": "Quando há lances parecidos, escolha o que deixa o adversário mais desconfortável. Uma posição difícil de jogar rende erros."
+ },
+ "games": [
+  {
+   "id": "lasker-bauer",
+   "white": "Emanuel Lasker",
+   "black": "Johann Bauer",
+   "year": 1889,
+   "event": "Amsterdã",
+   "result": "1-0",
+   "why": "O primeiro sacrifício duplo de bispos famoso: os dois bispos são entregues para abrir o rei.",
+   "pgn": "1. f4 d5 2. e3 Nf6 3. b3 e6 4. Bb2 Be7 5. Bd3 b6 6. Nc3 Bb7 7. Nf3 Nbd7 8. O-O O-O 9. Ne2 c5 10. Ng3 Qc7 11. Ne5 Nxe5 12. Bxe5 Qc6 13. Qe2 a6 14. Nh5 Nxh5 15. Bxh7+ {Primeiro bispo. [%cal Gd3h7]} Kxh7 16. Qxh5+ Kg8 17. Bxg7 {Segundo bispo: o rei fica nu.} Kxg7 18. Qg4+ Kh7 19. Rf3 {A torre entra no ataque. [%cal Gf3h3]} e5 20. Rh3+ Qh6 21. Rxh6+ Kxh6 22. Qd7 {Garfo: ganha um bispo e o material volta com sobra.} Bf6 23. Qxb7 Kg7 24. Rf1 Rab8 25. Qd7 Rfd8 26. Qg4+ Kf8 27. fxe5 Bg7 28. e6 Rb7 29. Qg6 f6 30. Rxf6+ Bxf6 31. Qxf6+ Ke8 32. Qh8+ Ke7 33. Qg7+ 1-0"
+  }
+ ],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "position",
+   "game": "lasker-bauer",
+   "moveNo": 15,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Bxh7+",
+    "Qxh5",
+    "Rf3"
+   ],
+   "answer": 0,
+   "explain": "Bxh7+! O primeiro dos dois sacrifícios de bispo."
+  },
+  {
+   "type": "text",
+   "q": "Por quanto tempo Lasker foi campeão mundial?",
+   "options": [
+    "27 anos",
+    "5 anos",
+    "12 anos"
+   ],
+   "answer": 0,
+   "explain": "De 1894 a 1921."
+  },
+  {
+   "type": "text",
+   "q": "Qual era a grande força de Lasker?",
+   "options": [
+    "Jogo prático e defesa",
+    "Aberturas decoradas",
+    "Só partidas rápidas"
+   ],
+   "answer": 0,
+   "explain": "Ele lutava em posições difíceis e criava problemas reais."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "deflection",
+  "rookEndgame"
+ ],
+ "verify": [
+  "Datas do título (1894–1921)"
+ ]
+}

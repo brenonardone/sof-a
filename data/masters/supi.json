@@ -1,0 +1,92 @@
+{
+ "slug": "supi",
+ "name": "Luís Paulo Supi",
+ "born": 1996,
+ "died": null,
+ "country": "Brasil",
+ "era": "brasileiros",
+ "title": "Sem título mundial; grande mestre brasileiro.",
+ "summary": [
+  "Grande mestre brasileiro da nova geração.",
+  "Muito forte no xadrez rápido e online.",
+  "Ficou famoso internacionalmente por um lance criativo numa vitória online sobre Carlsen (2020)."
+ ],
+ "style": "Tático",
+ "traits": [
+  "Velocidade",
+  "Criatividade",
+  "Golpes táticos"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 1,
+  "dinamico": 3,
+  "pratico": 3
+ },
+ "openings": [
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "ataque-indio-do-rei",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Procure lances inesperados",
+  "text": "Em toda posição, olhe também os lances \"estranhos\": recuos, sacrifícios, lances silenciosos. Às vezes o melhor lance é o que ninguém espera."
+ },
+ "games": [],
+ "famous": [
+  "Ainda não incluímos partidas: as fontes precisam ser conferidas (veja docs/fontes.md)."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Em que formato Supi se destaca?",
+   "options": [
+    "Xadrez rápido e online",
+    "Por correspondência",
+    "Problemas de composição"
+   ],
+   "answer": 0,
+   "explain": "Blitz e bullet."
+  },
+  {
+   "type": "text",
+   "q": "Qual lição vem do estilo de Supi?",
+   "options": [
+    "Considerar lances inesperados",
+    "Nunca sacrificar",
+    "Jogar sempre igual"
+   ],
+   "answer": 0,
+   "explain": "Criatividade surpreende."
+  },
+  {
+   "type": "text",
+   "q": "De que país é Supi?",
+   "options": [
+    "Brasil",
+    "Itália",
+    "Peru"
+   ],
+   "answer": 0,
+   "explain": "GM brasileiro."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "mateIn1",
+  "fork",
+  "attraction"
+ ],
+ "verify": [
+  "Ano de nascimento",
+  "Ano do título de GM",
+  "Partida online contra Carlsen (2020)",
+  "Aberturas"
+ ]
+}

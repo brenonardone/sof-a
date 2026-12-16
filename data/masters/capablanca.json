@@ -1,0 +1,101 @@
+{
+ "slug": "capablanca",
+ "name": "José Raúl Capablanca",
+ "born": 1888,
+ "died": 1942,
+ "country": "Cuba",
+ "era": "classicos",
+ "title": "Campeão mundial: 1921–1927.",
+ "summary": [
+  "Prodígio cubano famoso pela facilidade e clareza.",
+  "Simplificava para finais vantajosos e quase não errava.",
+  "Seus livros ainda ensinam finais e planos simples."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Simplicidade",
+  "Técnica de finais",
+  "Peças bem coordenadas"
+ ],
+ "profile": {
+  "tatico": 1,
+  "posicional": 3,
+  "dinamico": 1,
+  "pratico": 3
+ },
+ "openings": [
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "white"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Simplifique quando estiver melhor",
+  "text": "Com vantagem, troque peças: cada troca deixa menos chances para o adversário. Aprenda finais básicos, porque é neles que a vantagem vira vitória."
+ },
+ "games": [
+  {
+   "id": "botvinnik-capablanca",
+   "white": "Mikhail Botvinnik",
+   "black": "José Raúl Capablanca",
+   "year": 1938,
+   "event": "AVRO (Holanda)",
+   "result": "1-0",
+   "why": "Plano estratégico claro (centro e4-e5, f4-f5) coroado por um sacrifício de bispo (30.Ba3!).",
+   "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 d5 5. a3 Bxc3+ 6. bxc3 c5 7. cxd5 exd5 8. Bd3 O-O 9. Ne2 b6 10. O-O Ba6 11. Bxa6 Nxa6 12. Bb2 Qd7 13. a4 Rfe8 14. Qd3 c4 {As pretas ganham a ala da dama; as brancas jogarão no centro e na ala do rei.} 15. Qc2 Nb8 16. Rae1 Nc6 17. Ng3 Na5 18. f3 Nb3 19. e4 {A ruptura planejada. [%cal Ge3e4]} Qxa4 20. e5 Nd7 21. Qf2 g6 22. f4 f5 23. exf6 Nxf6 24. f5 Rxe1 25. Rxe1 Re8 26. Re6 Rxe6 27. fxe6 Kg7 28. Qf4 Qe8 29. Qe5 Qe7 30. Ba3 {Sacrifício que desvia a dama da defesa. [%cal Gb2a3]} Qxa3 31. Nh5+ gxh5 32. Qg5+ Kf8 33. Qxf6+ Kg8 34. e7 Qc1+ 35. Kf2 Qc2+ 36. Kg3 Qd3+ 37. Kh4 Qe4+ 38. Kxh5 Qe2+ 39. Kh4 Qe4+ 40. g4 Qe1+ 41. Kh5 1-0"
+  }
+ ],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Em que fase Capablanca era especialmente forte?",
+   "options": [
+    "Finais",
+    "Gambitos de abertura",
+    "Partidas às cegas"
+   ],
+   "answer": 0,
+   "explain": "Sua técnica de finais é referência até hoje."
+  },
+  {
+   "type": "text",
+   "q": "Quem tirou o título de Capablanca em 1927?",
+   "options": [
+    "Alekhine",
+    "Lasker",
+    "Euwe"
+   ],
+   "answer": 0,
+   "explain": "Alekhine venceu o match de Buenos Aires."
+  },
+  {
+   "type": "text",
+   "q": "Com vantagem, o que Capablanca costumava fazer?",
+   "options": [
+    "Trocar peças e simplificar",
+    "Complicar a posição",
+    "Evitar finais"
+   ],
+   "answer": 0,
+   "explain": "Simplificar reduz as chances do adversário."
+  }
+ ],
+ "themes": [
+  "rookEndgame",
+  "promotion",
+  "skewer"
+ ],
+ "verify": [
+  "Datas do título (1921–1927)"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "slug": "fischer",
+ "name": "Bobby Fischer",
+ "born": 1943,
+ "died": 2008,
+ "country": "Estados Unidos",
+ "era": "moderna",
+ "title": "Campeão mundial: 1972–1975.",
+ "summary": [
+  "Campeão dos EUA aos 14 anos e grande mestre aos 15.",
+  "Precisão, lances claros e enorme vontade de vencer.",
+  "Venceu Spassky em 1972; deixou o título sem defendê-lo em 1975."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Precisão",
+  "Lances claros e ativos",
+  "Vontade de vencer"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 3,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "india-do-rei",
+   "side": "black"
+  },
+  {
+   "id": "grunfeld",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Lances simples e ativos",
+  "text": "Prefira o lance que deixa suas peças mais ativas e a posição mais clara. Clareza ajuda a calcular e evita surpresas."
+ },
+ "games": [
+  {
+   "id": "seculo",
+   "white": "Donald Byrne",
+   "black": "Bobby Fischer",
+   "year": 1956,
+   "event": "Nova York (Rosenwald)",
+   "result": "0-1",
+   "why": "\"A Partida do Século\": Fischer, com 13 anos, entrega a dama e coordena as peças menores até o mate.",
+   "pgn": "1. Nf3 Nf6 2. c4 g6 3. Nc3 Bg7 4. d4 O-O 5. Bf4 d5 6. Qb3 dxc4 7. Qxc4 c6 8. e4 Nbd7 9. Rd1 Nb6 10. Qc5 Bg4 11. Bg5 Na4 {Golpe surpreendente: se Cxa4, Cxe4 com ganho.} 12. Qa3 Nxc3 13. bxc3 Nxe4 14. Bxe7 Qb6 15. Bc4 Nxc3 16. Bc5 Rfe8+ 17. Kf1 Be6 {O famoso sacrifício da dama. [%cal Ge6c4]} 18. Bxb6 Bxc4+ 19. Kg1 Ne2+ 20. Kf1 Nxd4+ {Moinho: o cavalo coleta material com xeques descobertos.} 21. Kg1 Ne2+ 22. Kf1 Nc3+ 23. Kg1 axb6 24. Qb4 Ra4 25. Qxb6 Nxd1 26. h3 Rxa2 27. Kh2 Nxf2 28. Re1 Rxe1 29. Qd8+ Bf8 30. Nxe1 Bd5 31. Nf3 Ne4 32. Qb8 b5 33. h4 h5 34. Ne5 Kg7 35. Kg1 Bc5+ 36. Kf1 Ng3+ 37. Ke1 Bb4+ 38. Kd1 Bb3+ 39. Kc1 Ne2+ 40. Kb1 Nc3+ 41. Kc1 Rc2# 0-1"
+  },
+  {
+   "id": "fischer-spassky-6",
+   "white": "Bobby Fischer",
+   "black": "Boris Spassky",
+   "year": 1972,
+   "event": "Reykjavík, partida 6 do Mundial",
+   "result": "1-0",
+   "why": "Fischer abre com 1.c4 pela primeira vez e vence com controle posicional perfeito; Spassky aplaudiu.",
+   "pgn": "1. c4 e6 2. Nf3 d5 3. d4 Nf6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 8. cxd5 Nxd5 9. Bxe7 Qxe7 10. Nxd5 exd5 11. Rc1 Be6 12. Qa4 c5 13. Qa3 Rc8 14. Bb5 a6 15. dxc5 bxc5 {Peões pendentes em c5 e d5: alvos.} 16. O-O Ra7 17. Be2 Nd7 18. Nd4 Qf8 19. Nxe6 fxe6 20. e4 {Ataca a cadeia central.} d4 21. f4 Qe7 22. e5 {Fixa a estrutura; agora o ataque vai à ala do rei. [%csl Ge5]} Rb8 23. Bc4 Kh8 24. Qh3 Nf8 25. b3 a5 26. f5 exf5 27. Rxf5 Nh7 28. Rcf1 Qd8 29. Qg3 Re7 30. h4 Rbb7 31. e6 Rbc7 32. Qe5 Qe8 33. a4 Qd8 34. R1f2 Qe8 35. R2f3 Qd8 36. Bd3 Qe8 37. Qe4 Nf6 38. Rxf6 {Sacrifício de qualidade que encerra a partida.} gxf6 39. Rxf6 Kg8 40. Bc4 Kh8 41. Qf4 1-0"
+  }
+ ],
+ "famous": [],
+ "quiz": [
+  {
+   "type": "position",
+   "game": "seculo",
+   "moveNo": 17,
+   "color": "b",
+   "q": "Qual lance Fischer (pretas) jogou aqui?",
+   "options": [
+    "Be6",
+    "Qa6",
+    "Rad8"
+   ],
+   "answer": 0,
+   "explain": "Be6!! entrega a dama: as peças menores vão ganhar material de volta com sobra."
+  },
+  {
+   "type": "text",
+   "q": "Que idade Fischer tinha na \"Partida do Século\"?",
+   "options": [
+    "13 anos",
+    "20 anos",
+    "9 anos"
+   ],
+   "answer": 0,
+   "explain": "Ele jogou contra Donald Byrne em 1956."
+  },
+  {
+   "type": "text",
+   "q": "Qual variante da Siciliana Fischer usava com as pretas?",
+   "options": [
+    "Najdorf",
+    "Alapin",
+    "Fechada"
+   ],
+   "answer": 0,
+   "explain": "A Najdorf (5...a6) era sua arma principal."
+  }
+ ],
+ "themes": [
+  "fork",
+  "discoveredAttack",
+  "deflection",
+  "mateIn2"
+ ],
+ "verify": [
+  "Datas do título (1972–1975)",
+  "Idades: campeão dos EUA aos 14 e GM aos 15"
+ ]
+}

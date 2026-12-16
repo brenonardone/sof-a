@@ -1,0 +1,91 @@
+{
+ "slug": "alexandr-fier",
+ "name": "Alexandr Fier",
+ "born": 1988,
+ "died": null,
+ "country": "Brasil",
+ "era": "brasileiros",
+ "title": "Sem título mundial; grande mestre e campeão brasileiro.",
+ "summary": [
+  "Grande mestre brasileiro de destaque desde jovem.",
+  "Representou o Brasil em Olimpíadas de Xadrez.",
+  "Estilo ativo e criativo."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Criatividade",
+  "Jogo ativo",
+  "Luta"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 1,
+  "dinamico": 3,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "italiana",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Peças ativas primeiro",
+  "text": "Uma peça ativa vale mais do que um peão a mais. Busque posições em que suas peças trabalhem."
+ },
+ "games": [],
+ "famous": [
+  "Ainda não incluímos partidas: as fontes precisam ser conferidas (veja docs/fontes.md)."
+ ],
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Alexandr Fier é de qual país?",
+   "options": [
+    "Brasil",
+    "Rússia",
+    "Uruguai"
+   ],
+   "answer": 0,
+   "explain": "GM brasileiro."
+  },
+  {
+   "type": "text",
+   "q": "Qual é a ideia do estilo ativo?",
+   "options": [
+    "Peças ativas valem muito",
+    "Ficar parado",
+    "Trocar tudo"
+   ],
+   "answer": 0,
+   "explain": "Atividade gera chances."
+  },
+  {
+   "type": "text",
+   "q": "Em que evento por equipes Fier jogou pelo Brasil?",
+   "options": [
+    "Olimpíadas de Xadrez",
+    "Copa do Mundo de futebol",
+    "Jogos Olímpicos de verão"
+   ],
+   "answer": 0,
+   "explain": "A Olimpíada de Xadrez é por equipes nacionais."
+  }
+ ],
+ "themes": [
+  "fork",
+  "sacrifice",
+  "discoveredAttack"
+ ],
+ "verify": [
+  "Ano de nascimento",
+  "Ano do título de GM",
+  "Títulos brasileiros",
+  "Aberturas"
+ ]
+}
