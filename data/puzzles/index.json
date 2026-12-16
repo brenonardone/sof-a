@@ -1,0 +1,86 @@
+{
+  "source": "Lichess Puzzle Database — https://database.lichess.org/#puzzles",
+  "license": "CC0 1.0",
+  "generatedAt": "2026-12-16",
+  "rowsRead": 6217719,
+  "levels": [
+    {
+      "id": "iniciante",
+      "min": 0,
+      "max": 1399
+    },
+    {
+      "id": "intermediario",
+      "min": 1400,
+      "max": 1899
+    },
+    {
+      "id": "avancado",
+      "min": 1900,
+      "max": 9999
+    }
+  ],
+  "themes": {
+    "mateIn1": {
+      "iniciante": 160,
+      "intermediario": 160,
+      "avancado": 160
+    },
+    "mateIn2": {
+      "iniciante": 160,
+      "intermediario": 160,
+      "avancado": 160
+    },
+    "mateIn3": {
+      "iniciante": 160,
+      "intermediario": 160,
+      "avancado": 160
+    },
+    "backRankMate": {
+      "iniciante": 160,
+      "intermediario": 160,
+      "avancado": 160
+    },
+    "fork": {
+      "iniciante": 160,
+      "intermediario": 160,
+      "avancado": 160
+    },
+    "pin": {
+      "iniciante": 160,
+      "intermediario": 160,
+      "avancado": 160
+    },
+    "skewer": {
+      "iniciante": 160,
+      "intermediario": 160,
+      "avancado": 160
+    },
+    "discoveredAttack": {
+      "iniciante": 160,
+      "intermediario": 160,
+      "avancado": 160
+    },
+    "doubleCheck": {
+      "iniciante": 160,
+      "intermediario": 160,
+      "avancado": 160
+    },
+    "deflection": {
+      "iniciante": 160,
+      "intermediario": 160,
+      "avancado": 160
+    },
+    "attraction": {
+      "iniciante": 160,
+      "intermediario": 160,
+      "avancado": 160
+    },
+    "hangingPiece": {
+      "iniciante": 160,
+      "intermediario": 160,
+      "avancado": 160
+    }
+  },
+  "uniquePuzzles": 5077
+}
