@@ -20,8 +20,8 @@ export default defineConfig({
         dir: 'ltr',
         display: 'standalone',
         orientation: 'any',
-        background_color: '#f6f7f9',
-        theme_color: '#1f3a5f',
+        background_color: '#f4efe6',
+        theme_color: '#5b6b3a',
         categories: ['education', 'games'],
         icons: [
           { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },

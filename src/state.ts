@@ -18,5 +18,5 @@ export function applySettings(): void {
   root.dataset.pieces = s.pieces;
   root.dataset.font = s.fontSize;
   root.dataset.motion = s.reduceMotion ? 'reduced' : 'normal';
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#111111' : '#fafaf9');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#161b17' : '#f4efe6');
 }
