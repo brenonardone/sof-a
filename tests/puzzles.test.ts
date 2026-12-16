@@ -96,8 +96,9 @@ describe('dados de puzzles gerados', () => {
     expect(files.map((f) => f.replace('.json', '')).sort()).toEqual([...THEMES].sort());
   });
 
-  it('todos os puzzles são legais e o tema confere', () => {
-    for (const f of files) {
+  // Um teste por tema: a validação completa é pesada em runners lentos.
+  for (const f of files) {
+    it(`${f}: todos os puzzles são legais e o tema confere`, { timeout: 30_000 }, () => {
       const data = JSON.parse(readFileSync(new URL(f, dir), 'utf8')) as PuzzleFile;
       expect(data.puzzles.length).toBeGreaterThan(0);
       for (const row of data.puzzles) {
@@ -107,6 +108,6 @@ describe('dados de puzzles gerados', () => {
         for (const uci of p.moves) chess.move(uciToMove(uci)); // lança erro se ilegal
         if (p.themes.includes('mateIn1') || p.themes.includes('mateIn2')) expect(chess.isCheckmate()).toBe(true);
       }
-    }
-  });
+    });
+  }
 });
