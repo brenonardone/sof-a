@@ -1387,3 +1387,159 @@ fieldset.field legend {
 .weak-list li:last-child {
   border-bottom: 0;
 }
+
+/* ---------- Mestres ---------- */
+.card-link {
+  position: relative;
+}
+.stretched {
+  color: inherit;
+  text-decoration: none;
+}
+.stretched::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+.stretched:focus-visible {
+  outline: none;
+}
+.card-link:has(.stretched:focus-visible) {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.person h3 {
+  margin: 0;
+}
+.person p {
+  margin: 0;
+}
+.person-card .avatar {
+  width: 52px;
+  height: 52px;
+  flex: none;
+}
+.masters-sections > section {
+  margin-bottom: var(--s-6);
+}
+.hero-card {
+  margin-bottom: var(--s-5);
+}
+.master-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-4);
+  align-items: center;
+  margin-bottom: var(--s-5);
+}
+.master-head h1 {
+  margin: 0;
+}
+.master-head p {
+  margin: var(--s-1) 0 0;
+}
+.master-head .avatar-lg {
+  flex: none;
+}
+.master-grid {
+  display: grid;
+  gap: var(--s-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  align-items: start;
+  margin-bottom: var(--s-4);
+}
+.summary {
+  padding-left: var(--s-5);
+}
+.golden-card {
+  background: var(--accent-soft);
+  box-shadow: none;
+}
+.game-item {
+  padding-bottom: var(--s-3);
+  border-bottom: 1px solid var(--border);
+}
+.game-item:last-child {
+  border-bottom: 0;
+}
+.op-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-height: var(--tap);
+  font-weight: 500;
+}
+.quiz-q {
+  font-weight: 600;
+  font-size: var(--fs-lg, 1.125rem);
+}
+.quiz-board {
+  max-width: 360px;
+  margin: 0 auto var(--s-3);
+}
+.quiz-options {
+  display: grid;
+  gap: var(--s-2);
+  margin-bottom: var(--s-3);
+}
+.quiz-options .quiz-option {
+  margin: 0;
+}
+.style-quiz {
+  max-width: 680px;
+}
+.choice-list {
+  display: grid;
+  gap: var(--s-2);
+}
+.choice {
+  display: flex;
+  gap: var(--s-3);
+  align-items: center;
+  min-height: var(--tap);
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  cursor: pointer;
+}
+.choice:has(input:checked) {
+  background: var(--accent-soft);
+  outline: 2px solid var(--accent);
+}
+.choice input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--accent);
+  flex: none;
+}
+.result-style {
+  font-size: var(--fs-3xl, 2rem);
+  margin: 0 0 var(--s-2);
+}
+.profile-bars {
+  display: grid;
+  gap: var(--s-2);
+  margin: var(--s-3) 0 0;
+}
+.profile-bars > div {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  align-items: center;
+  gap: var(--s-3);
+}
+.profile-bars dd {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 44px;
+  align-items: center;
+  gap: var(--s-2);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--fs-sm);
+}
+.profile-bars .meter {
+  margin: 0;
+}
+.move-list li.has-comment > a {
+  font-weight: 600;
+}

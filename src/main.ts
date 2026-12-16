@@ -63,6 +63,7 @@ const v = {
   progress: () => import('./views/progress'),
   settings: () => import('./views/settings'),
   trails: () => import('./views/trails'),
+  masters: () => import('./views/masters'),
 };
 
 route(/^\/$/, 'home', async () => (await v.home()).homeView);
@@ -80,6 +81,10 @@ route(/^\/taticas\/(\w+)\/(\w+)$/, 'tactics', async () => (await v.tactics()).th
 route(/^\/progresso$/, 'progress', async () => (await v.progress()).progressView);
 route(/^\/trilhas$/, 'home', async () => (await v.trails()).trailsView);
 route(/^\/trilhas\/([\w-]+)$/, 'home', async () => (await v.trails()).trailView);
+route(/^\/mestres$/, 'masters', async () => (await v.masters()).mastersListView);
+route(/^\/mestres\/([\w-]+)$/, 'masters', async () => (await v.masters()).masterView);
+route(/^\/mestres\/([\w-]+)\/partida\/([\w-]+)$/, 'masters', async () => (await v.masters()).gameView);
+route(/^\/estilo$/, 'masters', async () => (await v.masters()).styleQuizView);
 route(/^\/ajustes$/, 'settings', async () => (await v.settings()).settingsView);
 
 applySettings();
