@@ -35,7 +35,7 @@ export const homeView: View = (root) => {
   const noActivity = !Object.keys(st.activity).length;
 
   const stat = (ic: Parameters<typeof icon>[0], label: string, value: string, note?: string) =>
-    h('div', { class: 'stat' }, h('dt', {}, icon(ic, 16), label), h('dd', {}, value, note ? h('span', { class: 'note' }, note) : null));
+    h('div', { class: ic === 'flame' ? 'stat stat-streak' : 'stat' }, h('dt', {}, icon(ic, 16), label), h('dd', {}, value, note ? h('span', { class: 'note' }, note) : null));
 
   append(root, [
     h(

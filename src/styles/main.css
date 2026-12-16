@@ -182,8 +182,8 @@ main:focus-visible {
   background: var(--surface-2);
 }
 .top-nav a[aria-current='page'] {
-  color: var(--text);
-  background: var(--surface-2);
+  color: var(--accent-ink);
+  background: var(--accent-soft);
   font-weight: 600;
 }
 .header-tools {
@@ -364,7 +364,7 @@ main {
   border-radius: var(--radius);
   padding: var(--s-5);
   box-shadow: var(--shadow);
-  border: 1px solid transparent;
+  border: 1px solid var(--border);
   min-width: 0;
 }
 [data-contrast='high'] .card {
@@ -375,6 +375,7 @@ main {
 }
 .card-link:hover {
   box-shadow: var(--shadow-hover);
+  border-color: var(--accent-soft);
 }
 .grid {
   display: grid;
@@ -436,6 +437,7 @@ main {
   padding: var(--s-4);
   margin: 0;
   box-shadow: var(--shadow);
+  border: 1px solid var(--border);
   min-width: 0;
 }
 .stat dt {
@@ -463,6 +465,8 @@ main {
   flex-wrap: wrap;
   gap: var(--s-1);
   margin: 0 0 var(--s-3);
+  padding: 0;
+  list-style: none;
 }
 .tag {
   display: inline-flex;
@@ -477,7 +481,7 @@ main {
 }
 .tag-accent {
   background: var(--accent-soft);
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 [data-contrast='high'] .tag {
   border: 1px solid var(--border);
@@ -681,6 +685,7 @@ input[aria-invalid='true'] {
   border-radius: var(--radius);
   padding: var(--s-4);
   box-shadow: var(--shadow);
+  border: 1px solid var(--border);
 }
 .progress-line {
   display: flex;
@@ -726,7 +731,7 @@ input[aria-invalid='true'] {
 }
 .move-list li[aria-current='step'] > * {
   background: var(--accent-soft);
-  color: var(--accent);
+  color: var(--accent-ink);
   font-weight: 600;
 }
 .comment {
@@ -1082,7 +1087,7 @@ kbd {
   display: grid;
   place-items: center;
   background: var(--accent-soft);
-  color: var(--accent);
+  color: var(--accent-ink);
   font-weight: 650;
   font-size: var(--fs-lg);
   flex: none;
@@ -1298,7 +1303,8 @@ fieldset.field legend {
   max-width: 70ch;
 }
 .golden {
-  background: var(--accent-soft);
+  background: var(--gold-soft);
+  border-left: 3px solid var(--gold);
   border-radius: var(--radius);
   padding: var(--s-3) var(--s-4);
   margin: var(--s-3) 0;
@@ -1312,7 +1318,7 @@ fieldset.field legend {
   gap: var(--s-2);
   font-size: var(--fs-sm);
   font-weight: 600;
-  color: var(--accent);
+  color: var(--accent-ink);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   margin-bottom: var(--s-1) !important;
@@ -1574,4 +1580,20 @@ fieldset.field legend {
   font-size: var(--fs-sm);
   font-weight: 600;
   margin: var(--s-2) 0 0;
+}
+
+/* ---------- Paleta musgo: detalhes ---------- */
+/* Dourado areia só em conquistas: sequência de dias */
+.stat-streak dt svg {
+  color: var(--gold);
+}
+.stat-streak {
+  background: linear-gradient(180deg, var(--gold-soft), var(--surface) 70%);
+}
+h1,
+h2 {
+  letter-spacing: -0.015em;
+}
+.brand-mark {
+  border-radius: 9px;
 }
