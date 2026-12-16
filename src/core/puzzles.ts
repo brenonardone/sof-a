@@ -1,0 +1,217 @@
+import { Chess, type Move } from 'chess.js';
+import type { DateStr } from './dates';
+import { moveToUci, uciToMove } from './moves';
+
+export type Level = 'iniciante' | 'intermediario' | 'avancado';
+export const LEVELS: Level[] = ['iniciante', 'intermediario', 'avancado'];
+
+export const THEMES = [
+  'mateIn1',
+  'mateIn2',
+  'mateIn3',
+  'backRankMate',
+  'fork',
+  'pin',
+  'skewer',
+  'discoveredAttack',
+  'doubleCheck',
+  'deflection',
+  'attraction',
+  'hangingPiece',
+] as const;
+export type Theme = (typeof THEMES)[number];
+
+/**
+ * Puzzle no formato do Lichess: `fen` é a posição ANTES do lance do adversário;
+ * `moves[0]` é o lance do adversário e o resto é a solução, alternando lados.
+ */
+export interface Puzzle {
+  id: string;
+  fen: string;
+  moves: string[];
+  rating: number;
+  themes: string[];
+}
+
+export type PuzzleRow = [string, string, string, number, string];
+export interface PuzzleFile {
+  theme: string;
+  fields: string[];
+  puzzles: PuzzleRow[];
+}
+
+export function fromRow([id, fen, moves, rating, themes]: PuzzleRow): Puzzle {
+  return { id, fen, moves: moves.split(' '), rating, themes: themes.split(' ') };
+}
+
+export function levelOf(rating: number): Level {
+  if (rating < 1400) return 'iniciante';
+  if (rating < 1900) return 'intermediario';
+  return 'avancado';
+}
+
+// Cada tema vira um chunk separado, carregado só quando necessário.
+const files = import.meta.glob<PuzzleFile>('../../data/puzzles/*.json', { import: 'default' });
+const cache = new Map<string, Puzzle[]>();
+
+export async function loadTheme(theme: string): Promise<Puzzle[]> {
+  const hit = cache.get(theme);
+  if (hit) return hit;
+  const loader = files[`../../data/puzzles/${theme}.json`];
+  if (!loader) return [];
+  const data = await loader();
+  const list = data.puzzles.map(fromRow);
+  cache.set(theme, list);
+  return list;
+}
+
+export async function loadAll(): Promise<Map<string, Puzzle>> {
+  const all = new Map<string, Puzzle>();
+  for (const theme of THEMES) for (const p of await loadTheme(theme)) all.set(p.id, p);
+  return all;
+}
+
+/** Gerador pseudoaleatório determinístico (mulberry32). */
+export function rng(seed: number): () => number {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+export function seedFrom(text: string): number {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 0x01000193);
+  return h >>> 0;
+}
+
+export function shuffle<T>(list: T[], random: () => number): T[] {
+  const out = list.slice();
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
+/**
+ * Sequência diária: `count` puzzles do nível, variando os temas, sempre os mesmos
+ * para a mesma data. Evita puzzles já resolvidos quando possível.
+ */
+export function dailySet(
+  date: DateStr,
+  level: Level,
+  byTheme: Record<string, Puzzle[]>,
+  solved: Set<string> = new Set(),
+  count = 10,
+): Puzzle[] {
+  const random = rng(seedFrom(`${date}|${level}`));
+  const themes = shuffle(Object.keys(byTheme).sort(), random);
+  const chosen: Puzzle[] = [];
+  const used = new Set<string>();
+  const pools = themes.map((th) => {
+    const atLevel = byTheme[th].filter((p) => levelOf(p.rating) === level);
+    const fresh = atLevel.filter((p) => !solved.has(p.id));
+    return shuffle(fresh.length ? fresh : atLevel, random);
+  });
+  let round = 0;
+  while (chosen.length < count && pools.some((p) => p.length > round)) {
+    for (const pool of pools) {
+      const p = pool[round];
+      if (p && !used.has(p.id)) {
+        chosen.push(p);
+        used.add(p.id);
+        if (chosen.length === count) break;
+      }
+    }
+    round++;
+  }
+  return chosen.sort((a, b) => a.rating - b.rating);
+}
+
+export type TryResult = 'correct' | 'solved' | 'wrong';
+
+/**
+ * Estado de um puzzle em andamento. Independente de interface: recebe lances UCI
+ * e diz se estão certos. Como no Lichess, qualquer lance que dê mate é aceito.
+ */
+export class PuzzleSession {
+  readonly chess: Chess;
+  /** Índice do próximo lance esperado em `puzzle.moves`. */
+  index = 0;
+  mistakes = 0;
+  usedHint = false;
+  lastMove?: Move;
+
+  constructor(readonly puzzle: Puzzle) {
+    this.chess = new Chess(puzzle.fen);
+  }
+
+  /** Lado que o usuário joga (o oposto de quem faz o primeiro lance). */
+  get userColor(): 'white' | 'black' {
+    return new Chess(this.puzzle.fen).turn() === 'w' ? 'black' : 'white';
+  }
+
+  get done(): boolean {
+    return this.index >= this.puzzle.moves.length;
+  }
+
+  get expected(): string | undefined {
+    return this.puzzle.moves[this.index];
+  }
+
+  /** Joga o próximo lance da solução (do adversário ou da resposta). */
+  playNext(): Move | undefined {
+    const uci = this.expected;
+    if (!uci) return undefined;
+    this.lastMove = this.chess.move(uciToMove(uci));
+    this.index++;
+    return this.lastMove;
+  }
+
+  /** Avalia o lance do usuário; se certo, aplica-o (a resposta do adversário fica para playNext). */
+  tryMove(uci: string): TryResult {
+    const expected = this.expected;
+    if (!expected || this.done) return 'wrong';
+    let ok = uci === expected;
+    if (!ok) {
+      // Aceita lance alternativo que dê xeque-mate.
+      const probe = new Chess(this.chess.fen());
+      try {
+        probe.move(uciToMove(uci));
+        ok = probe.isCheckmate();
+      } catch {
+        ok = false;
+      }
+    }
+    if (!ok) {
+      this.mistakes++;
+      return 'wrong';
+    }
+    this.lastMove = this.chess.move(uciToMove(uci));
+    this.index++;
+    if (this.chess.isCheckmate()) this.index = this.puzzle.moves.length;
+    return this.done ? 'solved' : 'correct';
+  }
+
+  hintSquare(): string | undefined {
+    this.usedHint = true;
+    return this.expected?.slice(0, 2);
+  }
+
+  /** Lances restantes da solução, em SAN, a partir da posição atual. */
+  solutionSan(): string[] {
+    const probe = new Chess(this.chess.fen());
+    return this.puzzle.moves.slice(this.index).map((u) => probe.move(uciToMove(u)).san);
+  }
+
+  get firstTry(): boolean {
+    return this.mistakes === 0;
+  }
+}
+
+export { moveToUci };
