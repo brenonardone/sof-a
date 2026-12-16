@@ -66,8 +66,8 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
 - **Glossário** (cravada, garfo, zugzwang…) acessível de qualquer tela.
 
 ### Visual e acessibilidade
-- Visual calmo e minimalista: o tabuleiro em destaque, tema **claro, escuro ou automático**.
-- Três temas de tabuleiro (sálvia e creme, azul-acinzentado e alto contraste),
+- Visual calmo e minimalista: o tabuleiro em destaque, tema **claro, escuro ou automático**, alto contraste opcional.
+- Paleta "calma e natural" (branco egípcio e verde musgo). Três tabuleiros (musgo, areia e grafite),
   destaques para **daltonismo** (azul e laranja), tamanho de fonte ajustável e **reduzir animações**.
 - Mover peças com **toque/clique**, **arraste** ou **teclado**, ou **digitar o lance**
   (`e4`, `Cf3`, `O-O`, `e2e4`; aceita letras em português e inglês).

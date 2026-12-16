@@ -2,6 +2,20 @@
 
 O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [2.1.0] - 2026-12-16
+
+### Visual
+- Nova paleta "calma e natural": fundo branco egípcio (#F4EFE6), cartões marfim, texto grafite esverdeado
+  e verde musgo (#5B6B3A) como cor principal; tema escuro com musgo claro (#9DB06A).
+- Dourado areia só para conquistas (sequência de dias) e na "regra de ouro".
+- Tabuleiros novos: **Musgo** (padrão), **Areia** e **Grafite**. Ajustes antigos são convertidos;
+  quem usava o tabuleiro de alto contraste passa a usar o modo alto contraste.
+- Cartões com borda em areia, ícones do app em musgo.
+- Tons de verde folha, terracota e dourado escurecidos só no texto, para manter contraste AA.
+
+### Correções
+- Lances digitados: mensagem de erro visível e aviso quando duas peças podem ir para a mesma casa (ex.: T5a4 ou T1a4).
+
 ## [2.0.0] - 2026-12-16
 
 ### Correções

@@ -1,7 +1,7 @@
 {
   "name": "sofia",
   "private": true,
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Sofía: estudo de xadrez (aberturas e táticas), prático, acessível e gratuito.",
   "license": "GPL-3.0-or-later",
   "type": "module",
