@@ -9,7 +9,7 @@ import { accuracy, heatmap, lastDays, streak, weakPoints, weekly } from '../core
 import { THEMES } from '../core/puzzles';
 import { openingIndex } from '../core/openings';
 import { CURRENT_VERSION } from '../core/storage';
-import { accuracyNote } from './home';
+import { accuracyNote, streakText } from './home';
 import type { View } from '../router';
 
 const short = (d: string) => `${d.slice(8)}/${d.slice(5, 7)}`;
@@ -44,7 +44,7 @@ export const progressView: View = (root) => {
       h(
         'dl',
         { class: 'stats' },
-        h('div', { class: 'stat' }, h('dt', {}, t('home.streak')), h('dd', {}, t('home.streakDays', { n: streak(st.activity, today) }))),
+        h('div', { class: 'stat' }, h('dt', {}, t('home.streak')), h('dd', {}, streakText(streak(st.activity, today)))),
         h('div', { class: 'stat' }, h('dt', {}, t('home.accuracy')), h('dd', {}, `${acc ?? 0}%`), h('p', { class: 'note' }, accuracyNote(acc))),
         h('div', { class: 'stat' }, h('dt', {}, 'Rating tático'), h('dd', {}, String(st.rating.value)), h('p', { class: 'note' }, st.rating.games ? `${st.rating.games} puzzles avaliados` : 'Começa em 1200')),
         h('div', { class: 'stat' }, h('dt', {}, 'Esta semana'), h('dd', {}, `${minutesWeek} min`), h('p', { class: 'note' }, `${Object.keys(st.puzzles).length} puzzles · ${learned} posições`)),

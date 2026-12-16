@@ -9,7 +9,7 @@ import { bindKeys } from '../ui/shortcuts';
 import { enginePanel } from '../ui/engine-panel';
 import { toDateStr } from '../core/dates';
 import { moveToUci, sanToPt, uciToMove } from '../core/moves';
-import { PIECE_NAME } from '../core/explain';
+import { pieceWithArticle } from '../core/explain';
 import { dailySet, LEVELS, levelOf, loadAll, loadTheme, PuzzleSession, rng, shuffle, THEMES, type Level, type Puzzle } from '../core/puzzles';
 import { adaptiveOrder, updateRating } from '../core/rating';
 import { duePuzzleErrors, puzzleErrors, recordPuzzle } from '../core/stats';
@@ -406,7 +406,7 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
       const uci = session.expected;
       if (!uci) return undefined;
       const mv = new Chess(session.chess.fen()).move(uciToMove(uci));
-      return { san: mv.san, from: mv.from, to: mv.to, piece: PIECE_NAME[mv.piece] };
+      return { san: mv.san, from: mv.from, to: mv.to, piece: pieceWithArticle(mv.piece) };
     }
 
     const hintBtn = h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => hint() }, icon('hint', 18), t('tactics.hint'));
@@ -417,7 +417,7 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
       session.usedHint = true;
       if (hintLevel === 1) {
         board.showShapes([{ from: e.from, brush: 'yellow' }]);
-        say(`Dica: jogue com o ${e.piece} de ${e.from}.`, 'info', true);
+        say(`Dica: jogue com ${e.piece} de ${e.from}.`, 'info', true);
       } else if (hintLevel === 2) {
         board.showShapes([{ from: e.from, brush: 'yellow' }, { from: e.to, brush: 'yellow' }]);
         say(`Dica: a casa de destino é ${e.to}.`, 'info', true);

@@ -52,7 +52,7 @@ export const homeView: View = (root) => {
     h(
       'dl',
       { class: 'stats' },
-      stat('flame', t('home.streak'), t('home.streakDays', { n: streak(st.activity, today) })),
+      stat('flame', t('home.streak'), streakText(streak(st.activity, today))),
       stat('target', t('home.accuracy'), `${acc ?? 0}%`, accuracyNote(acc)),
       stat('retry', t('home.dueToday'), String(due + errorsDue)),
     ),
@@ -81,3 +81,8 @@ export const homeView: View = (root) => {
     ),
   ]);
 };
+
+/** "1 dia" ou "N dias". */
+export function streakText(n: number): string {
+  return n === 1 ? t('home.streakOne') : t('home.streakDays', { n });
+}

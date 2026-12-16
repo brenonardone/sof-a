@@ -97,7 +97,7 @@ export const trailsView: View = (root) => {
           h('p', { class: 'tags' }, h('span', { class: 'tag' }, `${tr.days.length} dias`), h('span', { class: 'tag' }, t(`level.${tr.level}`))),
           h('p', {}, tr.description),
           p
-            ? h('p', { class: 'muted small' }, day < 0 ? 'Trilha concluída!' : `Dia ${day + 1}: ${tr.days[day].title}${pc < 0 ? ` · ${-pc} dia(s) atrás do plano` : pc > 0 ? ' · adiantado!' : ''}`)
+            ? h('p', { class: 'muted small' }, day < 0 ? 'Trilha concluída!' : `Dia ${day + 1}: ${tr.days[day].title}${pc < 0 ? ` · ${-pc} ${pc === -1 ? 'dia' : 'dias'} atrás do plano` : pc > 0 ? ' · adiantado!' : ''}`)
             : null,
           h('div', { class: 'meter', role: 'progressbar', 'aria-label': `Progresso: ${tr.name}`, 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('span', { style: `width:${pct}%` })),
           h('div', { class: 'actions' }, h('a', { class: 'btn', href: `#/trilhas/${tr.id}` }, icon('play', 18), p ? 'Continuar' : 'Começar')),

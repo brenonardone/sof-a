@@ -50,7 +50,7 @@ export function moveIdea(fen: string, san: string): string {
   if ((move.piece === 'n' || move.piece === 'b') && fromRank === homeRank) return `Desenvolve ${pieceWithArticle(move.piece)}: uma peça a mais em jogo, rumo ao centro.`;
   if (move.piece === 'q' && ply < 12) return 'A dama entra no jogo: cuidado para não expô-la a ataques com ganho de tempo.';
   if (move.piece === 'r') return 'A torre vai para uma coluna aberta ou semiaberta.';
-  return `Melhora a posição ${move.piece === 'q' ? 'da' : 'do'} ${PIECE_NAME[move.piece]}.`;
+  return `Melhora a posição ${ARTICLE[move.piece] === 'a' ? 'da' : 'do'} ${PIECE_NAME[move.piece]}.`;
 }
 
 /** Por que um lance (fora do repertório) é ruim ou pior. Sempre devolve um texto curto. */
