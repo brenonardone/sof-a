@@ -1,6 +1,6 @@
 /*
  * Design tokens do Sofía. Para mudar o visual inteiro, altere as variáveis abaixo.
- * Temas: [data-theme="light|dark"], [data-contrast="high"], tabuleiro [data-board], [data-cvd].
+ * Temas: [data-theme="light|dark"], [data-contrast="high"], tabuleiro [data-board="moss|sand|graphite"], [data-cvd].
  */
 :root {
   /* Espaçamento: base de 8px */
@@ -31,64 +31,76 @@
   --dur: 180ms;
   --ease: cubic-bezier(0.2, 0, 0, 1);
 
-  /* Cores (tema claro) */
-  --bg: #fafaf9;
-  --surface: #ffffff;
-  --surface-2: #f3f3f1;
-  --text: #111111;
-  --muted: #5a5d5a;
-  --border: #e5e5e2;
-  --accent: #0f766e;
-  --accent-hover: #115e59;
-  --accent-soft: #e7f3f1;
+  /* Cores (tema claro): paleta "calma e natural", branco egípcio + verde musgo */
+  --bg: #f4efe6; /* branco egípcio */
+  --surface: #fbf8f2; /* marfim claro */
+  --surface-2: #efe9dd; /* areia clara: campos, chips */
+  --text: #1f2a24; /* grafite esverdeado */
+  --muted: #5f6b61; /* cinza oliva */
+  --border: #e3dccb; /* areia */
+  --accent: #5b6b3a; /* verde musgo: botões e links (use pouco, ~10% da tela) */
+  --accent-hover: #46542c; /* musgo escuro */
+  --accent-soft: #dde3cb; /* musgo claro: selos e fundos */
+  --accent-ink: #46542c; /* texto sobre o musgo claro (contraste AA) */
   --on-accent: #ffffff;
-  --ok: #166534;
-  --ok-soft: #edf7ef;
-  --bad: #b42318;
-  --bad-soft: #fdf1ef;
-  --warn: #9a4a06;
-  --focus: #2563eb;
-  --chart-1: #0f766e;
-  --chart-2: #c2410c;
-  --chart-empty: #ecece9;
-  --shadow: 0 1px 2px rgb(17 17 17 / 4%), 0 4px 16px rgb(17 17 17 / 5%);
-  --shadow-hover: 0 2px 4px rgb(17 17 17 / 5%), 0 10px 28px rgb(17 17 17 / 8%);
-  --nav-bg: rgb(250 250 249 / 85%);
+  --gold: #c9a24b; /* dourado areia: sequência e conquistas (ícones/fundos) */
+  --gold-ink: #8a6a1f; /* dourado para texto (contraste AA) */
+  --gold-soft: #f3e8cc;
+  --ok: #3e7439; /* verde folha (texto) */
+  --ok-fill: #4f8a4b; /* verde folha */
+  --ok-soft: #e6efdf;
+  --bad: #a44a35; /* terracota (texto) */
+  --bad-fill: #b5533c; /* terracota */
+  --bad-soft: #f7e4dd;
+  --warn: #8a6a1f;
+  --focus: #46542c;
+  --chart-1: #5b6b3a;
+  --chart-2: #b5533c;
+  --chart-empty: #e9e3d6;
+  --shadow: 0 1px 2px rgb(31 42 36 / 4%), 0 6px 20px rgb(70 60 30 / 5%);
+  --shadow-hover: 0 2px 4px rgb(31 42 36 / 5%), 0 12px 32px rgb(70 60 30 / 9%);
+  --nav-bg: rgb(244 239 230 / 88%);
   color-scheme: light;
 
-  /* Tabuleiro: sálvia e creme */
-  --board-light: #f1ecdc;
-  --board-dark: #8fa98a;
-  --board-last: rgb(214 196 80 / 45%);
-  --board-selected: rgb(15 118 110 / 35%);
-  --board-dest: rgb(17 17 17 / 22%);
-  --board-coord-light: #6f8a6b;
-  --board-coord-dark: #f1ecdc;
+  /* Tabuleiro: musgo (padrão) */
+  --board-light: #ede6d3;
+  --board-dark: #7c8f5a;
+  --board-last: rgb(228 210 106 / 50%);
+  --board-selected: rgb(91 107 58 / 38%);
+  --board-dest: rgb(31 42 36 / 24%);
+  --board-coord-light: #5e6e40;
+  --board-coord-dark: #fbf8f2;
 }
 
 [data-theme='dark'] {
-  --bg: #111111;
-  --surface: #1a1a1a;
-  --surface-2: #232323;
-  --text: #f2f2f0;
-  --muted: #a9aca8;
-  --border: #2d2d2d;
-  --accent: #5fc4b6;
-  --accent-hover: #7fd3c7;
-  --accent-soft: #16302d;
-  --on-accent: #0b1514;
-  --ok: #86d9a0;
-  --ok-soft: #14271a;
-  --bad: #ff9f94;
-  --bad-soft: #2e1714;
-  --warn: #f3b36a;
-  --focus: #8ab4ff;
-  --chart-1: #5fc4b6;
-  --chart-2: #f59e5b;
-  --chart-empty: #262626;
-  --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 4px 16px rgb(0 0 0 / 25%);
-  --shadow-hover: 0 2px 4px rgb(0 0 0 / 35%), 0 10px 28px rgb(0 0 0 / 35%);
-  --nav-bg: rgb(17 17 17 / 85%);
+  --bg: #161b17;
+  --surface: #1f261f;
+  --surface-2: #262e26;
+  --text: #ede8dc;
+  --muted: #a9b0a2;
+  --border: #2e372e;
+  --accent: #9db06a;
+  --accent-hover: #b3c583;
+  --accent-soft: #2b3523;
+  --accent-ink: #b3c583;
+  --on-accent: #161b17;
+  --gold: #d9b65f;
+  --gold-ink: #d9b65f;
+  --gold-soft: #332c1a;
+  --ok: #8fc98a;
+  --ok-fill: #6fae69;
+  --ok-soft: #1c2b1c;
+  --bad: #e8a08f;
+  --bad-fill: #d0735c;
+  --bad-soft: #33201b;
+  --warn: #d9b65f;
+  --focus: #d9b65f;
+  --chart-1: #9db06a;
+  --chart-2: #d0735c;
+  --chart-empty: #2a322a;
+  --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 6px 20px rgb(0 0 0 / 22%);
+  --shadow-hover: 0 2px 4px rgb(0 0 0 / 35%), 0 12px 32px rgb(0 0 0 / 32%);
+  --nav-bg: rgb(22 27 23 / 88%);
   color-scheme: dark;
 }
 
@@ -99,14 +111,24 @@
   --text: #000000;
   --muted: #000000;
   --border: #000000;
-  --accent: #00534d;
-  --accent-hover: #003b37;
+  --accent: #2f3a17;
+  --accent-hover: #1c2409;
   --accent-soft: #ffffff;
+  --accent-ink: #000000;
+  --gold-ink: #000000;
+  --gold-soft: #ffffff;
   --ok: #004d1a;
   --bad: #8a0000;
   --focus: #0033cc;
   --shadow: none;
   --shadow-hover: none;
+  /* tabuleiro de alto contraste */
+  --board-light: #ffffff;
+  --board-dark: #767676;
+  --board-last: rgb(255 204 0 / 60%);
+  --board-dest: rgb(0 0 0 / 70%);
+  --board-coord-light: #000000;
+  --board-coord-dark: #ffffff;
 }
 [data-theme='dark'][data-contrast='high'] {
   --bg: #000000;
@@ -118,6 +140,9 @@
   --accent: #ffff00;
   --accent-hover: #ffff66;
   --accent-soft: #000000;
+  --accent-ink: #ffffff;
+  --gold-ink: #ffffff;
+  --gold-soft: #000000;
   --on-accent: #000000;
   --ok: #7dff9f;
   --ok-soft: #000000;
@@ -126,21 +151,19 @@
   --focus: #00ffff;
 }
 
-/* Temas do tabuleiro */
-[data-board='slate'] {
-  --board-light: #e3e8eb;
-  --board-dark: #8aa0ad;
-  --board-last: rgb(242 186 70 / 50%);
-  --board-coord-light: #6d8391;
-  --board-coord-dark: #e3e8eb;
+/* Temas do tabuleiro (Ajustes): musgo é o padrão acima */
+[data-board='sand'] {
+  --board-light: #f0e6d2;
+  --board-dark: #b79f73;
+  --board-coord-light: #7a6440;
+  --board-coord-dark: #fbf8f2;
 }
-[data-board='contrast'] {
-  --board-light: #ffffff;
-  --board-dark: #767676;
-  --board-last: rgb(255 204 0 / 60%);
-  --board-dest: rgb(0 0 0 / 70%);
-  --board-coord-light: #000000;
-  --board-coord-dark: #ffffff;
+[data-board='graphite'] {
+  --board-light: #d9d9d2;
+  --board-dark: #6e7a72;
+  --board-selected: rgb(31 42 36 / 30%);
+  --board-coord-light: #4a564e;
+  --board-coord-dark: #f4efe6;
 }
 /* Destaques para daltonismo: laranja e azul, sem depender de vermelho/verde */
 [data-cvd='on'] {
