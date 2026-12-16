@@ -90,3 +90,13 @@ describe('anúncios e utilidades', () => {
     expect(fenKey('8/8/8/8/8/8/8/K6k w - - 5 40')).toBe('8/8/8/8/8/8/8/K6k w - -');
   });
 });
+
+import { ptNotation } from '../src/core/moves';
+
+describe('ptNotation', () => {
+  it('troca a notação inglesa dentro de textos', () => {
+    expect(ptNotation('Recuperar e5 com ...Ng4, ...Nc6 e ...Qe7.')).toBe('Recuperar e5 com ...Cg4, ...Cc6 e ...De7.');
+    expect(ptNotation('Atacar com Nf1-h2-g4 e Qe1-h4; Rxd4!! e Kb1.')).toBe('Atacar com Cf1-h2-g4 e De1-h4; Txd4!! e Rb1.');
+    expect(ptNotation('Bispo em Bb5, Rocar, Rei, O-O e Nbd2.')).toBe('Bispo em Bb5, Rocar, Rei, O-O e Cbd2.');
+  });
+});

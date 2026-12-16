@@ -91,6 +91,14 @@ export function sanToPt(san: string): string {
   return san.replace(/[KQRBN]/g, (p) => EN_TO_PT[p]);
 }
 
+/**
+ * Troca lances em notação inglesa dentro de um texto (ex.: "...Nc6", "Qe1-h4", "Nf1-h2-g4")
+ * pela notação portuguesa (C, D, T, R). O bispo é B nas duas línguas.
+ */
+export function ptNotation(text: string): string {
+  return text.replace(/(?<![A-Za-zÀ-ÿ])([KQRN])(?=[a-h]?[1-8]?x?[a-h][1-8])/g, (p) => EN_TO_PT[p]);
+}
+
 /** Frase em português para leitores de tela, ex.: "Cavalo captura em f3, xeque". */
 export function speakMove(m: Move): string {
   let text: string;

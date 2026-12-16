@@ -1,5 +1,5 @@
 import { Chess } from 'chess.js';
-import { fenKey, moveToUci } from './moves';
+import { fenKey, moveToUci, ptNotation } from './moves';
 import { isDue, type Card } from './srs';
 import type { DateStr } from './dates';
 
@@ -90,7 +90,7 @@ export function parseComment(raw: string): { text: string; shapes: Shape[] } {
     })
     .replace(/\s+/g, ' ')
     .trim();
-  return { text, shapes };
+  return { text: ptNotation(text), shapes };
 }
 
 export interface PgnMove {
@@ -385,8 +385,21 @@ const ORDER: Record<OpeningGroup, number> = { e4: 0, d4: 1, flanco: 2 };
 const byOrder = (a: OpeningData, b: OpeningData) => ORDER[a.group] - ORDER[b.group] || (a.side === b.side ? 0 : a.side === 'white' ? -1 : 1) || a.name.localeCompare(b.name, 'pt-BR');
 
 /** Dados brutos (sem construir a árvore): rápido, para listas e filtros. */
+let builtin: OpeningData[] | undefined;
+/** Textos com a notação em português (C, D, T, R). */
+function localize(d: OpeningData): OpeningData {
+  return {
+    ...d,
+    idea: ptNotation(d.idea),
+    plan: d.plan.map(ptNotation),
+    mistakes: d.mistakes.map(ptNotation),
+    traps: d.traps?.map((tr) => ({ ...tr, summary: ptNotation(tr.summary) })),
+  };
+}
+
 export function openingIndex(custom: OpeningData[] = []): OpeningData[] {
-  return [...Object.values(files), ...custom.map((c) => ({ ...c, custom: true }))].sort(byOrder);
+  builtin ??= Object.values(files).map(localize);
+  return [...builtin, ...custom.map((c) => ({ ...c, custom: true }))].sort(byOrder);
 }
 
 export function getOpening(data: OpeningData): Opening {
