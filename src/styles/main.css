@@ -612,3 +612,9 @@ table.data td {
     font-size: 1.35rem;
   }
 }
+figure.chart {
+  margin: 0 0 1rem;
+}
+.chart svg {
+  max-height: 260px;
+}
