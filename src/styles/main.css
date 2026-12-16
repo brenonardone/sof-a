@@ -599,3 +599,16 @@ table.data td {
   border-bottom: 1px solid var(--border);
   padding: 0.4rem 0.5rem;
 }
+
+/* ---------- Celular: feedback acima do tabuleiro, navegação compacta ---------- */
+@media (max-width: 859px) {
+  .trainer > .panel {
+    order: -1;
+  }
+  .site-nav a {
+    padding: 0 0.55rem;
+  }
+  h1 {
+    font-size: 1.35rem;
+  }
+}
