@@ -10,7 +10,7 @@ describe('armazenamento e versões', () => {
   it('migra a versão 1 (ajustes antigos e campos novos)', () => {
     const s = normalizeState({ version: 1, settings: { board: 'colorblind', theme: 'dark' }, openingCards: {}, puzzles: {}, activity: {} });
     expect(s.version).toBe(CURRENT_VERSION);
-    expect(s.settings.board).toBe('slate');
+    expect(s.settings.board).toBe('graphite');
     expect(s.settings.cvd).toBe(true);
     expect(s.rating.value).toBe(1200);
     expect(s.favorites).toEqual([]);
@@ -43,5 +43,16 @@ describe('armazenamento e versões', () => {
     const m = memory();
     m.setItem('sofia:v1', '{nada');
     expect(new Store(m).state.version).toBe(CURRENT_VERSION);
+  });
+});
+
+describe('tabuleiros da paleta musgo', () => {
+  it('converte nomes da versão 2.0 (sage/slate/contrast)', () => {
+    expect(normalizeState({ version: 2, settings: { board: 'sage' } }).settings.board).toBe('moss');
+    expect(normalizeState({ version: 2, settings: { board: 'slate' } }).settings.board).toBe('graphite');
+    const c = normalizeState({ version: 2, settings: { board: 'contrast' } }).settings;
+    expect(c.board).toBe('graphite');
+    expect(c.contrast).toBe(true);
+    expect(normalizeState({ version: 2, settings: { board: 'xyz' } }).settings.board).toBe('moss');
   });
 });

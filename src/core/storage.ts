@@ -6,7 +6,7 @@ import type { OpeningData } from './openings';
 export interface Settings {
   theme: 'auto' | 'light' | 'dark';
   contrast: boolean;
-  board: 'sage' | 'slate' | 'contrast';
+  board: 'moss' | 'sand' | 'graphite';
   /** Destaques do tabuleiro em azul/laranja (daltonismo). */
   cvd: boolean;
   pieces: 'normal' | 'outlined';
@@ -71,7 +71,7 @@ export function defaultSettings(): Settings {
   return {
     theme: 'auto',
     contrast: false,
-    board: 'sage',
+    board: 'moss',
     cvd: false,
     pieces: 'normal',
     fontSize: 'normal',
@@ -106,14 +106,18 @@ function isObject(v: unknown): v is Record<string, unknown> {
   return typeof v === 'object' && v !== null && !Array.isArray(v);
 }
 
-/** Converte ajustes da versão 1 (tabuleiro 'classic'/'blue'/'colorblind'). */
+/** Converte nomes antigos de tabuleiro (v1: classic/blue/colorblind; v2.0: sage/slate/contrast). */
 function migrateSettings(raw: Record<string, unknown>): Partial<Settings> {
   const out: Record<string, unknown> = { ...raw };
   const board = raw.board;
-  if (board === 'classic') out.board = 'sage';
-  if (board === 'blue') out.board = 'slate';
+  if (board === 'classic' || board === 'sage') out.board = 'moss';
+  if (board === 'blue' || board === 'slate') out.board = 'graphite';
+  if (board === 'contrast') {
+    out.board = 'graphite';
+    out.contrast = true;
+  }
   if (board === 'colorblind') {
-    out.board = 'slate';
+    out.board = 'graphite';
     out.cvd = true;
   }
   return out as Partial<Settings>;
@@ -128,8 +132,8 @@ export function normalizeState(raw: unknown): AppState {
   const obj = <K extends keyof AppState>(k: K): AppState[K] => (isObject(raw[k]) ? (raw[k] as AppState[K]) : base[k]);
   const arr = <K extends keyof AppState>(k: K): AppState[K] => (Array.isArray(raw[k]) ? (raw[k] as AppState[K]) : base[k]);
   const settings = { ...base.settings, ...(isObject(raw.settings) ? migrateSettings(raw.settings) : {}) };
-  const valid: Settings['board'][] = ['sage', 'slate', 'contrast'];
-  if (!valid.includes(settings.board)) settings.board = 'sage';
+  const valid: Settings['board'][] = ['moss', 'sand', 'graphite'];
+  if (!valid.includes(settings.board)) settings.board = 'moss';
   const rating = isObject(raw.rating) && typeof raw.rating.value === 'number' ? (raw.rating as AppState['rating']) : base.rating;
   return {
     version: 2,

@@ -51,9 +51,9 @@ export const settingsView: View = (root) => {
         ['dark', t('settings.theme.dark')],
       ]),
       segmented('board', t('settings.board'), [
-        ['sage', t('settings.board.sage')],
-        ['slate', t('settings.board.slate')],
-        ['contrast', t('settings.board.contrast')],
+        ['moss', t('settings.board.moss')],
+        ['sand', t('settings.board.sand')],
+        ['graphite', t('settings.board.graphite')],
       ]),
       segmented('fontSize', t('settings.font'), [
         ['normal', t('settings.font.normal')],
