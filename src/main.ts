@@ -6,6 +6,7 @@ import { t } from './i18n';
 import { applySettings, store } from './state';
 import { h } from './ui/dom';
 import { route, startRouter } from './router';
+import { setupPwa } from './pwa';
 
 function shell(): void {
   const navItems: [string, string, string][] = [
@@ -54,3 +55,4 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', app
 store.subscribe(applySettings);
 shell();
 startRouter();
+if (import.meta.env.PROD) setupPwa();

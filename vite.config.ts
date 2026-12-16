@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitest/config';
+import { VitePWA } from 'vite-plugin-pwa';
 
 // No GitHub Pages o site fica em https://<usuario>.github.io/<repositorio>/.
 // O workflow de deploy define BASE_PATH=/<repositorio>/.
@@ -7,6 +8,37 @@ const base = process.env.BASE_PATH ?? '/';
 export default defineConfig({
   base,
   build: { target: 'es2022' },
+  plugins: [
+    VitePWA({
+      registerType: 'prompt',
+      includeAssets: ['favicon.svg', 'icons/apple-touch-icon.png'],
+      manifest: {
+        name: 'Sofía — estudo de xadrez',
+        short_name: 'Sofía',
+        description: 'Aberturas e táticas de xadrez: prático, acessível e gratuito. Funciona offline.',
+        lang: 'pt-BR',
+        dir: 'ltr',
+        display: 'standalone',
+        orientation: 'any',
+        background_color: '#f6f7f9',
+        theme_color: '#1f3a5f',
+        categories: ['education', 'games'],
+        icons: [
+          { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
+      },
+      workbox: {
+        // Pré-cache de tudo (inclusive os puzzles) para funcionar 100% offline.
+        globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}'],
+        navigateFallback: 'index.html',
+        cleanupOutdatedCaches: true,
+        // Assume o controle da página já na primeira visita (offline imediato).
+        clientsClaim: true,
+      },
+    }),
+  ],
   test: {
     environment: 'node',
     include: ['tests/**/*.test.ts'],
