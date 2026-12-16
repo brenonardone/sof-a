@@ -19,5 +19,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run lint
+      - name: Validar aberturas (falha se houver lance ilegal)
+        run: npm run openings
       - run: npm test
       - run: npm run build

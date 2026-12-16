@@ -7,12 +7,15 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node scripts/build-openings.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
     "lint": "eslint . && tsc --noEmit",
-    "puzzles": "node scripts/build-puzzles.mjs"
+    "puzzles": "node scripts/build-puzzles.mjs",
+    "openings": "node scripts/build-openings.mjs",
+    "openings:catalog": "node scripts/build-openings.mjs --catalog"
   },
   "engines": {
     "node": ">=20"
