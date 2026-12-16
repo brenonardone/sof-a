@@ -1,115 +1,181 @@
-import type { Move } from 'chess.js';
+import { Chess, type Move, type Square } from 'chess.js';
 import { t } from '../i18n';
 import { store } from '../state';
-import { h } from '../ui/dom';
+import { append, h } from '../ui/dom';
 import { Board, type Color } from '../ui/board';
 import { announce } from '../ui/announce';
+import { icon } from '../ui/icons';
+import { bindKeys } from '../ui/shortcuts';
 import { toDateStr } from '../core/dates';
-import { moveToUci, sanToPt } from '../core/moves';
+import { moveToUci, sanToPt, uciToMove } from '../core/moves';
+import { PIECE_NAME } from '../core/explain';
 import { dailySet, LEVELS, levelOf, loadAll, loadTheme, PuzzleSession, rng, shuffle, THEMES, type Level, type Puzzle } from '../core/puzzles';
+import { adaptiveOrder, updateRating } from '../core/rating';
 import { duePuzzleErrors, puzzleErrors, recordPuzzle } from '../core/stats';
 import index from '../../data/puzzles/index.json';
+import lessons from '../../data/lessons.json';
 import type { Cleanup, View } from '../router';
 
 const counts = index.themes as Record<string, Record<Level, number>>;
+interface Lesson {
+  pattern: string;
+  rule: string;
+  lookFor: string[];
+}
+const LESSONS = lessons as Record<string, Lesson>;
+const isTheme = (x: string) => (THEMES as readonly string[]).includes(x);
+
+function accuracyOf(theme: string): string | null {
+  const s = store.state.themeStats[theme];
+  if (!s?.attempts) return null;
+  return `${Math.round((s.correct / s.attempts) * 100)}% de acertos em ${s.attempts}`;
+}
 
 export const tacticsListView: View = (root) => {
   const today = toDateStr();
   const st = store.state;
   const errors = puzzleErrors(st).length;
   const dailyDone = st.daily?.date === today ? Object.keys(st.daily.results).length : 0;
+  const rating = st.rating;
 
   root.append(
     h('h1', {}, t('tactics.title')),
-    h('p', {}, t('tactics.intro')),
+    h('p', { class: 'lead' }, t('tactics.intro')),
     h(
       'div',
       { class: 'grid' },
       h(
         'section',
+        { class: 'card', 'aria-labelledby': 'adapt-h' },
+        h('h2', { id: 'adapt-h' }, icon('zap', 20), 'Treino adaptativo'),
+        h('p', {}, 'Puzzles de todos os temas perto do seu nível. O rating sobe quando você acerta e desce quando erra.'),
+        h('p', { class: 'stat-inline' }, h('strong', {}, String(rating.value)), h('span', { class: 'muted' }, rating.games ? ` · ${rating.games} puzzles` : ' · rating inicial')),
+        h('div', { class: 'actions' }, h('a', { class: 'btn', href: '#/taticas/adaptativo' }, icon('play', 18), t('home.start'))),
+      ),
+      h(
+        'section',
         { class: 'card', 'aria-labelledby': 'daily-h' },
-        h('h2', { id: 'daily-h' }, t('home.daily')),
+        h('h2', { id: 'daily-h' }, icon('flame', 20), t('home.daily')),
         h('p', {}, t('home.dailyDesc')),
-        dailyDone ? h('p', { class: 'muted' }, t('home.dailyDone', { done: dailyDone, total: 10 })) : null,
-        h('a', { class: 'btn', href: '#/taticas/diaria' }, t('home.start')),
+        h('p', { class: 'muted' }, dailyDone ? t('home.dailyDone', { done: dailyDone, total: 10 }) : 'Ainda não começou hoje.'),
+        h('div', { class: 'actions' }, h('a', { class: 'btn', href: '#/taticas/diaria' }, icon('play', 18), dailyDone ? 'Continuar' : t('home.start'))),
       ),
       h(
         'section',
         { class: 'card', 'aria-labelledby': 'errors-h' },
-        h('h2', { id: 'errors-h' }, t('home.reviewErrors')),
-        h('p', {}, t('home.reviewErrorsDesc', { n: errors })),
-        errors ? h('a', { class: 'btn', href: '#/taticas/erros' }, t('home.start')) : null,
+        h('h2', { id: 'errors-h' }, icon('retry', 20), t('home.reviewErrors')),
+        h('p', {}, errors ? t('home.reviewErrorsDesc', { n: errors }) : 'Os puzzles que você errar aparecem aqui para revisão espaçada.'),
+        h(
+          'div',
+          { class: 'actions' },
+          errors
+            ? h('a', { class: 'btn', href: '#/taticas/erros' }, icon('play', 18), t('home.start'))
+            : h('a', { class: 'btn btn-ghost', href: '#/taticas/mateIn1/aula' }, icon('sparkles', 18), 'Resolva seu primeiro puzzle'),
+        ),
       ),
     ),
     h('h2', {}, t('tactics.theme')),
     h(
       'ul',
-      { class: 'grid', style: 'list-style:none;padding:0' },
-      ...THEMES.map((theme) =>
-        h(
+      { class: 'grid', role: 'list' },
+      ...THEMES.map((theme) => {
+        const acc = accuracyOf(theme);
+        return h(
           'li',
           { class: 'card' },
           h('h3', { id: `th-${theme}` }, t(`theme.${theme}`)),
-          stat(theme),
+          h('p', { class: 'small' }, LESSONS[theme]?.pattern ?? ''),
+          acc ? h('p', { class: 'muted small' }, acc) : null,
           h(
             'div',
-            { class: 'btn-row', role: 'group', 'aria-labelledby': `th-${theme}` },
-            ...LEVELS.map((level) =>
-              h(
-                'a',
-                {
-                  class: `btn ${level === st.settings.level ? '' : 'btn-ghost'}`,
-                  href: `#/taticas/${theme}/${level}`,
-                  'aria-label': `${t(`theme.${theme}`)}, ${t(`level.${level}`)}: ${t('tactics.count', { n: counts[theme]?.[level] ?? 0 })}`,
-                },
-                t(`level.${level}`),
+            { class: 'actions stack-sm' },
+            h('a', { class: 'btn btn-ghost btn-sm', href: `#/taticas/${theme}/aula`, 'aria-label': `Aprenda o padrão: ${t(`theme.${theme}`)}` }, icon('glossary', 18), 'Aprenda o padrão'),
+            h(
+              'div',
+              { class: 'btn-row', role: 'group', 'aria-labelledby': `th-${theme}` },
+              ...LEVELS.map((level) =>
+                h(
+                  'a',
+                  {
+                    class: `btn btn-sm ${level === st.settings.level ? '' : 'btn-ghost'}`,
+                    href: `#/taticas/${theme}/${level}`,
+                    'aria-label': `${t(`theme.${theme}`)}, ${t(`level.${level}`)}: ${t('tactics.count', { n: counts[theme]?.[level] ?? 0 })}`,
+                  },
+                  t(`level.${level}`),
+                ),
               ),
             ),
           ),
-        ),
-      ),
+        );
+      }),
     ),
   );
 };
 
-function stat(theme: string): HTMLElement | null {
-  const s = store.state.themeStats[theme];
-  if (!s?.attempts) return null;
-  return h('p', { class: 'muted' }, `${Math.round((s.correct / s.attempts) * 100)}% · ${s.attempts} ${t('progress.puzzles').toLowerCase()}`);
-}
-
-export const themeView: View = (root, [theme, level]) => {
-  const lv = (LEVELS as string[]).includes(level) ? (level as Level) : 'iniciante';
-  const title = `${t(`theme.${theme}`)} · ${t(`level.${lv}`)}`;
-  root.append(h('h1', {}, title), h('p', { 'aria-live': 'polite' }, t('tactics.loading')));
+/** Carrega e mostra o treinador quando os dados chegam. */
+function loading(root: HTMLElement, title: string, load: () => Promise<{ queue: Puzzle[]; opts: Omit<TrainerOptions, 'backHref'> & { backHref?: string } }>): Cleanup {
+  const status = h('p', { 'aria-live': 'polite' }, t('tactics.loading'));
+  root.append(h('p', { class: 'crumbs' }, h('a', { href: '#/taticas' }, icon('arrowLeft', 16), t('tactics.back'))), h('h1', {}, title), status);
   let stop: Cleanup | undefined;
   let alive = true;
-  void loadTheme(theme).then((all) => {
+  void load().then(({ queue, opts }) => {
     if (!alive) return;
-    const solved = store.state.puzzles;
-    const atLevel = all.filter((p) => levelOf(p.rating) === lv);
-    const random = rng(Date.now());
-    const fresh = shuffle(atLevel.filter((p) => !solved[p.id]?.lastOk), random);
-    const seen = shuffle(atLevel.filter((p) => solved[p.id]?.lastOk), random);
-    root.replaceChildren(h('h1', {}, title));
-    stop = puzzleTrainer(root, [...fresh, ...seen], { backHref: '#/taticas' });
+    status.remove();
+    stop = puzzleTrainer(root, queue, { backHref: '#/taticas', ...opts });
   });
   return () => {
     alive = false;
     stop?.();
   };
+}
+
+const solvedOk = (id: string) => !!store.state.puzzles[id]?.lastOk;
+
+export const themeView: View = (root, [theme, level]) => {
+  if (level === 'aula') return lessonView(root, [theme]);
+  const lv = (LEVELS as string[]).includes(level) ? (level as Level) : 'iniciante';
+  return loading(root, `${t(`theme.${theme}`)} · ${t(`level.${lv}`)}`, async () => {
+    const all = await loadTheme(theme);
+    const atLevel = all.filter((p) => levelOf(p.rating) === lv);
+    const random = rng(Date.now());
+    const fresh = shuffle(
+      atLevel.filter((p) => !solvedOk(p.id)),
+      random,
+    );
+    const seen = shuffle(
+      atLevel.filter((p) => solvedOk(p.id)),
+      random,
+    );
+    return { queue: [...fresh, ...seen], opts: { lessonTheme: theme } };
+  });
+};
+
+/** Puzzles de vários temas, perto do rating (treino adaptativo e "no estilo do mestre"). */
+function mixed(root: HTMLElement, title: string, themes: string[], intro?: string): Cleanup {
+  return loading(root, title, async () => {
+    const lists = await Promise.all(themes.filter(isTheme).map((th) => loadTheme(th)));
+    const seen = new Set<string>();
+    const all = lists.flat().filter((p) => (seen.has(p.id) ? false : (seen.add(p.id), true)));
+    const queue = adaptiveOrder(shuffle(all, rng(Date.now())), store.state.rating.value, solvedOk).slice(0, 60);
+    return { queue, opts: { intro } };
+  });
+}
+
+export const adaptiveView: View = (root) => mixed(root, 'Treino adaptativo', [...THEMES]);
+
+export const mixView: View = (root, [list]) => {
+  const themes = list.split(',').filter(isTheme);
+  const q = new URLSearchParams(location.hash.split('?')[1] ?? '');
+  const who = q.get('mestre');
+  return mixed(root, who ? `Treinar no estilo de ${who}` : 'Treino misto', themes.length ? themes : [...THEMES], `Temas: ${themes.map((th) => t(`theme.${th}`)).join(', ')}.`);
 };
 
 export const dailyView: View = (root) => {
-  root.append(h('h1', {}, t('tactics.dailyTitle')), h('p', { 'aria-live': 'polite' }, t('tactics.loading')));
-  let stop: Cleanup | undefined;
-  let alive = true;
   const today = toDateStr();
   const level = store.state.settings.level;
-  void (async () => {
+  return loading(root, t('tactics.dailyTitle'), async () => {
     const byTheme: Record<string, Puzzle[]> = {};
     for (const th of THEMES) byTheme[th] = await loadTheme(th);
-    if (!alive) return;
     let daily = store.state.daily;
     if (!daily || daily.date !== today || daily.level !== level) {
       const solved = new Set(Object.keys(store.state.puzzles));
@@ -117,48 +183,69 @@ export const dailyView: View = (root) => {
       store.update((s) => (s.daily = { date: today, level, ids, results: {} }));
       daily = store.state.daily!;
     }
-    const all = new Map(Object.values(byTheme).flat().map((p) => [p.id, p]));
+    const all = new Map(
+      Object.values(byTheme)
+        .flat()
+        .map((p) => [p.id, p]),
+    );
     const list = daily.ids.map((id) => all.get(id)).filter((p): p is Puzzle => !!p);
     const pending = list.filter((p) => !(p.id in daily.results));
-    root.replaceChildren(h('h1', {}, t('tactics.dailyTitle')));
-    stop = puzzleTrainer(root, pending, {
-      offset: list.length - pending.length,
-      total: list.length,
-      backHref: '#/taticas',
-      onResult: (p, ok) => store.update((s) => s.daily && (s.daily.results[p.id] = ok)),
-      finished: () => {
-        const r = store.state.daily?.results ?? {};
-        return t('tactics.dailyDone', { ok: Object.values(r).filter(Boolean).length, n: list.length });
+    return {
+      queue: pending,
+      opts: {
+        offset: list.length - pending.length,
+        total: list.length,
+        onResult: (p: Puzzle, ok: boolean) => store.update((s) => s.daily && (s.daily.results[p.id] = ok)),
+        finished: () => {
+          const r = store.state.daily?.results ?? {};
+          return t('tactics.dailyDone', { ok: Object.values(r).filter(Boolean).length, n: list.length });
+        },
       },
-    });
-  })();
-  return () => {
-    alive = false;
-    stop?.();
-  };
+    };
+  });
 };
 
-export const reviewErrorsView: View = (root) => {
-  root.append(h('h1', {}, t('tactics.reviewTitle')), h('p', { 'aria-live': 'polite' }, t('tactics.loading')));
-  let stop: Cleanup | undefined;
-  let alive = true;
-  void loadAll().then((all) => {
-    if (!alive) return;
-    const today = toDateStr();
-    let ids = duePuzzleErrors(store.state, today);
+export const reviewErrorsView: View = (root) =>
+  loading(root, t('tactics.reviewTitle'), async () => {
+    const all = await loadAll();
+    let ids = duePuzzleErrors(store.state, toDateStr());
     if (!ids.length) ids = puzzleErrors(store.state);
-    const list = ids.map((id) => all.get(id)).filter((p): p is Puzzle => !!p);
-    root.replaceChildren(h('h1', {}, t('tactics.reviewTitle')));
-    if (!list.length) {
-      root.append(h('p', {}, t('tactics.reviewEmpty')), h('a', { class: 'btn', href: '#/taticas' }, t('tactics.back')));
-      return;
-    }
-    stop = puzzleTrainer(root, list, { backHref: '#/taticas' });
+    return { queue: ids.map((id) => all.get(id)).filter((p): p is Puzzle => !!p), opts: {} };
   });
-  return () => {
-    alive = false;
-    stop?.();
-  };
+
+/** "Aprenda o padrão": explicação, regra de ouro e 3 exemplos guiados; depois, a prática. */
+export const lessonView: View = (root, [theme]) => {
+  const lesson = LESSONS[theme];
+  if (!lesson || !isTheme(theme)) {
+    root.append(h('h1', {}, t('tactics.title')), h('a', { class: 'btn', href: '#/taticas' }, t('tactics.back')));
+    return;
+  }
+  const level = store.state.settings.level;
+  const intro = h(
+    'section',
+    { class: 'lesson' },
+    h('p', { class: 'lead' }, lesson.pattern),
+    h('div', { class: 'golden' }, h('p', { class: 'eyebrow' }, icon('trophy', 18), 'Regra de ouro'), h('p', {}, lesson.rule)),
+    h('h2', { class: 'h3' }, icon('search', 18), 'O que procurar'),
+    h('ul', {}, ...lesson.lookFor.map((x) => h('li', {}, x))),
+    h('p', {}, 'Agora, 3 exemplos guiados: a peça que joga já vem destacada. Depois de cada um, você vê a explicação.'),
+  );
+  return loading(root, `Aprenda o padrão: ${t(`theme.${theme}`)}`, async () => {
+    const all = await loadTheme(theme);
+    const easy = [...all].sort((a, b) => a.rating - b.rating);
+    const pool = easy.filter((p) => p.moves.length <= 4).slice(0, 30);
+    const examples = shuffle(pool.length >= 3 ? pool : easy.slice(0, 30), rng(Date.now())).slice(0, 3);
+    root.insertBefore(intro, root.querySelector('h1')!.nextSibling);
+    return {
+      queue: examples,
+      opts: {
+        guided: true,
+        lessonTheme: theme,
+        finished: () => 'Você viu os 3 exemplos. Agora pratique sozinho!',
+        after: h('a', { class: 'btn', href: `#/taticas/${theme}/${level}` }, icon('target', 18), `Praticar: ${t(`theme.${theme}`)} (${t(`level.${level}`)})`),
+      },
+    };
+  });
 };
 
 interface TrainerOptions {
@@ -167,6 +254,12 @@ interface TrainerOptions {
   total?: number;
   onResult?: (p: Puzzle, ok: boolean) => void;
   finished?: () => string;
+  /** Exemplos guiados: destaca a peça certa desde o início e não mexe no rating. */
+  guided?: boolean;
+  /** Tema da explicação mostrada depois de cada puzzle. */
+  lessonTheme?: string;
+  intro?: string;
+  after?: HTMLElement;
 }
 
 /** Interface de resolução de puzzles em sequência. Devolve função de limpeza. */
@@ -179,23 +272,39 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
     }, ms);
     timers.add(id);
   };
+  let clock: number | undefined;
+  const stopClock = () => {
+    if (clock) clearInterval(clock);
+    clock = undefined;
+  };
   let board: Board | undefined;
   let i = 0;
+  let unbind: (() => void) | undefined;
 
   const container = h('div', { class: 'trainer' });
+  if (opts.intro) root.append(h('p', { class: 'muted' }, opts.intro));
   root.append(container);
 
   function finish(): void {
+    stopClock();
     board?.destroy();
     board = undefined;
     const msg = opts.finished?.() ?? t('tactics.reviewEmpty');
-    container.replaceChildren(
-      h('div', { class: 'panel' }, h('p', { class: 'feedback ok', role: 'status' }, msg), h('a', { class: 'btn', href: opts.backHref }, t('tactics.back'))),
-    );
+    container.replaceChildren();
+    append(container, [
+      h(
+        'div',
+        { class: 'panel-card done-card' },
+        h('p', { class: 'feedback ok', role: 'status' }, msg),
+        h('div', { class: 'btn-row' }, opts.after ?? null, h('a', { class: opts.after ? 'btn btn-ghost' : 'btn', href: opts.backHref }, t('tactics.back'))),
+      ),
+    ]);
     announce(msg);
   }
 
   function next(): void {
+    stopClock();
+    unbind?.();
     board?.destroy();
     if (i >= queue.length) return finish();
     const puzzle = queue[i];
@@ -203,23 +312,73 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
     const user: Color = session.userColor;
     const opp: Color = user === 'white' ? 'black' : 'white';
     let recorded = false;
+    let hintLevel = 0;
+    let startFen = puzzle.fen;
+    let firstOpp: Move | undefined;
+    const limit = opts.guided ? 0 : store.state.settings.timer;
 
     const feedback = h('p', { class: 'feedback info', role: 'status' });
     const solutionEl = h('p', { 'aria-live': 'polite' });
+    const explain = h('div', { class: 'explain', hidden: true });
+    const timerEl = h('p', { class: 'timer', hidden: !limit, 'aria-live': 'off' });
     const say = (text: string, kind: 'ok' | 'bad' | 'info', loud = false) => {
       feedback.className = `feedback ${kind}`;
       feedback.textContent = text;
       if (loud) announce(text, { assertive: true });
     };
 
+    const themeOf = opts.lessonTheme ?? puzzle.themes.find((th) => LESSONS[th]) ?? puzzle.themes[0];
+
     const record = (correct: boolean) => {
       if (recorded) return;
       recorded = true;
+      stopClock();
       const today = toDateStr();
       const ok = correct && session.firstTry && !session.usedHint;
-      store.update((s) => recordPuzzle(s, today, puzzle.id, puzzle.themes, { correct, firstTry: session.firstTry, usedHint: session.usedHint }));
+      const before = store.state.rating.value;
+      store.update((s) => {
+        recordPuzzle(s, today, puzzle.id, puzzle.themes, { correct, firstTry: session.firstTry, usedHint: session.usedHint });
+        if (!opts.guided) s.rating = updateRating(s.rating, puzzle.rating, ok);
+      });
       opts.onResult?.(puzzle, ok);
+      const after = store.state.rating.value;
+      const delta = after - before;
+      showExplanation(ok, opts.guided ? undefined : `Seu rating: ${after} (${delta >= 0 ? '+' : ''}${delta})`);
     };
+
+    function showExplanation(ok: boolean, ratingText?: string): void {
+      const lesson = LESSONS[themeOf];
+      explain.hidden = false;
+      explain.replaceChildren();
+      append(explain, [
+        h('p', {}, h('strong', {}, `${t(`theme.${themeOf}`)}: `), lesson?.pattern ?? ''),
+        lesson ? h('p', { class: 'muted' }, h('strong', {}, 'Regra de ouro: '), lesson.rule) : null,
+        ratingText ? h('p', { class: 'small' }, ratingText, ok ? '' : ' · este puzzle volta para revisão.') : null,
+        h('button', { type: 'button', class: 'btn btn-ghost btn-sm', onclick: () => replay() }, icon('play', 18), 'Ver o lance vencedor de novo'),
+      ]);
+    }
+
+    /** Reproduz a solução animada, a partir da posição do puzzle. */
+    function replay(): void {
+      if (!board) return;
+      const probe = new Chess(startFen);
+      board.setMovable(undefined);
+      board.setPosition(startFen, firstOpp ? [firstOpp.from, firstOpp.to] : undefined);
+      board.showShapes([]);
+      const moves = puzzle.moves.slice(1);
+      let k = 0;
+      const stepPlay = () => {
+        if (!board || k >= moves.length) return;
+        const mv = probe.move(uciToMove(moves[k]));
+        const color: Color = mv.color === 'w' ? 'white' : 'black';
+        board.apply(mv.lan, color);
+        if (k === 0) board.showShapes([{ from: mv.from, to: mv.to, brush: 'green' }]);
+        announce(`${sanToPt(mv.san)}`);
+        k++;
+        later(stepPlay, 900);
+      };
+      later(stepPlay, 400);
+    }
 
     const nextBtn = h(
       'button',
@@ -233,41 +392,59 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
         },
       },
       t('tactics.next'),
+      icon('next', 18),
     );
-    const hintBtn = h(
-      'button',
-      {
-        type: 'button',
-        class: 'btn btn-ghost',
-        onclick: () => {
-          const sq = session.hintSquare();
-          if (!sq || !board) return;
-          board.showShapes([{ from: sq as never }]);
-          say(t('tactics.hintText', { square: sq }), 'info', true);
-        },
-      },
-      t('tactics.hint'),
-    );
+
+    function expectedSan(): { san: string; from: Square; to: Square; piece: string } | undefined {
+      const uci = session.expected;
+      if (!uci) return undefined;
+      const mv = new Chess(session.chess.fen()).move(uciToMove(uci));
+      return { san: mv.san, from: mv.from, to: mv.to, piece: PIECE_NAME[mv.piece] };
+    }
+
+    const hintBtn = h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => hint() }, icon('hint', 18), t('tactics.hint'));
+    function hint(): void {
+      const e = expectedSan();
+      if (!e || !board || session.done || recorded) return;
+      hintLevel = Math.min(3, hintLevel + 1);
+      session.usedHint = true;
+      if (hintLevel === 1) {
+        board.showShapes([{ from: e.from, brush: 'yellow' }]);
+        say(`Dica: jogue com o ${e.piece} de ${e.from}.`, 'info', true);
+      } else if (hintLevel === 2) {
+        board.showShapes([{ from: e.from, brush: 'yellow' }, { from: e.to, brush: 'yellow' }]);
+        say(`Dica: a casa de destino é ${e.to}.`, 'info', true);
+      } else {
+        board.showShapes([{ from: e.from, to: e.to, brush: 'green' }]);
+        say(`Resposta: ${sanToPt(e.san)}.`, 'info', true);
+      }
+      hintBtn.replaceChildren(icon('hint', 18), hintLevel < 3 ? `${t('tactics.hint')} ${hintLevel + 1}/3` : 'Sem mais dicas');
+      hintBtn.disabled = hintLevel >= 3;
+    }
+
     const solutionBtn = h(
       'button',
       {
         type: 'button',
-        class: 'btn btn-ghost',
+        class: 'btn btn-quiet',
         onclick: () => {
           if (!board || session.done) return;
           const sans = session.solutionSan();
           solutionEl.textContent = t('tactics.solutionText', { moves: sans.map(sanToPt).join(' ') });
           record(false);
           board.setMovable(undefined);
-          const step = () => {
+          const stepSol = () => {
             if (!board || session.done) return showNext();
             const turn = session.chess.turn() === 'w' ? 'white' : 'black';
-            board.apply(session.playNext()!, turn);
-            later(step, 900);
+            const mv = session.playNext()!;
+            board.apply(mv, turn);
+            board.showShapes([{ from: mv.from, to: mv.to, brush: 'green' }]);
+            later(stepSol, 900);
           };
-          step();
+          stepSol();
         },
       },
+      icon('eye', 18),
       t('tactics.solution'),
     );
 
@@ -283,14 +460,16 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
       const result = session.tryMove(moveToUci(move));
       if (result === 'wrong') {
         board.sync();
+        board.showShapes([{ from: move.from, to: move.to, brush: 'red' }]);
         say(t('tactics.wrong'), 'bad', true);
         return;
       }
       board.apply(move);
+      board.showShapes([]);
       if (result === 'solved') {
         board.setMovable(undefined);
-        record(true);
         say(t('tactics.solved'), 'ok', true);
+        record(true);
         showNext();
         return;
       }
@@ -300,6 +479,10 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
         if (!board) return;
         board.apply(session.playNext()!, opp);
         board.setMovable(user);
+        if (opts.guided) {
+          const e = expectedSan();
+          if (e) board.showShapes([{ from: e.from, brush: 'yellow' }]);
+        }
       }, 600);
     };
 
@@ -307,34 +490,85 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
 
     const n = opts.total ?? queue.length;
     const pos = (opts.offset ?? 0) + i + 1;
+    const pct = Math.round(((pos - 1) / n) * 100);
     container.replaceChildren(
-      board.el,
+      h('div', { class: 'board-col' }, board.el),
       h(
         'div',
         { class: 'panel' },
-        h('p', {}, h('strong', {}, t('tactics.progress', { i: pos, n })), ' · ', h('span', { class: 'muted' }, t('tactics.rating', { rating: puzzle.rating }))),
-        h('p', {}, ...puzzle.themes.filter((th) => (THEMES as readonly string[]).includes(th)).map((th) => h('span', { class: 'tag' }, t(`theme.${th}`))), ' '),
-        feedback,
-        solutionEl,
-        h('div', { class: 'btn-row' }, hintBtn, solutionBtn, nextBtn),
-        h('p', { class: 'muted' }, h('a', { href: `https://lichess.org/training/${puzzle.id}`, target: '_blank', rel: 'noopener' }, t('tactics.source', { id: puzzle.id }))),
-        h('p', {}, h('a', { href: opts.backHref }, t('tactics.back'))),
+        h(
+          'div',
+          { class: 'panel-card' },
+          h('div', { class: 'progress-line' }, h('span', {}, t('tactics.progress', { i: pos, n })), opts.guided ? null : h('span', {}, t('tactics.rating', { rating: puzzle.rating }))),
+          h('div', { class: 'meter', role: 'progressbar', 'aria-label': 'Progresso', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('span', { style: `width:${pct}%` })),
+          timerEl,
+          feedback,
+          solutionEl,
+          explain,
+          h('div', { class: 'btn-row' }, hintBtn, solutionBtn, nextBtn),
+        ),
+        h(
+          'details',
+          { class: 'disclosure' },
+          h('summary', {}, icon('info', 18), 'Sobre este puzzle'),
+          h('p', { class: 'tags' }, ...puzzle.themes.filter(isTheme).map((th) => h('span', { class: 'tag' }, t(`theme.${th}`)))),
+          h('p', { class: 'small' }, h('a', { href: `https://lichess.org/training/${puzzle.id}`, target: '_blank', rel: 'noopener' }, t('tactics.source', { id: puzzle.id }))),
+        ),
       ),
     );
+
+    unbind = bindKeys({
+      ' ': () => hint(),
+      f: () => board?.flip(),
+      n: () => !nextBtn.hidden && nextBtn.click(),
+    });
 
     // O adversário faz o primeiro lance; então é a vez do usuário.
     later(() => {
       if (!board) return;
-      board.apply(session.playNext()!, opp);
+      firstOpp = session.playNext()!;
+      board.apply(firstOpp, opp);
       board.setMovable(user);
       say(t('tactics.yourMove', { color: t(`color.${user}`) }), 'info');
+      // Posição de replay: depois do lance do adversário.
+      startFen = session.chess.fen();
+      if (opts.guided) {
+        const e = expectedSan();
+        if (e) {
+          board.showShapes([{ from: e.from, brush: 'yellow' }]);
+          say(`Exemplo guiado: o lance começa com o ${e.piece} destacado. ${LESSONS[themeOf]?.rule ?? ''}`, 'info');
+        }
+      }
+      if (limit) {
+        let left = limit;
+        const paint = () => {
+          timerEl.replaceChildren(icon('timer', 18), ` ${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`);
+          timerEl.classList.toggle('low', left <= 10);
+        };
+        paint();
+        clock = window.setInterval(() => {
+          left--;
+          paint();
+          if (left === 10) announce('Faltam 10 segundos.');
+          if (left <= 0) {
+            stopClock();
+            if (!recorded && board) {
+              say('Tempo esgotado!', 'bad', true);
+              solutionBtn.click();
+            }
+          }
+        }, 1000);
+      }
     }, 500);
   }
 
-  if (!queue.length) container.append(h('p', {}, t('tactics.empty')), h('a', { class: 'btn', href: opts.backHref }, t('tactics.back')));
-  else next();
+  if (!queue.length) {
+    container.append(h('div', { class: 'empty' }, h('p', {}, t('tactics.empty')), h('a', { class: 'btn', href: opts.backHref }, t('tactics.back'))));
+  } else next();
 
   return () => {
+    stopClock();
+    unbind?.();
     timers.forEach((id) => clearTimeout(id));
     board?.destroy();
     board = undefined;
