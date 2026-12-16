@@ -1355,3 +1355,35 @@ fieldset.field legend {
   gap: var(--s-1);
   min-height: var(--tap);
 }
+.chart svg.heatmap {
+  width: auto;
+  max-width: 100%;
+}
+.chart .heat-label {
+  font-size: 8px;
+}
+.charts-grid {
+  display: grid;
+  gap: var(--s-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  align-items: start;
+}
+.weak-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--s-2);
+}
+.weak-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+  padding: var(--s-2) 0;
+  border-bottom: 1px solid var(--border);
+}
+.weak-list li:last-child {
+  border-bottom: 0;
+}

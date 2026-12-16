@@ -121,7 +121,9 @@ function migrateSettings(raw: Record<string, unknown>): Partial<Settings> {
 
 /** Valida, migra (v1 → v2) e completa um estado vindo do localStorage ou de um arquivo importado. */
 export function normalizeState(raw: unknown): AppState {
-  if (!isObject(raw) || (raw.version !== 1 && raw.version !== 2)) throw new Error('Formato de progresso inválido');
+  if (!isObject(raw)) throw new Error('arquivo não é um progresso do Sofía');
+  if (typeof raw.version === 'number' && raw.version > CURRENT_VERSION) throw new Error(`arquivo da versão ${raw.version}, mais nova que este app (${CURRENT_VERSION}): atualize o app`);
+  if (raw.version !== 1 && raw.version !== 2) throw new Error('formato de progresso desconhecido');
   const base = defaultState();
   const obj = <K extends keyof AppState>(k: K): AppState[K] => (isObject(raw[k]) ? (raw[k] as AppState[K]) : base[k]);
   const arr = <K extends keyof AppState>(k: K): AppState[K] => (Array.isArray(raw[k]) ? (raw[k] as AppState[K]) : base[k]);

@@ -76,3 +76,36 @@ describe('armazenamento', () => {
     expect(new Store(mem).state).toEqual(defaultState());
   });
 });
+
+import { heatmap, weakPoints, weekly } from '../src/core/stats';
+
+describe('progresso v2', () => {
+  const act = {
+    '2026-03-02': { puzzles: 4, puzzlesOk: 2, moves: 0, movesOk: 0, seconds: 300 }, // segunda
+    '2026-03-08': { puzzles: 30, puzzlesOk: 20, moves: 0, movesOk: 0 }, // domingo
+    '2026-03-10': { puzzles: 1, puzzlesOk: 1, moves: 2, movesOk: 2 },
+  };
+
+  it('agrupa por semana (segunda a domingo)', () => {
+    const w = weekly(act, '2026-03-11', 3);
+    expect(w.map((x) => x.start)).toEqual(['2026-02-23', '2026-03-02', '2026-03-09']);
+    expect(w[1]).toMatchObject({ total: 34, ok: 22, seconds: 300, days: 2 });
+    expect(w[2]).toMatchObject({ total: 3, ok: 3, days: 1 });
+  });
+
+  it('monta o heatmap com níveis de intensidade', () => {
+    const cols = heatmap(act, '2026-03-11', 2);
+    expect(cols).toHaveLength(2);
+    expect(cols[0][0]).toMatchObject({ date: '2026-03-02', level: 1 });
+    expect(cols[0][6]).toMatchObject({ date: '2026-03-08', level: 3 });
+    expect(cols[1][3].future).toBe(true);
+  });
+
+  it('lista os pontos fracos, piores primeiro', () => {
+    const st = {
+      themeStats: { fork: { attempts: 10, correct: 3 }, pin: { attempts: 10, correct: 9 }, skewer: { attempts: 2, correct: 0 }, mateIn1: { attempts: 8, correct: 6 } },
+      openingStats: { siciliana: { attempts: 20, correct: 10 } },
+    } as never;
+    expect(weakPoints(st).map((w) => w.id)).toEqual(['fork', 'siciliana', 'mateIn1']);
+  });
+});

@@ -68,7 +68,7 @@ export function stackedBars(base: ChartBase & { labels: string[]; a: number[]; b
     if (b) svg.append(s('rect', { class: 'bar-2', x, width: w, y: y(a + b), height: y(a) - y(a + b) }));
     if (n <= 16) svg.append(s('text', { x: x + w / 2, y: H - 8, 'text-anchor': 'middle' }, label));
   });
-  return wrap(base, svg, legendOf([['bar', base.aLabel], ['bar-2', base.bLabel]]));
+  return wrap(base, svg, legendOf([['chart-1', base.aLabel], ['chart-2', base.bLabel]]));
 }
 
 /** Barras horizontais de 0 a 100% (ex.: acertos por tema). */
@@ -113,4 +113,24 @@ export function lineChart(base: ChartBase & { labels: string[]; values: (number 
     if (i % 2 === 0 || i === n - 1) svg.append(s('text', { x: x(i), y: H - 8, 'text-anchor': 'middle' }, l));
   });
   return wrap(base, svg);
+}
+
+/** Heatmap de dias estudados (colunas = semanas, linhas = dias da semana). */
+export function heatmapChart(base: ChartBase & { cols: { date: string; count: number; level: number; future: boolean }[][] }): HTMLElement {
+  const cell = 14;
+  const gap = 3;
+  const left = 28;
+  const W = left + base.cols.length * (cell + gap);
+  const H = 7 * (cell + gap) + 4;
+  const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, class: 'heatmap', width: W * 1.6, height: H * 1.6 });
+  ['S', '', 'Q', '', 'S', '', 'D'].forEach((d, i) => d && svg.append(s('text', { x: 0, y: i * (cell + gap) + cell - 3, class: 'heat-label' }, d)));
+  base.cols.forEach((col, w) =>
+    col.forEach((d, i) => {
+      if (d.future) return;
+      const r = s('rect', { x: left + w * (cell + gap), y: i * (cell + gap), width: cell, height: cell, rx: 3, class: `cell-${d.level}` });
+      r.append(s('title', {}, `${d.date.slice(8)}/${d.date.slice(5, 7)}: ${d.count} exercícios`));
+      svg.append(r);
+    }),
+  );
+  return wrap(base, svg, legendOf([['chart-empty', 'Nenhum'], ['accent', 'Estudou']]));
 }

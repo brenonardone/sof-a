@@ -1,4 +1,4 @@
-import { addDays, type DateStr } from './dates';
+import { addDays, parseDateStr, type DateStr } from './dates';
 import type { AppState, DayActivity } from './storage';
 import { isDue, newCard, qualityFrom, review } from './srs';
 
@@ -101,4 +101,65 @@ export function recordOpeningMove(state: AppState, today: DateStr, key: string, 
   tally.attempts++;
   if (ok) tally.correct++;
   state.openingCards[key] = review(state.openingCards[key] ?? newCard(today), qualityFrom(result), today);
+}
+
+/** Semanas (segunda a domingo) terminando na semana de `today`, da mais antiga à atual. */
+export function weekly(activity: Record<DateStr, DayActivity>, today: DateStr, n: number): { start: DateStr; total: number; ok: number; seconds: number; days: number }[] {
+  const dow = (parseDateStr(today).getDay() + 6) % 7; // 0 = segunda
+  const thisMonday = addDays(today, -dow);
+  return Array.from({ length: n }, (_, i) => {
+    const start = addDays(thisMonday, (i - n + 1) * 7);
+    let total = 0;
+    let ok = 0;
+    let seconds = 0;
+    let days = 0;
+    for (let k = 0; k < 7; k++) {
+      const d = activity[addDays(start, k)];
+      if (!d) continue;
+      total += d.puzzles + d.moves;
+      ok += d.puzzlesOk + d.movesOk;
+      seconds += d.seconds ?? 0;
+      if (d.puzzles + d.moves > 0 || (d.seconds ?? 0) >= 60) days++;
+    }
+    return { start, total, ok, seconds, days };
+  });
+}
+
+/** Grade do heatmap: `weeks` colunas × 7 dias, com nível 0–3 de intensidade. */
+export function heatmap(activity: Record<DateStr, DayActivity>, today: DateStr, weeks: number): { date: DateStr; count: number; level: 0 | 1 | 2 | 3; future: boolean }[][] {
+  const dow = (parseDateStr(today).getDay() + 6) % 7;
+  const first = addDays(today, -dow - (weeks - 1) * 7);
+  const cols = [];
+  for (let w = 0; w < weeks; w++) {
+    const col = [];
+    for (let d = 0; d < 7; d++) {
+      const date = addDays(first, w * 7 + d);
+      const count = dayTotal(activity[date]);
+      const level = (count === 0 ? 0 : count < 10 ? 1 : count < 25 ? 2 : 3) as 0 | 1 | 2 | 3;
+      col.push({ date, count, level, future: date > today });
+    }
+    cols.push(col);
+  }
+  return cols;
+}
+
+export interface WeakPoint {
+  kind: 'theme' | 'opening';
+  id: string;
+  accuracy: number;
+  attempts: number;
+}
+
+/** Os temas/aberturas com mais erros (mínimo de tentativas para não julgar cedo demais). */
+export function weakPoints(state: AppState, n = 3, minAttempts = 5): WeakPoint[] {
+  const list: WeakPoint[] = [];
+  for (const [id, s] of Object.entries(state.themeStats)) if (s.attempts >= minAttempts) list.push({ kind: 'theme', id, accuracy: Math.round((s.correct / s.attempts) * 100), attempts: s.attempts });
+  for (const [id, s] of Object.entries(state.openingStats ?? {}))
+    if (s.attempts >= minAttempts) list.push({ kind: 'opening', id, accuracy: Math.round((s.correct / s.attempts) * 100), attempts: s.attempts });
+  // Mais erros absolutos pesam junto com a taxa de acerto.
+  const errors = (w: WeakPoint) => w.attempts * (1 - w.accuracy / 100);
+  return list
+    .filter((w) => w.accuracy < 90)
+    .sort((a, b) => a.accuracy - b.accuracy || errors(b) - errors(a))
+    .slice(0, n);
 }
