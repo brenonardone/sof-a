@@ -145,7 +145,7 @@ Regras do `pgn`:
 - Depois de criar o arquivo, rode `npm test`: o teste joga todos os lances com o
   chess.js e aponta qualquer lance ilegal.
 
-Formato completo em [docs/ABERTURAS.md](docs/ABERTURAS.md).
+Formato completo em [docs/formato-aberturas.md](docs/formato-aberturas.md).
 
 ## Licença e créditos
 
