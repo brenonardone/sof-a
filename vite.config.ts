@@ -32,6 +32,15 @@ export default defineConfig({
       workbox: {
         // Pré-cache de tudo (inclusive os puzzles) para funcionar 100% offline.
         globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}'],
+        // O Stockfish (1,8 MB) não entra no precache: vai para o cache no primeiro uso.
+        globIgnores: ['**/stockfish/**'],
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.pathname.includes('/stockfish/'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'stockfish', expiration: { maxEntries: 4 } },
+          },
+        ],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
         // Assume o controle da página já na primeira visita (offline imediato).

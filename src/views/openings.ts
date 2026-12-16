@@ -6,6 +6,7 @@ import { Board, type Color } from '../ui/board';
 import { announce } from '../ui/announce';
 import { icon } from '../ui/icons';
 import { bindKeys } from '../ui/shortcuts';
+import { enginePanel } from '../ui/engine-panel';
 import { toDateStr } from '../core/dates';
 import { sanToPt } from '../core/moves';
 import { hintSquares, hintText, moveIdea, whyWrong } from '../core/explain';
@@ -366,7 +367,13 @@ export const learnView: View = (root, [id]) => {
       : null,
   ]);
 
+  const engine = enginePanel(
+    () => board.chess.fen(),
+    () => board,
+  );
+
   const unbind = bindKeys({
+    a: () => engine.run(),
     arrowright: () => controls.querySelector<HTMLButtonElement>('button.btn:not(.btn-ghost):not(.btn-quiet)')?.click(),
     arrowleft: () => (controls.querySelectorAll<HTMLButtonElement>('button')[1] as HTMLButtonElement | undefined)?.click(),
     home: () => controls.querySelector<HTMLButtonElement>('button')?.click(),
@@ -380,7 +387,7 @@ export const learnView: View = (root, [id]) => {
     h(
       'div',
       { class: 'trainer' },
-      h('div', { class: 'board-col' }, board.el, controls),
+      h('div', { class: 'board-col' }, board.el, controls, engine.el),
       h(
         'div',
         { class: 'panel' },

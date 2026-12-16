@@ -6,6 +6,7 @@ import { Board, type Color } from '../ui/board';
 import { announce } from '../ui/announce';
 import { icon } from '../ui/icons';
 import { bindKeys } from '../ui/shortcuts';
+import { enginePanel } from '../ui/engine-panel';
 import { toDateStr } from '../core/dates';
 import { moveToUci, sanToPt, uciToMove } from '../core/moves';
 import { PIECE_NAME } from '../core/explain';
@@ -380,6 +381,12 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
       later(stepPlay, 400);
     }
 
+    const engine = enginePanel(
+      () => session.chess.fen(),
+      () => board,
+    );
+    engine.el.hidden = true;
+
     const nextBtn = h(
       'button',
       {
@@ -449,6 +456,7 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
     );
 
     const showNext = () => {
+      engine.el.hidden = false;
       hintBtn.disabled = true;
       solutionBtn.disabled = true;
       nextBtn.hidden = false;
@@ -506,6 +514,7 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
           solutionEl,
           explain,
           h('div', { class: 'btn-row' }, hintBtn, solutionBtn, nextBtn),
+          engine.el,
         ),
         h(
           'details',
@@ -521,6 +530,7 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
       ' ': () => hint(),
       f: () => board?.flip(),
       n: () => !nextBtn.hidden && nextBtn.click(),
+      a: () => !engine.el.hidden && engine.run(),
     });
 
     // O adversário faz o primeiro lance; então é a vez do usuário.
