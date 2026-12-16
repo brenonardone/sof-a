@@ -290,7 +290,7 @@ export const learnView: View = (root, [id]) => {
     choicesLabel.hidden = node.children.length < 2;
     choices.replaceChildren(
       ...(node.children.length > 1
-        ? node.children.map((c) => h('button', { type: 'button', class: 'btn btn-ghost btn-sm', onclick: () => goTo(c, true) }, `${moveLabel(c)} `, h('small', { class: 'muted' }, c.lines.join(', '))))
+        ? node.children.map((c) => h('button', { type: 'button', class: 'btn btn-ghost btn-sm', onclick: () => goTo(c, true) }, h('span', { class: 'choice-san' }, moveLabel(c)), h('small', { class: 'muted' }, c.lines.join(', '))))
         : []),
     );
     const line = node.lines.length === 1 ? node.lines[0] : undefined;

@@ -385,7 +385,7 @@ main {
   margin: 0 0 var(--s-5);
 }
 .grid-sm {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
 }
 /* Cartões da mesma linha com a mesma altura e ações alinhadas na base */
 .grid > .card {
@@ -746,6 +746,12 @@ input[aria-invalid='true'] {
   gap: var(--s-2);
   margin-bottom: var(--s-3);
 }
+.choices > * {
+  max-width: 100%;
+  white-space: normal;
+  text-align: left;
+  height: auto;
+}
 .timer {
   font-variant-numeric: tabular-nums;
   font-weight: 600;
@@ -860,6 +866,17 @@ cg-board square.hl-square {
   font-size: 10px;
   font-weight: 600;
   opacity: 1;
+}
+/* Letras das colunas dentro do tabuleiro (o padrão do chessground passa da borda) */
+.cg-wrap coords.files {
+  left: 0;
+  bottom: 0;
+  text-transform: none;
+}
+.cg-wrap coords.files coord {
+  flex: 1 1 0;
+  text-align: right;
+  padding-right: 3px;
 }
 coords.squares:nth-of-type(odd) :nth-child(even),
 coords.squares:nth-of-type(even) :nth-child(odd),
@@ -1161,6 +1178,7 @@ kbd {
 }
 .panel {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--s-4);
   align-content: start;
 }
@@ -1542,4 +1560,12 @@ fieldset.field legend {
 }
 .move-list li.has-comment > a {
   font-weight: 600;
+}
+.choices > * {
+  justify-content: flex-start;
+  border-radius: var(--radius-sm, 12px);
+}
+.choice-san {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
