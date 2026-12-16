@@ -1,0 +1,22 @@
+{
+  "id": "dois-cavalos",
+  "name": "Defesa dos Dois Cavalos",
+  "eco": "C55–C59",
+  "side": "black",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "Contra a Italiana, as pretas atacam e4 em vez de copiar o bispo. É uma defesa ativa que aceita complicações em troca de iniciativa.",
+  "plan": ["Contra 4.Ng5, jogar 4...d5 e responder 5.exd5 com 5...Na5, nunca com 5...Nxd5.", "Contra 4.d3, desenvolver com ...Be7, roque e ...d6, e preparar ...d5.", "Contra 4.d4, devolver o peão no momento certo e ativar as peças."],
+  "mistakes": ["Recapturar 5...Nxd5 e cair no Fried Liver.", "Esquecer f7 quando o cavalo branco vai a g5.", "Jogar passivamente depois de entregar um peão."],
+  "catalog": ["Italian Game: Two Knights Defense"],
+  "lines": [
+    { "name": "4.Ng5 d5 5.exd5 Na5 (principal)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 {Defesa dos Dois Cavalos: ataca e4.} 4. Ng5 {Ataque duplo a f7. [%cal Gg5f7,Gc4f7]} d5 {Fecha a diagonal do bispo.} 5. exd5 Na5 {O correto: ataca o bispo e evita o Fried Liver. [%cal Ga5c4]} 6. Bb5+ c6 7. dxc6 bxc6 8. Be2 h6 {Expulsa o cavalo com ganho de tempo.} 9. Nf3 e4 {Avança com tempo: o cavalo precisa sair de novo.} 10. Ne5 Bd6 {Peão a menos, mas desenvolvimento muito melhor.}" },
+    { "name": "4.d3 (Italiana lenta)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 {As brancas protegem e4 e jogam devagar.} Be7 {Desenvolvimento simples e seguro.} 5. O-O O-O 6. Re1 d6 {Protege e5 e abre o bispo de c8.} 7. c3 a6 {Casa de recuo e preparação de ...b5.} 8. Bb3 Bg4" },
+    { "name": "4.d4 exd4 5.O-O", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 {Abre o centro imediatamente.} exd4 5. O-O Nxe4 {Pegar o peão é a resposta mais direta.} 6. Re1 d5 {Devolve material para desenvolver.} 7. Bxd5 Qxd5 8. Nc3 Qa5 {A dama sai da cravada e mantém o peão de d4.} 9. Nxe4 Be6 {As pretas completam o desenvolvimento.}" },
+    { "name": "4.d4 exd4 5.e5", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 exd4 5. e5 {Expulsa o cavalo.} d5 {Contragolpe central: o certo contra o avanço.} 6. Bb5 Ne4 {O cavalo fica forte no centro.} 7. Nxd4 Bd7 8. Bxc6 bxc6 9. O-O Bc5 {Desenvolvimento ativo das pretas.}" },
+    { "name": "Fried Liver (5...Nxd5?!)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 {Natural, mas arriscado: o cavalo em d5 fica cravado contra f7.} 6. Nxf7 {Sacrifício do Fígado Frito. [%cal Gg5f7]} Kxf7 7. Qf3+ {A dama ataca rei e cavalo ao mesmo tempo.} Ke6 {O rei precisa defender o cavalo de d5.} 8. Nc3 Ncb4 {A única defesa que segura: protege d5 e ameaça c2. As pretas sobrevivem, mas sofrem muito.}" }
+  ],
+  "traps": [
+    { "name": "Fried Liver (Fígado Frito)", "side": "white", "summary": "Depois de 5...Nxd5, o sacrifício em f7 tira o rei preto de casa.", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. Nxf7 Kxf7 7. Qf3+ Ke6 8. Nc3 {O rei preto está no meio do tabuleiro, sob ataque de todas as peças.}" }
+  ]
+}

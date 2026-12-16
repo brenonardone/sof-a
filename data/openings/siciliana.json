@@ -4,31 +4,22 @@
   "eco": "B20–B99",
   "side": "black",
   "level": "intermediario",
-  "description": "A resposta mais combativa a 1.e4. As pretas trocam um peão lateral (c) por um central (d), criando posições desequilibradas.",
+  "group": "e4",
+  "idea": "As pretas trocam um peão lateral (c) por um central (d) e criam posições desequilibradas. É a resposta mais combativa a 1.e4.",
+  "plan": ["Usar a coluna c semiaberta para pressionar c2 e c3.", "Lutar pela casa d5 e preparar ...d5 ou ...b5 conforme a variante.", "Com roques opostos, atacar rápido na ala da dama."],
+  "mistakes": ["Atrasar o desenvolvimento e deixar as brancas abrirem o centro.", "Abrir a posição com o rei ainda no centro.", "Ignorar o ataque branco na ala do rei quando há roques opostos."],
+  "catalog": ["Sicilian Defense"],
   "lines": [
-    {
-      "name": "Najdorf, Ataque Inglês",
-      "pgn": "1. e4 c5 {Siciliana: controla d4 pelo lado e desequilibra o jogo.} 2. Nf3 d6 {Controla e5 e abre o bispo de c8.} 3. d4 cxd4 {Troca o peão c pelo peão d: as pretas ficam com mais peões centrais.} 4. Nxd4 Nf6 {Ataca e4, obrigando as brancas a defendê-lo.} 5. Nc3 a6 {Najdorf: controla b5 e prepara ...e5 ou ...b5. Flexível e profunda.} 6. Be3 e5 {Expulsa o cavalo do centro.} 7. Nb3 Be6 {Desenvolve e controla d5, a casa-chave.} 8. f3 Be7 9. Qd2 O-O 10. O-O-O {Roques opostos: corrida de ataques. As pretas jogarão ...b5 rumo ao rei branco.}"
-    },
-    {
-      "name": "Najdorf, 6.Bg5",
-      "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 {Prende o cavalo de f6 e prepara f4.} e6 {Desfaz a ameaça de Bxf6 estragando os peões.} 7. f4 Be7 8. Qf3 Qc7 9. O-O-O Nbd7 {Posição clássica: as pretas se preparam para ...b5.}"
-    },
-    {
-      "name": "Moscou (3.Bb5+)",
-      "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ {Variante Moscou: as brancas evitam a teoria principal.} Bd7 {A resposta mais simples: oferece a troca de bispos.} 4. Bxd7+ Qxd7 5. O-O Nc6 6. c3 Nf6 {Desenvolvimento normal, posição sólida.}"
-    },
-    {
-      "name": "Alapin (2.c3)",
-      "pgn": "1. e4 c5 2. c3 {Alapin: prepara d4 para recapturar com peão.} Nf6 {Ataca e4 imediatamente.} 3. e5 Nd5 {O cavalo fica bem centralizado.} 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 {Ataca o peão avançado de e5.}"
-    },
-    {
-      "name": "Gambito Smith-Morra",
-      "pgn": "1. e4 c5 2. d4 cxd4 3. c3 {Gambito Smith-Morra: as brancas dão um peão por desenvolvimento rápido.} dxc3 {Aceitar é o teste mais direto.} 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 {Fecha a diagonal do bispo de c4, que mirava f7.} 7. O-O Nf6 {As pretas têm um peão a mais; precisam terminar o desenvolvimento com cuidado.}"
-    },
-    {
-      "name": "Fechada (2.Nc3)",
-      "pgn": "1. e4 c5 2. Nc3 Nc6 3. g3 g6 {Contra o fianqueto, as pretas também fianquetam.} 4. Bg2 Bg7 5. d3 d6 {Estrutura simétrica e calma.}"
-    }
+    { "name": "Najdorf, Ataque Inglês", "pgn": "1. e4 c5 {Controla d4 pelo lado e desequilibra o jogo. [%cal Gc5d4]} 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 {Ataca e4 e força Nc3.} 5. Nc3 a6 {Najdorf: controla b5 e prepara ...e5 ou ...b5. [%csl Gb5]} 6. Be3 e5 {Expulsa o cavalo do centro.} 7. Nb3 Be6 {Controla d5, a casa-chave da estrutura. [%csl Gd5]} 8. f3 Be7 9. Qd2 O-O 10. O-O-O Nbd7 {Roques opostos: as pretas avançam ...b5-b4 rumo ao rei branco.}" },
+    { "name": "Dragão, Ataque Iugoslavo", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 {Dragão: o bispo em g7 vira uma arma na grande diagonal.} 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. Bc4 Bd7 10. O-O-O Rc8 {A torre na coluna c aponta para o rei branco.} 11. Bb3 Ne5 {O cavalo mira c4. Corrida de ataques. [%cal Ge5c4,Gg7a1]}" },
+    { "name": "Sveshnikov", "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 {Sveshnikov: ganha tempo e espaço, aceitando a casa fraca d5.} 6. Ndb5 d6 {Impede Nd6+.} 7. Bg5 a6 8. Na3 b5 {Tira o cavalo de jogo em a3.} 9. Bxf6 gxf6 10. Nd5 f5 {Os peões dobrados controlam o centro; o par de bispos compensa.}" },
+    { "name": "Scheveningen", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e6 {Scheveningen: pequeno centro com d6 e e6, sólido e flexível.} 6. Be2 Be7 7. O-O O-O 8. f4 Nc6 9. Be3 {As brancas atacam na ala do rei; as pretas, na ala da dama.} a6" },
+    { "name": "Taimanov", "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 {Taimanov: flexível, com o cavalo pressionando d4.} 5. Nc3 Qc7 6. Be3 a6 7. Qd2 Nf6 8. O-O-O Bb4 {Pressiona e4 através da cravada.} 9. f3 Ne5 {O cavalo mira c4.}" },
+    { "name": "Kan", "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 {Kan: controla b5 e deixa as peças flexíveis.} 5. Bd3 Bc5 {Pressiona o cavalo de d4.} 6. Nb3 Ba7 {O bispo mira f2. [%cal Ga7f2]} 7. Qe2 Nc6 8. Be3" },
+    { "name": "Fechada (2.Nc3)", "pgn": "1. e4 c5 2. Nc3 {Siciliana Fechada: as brancas evitam d4.} Nc6 3. g3 g6 {Contra o fianqueto, fianqueto.} 4. Bg2 Bg7 5. d3 d6 6. Be3 e6 7. Qd2 Rb8 {Plano: ...b5-b4 na ala da dama.}" },
+    { "name": "Alapin (2.c3)", "pgn": "1. e4 c5 2. c3 {Alapin: prepara d4 para recapturar com peão.} Nf6 {Ataca e4 já.} 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 7. Bc4 Nb6 8. Bb5 dxe5 9. Nxe5 Bd7 {Desafia o cavalo de e5.}" }
+  ],
+  "traps": [
+    { "name": "Armadilha Siberiana (contra o Smith-Morra)", "side": "black", "summary": "Se as brancas ignorarem a ameaça em h2, ...Nd4 ganha a partida.", "pgn": "1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Qc7 7. O-O Nf6 8. Qe2 Ng4 {Ameaça ...Nd4 e ...Qh2#.} 9. h3 {Parece defender, mas...} Nd4 {Ataca a dama, que precisa vigiar h2.} 10. Nxd4 Qh2# {Mate.}" }
   ]
 }

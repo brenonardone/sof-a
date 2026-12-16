@@ -1,0 +1,20 @@
+{
+  "id": "philidor",
+  "name": "Defesa Philidor",
+  "eco": "C41",
+  "side": "black",
+  "level": "iniciante",
+  "group": "e4",
+  "idea": "As pretas defendem e5 com o peão d6 e montam uma posição compacta. É sólida, mas um pouco passiva.",
+  "plan": ["Manter o peão em e5 com ...Nbd7 e ...c6 (esquema Hanham).", "Rocar pequeno e preparar ...b5 ou ...exd4 com ...Re8.", "Evitar abrir o jogo com o rei ainda no centro."],
+  "mistakes": ["Jogar ...Bg4 cedo e cair na armadilha de Légal.", "Deixar f7 fraco contra Bc4 e Ng5.", "Ficar sem espaço e sem plano."],
+  "catalog": ["Philidor Defense"],
+  "lines": [
+    { "name": "Hanham", "pgn": "1. e4 e5 2. Nf3 d6 {Defende e5 com peão.} 3. d4 Nf6 4. Nc3 Nbd7 {Esquema Hanham: mais uma defesa para e5.} 5. Bc4 Be7 6. O-O O-O 7. Re1 c6 {Prepara ...b5 e ...Qc7.} 8. a4 {Impede ...b5.}" },
+    { "name": "Troca (3...exd4)", "pgn": "1. e4 e5 2. Nf3 d6 3. d4 exd4 {Entrega o centro para desenvolver.} 4. Nxd4 Nf6 5. Nc3 Be7 6. Be2 O-O 7. O-O {As brancas têm mais espaço; as pretas, posição sólida.}" },
+    { "name": "3...Nd7", "pgn": "1. e4 e5 2. Nf3 d6 3. d4 Nd7 {Mantém o ponto e5 com o cavalo.} 4. Bc4 c6 {Protege d5 e prepara ...b5.} 5. O-O Be7 6. a4 Ngf6 7. Nc3 O-O {Estrutura compacta típica.}" }
+  ],
+  "traps": [
+    { "name": "Armadilha de Légal", "side": "white", "summary": "O bispo preto prende o cavalo, mas a dama é oferecida para dar mate.", "pgn": "1. e4 e5 2. Nf3 d6 3. Bc4 Bg4 4. Nc3 g6 5. Nxe5 Bxd1 {O certo era 5...dxe5.} 6. Bxf7+ Ke7 7. Nd5# {Mate.}" }
+  ]
+}

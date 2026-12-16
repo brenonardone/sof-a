@@ -1,0 +1,18 @@
+{
+  "id": "torre",
+  "name": "Ataque Torre",
+  "eco": "A46, D03",
+  "side": "white",
+  "level": "iniciante",
+  "group": "d4",
+  "idea": "Um sistema: Nf3 e Bg5 cravando o cavalo de f6, seguido de e3, Nbd2 e c3. Simples e com planos claros.",
+  "plan": ["Cravar o cavalo de f6 com Bg5.", "Montar c3, e3 e Nbd2 e preparar e4.", "Trocar em f6 quando os peões dobrados forem fracos."],
+  "mistakes": ["Esquecer b2 (...Qb6).", "Jogar e4 sem preparo.", "Deixar o bispo de g5 ser caçado por ...h6 e ...g5 sem resposta."],
+  "catalog": ["Indian Defense: Torre Attack", "Queen's Pawn Game: Torre Attack"],
+  "lines": [
+    { "name": "Contra ...e6", "pgn": "1. d4 Nf6 2. Nf3 e6 3. Bg5 {Torre: crava o cavalo.} c5 4. e3 Be7 5. Nbd2 b6 6. c3 Bb7 7. Bd3 O-O 8. O-O d5" },
+    { "name": "Contra ...g6", "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bg5 Bg7 4. Nbd2 d5 5. e3 O-O 6. Be2 c5 7. c3 Nbd7 8. O-O" },
+    { "name": "Contra ...d5", "pgn": "1. d4 d5 2. Nf3 Nf6 3. Bg5 e6 4. e3 h6 5. Bh4 c5 6. c3 Nc6 7. Nbd2 Be7 8. Bd3 O-O" }
+  ],
+  "traps": []
+}

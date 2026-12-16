@@ -1,0 +1,21 @@
+{
+  "id": "gambito-do-rei",
+  "name": "Gambito do Rei",
+  "eco": "C30–C39",
+  "side": "white",
+  "level": "avancado",
+  "group": "e4",
+  "idea": "As brancas entregam o peão f para desviar o peão de e5 e abrir a coluna f. É a abertura romântica por excelência: ataque acima de tudo.",
+  "plan": ["Ocupar o centro com d4 depois de ...exf4.", "Abrir a coluna f e atacar f7.", "Recuperar o peão de f4 com Bxf4 quando possível."],
+  "mistakes": ["Esquecer que a diagonal e1-h4 fica aberta: ...Qh4+ pode ser perigoso.", "Atacar sem desenvolver as peças.", "Deixar as pretas manterem o peão extra com ...g5 sem reação."],
+  "catalog": ["King's Gambit"],
+  "lines": [
+    { "name": "Kieseritzky", "pgn": "1. e4 e5 2. f4 {Gambito do Rei. [%cal Gf4e5]} exf4 3. Nf3 {Impede ...Qh4+.} g5 {As pretas tentam manter o peão extra.} 4. h4 {Ataca a corrente de peões.} g4 5. Ne5 {Kieseritzky: o cavalo ataca f7 e g4.} Nf6 6. d4 d6 7. Nd3 Nxe4 8. Bxf4 Bg7 {Jogo aberto e afiado.}" },
+    { "name": "Moderna (3...d5)", "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d5 {Devolve o peão para abrir o jogo.} 4. exd5 Nf6 5. Bb5+ c6 6. dxc6 Nxc6 7. d4 Bd6 {Desenvolvimento rápido das pretas.}" },
+    { "name": "Defesa Fischer (3...d6)", "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d6 {Defesa Fischer: tira a casa e5 do cavalo branco.} 4. d4 g5 5. h4 g4 6. Ng1 {O cavalo volta: as brancas recuperam f4 depois.}" },
+    { "name": "Gambito do Bispo", "pgn": "1. e4 e5 2. f4 exf4 3. Bc4 {O bispo mira f7 e o rei pode ir a f1.} Nf6 4. Nc3 c6 5. Bb3 d5 6. exd5 cxd5 7. d4 {Centro forte; o plano é recuperar f4.}" },
+    { "name": "Recusado Clássico (2...Bc5)", "pgn": "1. e4 e5 2. f4 Bc5 {Recusa e impede o roque branco pela diagonal g1. [%cal Gc5g1]} 3. Nf3 d6 4. c3 {Prepara d4 para tirar o bispo da diagonal.} Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Bd2 Bxd2+ 8. Nbxd2" },
+    { "name": "Contragambito Falkbeer", "pgn": "1. e4 e5 2. f4 d5 {Falkbeer: contra-ataque no centro.} 3. exd5 exf4 4. Nf3 Nf6 5. Bc4 Nxd5 6. O-O Be7 {Posição equilibrada e aberta.}" }
+  ],
+  "traps": []
+}

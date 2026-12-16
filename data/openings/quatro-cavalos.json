@@ -1,0 +1,19 @@
+{
+  "id": "quatro-cavalos",
+  "name": "Abertura dos Quatro Cavalos",
+  "eco": "C46–C49",
+  "side": "white",
+  "level": "iniciante",
+  "group": "e4",
+  "idea": "Os dois lados desenvolvem os cavalos primeiro. Jogo simétrico e lógico, ótimo para aprender princípios.",
+  "plan": ["Escolher entre Bb5 (Espanhola), d4 (Escocesa) ou g3 (Glek).", "Rocar cedo e jogar d3 ou d4 conforme a estrutura.", "Usar a cravada Bg5 contra o cavalo de f6."],
+  "mistakes": ["Copiar o adversário sem entender a posição.", "Pegar o peão de e5 na Rubinstein sem ver ...Nd4.", "Atrasar o roque em posição aberta."],
+  "catalog": ["Four Knights Game"],
+  "lines": [
+    { "name": "Espanhola (4.Bb5)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 {Pressiona o defensor de e5.} Bb4 {Simetria.} 5. O-O O-O 6. d3 d6 7. Bg5 {Cravada no cavalo de f6.} Bxc3 8. bxc3 Qe7 {Posição clássica: estrutura contra par de bispos.}" },
+    { "name": "Rubinstein (4...Nd4)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Nd4 {Rubinstein: troca o cavalo atacado e ganha tempo.} 5. Ba4 Bc5 6. Nxe5 O-O 7. Nd3 Bb6 8. e5 Ne8 {Posição dinâmica; as pretas têm iniciativa pelo peão.}" },
+    { "name": "Escocesa (4.d4)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4 {Abre o centro.} exd4 5. Nxd4 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8. exd5 cxd5 9. O-O O-O 10. Bg5 c6 {Estrutura simétrica com jogo de peças.}" },
+    { "name": "Glek (4.g3)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. g3 {Glek: fianqueto e jogo lento.} Bc5 5. Bg2 d6 6. d3 a6 7. O-O {Plano: Nh4 e f4.}" }
+  ],
+  "traps": []
+}

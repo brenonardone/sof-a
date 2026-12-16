@@ -1,0 +1,22 @@
+{
+  "id": "gambito-da-dama-recusado",
+  "name": "Gambito da Dama Recusado",
+  "eco": "D30–D69",
+  "side": "black",
+  "level": "intermediario",
+  "group": "d4",
+  "idea": "As pretas mantêm o peão em d5 com ...e6. A posição é sólida; o desafio é liberar o jogo com ...c5 ou ...e5 e desenvolver o bispo de c8.",
+  "plan": ["Desfazer a cravada Bg5 com ...Be7 e rocar.", "Liberar o jogo com ...c5 ou ...e5, ou trocar peças (Lasker).", "Resolver o bispo de c8 com ...b6 e ...Bb7."],
+  "mistakes": ["Pegar o cavalo de d5 e cair na Armadilha do Elefante ao contrário.", "Ficar sem espaço e sem ruptura central.", "Esquecer o ataque de minoria das brancas (b4-b5) na Variante das Trocas."],
+  "catalog": ["Queen's Gambit Declined"],
+  "lines": [
+    { "name": "Ortodoxa (Tartakower)", "pgn": "1. d4 d5 2. c4 e6 {Recusado: centro sólido.} 3. Nc3 Nf6 4. Bg5 {Prende o cavalo que defende d5.} Be7 5. e3 O-O 6. Nf3 h6 {Pergunta ao bispo.} 7. Bh4 b6 {Tartakower: o bispo de c8 vai para b7.} 8. cxd5 Nxd5 9. Bxe7 Qxe7 10. Nxd5 exd5 {Estrutura com peões pendentes possíveis em c5 e d5.}" },
+    { "name": "Lasker", "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 h6 7. Bh4 Ne4 {Lasker: troca peças para ganhar espaço.} 8. Bxe7 Qxe7 9. cxd5 Nxc3 10. bxc3 exd5 {Posição sólida; ...c5 ou ...Be6 a seguir.}" },
+    { "name": "Variante das Trocas", "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 {Estrutura de Carlsbad.} 5. Bg5 Be7 6. e3 c6 7. Bd3 Nbd7 8. Qc2 O-O 9. Nge2 Re8 {As brancas podem fazer ataque de minoria (b4-b5) ou jogar f3 e e4.}" },
+    { "name": "Ragozin", "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 Bb4 {Ragozin: ideias da Nimzo-Índia.} 5. cxd5 exd5 6. Bg5 h6 7. Bxf6 Qxf6 8. e3 O-O {Par de bispos para as pretas.}" },
+    { "name": "5.Bf4", "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 Be7 5. Bf4 {O bispo fica fora da cadeia de peões.} O-O 6. e3 c5 {Ataque imediato ao centro.} 7. dxc5 Bxc5 8. a3 Nc6 {Desenvolvimento rápido.}" }
+  ],
+  "traps": [
+    { "name": "Armadilha do Elefante", "side": "black", "summary": "As brancas acham que ganham um peão em d5, mas perdem uma peça.", "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 {Parece deixar d5 fraco.} 5. cxd5 exd5 6. Nxd5 {Erro: parece ganhar um peão porque o cavalo de f6 está cravado.} Nxd5 {A cravada é falsa!} 7. Bxd8 Bb4+ {Xeque intermediário.} 8. Qd2 Bxd2+ 9. Kxd2 Kxd8 {As pretas ganharam uma peça.}" }
+  ]
+}

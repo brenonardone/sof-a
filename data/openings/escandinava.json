@@ -4,15 +4,16 @@
   "eco": "B01",
   "side": "black",
   "level": "iniciante",
-  "description": "As pretas desafiam e4 já no primeiro lance. Teoria curta e planos claros: ótima para iniciantes.",
+  "group": "e4",
+  "idea": "As pretas desafiam e4 já no primeiro lance. A teoria é curta e os planos são claros.",
+  "plan": ["Colocar a dama numa casa segura (a5, d6 ou d8) depois de Nc3.", "Desenvolver o bispo de c8 para f5 ou g4 antes de ...e6.", "Montar a estrutura c6-e6, parecida com a Caro-Kann."],
+  "mistakes": ["Deixar a dama no centro para ser atacada com ganho de tempo.", "Esquecer ...c6, que dá casa de fuga à dama.", "Atrasar o desenvolvimento correndo atrás de peões."],
+  "catalog": ["Scandinavian Defense"],
   "lines": [
-    {
-      "name": "Principal (3...Qa5)",
-      "pgn": "1. e4 d5 {Ataca e4 imediatamente.} 2. exd5 Qxd5 {A dama recaptura, mesmo sabendo que será atacada.} 3. Nc3 {Desenvolve com ganho de tempo sobre a dama.} Qa5 {Casa ativa e segura: depois de d4, a dama crava o cavalo de c3 contra o rei.} 4. d4 Nf6 5. Nf3 c6 {Dá uma casa de recuo à dama (c7) e controla d5 e b5.} 6. Bc4 Bf5 {O bispo de casas claras sai antes de ...e6, como na Caro-Kann.} 7. Bd2 e6 {Estrutura sólida e desenvolvimento fácil.}"
-    },
-    {
-      "name": "Moderna (3...Qd6)",
-      "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 {A dama fica num lugar central e menos exposto.} 4. d4 Nf6 5. Nf3 a6 {Controla b5, evitando Nb5 com ataque à dama.} 6. g3 Bg4 {Prende o cavalo de f3.}"
-    }
-  ]
+    { "name": "Principal (3...Qa5)", "pgn": "1. e4 d5 {Ataca e4 imediatamente.} 2. exd5 Qxd5 3. Nc3 {Desenvolve com ganho de tempo.} Qa5 {Casa ativa: depois de d4, crava o cavalo de c3.} 4. d4 Nf6 5. Nf3 c6 {Casa de fuga para a dama (c7).} 6. Bc4 Bf5 {O bispo sai antes de ...e6.} 7. Bd2 e6" },
+    { "name": "Moderna (3...Qd6)", "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 {A dama fica central e menos exposta.} 4. d4 Nf6 5. Nf3 a6 {Evita Nb5.} 6. g3 Bg4 {Prende o cavalo de f3.}" },
+    { "name": "3...Qd8", "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd8 {O recuo mais seguro.} 4. d4 Nf6 5. Nf3 Bg4 6. h3 Bxf3 7. Qxf3 c6 {Estrutura sólida.}" },
+    { "name": "2...Nf6", "pgn": "1. e4 d5 2. exd5 Nf6 {Recupera o peão com o cavalo, sem expor a dama.} 3. d4 Nxd5 4. Nf3 g6 5. Be2 Bg7 6. O-O O-O {Fianqueto e pressão sobre d4.}" }
+  ],
+  "traps": []
 }

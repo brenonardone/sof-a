@@ -1,0 +1,20 @@
+{
+  "id": "escocesa",
+  "name": "Abertura Escocesa",
+  "eco": "C44–C45",
+  "side": "white",
+  "level": "iniciante",
+  "group": "e4",
+  "idea": "As brancas abrem o centro já no terceiro lance com d4. O jogo fica claro e ativo, com menos teoria que a Espanhola.",
+  "plan": ["Trocar o peão d por e5 e ocupar o centro com o cavalo.", "Desenvolver rápido (Be3, Nc3, Qd2) e rocar.", "Atacar os peões dobrados das pretas quando houver Nxc6."],
+  "mistakes": ["Deixar o cavalo de d4 sem proteção contra ...Bc5 e ...Qf6.", "Esquecer o desenvolvimento para caçar a dama preta.", "Trocar em c6 sem motivo, liberando a coluna b para as pretas."],
+  "catalog": ["Scotch Game"],
+  "lines": [
+    { "name": "Clássica (4...Bc5)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 {Abre o centro imediatamente. [%cal Gd4e5]} exd4 4. Nxd4 {O cavalo ocupa o centro.} Bc5 {Pressiona o cavalo de d4.} 5. Be3 {Defende o cavalo e desenvolve.} Qf6 {Ataque duplo ao cavalo.} 6. c3 {Mais uma defesa para d4.} Nge7 7. Bc4 Ne5 8. Be2 Qg6 9. O-O d6 10. f3 {Protege e4 e prepara f4 no momento certo.}" },
+    { "name": "Mieses (4...Nf6)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 {Ataca e4.} 5. Nxc6 {Troca e desestrutura os peões pretos.} bxc6 6. e5 {Expulsa o cavalo com tempo.} Qe7 {Cravada: o peão de e5 não pode se mover sem perder a dama... e ataca o peão.} 7. Qe2 Nd5 8. c4 {Ataca o cavalo e ganha espaço.} Ba6 {Prende o peão de c4 contra a dama.}" },
+    { "name": "Clássica com 5.Nb3", "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Nb3 {Recua atacando o bispo.} Bb6 6. a4 {Ameaça a5, prendendo o bispo.} a6 7. Nc3 d6 8. Nd5 Ba7 {O bispo continua mirando f2. [%cal Ga7f2]}" },
+    { "name": "Steinitz (4...Qh4)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qh4 {Ataca e4 com a dama.} 5. Nb5 {Contra-ataque: ameaça c7.} Bb4+ 6. Bd2 Qxe4+ 7. Be2 Kd8 {O rei sai do centro para proteger c7.} 8. O-O {As brancas têm desenvolvimento enorme pelo peão.}" },
+    { "name": "Gambito Escocês", "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 {Gambito: as brancas não recuperam o peão logo e desenvolvem.} Bc5 5. c3 Nf6 6. e5 d5 {O contragolpe central certo.} 7. Bb5 Ne4 8. cxd4 Bb4+ {Posição aguda, com chances para os dois lados.}" }
+  ],
+  "traps": []
+}

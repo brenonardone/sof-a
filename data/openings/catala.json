@@ -1,0 +1,19 @@
+{
+  "id": "catala",
+  "name": "Abertura Catalã",
+  "eco": "E01–E09",
+  "side": "white",
+  "level": "avancado",
+  "group": "d4",
+  "idea": "Gambito da Dama com o bispo fianquetado em g2. O bispo pressiona a diagonal longa até b7 e a ala da dama preta.",
+  "plan": ["Usar o bispo de g2 contra b7 e a8.", "Recuperar o peão de c4 com Qa4+ ou Qc2.", "Jogar e4 quando o centro estiver preparado."],
+  "mistakes": ["Tentar recuperar c4 cedo demais e perder tempo.", "Trocar o bispo de g2.", "Esquecer o desenvolvimento da ala da dama (Nbd2, Bd2)."],
+  "catalog": ["Catalan Opening"],
+  "lines": [
+    { "name": "Aberta (5...Be7)", "pgn": "1. d4 Nf6 2. c4 e6 3. g3 {Catalã: o bispo vai para g2.} d5 4. Bg2 {Mira a diagonal longa. [%cal Gg2a8]} dxc4 {Aberta: as pretas pegam c4.} 5. Nf3 Be7 6. O-O O-O 7. Qc2 a6 8. Qxc4 b5 9. Qc2 Bb7 10. Bd2 {Pressão duradoura na ala da dama.}" },
+    { "name": "Fechada", "pgn": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Be7 5. Nf3 O-O 6. O-O Nbd7 {Fechada: as pretas mantêm d5.} 7. Qc2 c6 8. Nbd2 b6 9. e4 Bb7 {As brancas ganham espaço no centro.}" },
+    { "name": "4...Bb4+", "pgn": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Bb4+ {Troca o bispo ruim ou desvia o bispo de c1.} 5. Bd2 Be7 6. Nf3 O-O 7. O-O c6 8. Qc2 b6 {Estrutura sólida.}" },
+    { "name": "5...Nc6 6.Qa4", "pgn": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 dxc4 5. Nf3 Nc6 6. Qa4 {Recupera c4 com xeque potencial.} Bb4+ 7. Bd2 Nd5 8. Bxb4 Ndxb4 9. O-O Rb8 {Posição equilibrada.}" }
+  ],
+  "traps": []
+}

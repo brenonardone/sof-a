@@ -1,0 +1,21 @@
+{
+  "id": "petrov",
+  "name": "Defesa Petrov (Russa)",
+  "eco": "C42–C43",
+  "side": "black",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "As pretas respondem ao ataque em e5 com um contra-ataque em e4. É uma defesa muito sólida, usada em alto nível para empatar com tranquilidade.",
+  "plan": ["Depois de 3.Nxe5, jogar 3...d6 antes de pegar e4.", "Desenvolver com ...Be7, ...O-O e ...Nc6.", "Manter o cavalo de e4 apoiado com ...d5."],
+  "mistakes": ["Copiar com 3...Nxe4?: depois de 4.Qe2 as pretas sofrem.", "Deixar a coluna e aberta com o rei no centro.", "Jogar passivo demais e ceder a iniciativa."],
+  "catalog": ["Russian Game"],
+  "lines": [
+    { "name": "Clássica (5.d4)", "pgn": "1. e4 e5 2. Nf3 Nf6 {Petrov: contra-ataque em e4. [%cal Gf6e4]} 3. Nxe5 d6 {Primeiro expulsa o cavalo; só depois pega e4.} 4. Nf3 Nxe4 5. d4 d5 {Apoia o cavalo no centro.} 6. Bd3 Nc6 7. O-O Be7 8. c4 Nb4 {Ataca o bispo de d3.} 9. Be2 O-O" },
+    { "name": "Cozio (5.Qe2)", "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. Qe2 {Cravada na coluna e.} Qe7 {Bloqueia e oferece a troca.} 6. d3 Nf6 7. Bg5 Qxe2+ 8. Bxe2 Be7 {Final simétrico e equilibrado.}" },
+    { "name": "5.Nc3", "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. Nc3 {Troca o cavalo e planeja roque grande.} Nxc3 6. dxc3 Be7 7. Be3 O-O 8. Qd2 Nd7 9. O-O-O {Roques opostos: cuidado com o ataque branco.}" },
+    { "name": "Steinitz (3.d4)", "pgn": "1. e4 e5 2. Nf3 Nf6 3. d4 {Abre o centro.} Nxe4 4. Bd3 d5 5. Nxe5 Nd7 {Desafia o cavalo forte de e5.} 6. Nxd7 Bxd7 7. O-O Bd6 {Desenvolvimento normal; posição equilibrada.}" }
+  ],
+  "traps": [
+    { "name": "A armadilha da cópia", "side": "white", "summary": "Copiar com 3...Nxe4 permite um xeque descoberto que ganha a dama.", "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nxe4 {Copiar parece natural, mas...} 4. Qe2 {Cravada na coluna e. [%cal Ge2e8]} Nf6 {Erro grave. O certo era 4...Qe7.} 5. Nc6+ {Xeque descoberto: a dama preta cai. [%cal Gc6d8,Ge2e8]}" }
+  ]
+}

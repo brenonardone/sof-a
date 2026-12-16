@@ -1,0 +1,18 @@
+{
+  "id": "bogo-india",
+  "name": "Defesa Bogo-Índia",
+  "eco": "E11",
+  "side": "black",
+  "level": "intermediario",
+  "group": "d4",
+  "idea": "Contra 3.Nf3, as pretas dão xeque em b4 para trocar ou desviar peças. É uma defesa sólida que evita muita teoria.",
+  "plan": ["Trocar o bispo de f8 por uma peça de desenvolvimento.", "Jogar ...d6 e ...e5 com peões em casas escuras.", "Desenvolver com ...O-O e ...Nc6."],
+  "mistakes": ["Deixar o bispo de b4 sem casas.", "Esquecer as fraquezas das casas escuras depois da troca.", "Jogar ...d5 sem pensar na estrutura."],
+  "catalog": ["Bogo-Indian Defense"],
+  "lines": [
+    { "name": "4.Bd2 Qe7", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ {Bogo-Índia.} 4. Bd2 Qe7 {Mantém a tensão.} 5. g3 Nc6 6. Bg2 Bxd2+ 7. Nbxd2 d6 8. O-O e5 {Peões em casas escuras.}" },
+    { "name": "4.Bd2 a5", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Bd2 a5 {Segura o bispo em b4.} 5. g3 d5 6. Bg2 O-O 7. O-O Nbd7 8. Qc2 c6" },
+    { "name": "4.Nbd2", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Nbd2 O-O 5. a3 Be7 6. e4 d5 7. e5 Nfd7 {Estrutura francesa.}" }
+  ],
+  "traps": []
+}

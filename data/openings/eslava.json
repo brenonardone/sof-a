@@ -1,0 +1,19 @@
+{
+  "id": "eslava",
+  "name": "Defesa Eslava",
+  "eco": "D10–D19",
+  "side": "black",
+  "level": "intermediario",
+  "group": "d4",
+  "idea": "As pretas protegem d5 com ...c6, deixando a diagonal do bispo de c8 livre. Combina solidez com desenvolvimento ativo.",
+  "plan": ["Desenvolver o bispo de c8 para f5 ou g4 antes de ...e6.", "Pegar c4 quando as brancas não puderem recuperar facilmente.", "Jogar ...c5 ou ...e5 para liberar o centro."],
+  "mistakes": ["Jogar ...e6 cedo e prender o bispo de c8.", "Tentar manter o peão c4 com ...b5 depois de a4.", "Deixar o bispo de f5 ser trocado sem compensação (Nh4)."],
+  "catalog": ["Slav Defense"],
+  "lines": [
+    { "name": "Principal (4...dxc4 5.a4 Bf5)", "pgn": "1. d4 d5 2. c4 c6 {Eslava: protege d5 sem fechar o bispo. [%cal Gc8f5]} 3. Nf3 Nf6 4. Nc3 dxc4 {Agora sim: ameaça ...b5.} 5. a4 {Impede ...b5.} Bf5 {O bispo sai antes de ...e6.} 6. e3 e6 7. Bxc4 Bb4 8. O-O O-O {Posição clássica e equilibrada.}" },
+    { "name": "Variante das Trocas", "pgn": "1. d4 d5 2. c4 c6 3. cxd5 cxd5 {Estrutura simétrica.} 4. Nc3 Nf6 5. Bf4 Nc6 6. e3 Bf5 7. Nf3 e6 {Simetria total: jogo calmo.}" },
+    { "name": "4.e3 Bf5", "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bf5 {O bispo sai antes de fechar a diagonal.} 5. Nc3 e6 6. Nh4 {Caça o bispo.} Bg6 7. Nxg6 hxg6 {A coluna h semiaberta compensa o par de bispos.}" },
+    { "name": "Chebanenko (4...a6)", "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 a6 {Chebanenko: prepara ...b5.} 5. e3 b5 6. b3 Bg4 {O bispo sai ativo.}" }
+  ],
+  "traps": []
+}

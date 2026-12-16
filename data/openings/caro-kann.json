@@ -4,23 +4,20 @@
   "eco": "B10–B19",
   "side": "black",
   "level": "iniciante",
-  "description": "Parecida com a Francesa, mas prepara ...d5 com ...c6. O bispo de c8 consegue sair antes de ...e6. Muito sólida e confiável.",
+  "group": "e4",
+  "idea": "Como na Francesa, as pretas desafiam o centro com ...d5, mas preparam com ...c6. Assim o bispo de c8 sai antes de ...e6.",
+  "plan": ["Desenvolver o bispo de c8 para f5 ou g4 antes de ...e6.", "Montar a estrutura c6-d5-e6, sólida e sem fraquezas.", "Jogar ...c5 no momento certo para atacar o centro."],
+  "mistakes": ["Fechar o bispo com ...e6 antes de desenvolvê-lo.", "Na Clássica, deixar o bispo ser preso por h4-h5.", "Jogar 5...Ngf6 depois de 4...Nd7 com a dama branca em e2 (mate abafado)."],
+  "catalog": ["Caro-Kann Defense"],
   "lines": [
-    {
-      "name": "Clássica (4...Bf5)",
-      "pgn": "1. e4 c6 {Prepara ...d5 sem fechar o bispo de c8.} 2. d4 d5 3. Nc3 dxe4 {Troca no centro.} 4. Nxe4 Bf5 {Clássica: o bispo sai e ataca o cavalo.} 5. Ng3 Bg6 {O bispo recua mas continua na diagonal ativa.} 6. h4 {Ameaça h5 para prender o bispo.} h6 {Dá uma casa de fuga (h7) ao bispo.} 7. Nf3 Nd7 {Impede Ne5, que atacaria o bispo.} 8. h5 Bh7 9. Bd3 Bxd3 10. Qxd3 e6 {Estrutura sólida; as pretas jogarão ...Ngf6, ...Be7/...Bd6 e ...c5.}"
-    },
-    {
-      "name": "Avanço",
-      "pgn": "1. e4 c6 2. d4 d5 3. e5 {Avanço: ganha espaço, mas deixa a casa f5 para o bispo preto.} Bf5 {O bispo sai antes de ...e6, a grande vantagem sobre a Francesa.} 4. Nf3 e6 5. Be2 Nd7 6. O-O Ne7 {O cavalo vai para g6 ou c8–b6; as pretas preparam ...c5.} 7. Nbd2 h6 {Garante uma casa de recuo (h7) para o bispo.}"
-    },
-    {
-      "name": "Trocas",
-      "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 {Estrutura simétrica; as pretas têm a coluna c semiaberta.} 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 {O bispo sai antes de ...e6 e prende o cavalo (se ele vier a f3) ou incomoda a dama.} 7. Qb3 {Ataca b7.} Qd7 {Protege b7 com calma.}"
-    },
-    {
-      "name": "Panov-Botvinnik",
-      "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 {Ataque Panov: posições com peão isolado em d4.} Nf6 5. Nc3 e6 6. Nf3 Be7 {As pretas jogam contra o futuro peão isolado de d4.}"
-    }
+    { "name": "Clássica (4...Bf5)", "pgn": "1. e4 c6 {Prepara ...d5 sem fechar o bispo de c8.} 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 {O bispo sai e ataca o cavalo.} 5. Ng3 Bg6 6. h4 h6 {Dá uma casa de fuga (h7) ao bispo.} 7. Nf3 Nd7 {Impede Ne5.} 8. h5 Bh7 9. Bd3 Bxd3 10. Qxd3 e6 {Estrutura sólida; ...Ngf6, ...Be7 e ...c5 vêm a seguir.}" },
+    { "name": "Avanço", "pgn": "1. e4 c6 2. d4 d5 3. e5 {Avanço: espaço, mas f5 fica livre para o bispo.} Bf5 {O bispo sai antes de ...e6.} 4. Nf3 e6 5. Be2 Nd7 6. O-O Ne7 7. Nbd2 h6 {Garante h7 para o bispo. Depois, ...c5.}" },
+    { "name": "Trocas", "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 {Coluna c semiaberta para as pretas.} 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 Qd7 {Protege b7 com calma.}" },
+    { "name": "Panov-Botvinnik", "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 {Panov: posições com peão isolado.} Nf6 5. Nc3 e6 6. Nf3 Be7 7. cxd5 Nxd5 {Bloqueia o peão isolado em d4. [%csl Gd5]}" },
+    { "name": "Dois Cavalos", "pgn": "1. e4 c6 2. Nc3 d5 3. Nf3 {Dois Cavalos: desenvolvimento rápido.} Bg4 4. h3 Bxf3 5. Qxf3 e6 {Estrutura sólida; as brancas têm o par de bispos.} 6. d4 Nf6 7. Bd3 dxe4 8. Nxe4 Nxe4 9. Qxe4 Nd7" },
+    { "name": "Karpov (4...Nd7)", "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 {Karpov: prepara ...Ngf6 sem estragar os peões.} 5. Ng5 Ngf6 6. Bd3 e6 7. N1f3 Bd6 8. Qe2 h6 9. Ne4 Nxe4 10. Qxe4 Nf6 {Troca peças e alivia a posição.}" }
+  ],
+  "traps": [
+    { "name": "Mate abafado em d6", "side": "white", "summary": "Com a dama em e2, o cavalo dá mate em d6 se as pretas jogarem ...Ngf6.", "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Qe2 {Prepara uma armadilha.} Ngf6 {Natural, mas perde.} 6. Nd6# {Mate abafado: o peão e7 está cravado. [%csl Re8]}" }
   ]
 }

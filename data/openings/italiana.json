@@ -1,22 +1,23 @@
 {
   "id": "italiana",
   "name": "Abertura Italiana",
-  "eco": "C50–C55",
+  "eco": "C50–C54",
   "side": "white",
   "level": "iniciante",
-  "description": "Uma das aberturas mais antigas. As brancas desenvolvem rápido, miram o ponto fraco f7 com o bispo em c4 e preparam o avanço d4.",
+  "group": "e4",
+  "idea": "As brancas desenvolvem rápido e apontam o bispo para f7, o ponto mais fraco das pretas. Depois preparam d4 para ganhar o centro.",
+  "plan": ["Desenvolver cavalo e bispo, rocar e só então abrir o jogo.", "Preparar d4 com c3 para ter dois peões no centro.", "Na versão lenta (d3), manobrar o cavalo b1-d2-f1-g3 e atacar na ala do rei."],
+  "mistakes": ["Atacar f7 cedo demais com Ng5 sem desenvolvimento suficiente.", "Jogar d4 sem c3 e perder o centro depois das trocas.", "Esquecer de rocar quando o centro se abre."],
+  "catalog": ["Italian Game"],
   "lines": [
-    {
-      "name": "Giuoco Piano com c3 e d4",
-      "pgn": "1. e4 {Ocupa o centro e libera a dama e o bispo de f1.} e5 {As pretas também disputam o centro.} 2. Nf3 {Desenvolve o cavalo atacando o peão de e5.} Nc6 {Defende e5 desenvolvendo uma peça.} 3. Bc4 {O bispo mira f7, a casa mais fraca das pretas, defendida só pelo rei.} Bc5 {Giuoco Piano: as pretas copiam a ideia e miram f2.} 4. c3 {Prepara d4 para construir um centro forte de peões.} Nf6 {Contra-ataca o peão de e4.} 5. d4 {O avanço central planejado.} exd4 6. cxd4 {Agora as brancas têm dois peões no centro.} Bb4+ {Xeque para ganhar tempo.} 7. Bd2 {Bloqueia o xeque oferecendo a troca dos bispos.} Bxd2+ 8. Nbxd2 {Recaptura desenvolvendo e protegendo e4.} d5 {As pretas atacam o centro antes que ele fique forte demais.} 9. exd5 Nxd5 10. Qb3 {A dama ataca d5 e pressiona b7 e f7.}"
-    },
-    {
-      "name": "Giuoco Pianissimo",
-      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 {Versão tranquila: protege e4 e mantém a estrutura sólida. Plano lento, muito jogado por grandes mestres.} d6 6. O-O {Rei em segurança antes de abrir o jogo.} O-O 7. Re1 {A torre apoia o centro e um futuro d4.} a6 {Prepara um recuo do bispo para a7 caso as brancas joguem b4 ou d4.} 8. Bb3 {Recua o bispo de forma preventiva, evitando ...Na5 ou ...d5 com ganho de tempo.}"
-    },
-    {
-      "name": "Defesa dos Dois Cavalos (linha calma com d3)",
-      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 {Defesa dos Dois Cavalos: as pretas atacam e4 em vez de desenvolver o bispo.} 4. d3 {Protege e4 com calma, evitando as complicações de 4.Ng5.} Be7 5. O-O O-O 6. Re1 d6 7. c3 {Mesma ideia de sempre: preparar d4 com uma estrutura sólida.}"
-    }
+    { "name": "Giuoco Piano com c3 e d4", "pgn": "1. e4 {Ocupa o centro e libera a dama e o bispo de f1.} e5 2. Nf3 {Desenvolve atacando e5. [%cal Gf3e5]} Nc6 3. Bc4 {O bispo mira f7, defendido só pelo rei. [%cal Gc4f7] [%csl Rf7]} Bc5 {Giuoco Piano: as pretas fazem o mesmo contra f2.} 4. c3 {Prepara d4 para construir um centro de peões. [%cal Gd2d4]} Nf6 {Contra-ataca e4.} 5. d4 {O avanço planejado: abre linhas enquanto o rei preto está no centro.} exd4 6. cxd4 {Dois peões centrais. [%csl Gd4,Ge4]} Bb4+ 7. Bd2 {Bloqueia e oferece a troca dos bispos.} Bxd2+ 8. Nbxd2 {Recaptura desenvolvendo e protegendo e4.} d5 {As pretas atacam o centro antes que fique forte demais.} 9. exd5 Nxd5 10. Qb3 {A dama pressiona d5 e b7 ao mesmo tempo. [%cal Gb3d5,Gb3b7]}" },
+    { "name": "Giuoco Pianissimo", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 {Versão lenta e sólida: protege e4 e adia a luta central.} d6 6. O-O {Rei em segurança antes de abrir o jogo.} O-O 7. Re1 {A torre apoia e4 e um futuro d4.} a6 {Dá uma casa de recuo ao bispo (a7).} 8. Bb3 {Recua antes de ser atacado por ...Na5 ou ...d5.} Ba7 9. Nbd2 {O cavalo segue para f1 e g3, rumo à ala do rei. [%cal Gd2f1,Gf1g3]}" },
+    { "name": "Gambito Evans aceito", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 {Gambito Evans: entrega um peão para ganhar tempo com c3 e d4. [%cal Gb4c5]} Bxb4 5. c3 {Ataca o bispo com ganho de tempo e prepara d4.} Ba5 6. d4 {Centro forte e linhas abertas para o ataque.} exd4 7. O-O {Rocar antes de recuperar o peão: velocidade acima do material.} Nge7 {Defesa moderna: prepara ...d5 para devolver o peão.} 8. cxd4 d5 9. exd5 Nxd5 10. Ba3 {O bispo impede o roque das pretas. [%cal Ga3f8]} Be6" },
+    { "name": "Gambito Evans recusado", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bb6 {Recusar é sólido: o bispo fica na diagonal a7-g1.} 5. a4 {Ameaça a5, prendendo o bispo.} a6 6. Nc3 Nf6 7. Nd5 {O cavalo ocupa a casa central e oferece trocas.} Nxd5 8. exd5 Nd4 9. a5 Ba7 10. d6 {Avanço incômodo que tira espaço das pretas.}" },
+    { "name": "Defesa Húngara", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 {Defesa Húngara: as pretas evitam brigas e jogam fechado.} 4. d4 {Contra um esquema passivo, ganhe o centro.} d6 5. Nc3 Nf6 6. h3 {Impede ...Bg4, que prenderia o cavalo de f3.} O-O 7. O-O exd4 8. Nxd4 {Mais espaço para as brancas e jogo fácil.}" }
+  ],
+  "traps": [
+    { "name": "Mate do Pastor (e como evitá-lo)", "side": "white", "summary": "A dama e o bispo atacam f7. Se as pretas não defenderem, é mate em 4. Contra quem defende bem, a dama saiu cedo à toa.", "pgn": "1. e4 e5 2. Bc4 Nc6 3. Qh5 {Ameaça Qxf7#. [%cal Gh5f7,Gc4f7]} Nf6 {Erro: o cavalo ataca a dama, mas esquece f7. O certo era 3...g6.} 4. Qxf7# {Mate.}" },
+    { "name": "Armadilha de Légal", "side": "white", "summary": "As brancas entregam a dama para dar mate com as peças menores.", "pgn": "1. e4 e5 2. Nf3 d6 3. Bc4 Bg4 4. Nc3 g6 {Lance lento: f7 fica sem proteção extra.} 5. Nxe5 {Sacrifica a dama! [%cal Ge5f7,Gc4f7]} Bxd1 {Ganhar a dama perde a partida. O certo era 5...dxe5.} 6. Bxf7+ Ke7 7. Nd5# {Mate com três peças menores.}" }
   ]
 }

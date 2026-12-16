@@ -1,26 +1,23 @@
 {
   "id": "ruy-lopez",
-  "name": "Ruy López (Abertura Espanhola)",
+  "name": "Ruy López (Espanhola)",
   "eco": "C60–C99",
   "side": "white",
   "level": "intermediario",
-  "description": "As brancas atacam o cavalo que defende e5, criando pressão duradoura. É uma das aberturas mais ricas e estudadas do xadrez.",
+  "group": "e4",
+  "idea": "O bispo em b5 ataca o defensor do peão de e5 e cria uma pressão que dura a partida inteira. É a abertura mais estudada do xadrez.",
+  "plan": ["Manter a pressão sobre e5 e construir o centro com c3 e d4.", "Na Fechada, manobrar o cavalo b1-d2-f1-g3 e preparar ataque na ala do rei.", "Na Troca, simplificar e aproveitar a maioria de peões na ala do rei no final."],
+  "mistakes": ["Achar que Bxc6 seguido de Nxe5 ganha um peão: depois de ...Qd4 as pretas recuperam.", "Jogar d4 cedo demais sem preparar com c3.", "Esquecer h3 e deixar ...Bg4 prender o cavalo de f3."],
+  "catalog": ["Ruy Lopez"],
   "lines": [
-    {
-      "name": "Fechada",
-      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 {O bispo ataca o defensor do peão de e5. Não é uma ameaça imediata, mas cria pressão.} a6 {Defesa Morphy: pergunta ao bispo o que ele quer.} 4. Ba4 {Mantém a pressão sobre o cavalo.} Nf6 {Desenvolve e ataca e4.} 5. O-O {Roca: e4 está indiretamente protegido, pois ...Nxe4 abre a coluna e para a torre.} Be7 {Linha Fechada: as pretas cuidam do próprio rei.} 6. Re1 {Agora e4 está defendido de verdade.} b5 {Afasta o bispo para liberar o cavalo de c6.} 7. Bb3 d6 8. c3 {Abre uma casa de retirada para o bispo (c2) e prepara d4.} O-O 9. h3 {Impede ...Bg4, que prenderia o cavalo de f3. Prepara d4.}"
-    },
-    {
-      "name": "Aberta",
-      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 {Variante Aberta: as pretas pegam o peão e buscam jogo ativo.} 6. d4 {Abre o centro enquanto o rei preto ainda está no meio.} b5 7. Bb3 d5 {Devolve a estrutura ao centro, protegendo o cavalo de e4.} 8. dxe5 Be6 {Posição típica: peças ativas para as pretas, estrutura melhor para as brancas.}"
-    },
-    {
-      "name": "Defesa Berlinense",
-      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 {Defesa Berlinense: muito sólida, famosa por levar a finais.} 4. O-O Nxe4 5. d4 {Ataca e5 e abre linhas contra o rei preto.} Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 {O \"muro de Berlim\": sem damas, as pretas perderam o roque mas têm o par de bispos.}"
-    },
-    {
-      "name": "Variante das Trocas",
-      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 {Troca o bispo pelo cavalo e estraga a estrutura de peões das pretas.} dxc6 {Recapturar com o peão d abre linhas para o bispo de c8.} 5. O-O f6 {Protege e5 com um peão.} 6. d4 exd4 7. Nxd4 c5 8. Nb3 Qxd1 9. Rxd1 {Final em que a maioria de peões das brancas no lado do rei pode ser decisiva.}"
-    }
+    { "name": "Fechada", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 {Ataca o defensor de e5. [%cal Gb5c6,Gc6e5]} a6 {Defesa Morphy: pergunta ao bispo.} 4. Ba4 {Mantém a pressão.} Nf6 5. O-O {e4 está indiretamente protegido: ...Nxe4 abriria a coluna e.} Be7 {Linha Fechada: as pretas cuidam do próprio rei.} 6. Re1 b5 7. Bb3 d6 8. c3 {Casa de recuo para o bispo (c2) e preparação de d4.} O-O 9. h3 {Impede ...Bg4. Agora d4 vem com força. [%csl Gg4]} Na5 10. Bc2 c5 11. d4 {O centro clássico da Espanhola. [%csl Gd4,Ge4]}" },
+    { "name": "Aberta", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 {Variante Aberta: as pretas pegam o peão e buscam jogo ativo.} 6. d4 {Abre o centro enquanto o rei preto está no meio.} b5 7. Bb3 d5 8. dxe5 Be6 {Peças ativas para as pretas; estrutura melhor para as brancas.} 9. Nbd2 Nc5 10. c3 {Casa de recuo para o bispo e controle de d4.}" },
+    { "name": "Defesa Berlinense", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 {Berlinense: sólida e famosa por levar a finais.} 4. O-O Nxe4 5. d4 {Ataca e5 e abre linhas.} Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 {O muro de Berlim: sem damas, as pretas perderam o roque mas têm o par de bispos.} 9. Nc3 Ke8 {O rei volta para conectar as torres.}" },
+    { "name": "Variante das Trocas", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 {Troca o bispo pelo cavalo e estraga os peões das pretas.} dxc6 {Recapturar com o peão d abre o bispo de c8.} 5. O-O f6 {Protege e5 com peão.} 6. d4 exd4 7. Nxd4 c5 8. Nb3 Qxd1 9. Rxd1 {No final, as brancas têm 4 contra 3 na ala do rei; as pretas, peões dobrados na ala da dama.}" },
+    { "name": "Ataque Marshall", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d5 {Gambito Marshall: as pretas dão um peão para atacar o rei branco.} 9. exd5 Nxd5 10. Nxe5 Nxe5 11. Rxe5 c6 {Apoia o cavalo e abre a diagonal para a dama.} 12. d4 Bd6 {O bispo mira h2. [%cal Gd6h2]} 13. Re1 Qh4 14. g3 Qh3 {A dama se instala perto do rei. As brancas precisam defender com precisão.}" },
+    { "name": "Anti-Marshall (8.a4)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. a4 {Evita o Marshall e pressiona b5. [%cal Ga4b5]} b4 9. d3 d6 10. a5 {Ganha espaço e fixa os peões pretos da ala da dama.}" }
+  ],
+  "traps": [
+    { "name": "Armadilha da Arca de Noé", "side": "black", "summary": "O bispo branco em b3 fica preso por uma corrente de peões.", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. d4 b5 6. Bb3 Nxd4 7. Nxd4 exd4 8. Qxd4 {Erro: a dama recupera o peão, mas...} c5 {Ataca a dama com ganho de tempo.} 9. Qd5 Be6 10. Qc6+ Bd7 11. Qd5 c4 {O bispo de b3 está preso e será perdido. [%csl Rb3]}" }
   ]
 }

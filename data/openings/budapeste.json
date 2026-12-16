@@ -1,0 +1,20 @@
+{
+  "id": "budapeste",
+  "name": "Gambito Budapeste",
+  "eco": "A51–A52",
+  "side": "black",
+  "level": "intermediario",
+  "group": "d4",
+  "idea": "As pretas sacrificam o peão de e5 para atacar o peão avançado em e5 com as peças. Geralmente recuperam o peão com jogo ativo.",
+  "plan": ["Recuperar e5 com ...Ng4, ...Nc6 e ...Qe7.", "Usar o bispo em b4 para cravar.", "Desenvolver rápido e jogar contra a estrutura branca."],
+  "mistakes": ["Demorar a recuperar o peão.", "Esquecer o xeque Bb4+ em momentos certos.", "Cair na armadilha Kieninger ao contrário (descuidar d2)."],
+  "catalog": ["Indian Defense: Budapest Defense"],
+  "lines": [
+    { "name": "4.Bf4", "pgn": "1. d4 Nf6 2. c4 e5 {Budapeste: gambito no centro.} 3. dxe5 Ng4 {Ataca e5 de novo.} 4. Bf4 Nc6 5. Nf3 Bb4+ 6. Nbd2 Qe7 7. a3 Ngxe5 8. Nxe5 Nxe5 {Peão recuperado com desenvolvimento.}" },
+    { "name": "4.e4 (Alekhine)", "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e4 {Devolve o peão por centro.} Nxe5 5. f4 Nec6 6. Be3 Bb4+ 7. Nc3 Qe7 {Pressão sobre e4.}" },
+    { "name": "4.Nf3", "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 {Ataca f2.} 5. e3 Nc6 6. Be2 Ngxe5 7. Nxe5 Nxe5 8. O-O O-O" }
+  ],
+  "traps": [
+    { "name": "Armadilha Kieninger", "side": "black", "summary": "O rei branco é sufocado e as pretas ganham a dama com um mate em d3.", "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Nc6 5. Nf3 Bb4+ 6. Nbd2 Qe7 7. a3 Ngxe5 8. axb4 {Erro: pega o bispo.} Nd3# {Mate sufocado: o rei não tem casa.}" }
+  ]
+}

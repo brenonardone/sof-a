@@ -1,0 +1,20 @@
+{
+  "id": "bird",
+  "name": "Abertura Bird",
+  "eco": "A02–A03",
+  "side": "white",
+  "level": "intermediario",
+  "group": "flanco",
+  "idea": "As brancas controlam e5 com f4: é uma Holandesa com as cores invertidas e um tempo a mais. Leva a jogo desequilibrado na ala do rei.",
+  "plan": ["Controlar e5 com f4, Nf3 e o bispo em b2.", "Rocar pequeno e atacar com Qe1-h4.", "Escolher entre fianqueto (g3) ou Stonewall (d4, e3)."],
+  "mistakes": ["Cair no Gambito From (1...e5) sem saber a teoria.", "Esquecer a diagonal e1-h4 fraca.", "Deixar ...e5 das pretas acontecer de graça."],
+  "catalog": ["Bird Opening"],
+  "lines": [
+    { "name": "Holandesa Invertida", "pgn": "1. f4 {Bird: controla e5. [%cal Gf4e5]} d5 2. Nf3 Nf6 3. e3 g6 4. b3 Bg7 5. Bb2 O-O 6. Be2 c5 7. O-O Nc6" },
+    { "name": "Fianqueto (Leningrado invertida)", "pgn": "1. f4 d5 2. Nf3 Nf6 3. g3 g6 4. Bg2 Bg7 5. O-O O-O 6. d3 c5 7. Qe1 Nc6 8. e4 {Ruptura central.}" },
+    { "name": "Contra o Gambito From", "pgn": "1. f4 e5 {Gambito From: perigoso.} 2. fxe5 d6 3. exd6 Bxd6 4. Nf3 g5 {Ameaça ...g4 e ...Bg3#.} 5. d4 g4 6. Ne5 {Bloqueia a diagonal.} Bxe5 7. dxe5 Qxd1+ 8. Kxd1" }
+  ],
+  "traps": [
+    { "name": "Mate do Gambito From", "side": "black", "summary": "Se as brancas defendem mal, o bispo preto dá mate em g3.", "pgn": "1. f4 e5 2. fxe5 d6 3. exd6 Bxd6 4. Nf3 g5 5. h3 {Erro: enfraquece g3.} Bg3# {Mate: a diagonal e1-h4 está aberta.}" }
+  ]
+}

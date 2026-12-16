@@ -1,0 +1,19 @@
+{
+  "id": "india-da-dama",
+  "name": "Defesa Índia da Dama",
+  "eco": "E12–E19",
+  "side": "black",
+  "level": "intermediario",
+  "group": "d4",
+  "idea": "O bispo fianquetado em b7 controla e4 e d5. É uma defesa sólida e flexível contra 3.Nf3.",
+  "plan": ["Controlar e4 com o bispo de b7 e o cavalo de f6.", "Liberar o jogo com ...d5 ou ...c5.", "Rocar cedo e evitar fraquezas."],
+  "mistakes": ["Deixar o bispo de b7 bloqueado por d5 das brancas.", "Esquecer a casa c6 contra Ne5.", "Jogar ...d5 sem preparar o desenvolvimento."],
+  "catalog": ["Queen's Indian Defense"],
+  "lines": [
+    { "name": "Fianqueto (4.g3 Ba6)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 {Índia da Dama: fianqueto em b7.} 4. g3 Ba6 {Ataca c4, forçando uma defesa incômoda.} 5. b3 Bb4+ 6. Bd2 Be7 7. Bg2 c6 8. Bc3 d5 9. Ne5 Nfd7 {Troca peças e libera o jogo.}" },
+    { "name": "Petrosian (4.a3)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 {Petrosian: impede ...Bb4.} Bb7 5. Nc3 d5 6. cxd5 Nxd5 7. Qc2 Nxc3 8. bxc3 Be7 9. e4 O-O {Centro branco contra peças ativas.}" },
+    { "name": "4.e3", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. e3 Bb7 5. Bd3 d5 6. O-O Bd6 7. b3 O-O 8. Bb2 {Simetria e jogo calmo.}" },
+    { "name": "4.Nc3 Bb4", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Nc3 Bb4 {Ideia da Nimzo-Índia.} 5. Bg5 h6 6. Bh4 g5 7. Bg3 Ne4 8. Qc2 Bb7 {Controle de e4 a qualquer custo.}" }
+  ],
+  "traps": []
+}
