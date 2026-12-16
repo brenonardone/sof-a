@@ -31,7 +31,7 @@ export async function render(): Promise<void> {
   main.replaceChildren();
   cleanup = view(main, params);
 
-  document.querySelectorAll<HTMLAnchorElement>('.site-nav a').forEach((a) => {
+  document.querySelectorAll<HTMLAnchorElement>('[data-nav]').forEach((a) => {
     if (a.dataset.nav === match.nav) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   });

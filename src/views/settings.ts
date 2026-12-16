@@ -13,23 +13,26 @@ export const settingsView: View = (root) => {
     announce(t('settings.saved'));
   };
 
-  const radios = <K extends keyof Settings>(key: K, legend: string, options: [Settings[K], string][]) =>
+  /** Grupo de opções exclusivas com aparência de "pílulas" (radio nativo por baixo). */
+  const segmented = <K extends keyof Settings>(key: K, legend: string, options: [Settings[K], string][]) =>
     h(
       'fieldset',
       {},
       h('legend', {}, legend),
-      ...options.map(([value, label]) => {
-        const id = `${key}-${value}`;
-        return h(
-          'div',
-          { class: 'check' },
-          h('input', { type: 'radio', id, name: key, value: String(value), checked: s[key] === value, onchange: () => save(key, value) }),
-          h('label', { for: id }, label),
-        );
-      }),
+      h(
+        'div',
+        { class: 'segmented' },
+        ...options.flatMap(([value, label]) => {
+          const id = `${key}-${value}`;
+          return [
+            h('input', { type: 'radio', id, name: key, value: String(value), checked: s[key] === value, onchange: () => save(key, value) }),
+            h('label', { for: id }, label),
+          ];
+        }),
+      ),
     );
 
-  const checkbox = (key: 'contrast' | 'coords' | 'announce', label: string) =>
+  const checkbox = (key: 'contrast' | 'coords' | 'announce' | 'cvd' | 'reduceMotion' | 'adaptive', label: string) =>
     h(
       'div',
       { class: 'check' },
@@ -38,31 +41,50 @@ export const settingsView: View = (root) => {
     );
 
   root.append(
-    h('h1', {}, t('settings.title')),
+    h('div', { class: 'page-head' }, h('h1', {}, t('settings.title'))),
     h(
       'form',
       { onsubmit: (e: Event) => e.preventDefault() },
-      radios('theme', t('settings.theme'), [
+      segmented('theme', t('settings.theme'), [
         ['auto', t('settings.theme.auto')],
         ['light', t('settings.theme.light')],
         ['dark', t('settings.theme.dark')],
       ]),
-      h('fieldset', {}, h('legend', {}, t('settings.appearance')), checkbox('contrast', t('settings.contrast')), checkbox('coords', t('settings.coords')), checkbox('announce', t('settings.announce'))),
-      radios('board', t('settings.board'), [
-        ['classic', t('settings.board.classic')],
-        ['blue', t('settings.board.blue')],
-        ['colorblind', t('settings.board.colorblind')],
+      segmented('board', t('settings.board'), [
+        ['sage', t('settings.board.sage')],
+        ['slate', t('settings.board.slate')],
         ['contrast', t('settings.board.contrast')],
       ]),
-      radios('pieces', t('settings.pieces'), [
+      segmented('fontSize', t('settings.font'), [
+        ['normal', t('settings.font.normal')],
+        ['large', t('settings.font.large')],
+        ['xlarge', t('settings.font.xlarge')],
+      ]),
+      segmented('pieces', t('settings.pieces'), [
         ['normal', t('settings.pieces.normal')],
         ['outlined', t('settings.pieces.outlined')],
       ]),
-      radios(
+      h(
+        'fieldset',
+        {},
+        h('legend', {}, t('settings.appearance')),
+        checkbox('contrast', t('settings.contrast')),
+        checkbox('cvd', t('settings.cvd')),
+        checkbox('reduceMotion', t('settings.motion')),
+        checkbox('coords', t('settings.coords')),
+        checkbox('announce', t('settings.announce')),
+      ),
+      segmented(
         'level',
         t('settings.level'),
         LEVELS.map((l) => [l, t(`level.${l}`)]),
       ),
+      h('fieldset', {}, h('legend', {}, t('settings.study')), checkbox('adaptive', t('settings.adaptive'))),
+      segmented('goalMinutes', t('settings.goal'), [5, 10, 20].map((n) => [n as Settings['goalMinutes'], t('settings.goalMin', { n })])),
+      segmented('timer', t('settings.timer'), [
+        [0, t('settings.timerOff')],
+        ...[30, 60, 120].map((n) => [n as Settings['timer'], t('settings.timerSec', { n })] as [Settings['timer'], string]),
+      ]),
     ),
   );
 };

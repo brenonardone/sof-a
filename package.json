@@ -19,7 +19,8 @@
   },
   "dependencies": {
     "chess.js": "^1.4.0",
-    "chessground": "^9.2.1"
+    "chessground": "^9.2.1",
+    "lucide": "^1.93.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

@@ -5,7 +5,7 @@ import type { DrawShape } from 'chessground/draw';
 import { Chess, type Move, type Square } from 'chess.js';
 import { describeSquare, legalDests, parseMoveText, speakMove, uciToMove } from '../core/moves';
 import { t } from '../i18n';
-import { store } from '../state';
+import { reducedMotion, store } from '../state';
 import { announce } from './announce';
 import { h } from './dom';
 
@@ -79,7 +79,7 @@ export class Board {
       fen: opts.fen,
       orientation: opts.orientation,
       coordinates: store.state.settings.coords,
-      animation: { enabled: !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches, duration: 200 },
+      animation: { enabled: !reducedMotion(), duration: 180 },
       highlight: { lastMove: true, check: true },
       movable: { free: false, showDests: true, events: { after: (o, d) => this.onUserMove(o as Square, d as Square) } },
       premovable: { enabled: false },

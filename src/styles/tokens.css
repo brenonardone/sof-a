@@ -1,0 +1,158 @@
+/*
+ * Design tokens do Sofía. Para mudar o visual inteiro, altere as variáveis abaixo.
+ * Temas: [data-theme="light|dark"], [data-contrast="high"], tabuleiro [data-board], [data-cvd].
+ */
+:root {
+  /* Espaçamento: base de 8px */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+  --tap: 44px;
+  --content: 1120px;
+
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: 2.25rem;
+  --lh: 1.55;
+
+  --dur: 180ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Cores (tema claro) */
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --surface-2: #f3f3f1;
+  --text: #111111;
+  --muted: #5a5d5a;
+  --border: #e5e5e2;
+  --accent: #0f766e;
+  --accent-hover: #115e59;
+  --accent-soft: #e7f3f1;
+  --on-accent: #ffffff;
+  --ok: #166534;
+  --ok-soft: #edf7ef;
+  --bad: #b42318;
+  --bad-soft: #fdf1ef;
+  --warn: #9a4a06;
+  --focus: #2563eb;
+  --chart-1: #0f766e;
+  --chart-2: #c2410c;
+  --chart-empty: #ecece9;
+  --shadow: 0 1px 2px rgb(17 17 17 / 4%), 0 4px 16px rgb(17 17 17 / 5%);
+  --shadow-hover: 0 2px 4px rgb(17 17 17 / 5%), 0 10px 28px rgb(17 17 17 / 8%);
+  --nav-bg: rgb(250 250 249 / 85%);
+  color-scheme: light;
+
+  /* Tabuleiro: sálvia e creme */
+  --board-light: #f1ecdc;
+  --board-dark: #8fa98a;
+  --board-last: rgb(214 196 80 / 45%);
+  --board-selected: rgb(15 118 110 / 35%);
+  --board-dest: rgb(17 17 17 / 22%);
+  --board-coord-light: #6f8a6b;
+  --board-coord-dark: #f1ecdc;
+}
+
+[data-theme='dark'] {
+  --bg: #111111;
+  --surface: #1a1a1a;
+  --surface-2: #232323;
+  --text: #f2f2f0;
+  --muted: #a9aca8;
+  --border: #2d2d2d;
+  --accent: #5fc4b6;
+  --accent-hover: #7fd3c7;
+  --accent-soft: #16302d;
+  --on-accent: #0b1514;
+  --ok: #86d9a0;
+  --ok-soft: #14271a;
+  --bad: #ff9f94;
+  --bad-soft: #2e1714;
+  --warn: #f3b36a;
+  --focus: #8ab4ff;
+  --chart-1: #5fc4b6;
+  --chart-2: #f59e5b;
+  --chart-empty: #262626;
+  --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 4px 16px rgb(0 0 0 / 25%);
+  --shadow-hover: 0 2px 4px rgb(0 0 0 / 35%), 0 10px 28px rgb(0 0 0 / 35%);
+  --nav-bg: rgb(17 17 17 / 85%);
+  color-scheme: dark;
+}
+
+[data-contrast='high'] {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #ffffff;
+  --text: #000000;
+  --muted: #000000;
+  --border: #000000;
+  --accent: #00534d;
+  --accent-hover: #003b37;
+  --accent-soft: #ffffff;
+  --ok: #004d1a;
+  --bad: #8a0000;
+  --focus: #0033cc;
+  --shadow: none;
+  --shadow-hover: none;
+}
+[data-theme='dark'][data-contrast='high'] {
+  --bg: #000000;
+  --surface: #000000;
+  --surface-2: #000000;
+  --text: #ffffff;
+  --muted: #ffffff;
+  --border: #ffffff;
+  --accent: #ffff00;
+  --accent-hover: #ffff66;
+  --accent-soft: #000000;
+  --on-accent: #000000;
+  --ok: #7dff9f;
+  --ok-soft: #000000;
+  --bad: #ffb0a8;
+  --bad-soft: #000000;
+  --focus: #00ffff;
+}
+
+/* Temas do tabuleiro */
+[data-board='slate'] {
+  --board-light: #e3e8eb;
+  --board-dark: #8aa0ad;
+  --board-last: rgb(242 186 70 / 50%);
+  --board-coord-light: #6d8391;
+  --board-coord-dark: #e3e8eb;
+}
+[data-board='contrast'] {
+  --board-light: #ffffff;
+  --board-dark: #767676;
+  --board-last: rgb(255 204 0 / 60%);
+  --board-dest: rgb(0 0 0 / 70%);
+  --board-coord-light: #000000;
+  --board-coord-dark: #ffffff;
+}
+/* Destaques para daltonismo: laranja e azul, sem depender de vermelho/verde */
+[data-cvd='on'] {
+  --board-last: rgb(255 153 0 / 55%);
+  --board-selected: rgb(0 60 160 / 40%);
+  --board-dest: rgb(0 30 100 / 65%);
+}
+
+/* Tamanho da fonte */
+[data-font='large'] {
+  font-size: 112.5%;
+}
+[data-font='xlarge'] {
+  font-size: 125%;
+}
