@@ -1,0 +1,638 @@
+{
+ "trails": [
+  {
+   "id": "iniciante-30",
+   "name": "Iniciante 30 dias",
+   "description": "Um mês para aprender os golpes táticos básicos e três aberturas sólidas, um passo por dia.",
+   "level": "iniciante",
+   "days": [
+    {
+     "title": "Mate em 1: o básico",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "mateIn1"
+      },
+      {
+       "kind": "tactics",
+       "ref": "mateIn1"
+      }
+     ]
+    },
+    {
+     "title": "Peças soltas",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "hangingPiece"
+      },
+      {
+       "kind": "tactics",
+       "ref": "hangingPiece"
+      }
+     ]
+    },
+    {
+     "title": "Primeira abertura: Italiana",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "italiana"
+      },
+      {
+       "kind": "tactics",
+       "ref": "mateIn1"
+      }
+     ]
+    },
+    {
+     "title": "Garfo",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "fork"
+      },
+      {
+       "kind": "tactics",
+       "ref": "fork"
+      }
+     ]
+    },
+    {
+     "title": "Treine a Italiana",
+     "tasks": [
+      {
+       "kind": "train",
+       "ref": "italiana"
+      },
+      {
+       "kind": "tactics",
+       "ref": "hangingPiece"
+      }
+     ]
+    },
+    {
+     "title": "Cravada",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "pin"
+      },
+      {
+       "kind": "tactics",
+       "ref": "pin"
+      }
+     ]
+    },
+    {
+     "title": "Revisão da semana",
+     "tasks": [
+      {
+       "kind": "daily"
+      },
+      {
+       "kind": "review"
+      }
+     ]
+    },
+    {
+     "title": "Mate no corredor",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "backRankMate"
+      },
+      {
+       "kind": "tactics",
+       "ref": "backRankMate"
+      }
+     ]
+    },
+    {
+     "title": "Defesa com as pretas: Siciliana",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "siciliana"
+      },
+      {
+       "kind": "tactics",
+       "ref": "fork"
+      }
+     ]
+    },
+    {
+     "title": "Espeto",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "skewer"
+      },
+      {
+       "kind": "tactics",
+       "ref": "skewer"
+      }
+     ]
+    },
+    {
+     "title": "Treine a Siciliana",
+     "tasks": [
+      {
+       "kind": "train",
+       "ref": "siciliana"
+      },
+      {
+       "kind": "tactics",
+       "ref": "pin"
+      }
+     ]
+    },
+    {
+     "title": "Ataque descoberto",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "discoveredAttack"
+      },
+      {
+       "kind": "tactics",
+       "ref": "discoveredAttack"
+      }
+     ]
+    },
+    {
+     "title": "Mate em 2",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "mateIn2"
+      },
+      {
+       "kind": "tactics",
+       "ref": "mateIn2"
+      }
+     ]
+    },
+    {
+     "title": "Revisão da semana",
+     "tasks": [
+      {
+       "kind": "daily"
+      },
+      {
+       "kind": "review"
+      }
+     ]
+    },
+    {
+     "title": "Contra 1.d4: Gambito da Dama Recusado",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "gambito-da-dama-recusado"
+      },
+      {
+       "kind": "tactics",
+       "ref": "mateIn2"
+      }
+     ]
+    },
+    {
+     "title": "Desvio",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "deflection"
+      },
+      {
+       "kind": "tactics",
+       "ref": "deflection"
+      }
+     ]
+    },
+    {
+     "title": "Treine o Gambito da Dama Recusado",
+     "tasks": [
+      {
+       "kind": "train",
+       "ref": "gambito-da-dama-recusado"
+      },
+      {
+       "kind": "tactics",
+       "ref": "skewer"
+      }
+     ]
+    },
+    {
+     "title": "Atração",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "attraction"
+      },
+      {
+       "kind": "tactics",
+       "ref": "attraction"
+      }
+     ]
+    },
+    {
+     "title": "Sistema Londres",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "londres"
+      },
+      {
+       "kind": "tactics",
+       "ref": "discoveredAttack"
+      }
+     ]
+    },
+    {
+     "title": "Xeque duplo",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "doubleCheck"
+      },
+      {
+       "kind": "tactics",
+       "ref": "doubleCheck"
+      }
+     ]
+    },
+    {
+     "title": "Revisão da semana",
+     "tasks": [
+      {
+       "kind": "daily"
+      },
+      {
+       "kind": "review"
+      }
+     ]
+    },
+    {
+     "title": "Remoção do defensor",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "capturingDefender"
+      },
+      {
+       "kind": "tactics",
+       "ref": "capturingDefender"
+      }
+     ]
+    },
+    {
+     "title": "Treine o Londres",
+     "tasks": [
+      {
+       "kind": "train",
+       "ref": "londres"
+      },
+      {
+       "kind": "tactics",
+       "ref": "deflection"
+      }
+     ]
+    },
+    {
+     "title": "Xeque descoberto",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "discoveredCheck"
+      },
+      {
+       "kind": "tactics",
+       "ref": "discoveredCheck"
+      }
+     ]
+    },
+    {
+     "title": "Promoção",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "promotion"
+      },
+      {
+       "kind": "tactics",
+       "ref": "promotion"
+      }
+     ]
+    },
+    {
+     "title": "Mate em 3",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "mateIn3"
+      },
+      {
+       "kind": "tactics",
+       "ref": "mateIn3"
+      }
+     ]
+    },
+    {
+     "title": "Sacrifício",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "sacrifice"
+      },
+      {
+       "kind": "tactics",
+       "ref": "sacrifice"
+      }
+     ]
+    },
+    {
+     "title": "Revisão da semana",
+     "tasks": [
+      {
+       "kind": "daily"
+      },
+      {
+       "kind": "review"
+      }
+     ]
+    },
+    {
+     "title": "Final de torres",
+     "tasks": [
+      {
+       "kind": "lesson",
+       "ref": "rookEndgame"
+      },
+      {
+       "kind": "tactics",
+       "ref": "rookEndgame"
+      }
+     ]
+    },
+    {
+     "title": "Desafio final",
+     "tasks": [
+      {
+       "kind": "adaptive"
+      },
+      {
+       "kind": "review"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "repertorio-e4",
+   "name": "Repertório de 1.e4",
+   "description": "Monte um repertório completo com as brancas: Italiana ou Ruy López contra 1...e5 e respostas para as defesas mais comuns.",
+   "level": "intermediario",
+   "days": [
+    {
+     "title": "Italiana: ideias",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "italiana"
+      }
+     ]
+    },
+    {
+     "title": "Italiana: treino",
+     "tasks": [
+      {
+       "kind": "train",
+       "ref": "italiana"
+      },
+      {
+       "kind": "tactics",
+       "ref": "fork"
+      }
+     ]
+    },
+    {
+     "title": "Contra os Dois Cavalos",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "dois-cavalos"
+      }
+     ]
+    },
+    {
+     "title": "Ruy López: ideias",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "ruy-lopez"
+      }
+     ]
+    },
+    {
+     "title": "Ruy López: treino",
+     "tasks": [
+      {
+       "kind": "train",
+       "ref": "ruy-lopez"
+      },
+      {
+       "kind": "tactics",
+       "ref": "pin"
+      }
+     ]
+    },
+    {
+     "title": "Escocesa (alternativa direta)",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "escocesa"
+      },
+      {
+       "kind": "train",
+       "ref": "escocesa"
+      }
+     ]
+    },
+    {
+     "title": "Revisão",
+     "tasks": [
+      {
+       "kind": "review"
+      },
+      {
+       "kind": "daily"
+      }
+     ]
+    },
+    {
+     "title": "Contra a Siciliana: Alapin e outras",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "anti-siciliana"
+      }
+     ]
+    },
+    {
+     "title": "Anti-Siciliana: treino",
+     "tasks": [
+      {
+       "kind": "train",
+       "ref": "anti-siciliana"
+      },
+      {
+       "kind": "tactics",
+       "ref": "discoveredAttack"
+      }
+     ]
+    },
+    {
+     "title": "Contra a Francesa",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "francesa"
+      }
+     ]
+    },
+    {
+     "title": "Francesa: treino",
+     "tasks": [
+      {
+       "kind": "train",
+       "ref": "francesa"
+      },
+      {
+       "kind": "tactics",
+       "ref": "skewer"
+      }
+     ]
+    },
+    {
+     "title": "Contra a Caro-Kann",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "caro-kann"
+      }
+     ]
+    },
+    {
+     "title": "Caro-Kann: treino",
+     "tasks": [
+      {
+       "kind": "train",
+       "ref": "caro-kann"
+      },
+      {
+       "kind": "tactics",
+       "ref": "deflection"
+      }
+     ]
+    },
+    {
+     "title": "Revisão",
+     "tasks": [
+      {
+       "kind": "review"
+      },
+      {
+       "kind": "daily"
+      }
+     ]
+    },
+    {
+     "title": "Contra a Escandinava",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "escandinava"
+      },
+      {
+       "kind": "train",
+       "ref": "escandinava"
+      }
+     ]
+    },
+    {
+     "title": "Contra Pirc e Moderna",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "pirc"
+      },
+      {
+       "kind": "learn",
+       "ref": "moderna"
+      }
+     ]
+    },
+    {
+     "title": "Contra a Alekhine",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "alekhine"
+      },
+      {
+       "kind": "train",
+       "ref": "alekhine"
+      }
+     ]
+    },
+    {
+     "title": "Contra Petrov e Philidor",
+     "tasks": [
+      {
+       "kind": "learn",
+       "ref": "petrov"
+      },
+      {
+       "kind": "learn",
+       "ref": "philidor"
+      }
+     ]
+    },
+    {
+     "title": "Revisão geral do repertório",
+     "tasks": [
+      {
+       "kind": "review"
+      },
+      {
+       "kind": "adaptive"
+      }
+     ]
+    },
+    {
+     "title": "Prova final: tudo misturado",
+     "tasks": [
+      {
+       "kind": "train",
+       "ref": "italiana"
+      },
+      {
+       "kind": "train",
+       "ref": "anti-siciliana"
+      },
+      {
+       "kind": "train",
+       "ref": "francesa"
+      },
+      {
+       "kind": "train",
+       "ref": "caro-kann"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

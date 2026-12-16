@@ -1311,3 +1311,47 @@ fieldset.field legend {
 .done-card {
   max-width: 560px;
 }
+
+/* ---------- Trilhas ---------- */
+.goal-box {
+  margin-bottom: var(--s-5);
+  max-width: 560px;
+}
+.trail-progress {
+  max-width: 560px;
+}
+.trail-days {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--s-2);
+  max-width: 720px;
+}
+.trail-day {
+  background: var(--surface);
+  border-radius: var(--radius-sm);
+  padding: var(--s-2) var(--s-4);
+  box-shadow: var(--shadow);
+}
+.trail-day.done {
+  opacity: 0.7;
+  box-shadow: none;
+  background: var(--surface-2);
+}
+.trail-day.current {
+  outline: 2px solid var(--accent);
+}
+.trail-tasks {
+  list-style: none;
+  padding: 0 0 var(--s-2) 36px;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+.trail-tasks a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  min-height: var(--tap);
+}

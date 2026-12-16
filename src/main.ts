@@ -62,6 +62,7 @@ const v = {
   tactics: () => import('./views/tactics'),
   progress: () => import('./views/progress'),
   settings: () => import('./views/settings'),
+  trails: () => import('./views/trails'),
 };
 
 route(/^\/$/, 'home', async () => (await v.home()).homeView);
@@ -77,6 +78,8 @@ route(/^\/taticas\/adaptativo$/, 'tactics', async () => (await v.tactics()).adap
 route(/^\/taticas\/mix\/([\w,]+)$/, 'tactics', async () => (await v.tactics()).mixView);
 route(/^\/taticas\/(\w+)\/(\w+)$/, 'tactics', async () => (await v.tactics()).themeView);
 route(/^\/progresso$/, 'progress', async () => (await v.progress()).progressView);
+route(/^\/trilhas$/, 'home', async () => (await v.trails()).trailsView);
+route(/^\/trilhas\/([\w-]+)$/, 'home', async () => (await v.trails()).trailView);
 route(/^\/ajustes$/, 'settings', async () => (await v.settings()).settingsView);
 
 applySettings();
