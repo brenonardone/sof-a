@@ -51,7 +51,7 @@ export const openingsListView: View = (root) => {
             ' ',
             h('span', { class: 'tag' }, t(`level.${op.level}`)),
           ),
-          h('p', {}, op.description),
+          h('p', {}, op.idea),
           h('p', { class: 'muted' }, `${t('openings.due', { n: c.due })} · ${t('openings.new', { n: c.fresh })}`),
           h(
             'div',
@@ -124,7 +124,7 @@ export const learnView: View = (root, [id]) => {
   function refresh(): void {
     const turn: Color = board.chess.turn() === 'w' ? 'white' : 'black';
     board.setMovable(node.children.length ? turn : undefined);
-    comment.textContent = node.ply < 0 ? op!.description : node.comment ?? (node.children.length ? '' : t('openings.endOfLine'));
+    comment.textContent = node.ply < 0 ? op!.idea : node.comment ?? (node.children.length ? '' : t('openings.endOfLine'));
 
     moveList.replaceChildren(
       ...pathTo(node).map((n) =>

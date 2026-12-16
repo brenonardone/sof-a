@@ -4,29 +4,59 @@ import { isDue, type Card } from './srs';
 import type { DateStr } from './dates';
 
 /**
- * Formato dos arquivos em data/openings/*.json (documentado em docs/ABERTURAS.md).
- * Cada linha é um PGN curto com comentários entre chaves. As linhas são unidas
- * numa árvore: lances em comum aparecem uma vez só.
+ * Formato dos arquivos em data/openings/*.json (documentado em docs/formato-aberturas.md).
+ * Cada linha é um PGN curto com comentários entre chaves. Dentro dos comentários,
+ * `[%cal Gc4f7]` desenha setas e `[%csl Rf7]` destaca casas (G verde, R vermelho,
+ * B azul, Y amarelo). As linhas são unidas numa árvore: lances em comum aparecem uma vez.
  */
 export interface OpeningLine {
   name: string;
   pgn: string;
 }
 
+export interface OpeningTrap {
+  name: string;
+  /** Lado que aplica a armadilha. */
+  side: 'white' | 'black';
+  summary: string;
+  pgn: string;
+}
+
+export type Side = 'white' | 'black';
+export type OpeningLevel = 'iniciante' | 'intermediario' | 'avancado';
+export type OpeningGroup = 'e4' | 'd4' | 'flanco';
+
 export interface OpeningData {
   id: string;
   name: string;
   eco: string;
-  side: 'white' | 'black';
-  level: 'iniciante' | 'intermediario' | 'avancado';
-  description: string;
+  side: Side;
+  level: OpeningLevel;
+  group: OpeningGroup;
+  /** Ideia central em até duas frases. */
+  idea: string;
+  plan: string[];
+  mistakes: string[];
+  /** Prefixos de nomes do catálogo Lichess que pertencem a esta família. */
+  catalog?: string[];
   lines: OpeningLine[];
+  traps?: OpeningTrap[];
+  /** Linhas importadas pelo usuário (PGN próprio). */
+  custom?: boolean;
+}
+
+export type Brush = 'green' | 'red' | 'blue' | 'yellow';
+export interface Shape {
+  orig: string;
+  dest?: string;
+  brush: Brush;
 }
 
 export interface OpeningNode {
   san: string;
   uci: string;
   comment?: string;
+  shapes?: Shape[];
   /** FEN antes deste lance. */
   fenBefore: string;
   fenAfter: string;
@@ -43,17 +73,67 @@ export interface Opening extends OpeningData {
 
 export const START_FEN = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
 
-/** Separa o PGN em lances SAN e comentários. Aceita números de lance, NAGs e resultado. */
-export function parsePgn(pgn: string): { san: string; comment?: string }[] {
-  const out: { san: string; comment?: string }[] = [];
-  const re = /\{([^}]*)\}|(\d+\.(?:\.\.)?)|(\$\d+)|(1-0|0-1|1\/2-1\/2|\*)|([^\s{}]+)/g;
+const BRUSH: Record<string, Brush> = { G: 'green', R: 'red', B: 'blue', Y: 'yellow' };
+
+/** Extrai `[%cal …]` e `[%csl …]` de um comentário. Devolve o texto limpo e as formas. */
+export function parseComment(raw: string): { text: string; shapes: Shape[] } {
+  const shapes: Shape[] = [];
+  const text = raw
+    .replace(/\[%(cal|csl)\s+([^\]]*)\]/g, (_, kind: string, list: string) => {
+      for (const item of list.split(',').map((x) => x.trim()).filter(Boolean)) {
+        const m = /^([GRBY])([a-h][1-8])([a-h][1-8])?$/.exec(item);
+        if (!m) continue;
+        if (kind === 'cal' && m[3]) shapes.push({ orig: m[2], dest: m[3], brush: BRUSH[m[1]] });
+        else if (kind === 'csl') shapes.push({ orig: m[2], brush: BRUSH[m[1]] });
+      }
+      return ' ';
+    })
+    .replace(/\s+/g, ' ')
+    .trim();
+  return { text, shapes };
+}
+
+export interface PgnMove {
+  san: string;
+  comment?: string;
+  shapes?: Shape[];
+}
+
+/** Remove variações entre parênteses (aninhadas ou não), preservando comentários. */
+function stripVariations(pgn: string): string {
+  let out = '';
+  let depth = 0;
+  let inComment = false;
+  for (const ch of pgn) {
+    if (inComment) {
+      if (depth === 0) out += ch;
+      if (ch === '}') inComment = false;
+    } else if (ch === '{') {
+      inComment = true;
+      if (depth === 0) out += ch;
+    } else if (ch === '(') depth++;
+    else if (ch === ')') depth = Math.max(0, depth - 1);
+    else if (depth === 0) out += ch;
+  }
+  return out;
+}
+
+/** Separa o PGN em lances SAN, comentários e formas. Aceita números, NAGs, variações e resultado. */
+export function parsePgn(pgn: string): PgnMove[] {
+  const out: PgnMove[] = [];
+  const re = /\{([^}]*)\}|(\d+\.(?:\.\.)?)|(\$\d+)|(1-0|0-1|1\/2-1\/2|\*)|(\[[^\]]*\])|([^\s{}]+)/g;
+  const src = stripVariations(pgn);
   let m: RegExpExecArray | null;
-  while ((m = re.exec(pgn))) {
+  while ((m = re.exec(src))) {
     if (m[1] !== undefined) {
       const last = out[out.length - 1];
-      if (last) last.comment = [last.comment, m[1].trim()].filter(Boolean).join(' ');
-    } else if (m[5]) {
-      out.push({ san: m[5].replace(/[!?]+$/, '') });
+      if (!last) continue;
+      const { text, shapes } = parseComment(m[1]);
+      if (text) last.comment = [last.comment, text].filter(Boolean).join(' ');
+      if (shapes.length) last.shapes = [...(last.shapes ?? []), ...shapes];
+    } else if (m[6]) {
+      const san = m[6].replace(/^\d+\.+/, '').replace(/[!?]+$/, '');
+      if (san) out.push({ san });
     }
   }
   return out;
@@ -61,25 +141,42 @@ export function parsePgn(pgn: string): { san: string; comment?: string }[] {
 
 export class OpeningError extends Error {}
 
+/** Lance a lance de um PGN, com FEN antes e depois. Lança OpeningError se houver lance ilegal. */
+export interface LineStep extends PgnMove {
+  uci: string;
+  fenBefore: string;
+  fenAfter: string;
+  ply: number;
+}
+
+export function playLine(pgn: string, label = 'linha', fen = START_FEN): LineStep[] {
+  const chess = new Chess(fen);
+  const steps: LineStep[] = [];
+  for (const mv of parsePgn(pgn)) {
+    const fenBefore = chess.fen();
+    let move;
+    try {
+      move = chess.move(mv.san);
+    } catch {
+      throw new OpeningError(`${label}: lance ilegal "${mv.san}" na posição ${fenBefore}`);
+    }
+    steps.push({ ...mv, san: move.san, uci: moveToUci(move), fenBefore, fenAfter: chess.fen(), ply: steps.length });
+  }
+  return steps;
+}
+
 export function buildOpening(data: OpeningData): Opening {
   const root: OpeningNode = { san: '', uci: '', fenBefore: START_FEN, fenAfter: START_FEN, ply: -1, children: [], lines: [] };
   for (const line of data.lines) {
-    const chess = new Chess();
     let node = root;
-    for (const { san, comment } of parsePgn(line.pgn)) {
-      const fenBefore = chess.fen();
-      let move;
-      try {
-        move = chess.move(san);
-      } catch {
-        throw new OpeningError(`${data.id} / "${line.name}": lance ilegal "${san}" na posição ${fenBefore}`);
-      }
-      let child = node.children.find((c) => c.san === move.san);
+    for (const step of playLine(line.pgn, `${data.id} / "${line.name}"`)) {
+      let child = node.children.find((c) => c.san === step.san);
       if (!child) {
-        child = { san: move.san, uci: moveToUci(move), fenBefore, fenAfter: chess.fen(), ply: node.ply + 1, children: [], parent: node, lines: [] };
+        child = { san: step.san, uci: step.uci, fenBefore: step.fenBefore, fenAfter: step.fenAfter, ply: node.ply + 1, children: [], parent: node, lines: [] };
         node.children.push(child);
       }
-      if (comment && !child.comment) child.comment = comment;
+      if (step.comment && !child.comment) child.comment = step.comment;
+      if (step.shapes && !child.shapes) child.shapes = step.shapes;
       if (!child.lines.includes(line.name)) child.lines.push(line.name);
       node = child;
     }
@@ -96,25 +193,27 @@ export function cardKey(opId: string, fenBefore: string): string {
   return `${opId}|${fenKey(fenBefore)}`;
 }
 
+function walkAll(node: OpeningNode, fn: (n: OpeningNode) => void): void {
+  for (const c of node.children) {
+    fn(c);
+    walkAll(c, fn);
+  }
+}
+
 /** Todas as posições em que o usuário joga (uma por FEN, mesmo com transposições). */
-export function userPositions(op: Opening): Map<string, OpeningNode[]> {
+export function userPositions(op: Opening, from: OpeningNode = op.root): Map<string, OpeningNode[]> {
   const map = new Map<string, OpeningNode[]>();
-  const walk = (n: OpeningNode) => {
-    for (const c of n.children) {
-      if (isUserMove(op, c)) {
-        const k = cardKey(op.id, c.fenBefore);
-        const list = map.get(k) ?? [];
-        list.push(c);
-        map.set(k, list);
-      }
-      walk(c);
-    }
-  };
-  walk(op.root);
+  walkAll(from, (c) => {
+    if (!isUserMove(op, c)) return;
+    const k = cardKey(op.id, c.fenBefore);
+    const list = map.get(k) ?? [];
+    list.push(c);
+    map.set(k, list);
+  });
   return map;
 }
 
-export function countCards(op: Opening, cards: Record<string, Card>, today: DateStr): { total: number; due: number; fresh: number } {
+export function countCards(op: Opening, cards: Record<string, Card>, today: DateStr): { total: number; due: number; fresh: number; learned: number } {
   let due = 0;
   let fresh = 0;
   const keys = [...userPositions(op).keys()];
@@ -123,33 +222,32 @@ export function countCards(op: Opening, cards: Record<string, Card>, today: Date
     if (!c) fresh++;
     else if (isDue(c, today)) due++;
   }
-  return { total: keys.length, due, fresh };
+  return { total: keys.length, due, fresh, learned: keys.length - fresh };
 }
 
 /** Quantas posições do usuário, nesta subárvore, estão pendentes (novas ou vencidas). */
 export function pendingIn(op: Opening, node: OpeningNode, cards: Record<string, Card>, today: DateStr): number {
   let n = 0;
-  const seen = new Set<string>();
-  const walk = (x: OpeningNode) => {
-    for (const c of x.children) {
-      if (isUserMove(op, c)) {
-        const k = cardKey(op.id, c.fenBefore);
-        if (!seen.has(k)) {
-          seen.add(k);
-          const card = cards[k];
-          if (!card || isDue(card, today)) n++;
-        }
-      }
-      walk(c);
-    }
-  };
-  walk(node);
+  for (const [k] of userPositions(op, node)) {
+    const card = cards[k];
+    if (!card || isDue(card, today)) n++;
+  }
   return n;
 }
 
+/** Posições do usuário em que ele já errou alguma vez (para o modo relâmpago). */
+export function hasErrorIn(op: Opening, node: OpeningNode, cards: Record<string, Card>): boolean {
+  for (const [k] of userPositions(op, node)) if ((cards[k]?.lapses ?? 0) > 0) return true;
+  return false;
+}
+
+export type TrainMode = 'all' | 'line' | 'errors';
+
 /**
- * Escolhe o lance do adversário no treino: prefere ramos com mais posições pendentes,
- * com um pouco de acaso para variar.
+ * Escolhe o lance do adversário no treino.
+ * - `all`: prefere ramos com mais posições pendentes, com um pouco de acaso;
+ * - `line`: segue só a linha escolhida;
+ * - `errors`: só ramos com posições em que o usuário já errou.
  */
 export function pickOpponentMove(
   op: Opening,
@@ -157,8 +255,15 @@ export function pickOpponentMove(
   cards: Record<string, Card>,
   today: DateStr,
   random: () => number = Math.random,
+  mode: TrainMode = 'all',
+  lineName?: string,
 ): OpeningNode | undefined {
-  const options = node.children;
+  let options = node.children;
+  if (mode === 'line' && lineName) options = options.filter((c) => c.lines.includes(lineName));
+  if (mode === 'errors') {
+    const withErrors = options.filter((c) => hasErrorIn(op, c, cards));
+    if (withErrors.length) options = withErrors;
+  }
   if (options.length <= 1) return options[0];
   const weights = options.map((c) => pendingIn(op, c, cards, today) * 4 + 1);
   let r = random() * weights.reduce((a, b) => a + b, 0);
@@ -169,6 +274,28 @@ export function pickOpponentMove(
   return options[options.length - 1];
 }
 
+/** Respostas aceitas para o usuário num nó, respeitando o modo de treino. */
+export function expectedMoves(node: OpeningNode, mode: TrainMode = 'all', lineName?: string): OpeningNode[] {
+  if (mode === 'line' && lineName) {
+    const inLine = node.children.filter((c) => c.lines.includes(lineName));
+    if (inLine.length) return inLine;
+  }
+  return node.children;
+}
+
+/**
+ * Lance alternativo: se o lance jogado leva a uma posição que já existe no repertório
+ * (por transposição), devolve esse nó.
+ */
+export function findTransposition(op: Opening, fenAfter: string): OpeningNode | undefined {
+  const key = fenKey(fenAfter);
+  let found: OpeningNode | undefined;
+  walkAll(op.root, (n) => {
+    if (!found && fenKey(n.fenAfter) === key) found = n;
+  });
+  return found;
+}
+
 /** Caminho da raiz até o nó (sem a raiz). */
 export function pathTo(node: OpeningNode): OpeningNode[] {
   const path: OpeningNode[] = [];
@@ -176,16 +303,131 @@ export function pathTo(node: OpeningNode): OpeningNode[] {
   return path;
 }
 
-const files = import.meta.glob<OpeningData>('../../data/openings/*.json', { import: 'default', eager: true });
-
-let all: Opening[] | undefined;
-export function allOpenings(): Opening[] {
-  all ??= Object.values(files)
-    .map(buildOpening)
-    .sort((a, b) => (a.side === b.side ? a.name.localeCompare(b.name, 'pt-BR') : a.side === 'white' ? -1 : 1));
-  return all;
+/** Nós da linha com esse nome, do primeiro ao último lance. */
+export function linePath(op: Opening, lineName: string): OpeningNode[] {
+  const path: OpeningNode[] = [];
+  let node = op.root;
+  for (;;) {
+    const next = node.children.find((c) => c.lines.includes(lineName));
+    if (!next) return path;
+    path.push(next);
+    node = next;
+  }
 }
 
-export function findOpening(id: string): Opening | undefined {
-  return allOpenings().find((o) => o.id === id);
+/** Primeiro lance em que a linha se separa das outras (útil para "ir direto à variante"). */
+export function lineStart(op: Opening, lineName: string): OpeningNode | undefined {
+  const path = linePath(op, lineName);
+  return path.find((n) => n.lines.length === 1) ?? path[path.length - 1];
+}
+
+// ——— Filtros da biblioteca ———
+
+export interface OpeningFilter {
+  query?: string;
+  side?: Side | '';
+  level?: OpeningLevel | '';
+  group?: OpeningGroup | '';
+  favorites?: string[];
+  onlyFavorites?: boolean;
+}
+
+/** Normaliza texto para busca: minúsculas e sem acentos. */
+export function fold(s: string): string {
+  return s
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase();
+}
+
+export function matchesFilter(op: OpeningData, f: OpeningFilter): boolean {
+  if (f.side && op.side !== f.side) return false;
+  if (f.level && op.level !== f.level) return false;
+  if (f.group && op.group !== f.group) return false;
+  if (f.onlyFavorites && !(f.favorites ?? []).includes(op.id)) return false;
+  const q = fold(f.query?.trim() ?? '');
+  if (!q) return true;
+  const hay = fold([op.name, op.eco, op.idea, ...op.lines.map((l) => l.name), ...(op.catalog ?? [])].join(' '));
+  return q.split(/\s+/).every((w) => hay.includes(w));
+}
+
+export function filterOpenings<T extends OpeningData>(ops: T[], f: OpeningFilter): T[] {
+  return ops.filter((op) => matchesFilter(op, f));
+}
+
+// ——— Catálogo ECO (Lichess, CC0), carregado sob demanda ———
+
+type CatalogRow = [string, string, string];
+let catalog: Map<string, { eco: string; name: string }> | undefined;
+
+export async function loadCatalog(): Promise<Map<string, { eco: string; name: string }>> {
+  if (catalog) return catalog;
+  const data = (await import('../../data/eco/catalog.json')).default as unknown as { rows: CatalogRow[] };
+  catalog = new Map(data.rows.map(([eco, name, moves]) => [moves, { eco, name }]));
+  return catalog;
+}
+
+/** Nome do catálogo para a sequência de lances (o prefixo mais longo conhecido). */
+export function catalogName(map: Map<string, { eco: string; name: string }>, sans: string[]): { eco: string; name: string } | undefined {
+  for (let i = sans.length; i > 0; i--) {
+    const hit = map.get(sans.slice(0, i).join(' '));
+    if (hit) return hit;
+  }
+  return undefined;
+}
+
+// ——— Carregamento ———
+
+const files = import.meta.glob<OpeningData>('../../data/openings/*.json', { import: 'default', eager: true });
+const built = new Map<string, Opening>();
+
+const ORDER: Record<OpeningGroup, number> = { e4: 0, d4: 1, flanco: 2 };
+const byOrder = (a: OpeningData, b: OpeningData) => ORDER[a.group] - ORDER[b.group] || (a.side === b.side ? 0 : a.side === 'white' ? -1 : 1) || a.name.localeCompare(b.name, 'pt-BR');
+
+/** Dados brutos (sem construir a árvore): rápido, para listas e filtros. */
+export function openingIndex(custom: OpeningData[] = []): OpeningData[] {
+  return [...Object.values(files), ...custom.map((c) => ({ ...c, custom: true }))].sort(byOrder);
+}
+
+export function getOpening(data: OpeningData): Opening {
+  const key = data.custom ? `custom:${data.id}:${data.lines.map((l) => l.pgn).join('|')}` : data.id;
+  let op = built.get(key);
+  if (!op) {
+    op = buildOpening(data);
+    built.set(key, op);
+  }
+  return op;
+}
+
+export function allOpenings(custom: OpeningData[] = []): Opening[] {
+  return openingIndex(custom).map(getOpening);
+}
+
+export function findOpening(id: string, custom: OpeningData[] = []): Opening | undefined {
+  const data = openingIndex(custom).find((o) => o.id === id);
+  return data ? getOpening(data) : undefined;
+}
+
+/** Cria uma abertura do usuário a partir de um PGN colado (valida os lances). */
+export function customFromPgn(name: string, pgn: string, side: Side): OpeningData {
+  const clean = pgn.replace(/^\s*\[[^\]]*\]\s*$/gm, '').trim();
+  const steps = playLine(clean, name || 'PGN');
+  if (steps.length < 2) throw new OpeningError('O PGN precisa ter pelo menos 2 lances.');
+  const id = `meu-${fold(name || 'linha')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')
+    .slice(0, 30) || 'linha'}-${Date.now().toString(36)}`;
+  return {
+    id,
+    name: name || 'Minha linha',
+    eco: '—',
+    side,
+    level: 'intermediario',
+    group: steps[0].san === 'e4' ? 'e4' : steps[0].san === 'd4' ? 'd4' : 'flanco',
+    idea: 'Linha importada por você.',
+    plan: [],
+    mistakes: [],
+    lines: [{ name: name || 'Minha linha', pgn: clean }],
+    custom: true,
+  };
 }
