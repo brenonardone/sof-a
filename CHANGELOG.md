@@ -4,6 +4,18 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### Robustez (fase 2)
+- Validação com Zod do progresso salvo e importado: itens inválidos são descartados um a um, sem perder o resto.
+- Migração em cadeia do formato do progresso (v1 → v2 → v3), testada.
+- Formato v3: ajustes de som e volume, meta semanal, apresentação inicial e conquistas.
+- Importar progresso mostra quantos itens inválidos serão ignorados.
+- PGN importado: limite de tamanho e mensagens claras (vazio, posição especial, lance ilegal com o número do lance).
+- Todos os dados de `data/` validados por schema nos testes (formato, ids únicos e links internos).
+- Cobertura de testes em `src/core` medida (`npm run test:coverage`): 92% das instruções, com mínimo exigido.
+- Testes de ponta a ponta com Playwright (`npm run e2e`): treinar abertura, resolver puzzle, sequência diária,
+  exportar/importar e tela de erro, no computador e no celular.
+- TypeScript e ESLint mais rígidos (`noImplicitReturns`, `noImplicitOverride`, sem `any`, `eqeqeq`).
+
 ### Corrigido (auditoria, fase 1)
 - O progresso salvo não é mais apagado quando está ilegível: uma cópia é guardada e o app avisa.
 - Armazenamento cheio ou bloqueado agora gera um aviso (antes o progresso se perdia em silêncio).
