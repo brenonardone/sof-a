@@ -56,3 +56,84 @@ describe('tabuleiros da paleta musgo', () => {
     expect(normalizeState({ version: 2, settings: { board: 'xyz' } }).settings.board).toBe('moss');
   });
 });
+
+import { t } from '../src/i18n';
+
+describe('i18n: plural', () => {
+  it('escolhe singular ou plural pelo número', () => {
+    expect(t('home.continueDue', { n: 1 })).toBe('Revisar 1 posição de abertura');
+    expect(t('home.continueDue', { n: 3 })).toBe('Revisar 3 posições de abertura');
+    expect(t('progress.chartTotal', { date: 'seg', n: 1, ok: 0 })).toBe('seg: 1 exercício, 0 certos');
+  });
+});
+
+import { BACKUP_KEY, CORRUPT_KEY, STORAGE_KEY as KEY } from '../src/core/storage';
+
+function mem2(initial: Record<string, string> = {}, opts: { full?: boolean } = {}) {
+  const data = new Map(Object.entries(initial));
+  return {
+    data,
+    getItem: (k: string) => data.get(k) ?? null,
+    setItem: (k: string, v: string) => {
+      if (opts.full) throw new Error('QuotaExceededError');
+      data.set(k, v);
+    },
+    removeItem: (k: string) => void data.delete(k),
+  };
+}
+
+describe('Store: nunca perder dados', () => {
+  it('guarda o conteúdo ilegível antes de recomeçar', () => {
+    const mem = mem2({ [KEY]: '{isso não é json' });
+    const s = new Store(mem);
+    expect(s.state.version).toBe(2);
+    expect(mem.data.get(CORRUPT_KEY)).toBe('{isso não é json');
+    const seen: string[] = [];
+    s.onProblem((p) => seen.push(p));
+    expect(seen).toContain('recovered-corrupt');
+  });
+
+  it('avisa uma vez quando o armazenamento está cheio e continua em memória', () => {
+    const s = new Store(mem2({}, { full: true }));
+    const seen: string[] = [];
+    s.onProblem((p) => seen.push(p));
+    s.update((st) => (st.favorites = ['italiana']));
+    s.update((st) => (st.favorites = ['italiana', 'londres']));
+    expect(seen).toEqual(['save-failed']);
+    expect(s.state.favorites).toEqual(['italiana', 'londres']);
+    expect(s.persisted).toBe(false);
+  });
+
+  it('funciona sem armazenamento disponível', () => {
+    const s = new Store(undefined);
+    s.update((st) => (st.favorites = ['x']));
+    expect(s.state.favorites).toEqual(['x']);
+  });
+
+  it('importar faz cópia de segurança e permite desfazer', () => {
+    const mem = mem2();
+    const s = new Store(mem);
+    s.update((st) => (st.favorites = ['antigo']));
+    const other = new Store(mem2());
+    other.update((st) => (st.favorites = ['novo']));
+    s.importJson(other.exportJson());
+    expect(s.state.favorites).toEqual(['novo']);
+    expect(mem.data.has(BACKUP_KEY)).toBe(true);
+    expect(s.backupInfo()?.savedAt).toBeTruthy();
+    expect(s.restoreBackup()).toBe(true);
+    expect(s.state.favorites).toEqual(['antigo']);
+  });
+
+  it('apagar tudo também guarda cópia', () => {
+    const s = new Store(mem2());
+    s.update((st) => (st.favorites = ['x']));
+    s.reset();
+    expect(s.state.favorites).toEqual([]);
+    s.restoreBackup();
+    expect(s.state.favorites).toEqual(['x']);
+  });
+
+  it('rejeita arquivo que não é JSON com mensagem clara', () => {
+    expect(() => Store.parseImport('não é json')).toThrow('o arquivo não é um JSON válido');
+  });
+});

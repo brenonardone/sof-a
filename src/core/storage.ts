@@ -65,6 +65,12 @@ export interface AppState {
 }
 
 export const STORAGE_KEY = 'sofia:v1';
+/** Cópia do progresso anterior, feita antes de importar ou apagar (permite desfazer). */
+export const BACKUP_KEY = 'sofia:backup';
+/** Conteúdo ilegível encontrado no armazenamento, guardado em vez de ser apagado. */
+export const CORRUPT_KEY = 'sofia:corrompido';
+
+export type StoreProblem = 'save-failed' | 'recovered-corrupt';
 export const CURRENT_VERSION = 2;
 
 export function defaultSettings(): Settings {
@@ -159,28 +165,71 @@ export interface KeyValueStore {
   removeItem(key: string): void;
 }
 
+/** Acessa o localStorage sem quebrar quando ele está bloqueado (alguns modos privados). */
+function defaultBackend(): KeyValueStore | undefined {
+  try {
+    return globalThis.localStorage;
+  } catch {
+    return undefined;
+  }
+}
+
 export class Store {
   state: AppState;
+  /** Problemas encontrados ao ler ou gravar, para a interface avisar a pessoa. */
+  problems: StoreProblem[] = [];
+  /** false quando o último salvamento falhou (armazenamento cheio ou indisponível). */
+  persisted = true;
   private listeners = new Set<(s: AppState) => void>();
+  private problemListeners = new Set<(p: StoreProblem) => void>();
 
-  constructor(private readonly backend: KeyValueStore | undefined = globalThis.localStorage) {
+  constructor(private readonly backend: KeyValueStore | undefined = defaultBackend()) {
     this.state = this.load();
   }
 
   private load(): AppState {
+    let text: string | null | undefined;
     try {
-      const text = this.backend?.getItem(STORAGE_KEY);
-      return text ? normalizeState(JSON.parse(text)) : defaultState();
+      text = this.backend?.getItem(STORAGE_KEY);
     } catch {
+      this.persisted = false;
       return defaultState();
     }
+    if (!text) return defaultState();
+    try {
+      return normalizeState(JSON.parse(text));
+    } catch {
+      // Nunca descartar dados do usuário: guarda o conteúdo ilegível antes de recomeçar.
+      try {
+        this.backend?.setItem(CORRUPT_KEY, text);
+      } catch {
+        /* sem espaço: o original continua em STORAGE_KEY até o próximo salvamento */
+      }
+      this.problems.push('recovered-corrupt');
+      return defaultState();
+    }
+  }
+
+  private report(p: StoreProblem): void {
+    this.problems.push(p);
+    this.problemListeners.forEach((fn) => fn(p));
+  }
+
+  /** Avisa sobre problemas de armazenamento (inclusive os que já aconteceram ao carregar). */
+  onProblem(fn: (p: StoreProblem) => void): () => void {
+    this.problems.forEach(fn);
+    this.problemListeners.add(fn);
+    return () => this.problemListeners.delete(fn);
   }
 
   save(): void {
     try {
       this.backend?.setItem(STORAGE_KEY, JSON.stringify(this.state));
+      this.persisted = !!this.backend;
     } catch {
-      // Armazenamento cheio ou bloqueado (modo privado): segue só em memória.
+      // Armazenamento cheio ou bloqueado (modo privado): segue em memória e avisa uma vez.
+      if (this.persisted) this.report('save-failed');
+      this.persisted = false;
     }
     this.listeners.forEach((fn) => fn(this.state));
   }
@@ -199,14 +248,66 @@ export class Store {
     return JSON.stringify({ app: 'sofia', format: CURRENT_VERSION, exportedAt: new Date().toISOString(), ...this.state }, null, 2);
   }
 
+  /** Lê e valida um arquivo exportado, sem aplicar nada (para conferir antes de sobrescrever). */
+  static parseImport(text: string): AppState {
+    let raw: unknown;
+    try {
+      raw = JSON.parse(text);
+    } catch {
+      throw new Error('o arquivo não é um JSON válido');
+    }
+    return normalizeState(raw);
+  }
+
+  /** Guarda uma cópia do progresso atual (para desfazer uma importação ou exclusão). */
+  backup(): boolean {
+    try {
+      this.backend?.setItem(BACKUP_KEY, JSON.stringify({ savedAt: new Date().toISOString(), state: this.state }));
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  /** Data da cópia de segurança, se houver. */
+  backupInfo(): { savedAt: string } | undefined {
+    try {
+      const text = this.backend?.getItem(BACKUP_KEY);
+      if (!text) return undefined;
+      const data = JSON.parse(text) as { savedAt?: unknown };
+      return typeof data.savedAt === 'string' ? { savedAt: data.savedAt } : undefined;
+    } catch {
+      return undefined;
+    }
+  }
+
+  /** Volta para a cópia de segurança. A cópia passa a ser o progresso que estava em uso. */
+  restoreBackup(): boolean {
+    const text = this.backend?.getItem(BACKUP_KEY);
+    if (!text) return false;
+    const data = JSON.parse(text) as { state?: unknown };
+    const previous = normalizeState(data.state);
+    this.backup();
+    this.state = previous;
+    this.save();
+    return true;
+  }
+
   importJson(text: string): void {
-    this.state = normalizeState(JSON.parse(text));
+    const next = Store.parseImport(text);
+    this.backup();
+    this.state = next;
     this.save();
   }
 
   reset(): void {
+    this.backup();
     this.state = defaultState();
-    this.backend?.removeItem(STORAGE_KEY);
+    try {
+      this.backend?.removeItem(STORAGE_KEY);
+    } catch {
+      /* armazenamento indisponível */
+    }
     this.save();
   }
 }
