@@ -2,6 +2,20 @@
 
 O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [Não lançado]
+
+### Corrigido (auditoria, fase 1)
+- O progresso salvo não é mais apagado quando está ilegível: uma cópia é guardada e o app avisa.
+- Armazenamento cheio ou bloqueado agora gera um aviso (antes o progresso se perdia em silêncio).
+- Importar progresso pede confirmação, mostra o resumo do arquivo, faz cópia de segurança e permite desfazer.
+- Apagar o progresso usa um diálogo acessível e também pode ser desfeito.
+- Tela "Algo deu errado" quando uma tela não carrega, com Recarregar e Voltar ao início.
+- Puzzles que não carregam mostram o erro e o botão Tentar de novo.
+- Trocar de tela rápido não desenha mais a tela anterior por cima.
+- Plurais corretos ("1 posição", "3 posições") no lugar de "posição(ões)".
+- Sequência diária e Revisar erros carregam os temas em paralelo (mais rápido).
+- Auditoria completa em `docs/AUDITORIA.md`; decisões em `docs/decisoes.md`.
+
 ## [2.1.0] - 2026-12-16
 
 ### Visual
