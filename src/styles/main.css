@@ -263,6 +263,9 @@ main {
   margin: 0 auto;
   padding: var(--s-5) var(--s-4) var(--s-6);
   min-width: 0;
+  /* O rodapé começa abaixo da dobra: as telas carregam depois e não o empurram (sem CLS). */
+  min-height: calc(100vh - var(--header-h));
+  min-height: calc(100dvh - var(--header-h));
   overflow-wrap: anywhere;
 }
 .site-footer {
@@ -1800,4 +1803,21 @@ h2 {
 
 .achievements-card + .section-title {
   margin-top: var(--s-6);
+}
+.op-count p {
+  margin: 0 0 var(--s-2);
+}
+.onboarding .choice .muted {
+  color: var(--text);
+}
+
+/* Celular pequeno: cartões com menos respiro e o tabuleiro do quiz ocupando a largura toda. */
+@media (max-width: 479px) {
+  .card {
+    padding: var(--s-4);
+  }
+  .quiz-board {
+    max-width: none;
+    margin-inline: calc(-1 * var(--s-3));
+  }
 }
