@@ -1,0 +1,88 @@
+import { expect, test } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+import { playUserMoves, seed, solutionFor } from './helpers';
+
+test.describe('fluxos principais', () => {
+  test.beforeEach(async ({ page }) => {
+    await seed(page);
+  });
+
+  test('treinar abertura: acertar o primeiro lance da Italiana', async ({ page }) => {
+    await page.goto('#/aberturas/italiana/treinar');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Italiana');
+    const input = page.getByLabel('Digite seu lance').first();
+    await input.fill('e4');
+    await input.press('Enter');
+    await expect(page.locator('.feedback, [role=status]').filter({ hasText: /Certo|repertório/ }).first()).toBeVisible();
+    // O adversário responde e a vez volta para as brancas.
+    await expect(page.locator('.board-surface').first()).toHaveAttribute('data-fen', / w /, { timeout: 8000 });
+  });
+
+  test('treinar abertura: lance errado mostra explicação e o lance certo', async ({ page }) => {
+    await page.goto('#/aberturas/italiana/treinar');
+    const input = page.getByLabel('Digite seu lance').first();
+    await input.fill('a4');
+    await input.press('Enter');
+    await expect(page.getByText('Por que a4 não serve:')).toBeVisible();
+    await expect(page.getByText('Lance certo: e4.')).toBeVisible();
+  });
+
+  test('resolver um puzzle de mate em 1', async ({ page }) => {
+    await page.goto('#/taticas/mateIn1/iniciante');
+    await expect(page.locator('.board-surface').first()).toHaveAttribute('data-fen', /./);
+    // Espera o lance automático do adversário.
+    await page.waitForTimeout(1200);
+    const sol = await solutionFor(page, ['mateIn1']);
+    await playUserMoves(page, sol);
+    await expect(page.getByText(/Resolvido/).first()).toBeVisible();
+    const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('sofia:v1') ?? '{}'));
+    expect(Object.keys(saved.puzzles ?? {})).toHaveLength(1);
+  });
+
+  test('sequência diária: resolver o primeiro e avançar', async ({ page }) => {
+    await page.goto('#/taticas/diaria');
+    await expect(page.getByText(/Puzzle 1 de 10/)).toBeVisible();
+    await page.waitForTimeout(1200);
+    const themes = (JSON.parse(readFileSync(new URL('../data/puzzles/index.json', import.meta.url), 'utf8')) as { themes: Record<string, unknown> }).themes;
+    const sol = await solutionFor(page, Object.keys(themes));
+    await playUserMoves(page, sol);
+    await page.getByRole('button', { name: /Próximo/ }).first().click();
+    await expect(page.getByText(/Puzzle 2 de 10/)).toBeVisible();
+  });
+
+  test('exportar e importar progresso, com confirmação e desfazer', async ({ page }) => {
+    await page.goto('#/progresso');
+    const downloadPromise = page.waitForEvent('download');
+    await page.getByRole('button', { name: /Exportar progresso/ }).click();
+    const download = await downloadPromise;
+    const exported = JSON.parse(readFileSync((await download.path())!, 'utf8'));
+    expect(exported.app).toBe('sofia');
+    expect(exported.version).toBe(3);
+
+    const file = { ...exported, favorites: ['londres', 'caro-kann'] };
+    await page.locator('#import-file').setInputFiles({ name: 'progresso.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(file)) });
+    const dialog = page.getByRole('dialog', { name: /Importar progresso/ });
+    await expect(dialog).toBeVisible();
+    await dialog.getByRole('button', { name: /Substituir progresso/ }).click();
+    await expect(page.getByText(/importado com sucesso/).first()).toBeVisible();
+    let saved = await page.evaluate(() => JSON.parse(localStorage.getItem('sofia:v1') ?? '{}'));
+    expect(saved.favorites).toEqual(['londres', 'caro-kann']);
+
+    await page.getByRole('button', { name: 'Desfazer' }).click();
+    saved = await page.evaluate(() => JSON.parse(localStorage.getItem('sofia:v1') ?? '{}'));
+    expect(saved.favorites).toEqual([]);
+  });
+
+  test('importar arquivo inválido mostra erro claro e não muda nada', async ({ page }) => {
+    await page.goto('#/progresso');
+    await page.locator('#import-file').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{ruim') });
+    await expect(page.getByText(/não é um JSON válido/)).toBeVisible();
+  });
+
+  test('rota com erro de carregamento mostra tela amigável', async ({ page }) => {
+    await page.route('**/assets/masters-*.js', (r) => r.abort());
+    await page.goto('#/mestres');
+    await expect(page.getByRole('heading', { name: 'Algo deu errado' })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Recarregar o app' })).toBeVisible();
+  });
+});

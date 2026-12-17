@@ -265,6 +265,8 @@ export class Board {
   sync(): void {
     const color = this.chess.turn() === 'w' ? 'white' : 'black';
     const movable = this.canMove();
+    // Posição atual exposta no DOM (útil para testes automáticos e depuração).
+    this.surface.dataset.fen = this.chess.fen();
     this.cg.set({
       fen: this.chess.fen(),
       turnColor: color,
