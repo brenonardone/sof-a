@@ -66,3 +66,15 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
 - **Sequência diária abaixo de 95** por enquanto (94); será resolvida com a divisão dos puzzles por
   faixa de rating, prevista na fase de conteúdo.
 - **Orçamento de 32 kB gzip** para o carregamento inicial (hoje 27,7 kB), conferido no CI.
+
+## Fase 6 — Repositório
+
+- **Versão 2.2.0** no `package.json` e no CHANGELOG, mas **sem criar a tag**: o release deve sair do
+  `main`, depois que estas mudanças forem publicadas lá. Criar a tag `v2.2.0` no `main` dispara o
+  workflow `release.yml`.
+- **Releases pela CLI `gh`** (já instalada nos runners do GitHub), sem ação de terceiros.
+- **Dependabot sem atualizar o Playwright em versões minor:** a versão precisa bater com a do navegador
+  usado nos testes; essa atualização é manual.
+- **Código de Conduta adaptado** (e não a tradução literal) do Contributor Covenant 2.1, com crédito.
+  Os relatos vão pelo GitHub (denúncia ou relato privado), sem expor e-mail pessoal.
+- **CODEOWNERS** aponta para o dono do repositório.

@@ -4,6 +4,17 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+## [2.2.0] - 2026-12-17
+
+### Repositório (fase 6)
+- CI completo em pull requests: lint e tipos, validação dos dados, testes com cobertura mínima, build,
+  orçamento de tamanho, e2e com axe (Playwright) e Lighthouse CI.
+- Releases automáticos: a tag `vX.Y.Z` testa, gera o build e publica o release com as notas do CHANGELOG.
+- Dependabot (npm semanal, GitHub Actions mensal), CODEOWNERS, modelos de issue (erro, ideia, conteúdo)
+  e de pull request, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` e `SECURITY.md`.
+- README com selos, prints novos, roadmap e seção de versões; créditos das ferramentas de desenvolvimento.
+- Zod passou a ser dependência só de desenvolvimento (o app não usa mais).
+
 ### Desempenho e qualidade (fase 5)
 - Carregamento inicial menor: o Zod saiu do app e deu lugar a um validador mínimo com a mesma interface
   (JS inicial de 24,6 para 17,3 kB gzip). O Zod continua nos testes.

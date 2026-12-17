@@ -1,5 +1,11 @@
 # Sofía
 
+[![CI](https://github.com/brenonardone/sof-a/actions/workflows/ci.yml/badge.svg)](https://github.com/brenonardone/sof-a/actions/workflows/ci.yml)
+[![Deploy](https://github.com/brenonardone/sof-a/actions/workflows/deploy.yml/badge.svg)](https://github.com/brenonardone/sof-a/actions/workflows/deploy.yml)
+[![Licença: GPL v3](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-5b6b3a)](LICENSE)
+[![Versão](https://img.shields.io/github/package-json/v/brenonardone/sof-a?label=vers%C3%A3o&color=5b6b3a)](CHANGELOG.md)
+[![Acessibilidade](https://img.shields.io/badge/Lighthouse%20acessibilidade-100-4f8a4b)](docs/desempenho.md)
+
 **Estudo de xadrez prático, acessível e gratuito.** Aberturas, táticas e grandes
 mestres, direto no navegador, no celular ou no computador, mesmo offline. Sem conta,
 sem anúncios, sem servidor: seu progresso fica no seu aparelho.
@@ -7,7 +13,7 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
 **Acesse:** https://brenonardone.github.io/sof-a/
 
 <p align="center">
-  <img src="docs/prints/inicio.png" alt="Tela inicial com o botão de continuar treino, sequência de dias, acertos e posições para revisar" width="49%">
+  <img src="docs/prints/inicio.png" alt="Tela inicial com o próximo passo recomendado, continuar de onde parei, sequência, acertos e metas do dia e da semana" width="49%">
   <img src="docs/prints/aberturas-aprender.png" alt="Modo Aprender da Abertura Italiana com seta mostrando a ideia do lance Bc4" width="49%">
 </p>
 <p align="center">
@@ -19,7 +25,8 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
   <img src="docs/prints/progresso.png" alt="Painel de progresso com pontos fracos e gráficos" width="49%">
 </p>
 <p align="center">
-  <img src="docs/prints/celular-escuro.png" alt="Treino da Caro-Kann no celular com tema escuro e barra de navegação inferior" width="260">
+  <img src="docs/prints/ajustes.png" alt="Ajustes organizados em seções, com busca, som, acessibilidade e a versão do app" width="49%">
+  <img src="docs/prints/celular-escuro.png" alt="Treino da Caro-Kann no celular com tema escuro e barra de navegação inferior" width="24%">
 </p>
 
 ## O que tem
@@ -57,12 +64,21 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
   aberturas e uma trilha de estudo.
 
 ### Estudo guiado e progresso
+- **Primeiro acesso** com três perguntas (nível, objetivo e minutos por dia).
+- **Início** com o **próximo passo recomendado** (revisões, erros, sequência diária ou ponto fraco)
+  e o motivo, *Continuar de onde parei*, **meta do dia** e **meta da semana**.
+- **Conquistas** simples ligadas a hábitos de estudo (sem pontos nem ranking).
 - **Trilhas**: *Iniciante 30 dias* e *Repertório de 1.e4*, com meta diária de 5, 10 ou 20 minutos.
 - Painel com sequência, acertos, rating, minutos da semana, **heatmap** de dias estudados,
   evolução semanal e acertos por tema e por abertura (SVG puro, sem biblioteca).
 - **Pontos fracos**: os 3 temas ou aberturas com mais erros, com *Treinar agora*.
-- **Exportar/importar** o progresso em JSON (formato versionado).
-- **Analisar posição** com o Stockfish (WebAssembly), baixado só quando você pede.
+- **Exportar/importar** o progresso em JSON (formato versionado, com migração automática).
+  Importar mostra um resumo e pede confirmação; apagar e importar podem ser desfeitos.
+- **Analisar posição** com o Stockfish (WebAssembly), baixado só quando você pede, ou antes, em
+  *Ajustes → Uso offline*, para analisar sem internet.
+- **Sons** opcionais (lance, captura, xeque, acerto, erro) com volume.
+- **Funciona offline** depois do primeiro acesso e **instala** no celular e no computador, com
+  atalhos no ícone. Avisa quando há versão nova, sem interromper o treino.
 - **Glossário** (cravada, garfo, zugzwang…) acessível de qualquer tela.
 
 ### Visual e acessibilidade
@@ -73,7 +89,8 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
   (`e4`, `Cf3`, `O-O`, `e2e4`; aceita letras em português e inglês).
 - Lances e feedback anunciados para **leitores de tela** (`aria-live`).
 - Alvos de toque de pelo menos 44 px, foco visível só na navegação por teclado.
-- Lighthouse: **Acessibilidade 100** e **Desempenho 95–96** nas telas principais.
+- Lighthouse: **Acessibilidade 100** em todas as telas e **Desempenho 94–100**
+  (medições em [docs/desempenho.md](docs/desempenho.md)). O CI roda Lighthouse e axe a cada mudança.
 
 Mais detalhes em [docs/ACESSIBILIDADE.md](docs/ACESSIBILIDADE.md).
 
@@ -94,10 +111,10 @@ Mais detalhes em [docs/ACESSIBILIDADE.md](docs/ACESSIBILIDADE.md).
 
 ## Rodar localmente
 
-Requer Node.js 20 ou mais novo.
+Requer Node.js 22.
 
 ```bash
-npm install
+npm ci
 ```
 
 ```bash
@@ -107,11 +124,15 @@ npm run dev
 Abre em http://localhost:5173. Outros comandos:
 
 ```bash
-npm test           # testes unitários (Vitest)
-npm run lint       # ESLint + checagem de tipos
-npm run openings   # valida todas as aberturas com chess.js
-npm run build      # gera dist/ (com service worker)
-npm run preview    # serve dist/ localmente
+npm test               # testes unitários (Vitest), inclui a validação de todos os dados
+npm run test:coverage  # cobertura de src/core (mínimo exigido)
+npm run lint           # ESLint + checagem de tipos
+npm run openings       # valida todas as aberturas com chess.js
+npm run build          # gera dist/ (com service worker)
+npm run size           # tamanho do carregamento inicial (orçamento de 32 kB gzip)
+npm run e2e            # Playwright: fluxos, axe, offline e responsividade (precisa do build)
+npm run lhci           # Lighthouse CI nas telas principais (precisa do build e do Chrome)
+npm run preview        # serve dist/ localmente
 ```
 
 ### Regenerar os puzzles
@@ -143,15 +164,22 @@ src/views/       telas
 src/styles/      tokens.css (cores, tipografia, espaçamentos) e main.css
 src/i18n/        textos da interface
 tests/           testes unitários
-docs/            planos, formatos, fontes, acessibilidade e prints
+e2e/             testes de ponta a ponta (Playwright + axe)
+docs/            formatos, fontes, decisões, auditoria, desempenho, acessibilidade e prints
 ```
 
 ## Como contribuir
 
+Leia o [guia de contribuição](CONTRIBUTING.md) e o [Código de Conduta](CODE_OF_CONDUCT.md).
+Em resumo:
+
 1. Faça um fork e crie um branch.
-2. `npm install`, faça a mudança, rode `npm run lint && npm test`.
-3. Abra um pull request explicando o que mudou. O CI roda lint, validação das aberturas,
-   testes e build.
+2. `npm ci`, faça a mudança, rode `npm run lint && npm test && npm run openings && npm run build`.
+3. Abra um pull request (há um modelo com checklist). O CI roda lint, tipos, validação dos dados,
+   testes com cobertura, build, e2e com axe e Lighthouse.
+
+Erros e ideias: use os [modelos de issue](https://github.com/brenonardone/sof-a/issues/new/choose).
+Problemas de segurança: veja [SECURITY.md](SECURITY.md).
 
 Ideias bem-vindas: novas aberturas e variantes, melhores explicações, fotos livres dos
 mestres, traduções, testes com leitores de tela (NVDA, VoiceOver, TalkBack).
@@ -186,6 +214,28 @@ Crie `data/openings/<id>.json` (o `id` igual ao nome do arquivo):
 Formato completo em [docs/formato-aberturas.md](docs/formato-aberturas.md).
 Para mestres e partidas, veja [docs/formato-mestres.md](docs/formato-mestres.md).
 
+## Roadmap
+
+O que vem por aí (a ordem pode mudar):
+
+- [ ] **Mais aberturas**: de 44 para mais de 90 famílias e 450 variantes, com estruturas de peões
+      e planos para os dois lados.
+- [ ] **Mais puzzles**: mais de 15 mil, em mais de 30 temas, separados por faixa de rating.
+- [ ] **Partidas comentadas**: seção própria, modo *Adivinhe o lance* e trilha *Finais essenciais*.
+- [ ] **Mais mestres**: mais de 60, com campeões e campeãs mundiais e brasileiros com fonte verificável.
+- [ ] **Busca global** e ligações entre aberturas, partidas, mestres e temas.
+- [ ] Testes com leitores de tela reais (NVDA, VoiceOver, TalkBack) e ajustes a partir deles.
+- [ ] Tradução para espanhol e inglês (a estrutura de i18n já existe).
+
+Feito recentemente (veja o [CHANGELOG](CHANGELOG.md)): robustez do progresso salvo, apresentação
+inicial, metas e conquistas, Ajustes com busca, sons, motor offline, CI com Lighthouse e axe.
+
+## Versões
+
+Seguimos [versionamento semântico](https://semver.org/lang/pt-BR/). Cada tag `vX.Y.Z` gera um
+[release](https://github.com/brenonardone/sof-a/releases) com as notas do CHANGELOG e o site
+empacotado. A versão em uso aparece em *Ajustes → Sobre*.
+
 ## Licença e créditos
 
 Sofía é software livre sob a **GNU GPL v3.0 ou posterior** (veja [LICENSE](LICENSE)).
@@ -200,5 +250,8 @@ Histórico de mudanças em [CHANGELOG.md](CHANGELOG.md).
 - Motor: [Stockfish](https://stockfishchess.org/) (GPL-3.0), versão WebAssembly de
   [stockfish.js](https://github.com/nmrugg/stockfish.js). Licença em `public/stockfish/COPYING.txt`.
 - Ícones: [Lucide](https://lucide.dev) (ISC).
+- Ferramentas de desenvolvimento (não vão para o app): Vite, Vitest, TypeScript, ESLint (MIT),
+  Playwright (Apache-2.0), axe-core (MPL-2.0), Zod (MIT, só nos testes), Lighthouse (Apache-2.0).
+- Código de Conduta adaptado do [Contributor Covenant](https://www.contributor-covenant.org/) 2.1 (CC BY 4.0).
 - Textos das aberturas e dos mestres: escritos para o Sofía. Fatos a conferir em
   [docs/fontes.md](docs/fontes.md).
