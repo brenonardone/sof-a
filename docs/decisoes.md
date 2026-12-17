@@ -25,3 +25,21 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
   O `npm run test:coverage` falha abaixo disso.
 - **E2E contra o build de produção** (`vite preview`), com service worker bloqueado para cada teste
   começar limpo. O tabuleiro expõe `data-fen` para os testes saberem a posição.
+
+## Fase 3 — Experiência
+
+- **Apresentação em uma única tela** (três perguntas), não em três passos. Motivo: é mais rápida e
+  fecha com Esc ou "Pular" sem perder nada; pular também conta como feita, para não insistir.
+- **Sons sintetizados (Web Audio)**, sem arquivos de áudio. Motivo: nada a mais para baixar, funcionam
+  offline e são desligados por padrão (o som não deve surpreender ninguém).
+- **Conquistas sem pontos, ranking nem "vidas".** São 10, todas ligadas a hábitos de estudo. O registro
+  roda depois da primeira tela; o que já tinha sido alcançado antes da atualização entra sem aviso,
+  para não disparar uma chuva de mensagens.
+- **Meta semanal conta dias de segunda a domingo** (o mesmo cálculo do gráfico semanal).
+- **Próxima ação recomendada**, em ordem: revisões de abertura → erros de puzzle → sequência diária →
+  ponto fraco → continuar → explorar trilhas. Revisar no dia certo é o que mais rende na repetição espaçada.
+- **Endereço desconhecido** agora mostra "Página não encontrada" (antes abria o Início em silêncio).
+- **Tokens:** sobraram poucos tamanhos fixos em px (logo, avatar grande, rótulo do mapa de calor),
+  que são do próprio componente e não do tema.
+- **axe no celular só no tema claro**; os quatro temas são verificados no computador. Motivo: as cores
+  são as mesmas nos dois tamanhos, e assim o CI fica mais rápido.

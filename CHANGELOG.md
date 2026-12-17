@@ -4,6 +4,19 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### Experiência (fase 3)
+- Apresentação no primeiro acesso: nível, objetivo (aberturas, táticas ou tudo) e meta diária. Pode ser pulada.
+- Início: próximo passo recomendado com o motivo (revisões pendentes, erros, sequência diária, ponto fraco),
+  "Continuar de onde parei" com o nome da abertura, meta do dia e meta da semana com barra de progresso.
+- Conquistas simples (10), ligadas a hábitos de estudo, com aviso discreto ao desbloquear.
+- Ajustes em seções (Aparência, Tabuleiro, Som, Acessibilidade, Estudo, Dados, Sobre), com busca.
+- Sons opcionais (lance, captura, xeque, acerto, erro), desligados por padrão, com volume e "Testar som".
+- "Sobre" mostra a versão, a data de publicação e os créditos/licenças.
+- Esqueletos de carregamento nas telas e nos puzzles; tela "Página não encontrada" para endereços errados.
+- Apagar uma linha importada pede confirmação e pode ser desfeito.
+- Cores fixas do CSS trocadas por tokens (`tokens.css`); destaque de casa agora em dourado, não em azul.
+- Testes automáticos de acessibilidade (axe) em 10 telas, nos temas claro, escuro e alto contraste.
+
 ### Robustez (fase 2)
 - Validação com Zod do progresso salvo e importado: itens inválidos são descartados um a um, sem perder o resto.
 - Migração em cadeia do formato do progresso (v1 → v2 → v3), testada.
