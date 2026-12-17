@@ -1,4 +1,6 @@
 import { t } from './i18n';
+import { h } from './ui/dom';
+import { skeleton } from './ui/skeleton';
 
 export type Cleanup = () => void;
 export type View = (root: HTMLElement, params: string[]) => Cleanup | void;
@@ -44,7 +46,15 @@ export async function render(): Promise<void> {
   const main = document.getElementById('main');
   if (!main) return;
   const path = location.hash.replace(/^#/, '').split('?')[0] || '/';
-  const match = routes.find((r) => r.pattern.test(path)) ?? routes[0];
+  const match = routes.find((r) => r.pattern.test(path));
+  if (!match) {
+    if (typeof cleanup === 'function') cleanup();
+    cleanup = undefined;
+    main.replaceChildren(notFound(path));
+    document.title = `${t('notFound.title')} — ${t('app.name')}`;
+    main.querySelector('h1')?.focus();
+    return;
+  }
   const params = (match.pattern.exec(path) ?? []).slice(1).map(safeDecode);
   try {
     if (typeof cleanup === 'function') cleanup();
@@ -53,15 +63,21 @@ export async function render(): Promise<void> {
   }
   cleanup = undefined;
   let view: View;
+  // Se o código da tela demorar (rede lenta), mostra um esqueleto em vez de tela parada.
+  const slow = window.setTimeout(() => {
+    if (id === renderId) main.replaceChildren(skeleton({ board: match.nav !== 'home' && match.nav !== 'settings' && match.nav !== 'progress' }));
+  }, 150);
   try {
     view = await match.view();
   } catch (err) {
     // Ex.: offline sem cache ou arquivo de uma versão antiga do app que já não existe.
+    window.clearTimeout(slow);
     if (id !== renderId) return;
     console.error(err);
     showError(main, err);
     return;
   }
+  window.clearTimeout(slow);
   // Se a pessoa já trocou de tela enquanto esta carregava, não desenha a antiga.
   if (id !== renderId) return;
   main.replaceChildren();
@@ -90,4 +106,14 @@ export async function render(): Promise<void> {
 export function startRouter(): void {
   window.addEventListener('hashchange', () => void render());
   void render();
+}
+
+function notFound(path: string): HTMLElement {
+  return h(
+    'section',
+    { class: 'error-screen' },
+    h('h1', { tabindex: '-1' }, t('notFound.title')),
+    h('p', {}, t('notFound.text', { path })),
+    h('p', {}, h('a', { class: 'btn', href: '#/' }, t('error.home'))),
+  );
 }

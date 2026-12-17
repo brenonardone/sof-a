@@ -1,5 +1,7 @@
 import { Chess, type Move, type Square } from 'chess.js';
 import { t } from '../i18n';
+import { playSound } from '../ui/sound';
+import { skeleton } from '../ui/skeleton';
 import { store } from '../state';
 import { append, h } from '../ui/dom';
 import { Board, type Color } from '../ui/board';
@@ -115,12 +117,12 @@ export const tacticsListView: View = (root) => {
 
 /** Carrega e mostra o treinador quando os dados chegam. */
 function loading(root: HTMLElement, title: string, load: () => Promise<{ queue: Puzzle[]; opts: Omit<TrainerOptions, 'backHref'> & { backHref?: string } }>): Cleanup {
-  const status = h('p', { 'aria-live': 'polite' }, t('tactics.loading'));
+  const status = h('div', {}, skeleton({ board: true, lines: 2 }));
   root.append(h('p', { class: 'crumbs' }, h('a', { href: '#/taticas' }, icon('arrowLeft', 16), t('tactics.back'))), h('h1', {}, title), status);
   let stop: Cleanup | undefined;
   let alive = true;
   const run = () => {
-    status.replaceChildren(t('tactics.loading'));
+    status.replaceChildren(skeleton({ board: true, lines: 2 }));
     load().then(
       ({ queue, opts }) => {
         if (!alive) return;
@@ -131,7 +133,7 @@ function loading(root: HTMLElement, title: string, load: () => Promise<{ queue: 
         if (!alive) return;
         console.error(err);
         status.replaceChildren(
-          h('span', { class: 'field-error' }, t('tactics.loadError')),
+          h('span', { class: 'field-error', role: 'alert' }, t('tactics.loadError')),
           ' ',
           h('button', { type: 'button', class: 'btn btn-ghost btn-sm', onclick: run }, icon('retry', 16), t('common.retry')),
         );
@@ -342,6 +344,8 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
       feedback.className = `feedback ${kind}`;
       feedback.textContent = text;
       if (loud) announce(text, { assertive: true });
+      if (kind === 'ok') playSound('correct');
+      if (kind === 'bad') playSound('wrong');
     };
 
     const themeOf = opts.lessonTheme ?? puzzle.themes.find((th) => LESSONS[th]) ?? puzzle.themes[0];

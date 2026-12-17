@@ -5,6 +5,7 @@ import type { DrawShape } from 'chessground/draw';
 import { Chess, type Move, type Square } from 'chess.js';
 import { ambiguousMoves, describeSquare, legalDests, parseMoveText, sanToPt, speakMove, uciToMove } from '../core/moves';
 import { t } from '../i18n';
+import { moveSound } from './sound';
 import { reducedMotion, store } from '../state';
 import { announce } from './announce';
 import { h } from './dom';
@@ -284,6 +285,7 @@ export class Board {
     this.sync();
     const spoken = speakMove(m);
     announce(who ? t('speak.by', { color: t(`color.${who}`), move: spoken }) : spoken, { kind: 'move' });
+    moveSound(m);
     return m;
   }
 
