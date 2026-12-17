@@ -27,17 +27,36 @@ export default defineConfig({
         background_color: '#f4efe6',
         theme_color: '#5b6b3a',
         categories: ['education', 'games'],
+        id: './',
+        start_url: './',
+        scope: './',
+        display_override: ['standalone', 'minimal-ui'],
+        launch_handler: { client_mode: 'focus-existing' },
+        // Atalhos no ícone instalado (toque longo no celular, botão direito no computador).
+        shortcuts: [
+          { name: 'Sequência diária', short_name: 'Diária', url: './#/taticas/diaria', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
+          { name: 'Revisar aberturas', short_name: 'Revisar', url: './#/aberturas/revisar', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
+          { name: 'Aberturas', url: './#/aberturas', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
+          { name: 'Progresso', url: './#/progresso', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
+        ],
+        // Prints usados pela janela de instalação mais completa (Chrome no computador e no Android).
+        screenshots: [
+          { src: 'screenshots/inicio-wide.png', sizes: '1280x800', type: 'image/png', form_factor: 'wide', label: 'Tela inicial com o próximo passo e as metas' },
+          { src: 'screenshots/treino-wide.png', sizes: '1280x800', type: 'image/png', form_factor: 'wide', label: 'Aprendendo uma abertura lance a lance' },
+          { src: 'screenshots/celular.png', sizes: '390x844', type: 'image/png', form_factor: 'narrow', label: 'Sofía no celular, tema escuro' },
+        ],
         icons: [
           { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
           { src: 'icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          { src: 'icons/icon.svg', sizes: 'any', type: 'image/svg+xml' },
         ],
       },
       workbox: {
         // Pré-cache de tudo (inclusive os puzzles) para funcionar 100% offline.
         globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}'],
         // O Stockfish (1,8 MB) não entra no precache: vai para o cache no primeiro uso.
-        globIgnores: ['**/stockfish/**'],
+        globIgnores: ['**/stockfish/**', '**/screenshots/**'],
         runtimeCaching: [
           {
             urlPattern: ({ url }) => url.pathname.includes('/stockfish/'),
