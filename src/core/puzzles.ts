@@ -115,16 +115,22 @@ export function dailySet(
   byTheme: Record<string, Puzzle[]>,
   solved: Set<string> = new Set(),
   count = 10,
+  allThemes: readonly string[] = Object.keys(byTheme),
 ): Puzzle[] {
   const random = rng(seedFrom(`${date}|${level}`));
-  const themes = shuffle(Object.keys(byTheme).sort(), random);
+  const themes = shuffle([...allThemes].sort(), random);
   const chosen: Puzzle[] = [];
   const used = new Set<string>();
-  const pools = themes.map((th) => {
-    const atLevel = byTheme[th].filter((p) => levelOf(p.rating) === level);
+  // Os temas são sorteados primeiro; cada "pool" só consome o sorteio depois dos anteriores.
+  // Por isso basta ter carregado os primeiros temas da ordem: o resultado é o mesmo.
+  const pools: Puzzle[][] = [];
+  for (const th of themes) {
+    const list = byTheme[th];
+    if (!list) break;
+    const atLevel = list.filter((p) => levelOf(p.rating) === level);
     const fresh = atLevel.filter((p) => !solved.has(p.id));
-    return shuffle(fresh.length ? fresh : atLevel, random);
-  });
+    pools.push(shuffle(fresh.length ? fresh : atLevel, random));
+  }
   let round = 0;
   while (chosen.length < count && pools.some((p) => p.length > round)) {
     for (const pool of pools) {
@@ -138,6 +144,11 @@ export function dailySet(
     round++;
   }
   return chosen.sort((a, b) => a.rating - b.rating);
+}
+
+/** Ordem dos temas da sequência diária (os primeiros são os que entram). */
+export function dailyThemes(date: DateStr, level: Level, themes: readonly string[] = THEMES): string[] {
+  return shuffle([...themes].sort(), rng(seedFrom(`${date}|${level}`)));
 }
 
 export type TryResult = 'correct' | 'solved' | 'wrong';

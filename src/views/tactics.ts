@@ -12,7 +12,7 @@ import { enginePanel } from '../ui/engine-panel';
 import { toDateStr } from '../core/dates';
 import { moveToUci, sanToPt, uciToMove } from '../core/moves';
 import { pieceWithArticle } from '../core/explain';
-import { dailySet, LEVELS, levelOf, loadAll, loadTheme, PuzzleSession, rng, shuffle, THEMES, type Level, type Puzzle } from '../core/puzzles';
+import { dailySet, dailyThemes, LEVELS, levelOf, loadAll, loadTheme, PuzzleSession, rng, shuffle, THEMES, type Level, type Puzzle, type Theme } from '../core/puzzles';
 import { adaptiveOrder, updateRating } from '../core/rating';
 import { duePuzzleErrors, puzzleErrors, recordPuzzle } from '../core/stats';
 import index from '../../data/puzzles/index.json';
@@ -188,25 +188,38 @@ export const mixView: View = (root, [list]) => {
   return mixed(root, who ? `Treinar no estilo de ${who}` : 'Treino misto', themes.length ? themes : [...THEMES], `Temas: ${themes.map((th) => t(`theme.${th}`)).join(', ')}.`);
 };
 
+const DAILY_COUNT = 10;
+
 export const dailyView: View = (root) => {
   const today = toDateStr();
   const level = store.state.settings.level;
   return loading(root, t('tactics.dailyTitle'), async () => {
+    // Só os primeiros temas sorteados entram na sequência: carrega esses (10 de 18 arquivos).
     const byTheme: Record<string, Puzzle[]> = {};
-    const lists = await Promise.all(THEMES.map((th) => loadTheme(th)));
-    THEMES.forEach((th, i) => (byTheme[th] = lists[i]));
+    const loadThemes = async (themes: readonly string[]) => {
+      const lists = await Promise.all(themes.map((th) => loadTheme(th as Theme)));
+      themes.forEach((th, i) => (byTheme[th] = lists[i]));
+    };
+    await loadThemes(dailyThemes(today, level).slice(0, DAILY_COUNT));
     let daily = store.state.daily;
     if (!daily || daily.date !== today || daily.level !== level) {
       const solved = new Set(Object.keys(store.state.puzzles));
-      const ids = dailySet(today, level, byTheme, solved).map((p) => p.id);
+      let set = dailySet(today, level, byTheme, solved, DAILY_COUNT, THEMES);
+      // Raro: algum tema sem puzzles do nível. Aí carrega todos e sorteia de novo.
+      if (set.length < DAILY_COUNT) {
+        await loadThemes(THEMES.filter((th) => !byTheme[th]));
+        set = dailySet(today, level, byTheme, solved, DAILY_COUNT, THEMES);
+      }
+      const ids = set.map((p) => p.id);
       store.update((s) => (s.daily = { date: today, level, ids, results: {} }));
       daily = store.state.daily!;
     }
-    const all = new Map(
-      Object.values(byTheme)
-        .flat()
-        .map((p) => [p.id, p]),
-    );
+    const find = () => new Map(Object.values(byTheme).flat().map((p) => [p.id, p]));
+    let all = find();
+    if (daily.ids.some((id) => !all.has(id))) {
+      await loadThemes(THEMES.filter((th) => !byTheme[th]));
+      all = find();
+    }
     const list = daily.ids.map((id) => all.get(id)).filter((p): p is Puzzle => !!p);
     const pending = list.filter((p) => !(p.id in daily.results));
     return {

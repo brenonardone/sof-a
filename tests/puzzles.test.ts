@@ -111,3 +111,20 @@ describe('dados de puzzles gerados', () => {
     });
   }
 });
+
+describe('sequência diária com temas carregados aos poucos', () => {
+  it('carregar só os primeiros temas sorteados dá o mesmo resultado', async () => {
+    const { loadTheme, dailyThemes } = await import('../src/core/puzzles');
+    const full: Record<string, Puzzle[]> = {};
+    for (const th of THEMES) full[th] = await loadTheme(th);
+    for (const level of ['iniciante', 'intermediario', 'avancado'] as const) {
+      for (const date of ['2026-12-17', '2027-01-01', '2027-03-15']) {
+        const order = dailyThemes(date, level).slice(0, 10);
+        const partial = Object.fromEntries(order.map((th) => [th, full[th]]));
+        const a = dailySet(date, level, full).map((p) => p.id);
+        const b = dailySet(date, level, partial, new Set(), 10, THEMES).map((p) => p.id);
+        expect(b).toEqual(a);
+      }
+    }
+  });
+});
