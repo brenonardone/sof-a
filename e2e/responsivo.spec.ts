@@ -13,6 +13,14 @@ for (const width of WIDTHS) {
     test.setTimeout(60000);
     await page.setViewportSize({ width, height: width < 700 ? 780 : 900 });
     await seed(page);
+    // Pior caso: uma fonte larga (no CI não há Inter, e o texto ocupa mais espaço).
+    await page.addInitScript(() => {
+      document.addEventListener('DOMContentLoaded', () => {
+        const st = document.createElement('style');
+        st.textContent = '*{font-family:"DejaVu Sans",Verdana,sans-serif!important}';
+        document.head.append(st);
+      });
+    });
     for (const screen of SCREENS) {
       await page.goto(`./${screen}`);
       await expect(page.locator('h1')).toBeVisible();

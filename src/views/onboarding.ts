@@ -79,7 +79,19 @@ export function showOnboarding(onDone: () => void): void {
     h(
       'div',
       { class: 'btn-row' },
-      h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => dlg.close() }, t('onboarding.skip')),
+      h(
+        'button',
+        {
+          type: 'button',
+          class: 'btn btn-ghost',
+          // Salva antes de fechar: o evento "close" chega depois, e a página pode recarregar antes dele.
+          onclick: () => {
+            finish(false);
+            dlg.close();
+          },
+        },
+        t('onboarding.skip'),
+      ),
       h('button', { type: 'submit', class: 'btn' }, t('onboarding.start')),
     ),
   );

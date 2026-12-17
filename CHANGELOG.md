@@ -14,6 +14,8 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
   e de pull request, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` e `SECURITY.md`.
 - README com selos, prints novos, roadmap e seção de versões; créditos das ferramentas de desenvolvimento.
 - Zod passou a ser dependência só de desenvolvimento (o app não usa mais).
+- Botões quebram linha em telas estreitas ou com fonte grande (antes alguns estouravam a largura em 360 px).
+- "Pular" na apresentação inicial salva na hora (antes, recarregar logo depois podia mostrá-la de novo).
 
 ### Desempenho e qualidade (fase 5)
 - Carregamento inicial menor: o Zod saiu do app e deu lugar a um validador mínimo com a mesma interface
