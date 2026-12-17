@@ -51,5 +51,12 @@ export default defineConfig({
   test: {
     environment: 'node',
     include: ['tests/**/*.test.ts'],
+    coverage: {
+      provider: 'v8',
+      include: ['src/core/**'],
+      reporter: ['text-summary', 'text', 'html'],
+      // Meta do projeto: lógica central acima de 80%. O CI falha se cair.
+      thresholds: { statements: 85, lines: 85, functions: 80, branches: 75 },
+    },
   },
 });
