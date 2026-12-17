@@ -1,0 +1,15 @@
+# Categorias das notas automáticas dos releases (pelas etiquetas dos PRs).
+changelog:
+  exclude:
+    labels: [ignorar-nas-notas]
+  categories:
+    - title: Novidades
+      labels: [ideia, feat]
+    - title: Conteúdo de xadrez
+      labels: [conteúdo, dados]
+    - title: Correções
+      labels: [bug]
+    - title: Dependências
+      labels: [dependências]
+    - title: Outras mudanças
+      labels: ['*']

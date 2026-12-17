@@ -32,6 +32,8 @@ jobs:
         run: npm run build
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
+      - name: Orçamento de tamanho do carregamento inicial
+        run: npm run size
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

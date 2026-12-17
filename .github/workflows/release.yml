@@ -1,0 +1,36 @@
+name: Release
+
+# Ao enviar uma tag vX.Y.Z (criada por `npm version`), testa, gera o build e publica o release.
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Conferir se a tag bate com o package.json
+        run: |
+          v="$(node -p "require('./package.json').version")"
+          test "v$v" = "$GITHUB_REF_NAME" || { echo "A tag $GITHUB_REF_NAME não bate com package.json ($v)"; exit 1; }
+      - run: npm run lint
+      - run: npm run openings
+      - run: npm test
+      - run: npm run build
+      - name: Notas da versão (seção do CHANGELOG)
+        run: node scripts/release-notes.mjs "${GITHUB_REF_NAME#v}" > "$RUNNER_TEMP/notas.md"
+      - name: Empacotar o site
+        run: cd dist && zip -qr "$RUNNER_TEMP/sofia-${GITHUB_REF_NAME}.zip" .
+      - name: Publicar release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP/sofia-${GITHUB_REF_NAME}.zip" --title "Sofía $GITHUB_REF_NAME" --notes-file "$RUNNER_TEMP/notas.md" --generate-notes --verify-tag
