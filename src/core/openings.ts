@@ -158,7 +158,9 @@ export function playLine(pgn: string, label = 'linha', fen = START_FEN): LineSte
     try {
       move = chess.move(mv.san);
     } catch {
-      throw new OpeningError(`${label}: lance ilegal "${mv.san}" na posição ${fenBefore}`);
+      const n = Math.floor(steps.length / 2) + 1;
+      const who = chess.turn() === 'w' ? `${n}.` : `${n}...`;
+      throw new OpeningError(`${label}: o lance ${who} ${mv.san} é ilegal nesta posição (${fenBefore})`);
     }
     steps.push({ ...mv, san: move.san, uci: moveToUci(move), fenBefore, fenAfter: chess.fen(), ply: steps.length });
   }
@@ -422,9 +424,15 @@ export function findOpening(id: string, custom: OpeningData[] = []): Opening | u
 }
 
 /** Cria uma abertura do usuário a partir de um PGN colado (valida os lances). */
+export const MAX_PGN = 20000;
+
 export function customFromPgn(name: string, pgn: string, side: Side): OpeningData {
+  if (pgn.length > MAX_PGN) throw new OpeningError(`O PGN é grande demais (máximo de ${MAX_PGN} caracteres). Cole só a linha que quer treinar.`);
+  if (name.length > 200) throw new OpeningError('O nome é longo demais (máximo de 200 caracteres).');
+  if (/\[FEN /i.test(pgn)) throw new OpeningError('O PGN começa de uma posição especial (tag FEN). Use uma linha que comece da posição inicial.');
   const clean = pgn.replace(/^\s*\[[^\]]*\]\s*$/gm, '').trim();
-  const steps = playLine(clean, name || 'PGN');
+  if (!clean) throw new OpeningError('Cole os lances da linha (ex.: 1. e4 e5 2. Cf3).');
+  const steps = playLine(clean, 'PGN');
   if (steps.length < 2) throw new OpeningError('O PGN precisa ter pelo menos 2 lances.');
   const id = `meu-${fold(name || 'linha')
     .replace(/[^a-z0-9]+/g, '-')

@@ -236,10 +236,14 @@ export const learnView: View = (root, [id]) => {
     },
   });
 
-  void loadCatalog().then((c) => {
-    catalog = c;
-    refresh();
-  });
+  loadCatalog().then(
+    (c) => {
+      catalog = c;
+      refresh();
+    },
+    // O nome do catálogo ECO é um detalhe opcional: sem ele, a tela funciona normalmente.
+    () => undefined,
+  );
 
   function goTo(target: OpeningNode, animate = false): void {
     const isChild = node.children.includes(target);

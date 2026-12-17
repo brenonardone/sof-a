@@ -219,3 +219,22 @@ describe('PGN próprio', () => {
     expect(() => customFromPgn('X', '1. e4 e5 2. Ke3', 'white')).toThrow(OpeningError);
   });
 });
+
+import { customOpeningSchema } from '../src/core/schema';
+import { inspectState } from '../src/core/storage';
+
+describe('PGN importado: validação', () => {
+  it('a linha importada passa no schema e sobrevive a salvar/carregar', () => {
+    const op = customFromPgn('Minha Londres', '1. d4 d5 2. Bf4 Nf6 3. e3', 'white');
+    expect(customOpeningSchema.safeParse(op).success).toBe(true);
+    const back = inspectState({ version: 3, customOpenings: [op] });
+    expect(back.dropped).toBe(0);
+    expect(back.state.customOpenings[0].id).toBe(op.id);
+  });
+  it('mensagens claras para PGN vazio, grande demais, com FEN ou ilegal', () => {
+    expect(() => customFromPgn('X', '   ', 'white')).toThrow('Cole os lances');
+    expect(() => customFromPgn('X', '1. e4 '.repeat(5000), 'white')).toThrow('grande demais');
+    expect(() => customFromPgn('X', '[FEN "8/8/8/8/8/8/8/K6k w - - 0 1"]\n1. Ka2', 'white')).toThrow('posição especial');
+    expect(() => customFromPgn('X', '1. e4 e5 2. Ke3', 'white')).toThrow('o lance 2. Ke3 é ilegal');
+  });
+});
