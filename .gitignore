@@ -9,3 +9,5 @@ coverage/
 scripts/.cache/
 test-results/
 playwright-report/
+.lighthouseci/
+.lighthouseci-reports/

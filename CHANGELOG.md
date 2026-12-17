@@ -4,6 +4,19 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### Desempenho e qualidade (fase 5)
+- Carregamento inicial menor: o Zod saiu do app e deu lugar a um validador mínimo com a mesma interface
+  (JS inicial de 24,6 para 17,3 kB gzip). O Zod continua nos testes.
+- Lista de Aberturas sem travar: só monta as aberturas já começadas, aos poucos (bloqueio de 1 s → 130 ms).
+- Abrir uma abertura ficou até 3 vezes mais rápido (variantes reaproveitam o começo comum).
+- Catálogo ECO baixado como JSON e só depois da tela pronta; sequência diária carrega só os temas sorteados.
+- Sem deslocamento de layout ao trocar de tela (CLS 0).
+- Tabuleiro do quiz dos mestres maior em celulares pequenos.
+- CI com Lighthouse (acessibilidade 100, desempenho ≥ 90, CLS ≤ 0,1), e2e e axe, e orçamento de tamanho
+  (`npm run size`). Medições em `docs/desempenho.md`.
+- Testes automáticos de responsividade em 360, 768 e 1280 px (sem rolagem horizontal, tabuleiro quadrado
+  e com casas de pelo menos 36 px).
+
 ### PWA e offline (fase 4)
 - Teste automático que corta a internet e confere aberturas, puzzles, sequência diária, mestres, trilhas e progresso.
 - Ajustes → Uso offline: botão para baixar o Stockfish e analisar posições sem internet.

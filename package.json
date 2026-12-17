@@ -17,7 +17,9 @@
     "lint": "eslint . && tsc --noEmit",
     "puzzles": "node scripts/build-puzzles.mjs",
     "openings": "node scripts/build-openings.mjs",
-    "openings:catalog": "node scripts/build-openings.mjs --catalog"
+    "openings:catalog": "node scripts/build-openings.mjs --catalog",
+    "size": "node scripts/bundle-size.mjs",
+    "lhci": "npx --yes @lhci/cli@0.17.0 autorun"
   },
   "engines": {
     "node": ">=20"

@@ -52,3 +52,17 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
 - **Atualização só quando a pessoa pedir.** O aviso fica até ela tocar em "Atualizar"; nunca recarregamos
   no meio de um treino.
 - **Verificação de versão a cada hora**, e só com internet.
+
+## Fase 5 — Desempenho
+
+- **Validador próprio em vez do Zod no app** (`src/core/guard.ts`). O Zod (mesmo o "mini") dobrava o JS
+  inicial. O validador tem a mesma interface, então `schema.ts` e `storage.ts` não mudaram; um teste
+  compara os dois em várias entradas. Se algum dia faltar algo, dá para voltar ao Zod trocando um import.
+- **Lighthouse CI: desempenho falha abaixo de 90**, não de 95. As máquinas do GitHub Actions variam muito
+  de uma execução para outra; 95 geraria falhas falsas. A meta de 95 é medida e registrada em
+  `docs/desempenho.md`. Acessibilidade continua exigindo 100.
+- **Contadores da lista de aberturas** só para aberturas já começadas. As outras mostram
+  "ainda não iniciada" em vez de "0/N posições": o número total custava montar a árvore inteira.
+- **Sequência diária abaixo de 95** por enquanto (94); será resolvida com a divisão dos puzzles por
+  faixa de rating, prevista na fase de conteúdo.
+- **Orçamento de 32 kB gzip** para o carregamento inicial (hoje 27,7 kB), conferido no CI.
