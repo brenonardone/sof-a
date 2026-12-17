@@ -4,6 +4,16 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### PWA e offline (fase 4)
+- Teste automático que corta a internet e confere aberturas, puzzles, sequência diária, mestres, trilhas e progresso.
+- Ajustes → Uso offline: botão para baixar o Stockfish e analisar posições sem internet.
+- Aviso de nova versão que não interrompe o treino; o app confere atualizações a cada hora e,
+  depois de atualizar, avisa "Sofía atualizado para a versão X".
+- Aviso quando a internet cai ou volta.
+- Manifest mais completo: atalhos no ícone (Sequência diária, Revisar aberturas, Aberturas, Progresso),
+  prints para a janela de instalação no computador e no Android, ícone SVG e `id`/`scope` explícitos.
+- Versão e data de publicação em Ajustes → Sobre.
+
 ### Experiência (fase 3)
 - Apresentação no primeiro acesso: nível, objetivo (aberturas, táticas ou tudo) e meta diária. Pode ser pulada.
 - Início: próximo passo recomendado com o motivo (revisões pendentes, erros, sequência diária, ponto fraco),

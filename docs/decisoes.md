@@ -43,3 +43,12 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
   que são do próprio componente e não do tema.
 - **axe no celular só no tema claro**; os quatro temas são verificados no computador. Motivo: as cores
   são as mesmas nos dois tamanhos, e assim o CI fica mais rápido.
+
+## Fase 4 — PWA e offline
+
+- **Stockfish fora do pré-cache** (continua): são cerca de 2 MB que nem todo mundo usa. Ele vai para o
+  cache no primeiro uso, ou antes, pelo botão em Ajustes → Uso offline. Motivo: não pesar a instalação.
+- **Prints da janela de instalação fora do pré-cache**: só o navegador os usa, na hora de instalar.
+- **Atualização só quando a pessoa pedir.** O aviso fica até ela tocar em "Atualizar"; nunca recarregamos
+  no meio de um treino.
+- **Verificação de versão a cada hora**, e só com internet.
