@@ -46,9 +46,9 @@ export const progressView: View = (root) => {
         'dl',
         { class: 'stats' },
         h('div', { class: 'stat' }, h('dt', {}, t('home.streak')), h('dd', {}, streakText(streak(st.activity, today)))),
-        h('div', { class: 'stat' }, h('dt', {}, t('home.accuracy')), h('dd', {}, `${acc ?? 0}%`), h('p', { class: 'note' }, accuracyNote(acc))),
-        h('div', { class: 'stat' }, h('dt', {}, 'Rating tático'), h('dd', {}, String(st.rating.value)), h('p', { class: 'note' }, st.rating.games ? `${st.rating.games} puzzles avaliados` : 'Começa em 1200')),
-        h('div', { class: 'stat' }, h('dt', {}, 'Esta semana'), h('dd', {}, `${minutesWeek} min`), h('p', { class: 'note' }, `${Object.keys(st.puzzles).length} puzzles · ${learned} posições`)),
+        h('div', { class: 'stat' }, h('dt', {}, t('home.accuracy')), h('dd', {}, `${acc ?? 0}%`, h('span', { class: 'note' }, accuracyNote(acc)))),
+        h('div', { class: 'stat' }, h('dt', {}, 'Rating tático'), h('dd', {}, String(st.rating.value), h('span', { class: 'note' }, st.rating.games ? `${st.rating.games} puzzles avaliados` : 'Começa em 1200'))),
+        h('div', { class: 'stat' }, h('dt', {}, 'Esta semana'), h('dd', {}, `${minutesWeek} min`, h('span', { class: 'note' }, `${Object.keys(st.puzzles).length} puzzles · ${learned} posições`))),
       ),
       !hasData
         ? h(

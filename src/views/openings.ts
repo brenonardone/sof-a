@@ -1,5 +1,8 @@
 import type { Move, Square } from 'chess.js';
 import { t } from '../i18n';
+import { playSound } from '../ui/sound';
+import { confirmAction } from '../ui/confirm';
+import { toast } from '../ui/toast';
 import { store } from '../state';
 import { append, h } from '../ui/dom';
 import { Board, type Color } from '../ui/board';
@@ -466,6 +469,8 @@ export const trainView: View = (root, [id]) => {
     feedback.className = `feedback ${kind}`;
     feedback.textContent = text;
     if (loud) announce(text, { assertive: true });
+    if (kind === 'ok') playSound('correct');
+    if (kind === 'bad') playSound('wrong');
   };
 
   const board = new Board({ fen: op.root.fenAfter, orientation: user, onMove: (m) => onMove(m) });
@@ -718,11 +723,23 @@ export const importPgnView: View = (root) => {
                     type: 'button',
                     class: 'btn btn-quiet btn-sm',
                     'aria-label': `Apagar ${o.name}`,
-                    onclick: () => {
+                    onclick: async () => {
+                      const ok = await confirmAction({ title: t('openings.deleteTitle'), message: t('openings.deleteText', { name: o.name }), confirm: t('openings.deleteDo'), danger: true });
+                      if (!ok) return;
+                      const index = store.state.customOpenings.findIndex((x) => x.id === o.id);
                       store.update((s) => {
                         s.customOpenings = s.customOpenings.filter((x) => x.id !== o.id);
                       });
                       renderList();
+                      toast(t('openings.deleted', { name: o.name }), {
+                        action: {
+                          label: t('common.undo'),
+                          run: () => {
+                            store.update((s) => s.customOpenings.splice(Math.max(0, index), 0, o));
+                            renderList();
+                          },
+                        },
+                      });
                     },
                   },
                   icon('trash', 18),

@@ -1,5 +1,8 @@
 import { defineConfig } from 'vitest/config';
 import { VitePWA } from 'vite-plugin-pwa';
+import { readFileSync } from 'node:fs';
+
+const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')) as { version: string };
 
 // No GitHub Pages o site fica em https://<usuario>.github.io/<repositorio>/.
 // O workflow de deploy define BASE_PATH=/<repositorio>/.
@@ -7,6 +10,7 @@ const base = process.env.BASE_PATH ?? '/';
 
 export default defineConfig({
   base,
+  define: { __APP_VERSION__: JSON.stringify(pkg.version), __BUILD_DATE__: JSON.stringify(new Date().toISOString().slice(0, 10)) },
   build: { target: 'es2022' },
   plugins: [
     VitePWA({

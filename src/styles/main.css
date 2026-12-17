@@ -65,7 +65,7 @@ svg {
 :focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
-  border-radius: 6px;
+  border-radius: var(--radius-xs);
 }
 h1:focus,
 h1:focus-visible,
@@ -128,7 +128,7 @@ main:focus-visible {
   max-width: var(--content);
   margin: 0 auto;
   padding: 0 var(--s-4);
-  height: 56px;
+  height: var(--header-h);
   display: flex;
   align-items: center;
   gap: var(--s-4);
@@ -146,7 +146,7 @@ main:focus-visible {
 .brand-mark {
   width: 28px;
   height: 28px;
-  border-radius: 8px;
+  border-radius: var(--radius-xs);
   background: var(--accent);
   color: var(--on-accent);
   display: grid;
@@ -242,7 +242,7 @@ main:focus-visible {
     flex-direction: column;
     align-items: center;
     gap: 2px;
-    min-height: 56px;
+    min-height: var(--header-h);
     padding: var(--s-2) 0;
     color: var(--muted);
     text-decoration: none;
@@ -696,7 +696,7 @@ input[aria-invalid='true'] {
   margin-bottom: var(--s-2);
 }
 .meter {
-  height: 8px;
+  height: var(--s-2);
   border-radius: var(--radius-pill);
   background: var(--chart-empty);
   overflow: hidden;
@@ -722,7 +722,7 @@ input[aria-invalid='true'] {
 .move-list span {
   display: inline-block;
   padding: 2px 6px;
-  border-radius: 6px;
+  border-radius: var(--radius-xs);
   color: var(--text);
   text-decoration: none;
 }
@@ -864,7 +864,7 @@ cg-board square.kb-cursor {
   z-index: 3;
 }
 cg-board square.hl-square {
-  background-color: rgb(37 99 235 / 28%);
+  background-color: var(--board-hl);
 }
 .cg-wrap coords {
   font-family: var(--font);
@@ -898,7 +898,7 @@ coords.squares:nth-of-type(even) :nth-child(odd),
   color: var(--board-coord-dark);
 }
 [data-pieces='outlined'] piece {
-  filter: drop-shadow(0 0 1px #000) drop-shadow(0 0 1px #000);
+  filter: drop-shadow(0 0 1px var(--piece-outline)) drop-shadow(0 0 1px var(--piece-outline));
 }
 [data-motion='reduced'] piece {
   transition: none !important;
@@ -998,10 +998,10 @@ dialog {
   max-height: min(80vh, 760px);
   background: var(--surface);
   color: var(--text);
-  box-shadow: 0 24px 64px rgb(0 0 0 / 25%);
+  box-shadow: var(--shadow-dialog);
 }
 dialog::backdrop {
-  background: rgb(0 0 0 / 40%);
+  background: var(--backdrop);
 }
 .dialog-head {
   position: sticky;
@@ -1034,7 +1034,7 @@ kbd {
   background: var(--surface-2);
   border: 1px solid var(--border);
   border-bottom-width: 2px;
-  border-radius: 6px;
+  border-radius: var(--radius-xs);
   padding: 1px 6px;
 }
 .toast {
@@ -1081,8 +1081,8 @@ kbd {
   margin: 0;
 }
 .avatar {
-  width: 64px;
-  height: 64px;
+  width: var(--s-8);
+  height: var(--s-8);
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -1214,8 +1214,8 @@ kbd {
 .disclosure > summary::after {
   content: '';
   margin-left: auto;
-  width: 8px;
-  height: 8px;
+  width: var(--s-2);
+  height: var(--s-2);
   border-right: 2px solid var(--muted);
   border-bottom: 2px solid var(--muted);
   transform: rotate(45deg);
@@ -1555,7 +1555,7 @@ fieldset.field legend {
 .profile-bars dd {
   margin: 0;
   display: grid;
-  grid-template-columns: 1fr 44px;
+  grid-template-columns: 1fr var(--tap);
   align-items: center;
   gap: var(--s-2);
   font-variant-numeric: tabular-nums;
@@ -1595,7 +1595,7 @@ h2 {
   letter-spacing: -0.015em;
 }
 .brand-mark {
-  border-radius: 9px;
+  border-radius: var(--radius-xs);
 }
 .btn-danger,
 .btn-danger:hover {
@@ -1612,4 +1612,192 @@ h2 {
 .error-screen pre {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+
+/* ---------- Início: próximo passo, metas e conquistas ---------- */
+.next-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-2);
+  margin-top: var(--s-2);
+}
+.hero .next-action p {
+  font-size: var(--fs-sm);
+}
+.resume {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-3);
+  min-height: var(--tap);
+  padding: var(--s-2) var(--s-4);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  text-decoration: none;
+  align-self: flex-start;
+  max-width: 100%;
+}
+.resume:hover {
+  border-color: var(--accent);
+}
+.resume > span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.resume strong {
+  overflow-wrap: anywhere;
+}
+.goals {
+  margin-top: var(--s-5);
+}
+.goals .card h2,
+.achievements-card h2 {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+.goals .card p,
+.achievements-card p {
+  margin: var(--s-2) 0 0;
+}
+.achievements-card {
+  margin-top: var(--s-4);
+}
+.chips {
+  list-style: none;
+  padding: 0;
+  margin: var(--s-3) 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+.card-icon {
+  align-self: flex-start;
+  margin-bottom: var(--s-3);
+}
+.grid-2 {
+  display: grid;
+  gap: var(--s-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+
+/* ---------- Ajustes ---------- */
+.settings-search {
+  max-width: 480px;
+  margin-bottom: var(--s-3);
+}
+.settings-toc {
+  margin: 0 0 var(--s-5);
+}
+.settings-toc a {
+  text-decoration: none;
+  min-height: var(--tap);
+  display: inline-flex;
+  align-items: center;
+}
+.settings-form {
+  display: grid;
+  gap: var(--s-4);
+}
+.settings-section h2 {
+  margin: 0 0 var(--s-3);
+  font-size: var(--fs-lg);
+}
+.settings-section {
+  scroll-margin-top: var(--s-7, 64px);
+}
+.range-row {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+  margin: var(--s-3) 0;
+}
+.range-row input[type='range'] {
+  flex: 1 1 160px;
+  min-height: var(--tap);
+  accent-color: var(--accent);
+}
+.about {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--s-1) var(--s-4);
+  margin: 0 0 var(--s-3);
+}
+.about dt {
+  color: var(--muted);
+}
+.about dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Apresentação inicial ---------- */
+.onboarding {
+  display: grid;
+  gap: var(--s-4);
+}
+.onboarding .choice label {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  flex: 1;
+}
+.onboarding p {
+  margin: 0;
+}
+
+/* ---------- Esqueletos de carregamento ---------- */
+.skeleton {
+  display: grid;
+  gap: var(--s-3);
+}
+.skeleton-block {
+  background: var(--surface-2);
+  border-radius: var(--radius-sm);
+  min-height: 1em;
+  animation: skeleton-pulse 1.2s ease-in-out infinite;
+}
+.skeleton-board {
+  aspect-ratio: 1;
+  width: min(100%, 520px);
+  border-radius: var(--radius);
+}
+@keyframes skeleton-pulse {
+  50% {
+    opacity: 0.55;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-block {
+    animation: none;
+  }
+}
+:root[data-motion='reduced'] .skeleton-block {
+  animation: none;
+}
+.onboarding fieldset,
+.settings-section fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: none;
+  box-shadow: none;
+}
+.settings-section fieldset + fieldset,
+.settings-section fieldset + .setting {
+  margin-top: var(--s-4);
+}
+.onboarding legend,
+.settings-section legend {
+  font-weight: 600;
+  margin-bottom: var(--s-2);
+}
+
+.achievements-card + .section-title {
+  margin-top: var(--s-6);
 }

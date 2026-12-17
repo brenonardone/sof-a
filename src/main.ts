@@ -109,6 +109,26 @@ store.onProblem((p) => {
 applySettings();
 window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applySettings);
 store.subscribe(applySettings);
+
+/** Registra conquistas novas; ao abrir o app, as já alcançadas entram sem aviso. */
+async function checkAchievements(notify: boolean): Promise<void> {
+  const [{ newlyUnlocked }, { toDateStr }] = await Promise.all([import('./core/achievements'), import('./core/dates')]);
+  const today = toDateStr();
+  const fresh = newlyUnlocked(store.state, today);
+  if (!fresh.length) return;
+  store.update((st) => fresh.forEach((a) => (st.achievements[a.id] = today)));
+  if (notify) for (const a of fresh) toast(t('achievement.unlocked', { name: a.title }), { id: `ach-${a.id}` });
+}
+// Carregado depois da primeira tela, para não pesar a abertura do app.
+let checking = false;
+const check = (notify: boolean) => {
+  if (checking) return;
+  checking = true;
+  void checkAchievements(notify).finally(() => (checking = false));
+};
+window.setTimeout(() => {
+  void checkAchievements(false).then(() => store.subscribe(() => check(true)));
+}, 1500);
 shell();
 installGlobalKeys({ '?': openShortcuts, g: () => void glossary() });
 startRouter();

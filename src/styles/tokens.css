@@ -15,8 +15,10 @@
 
   --radius: 16px;
   --radius-sm: 10px;
+  --radius-xs: 6px;
   --radius-pill: 999px;
   --tap: 44px;
+  --header-h: 56px;
   --content: 1120px;
 
   --font: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -68,11 +70,18 @@
   --board-last: rgb(228 210 106 / 50%);
   --board-selected: rgb(91 107 58 / 38%);
   --board-dest: rgb(31 42 36 / 24%);
+  /* Casa destacada em aulas e análises (dourado areia, discreto). */
+  --board-hl: rgb(201 162 75 / 45%);
+  --piece-outline: #000;
+  --shadow-dialog: 0 24px 64px rgb(31 42 36 / 22%);
+  --backdrop: rgb(22 27 23 / 45%);
   --board-coord-light: #5e6e40;
   --board-coord-dark: #fbf8f2;
 }
 
 [data-theme='dark'] {
+  --shadow-dialog: 0 24px 64px rgb(0 0 0 / 50%);
+  --backdrop: rgb(0 0 0 / 60%);
   --bg: #161b17;
   --surface: #1f261f;
   --surface-2: #262e26;
@@ -127,6 +136,8 @@
   --board-dark: #767676;
   --board-last: rgb(255 204 0 / 60%);
   --board-dest: rgb(0 0 0 / 70%);
+  --board-hl: rgb(255 200 0 / 60%);
+  --backdrop: rgb(0 0 0 / 70%);
   --board-coord-light: #000000;
   --board-coord-dark: #ffffff;
 }
@@ -170,6 +181,7 @@
   --board-last: rgb(255 153 0 / 55%);
   --board-selected: rgb(0 60 160 / 40%);
   --board-dest: rgb(0 30 100 / 65%);
+  --board-hl: rgb(37 99 235 / 35%);
 }
 
 /* Tamanho da fonte */
