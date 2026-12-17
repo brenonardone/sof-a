@@ -1,11 +1,11 @@
 /**
  * Schemas (Zod) do progresso salvo e de dados vindos de fora (arquivo importado, PGN).
- * Usa `zod/mini` para pesar pouco no carregamento inicial.
+ * Usa o validador mínimo de guard.ts (mesma interface do zod/mini) para pesar pouco no carregamento inicial.
  *
  * Estratégia: validar cada parte separadamente. Um item inválido é descartado e contado,
  * mas não derruba o resto do progresso (nunca perder dados válidos por causa de um item ruim).
  */
-import * as z from 'zod/mini';
+import * as z from './guard';
 
 export const dateStr = z.string().check(z.regex(/^\d{4}-\d{2}-\d{2}$/));
 const nonNegInt = z.number().check(z.int(), z.gte(0));
