@@ -5,7 +5,9 @@ import { t } from './i18n';
 import { applySettings, store } from './state';
 import { h } from './ui/dom';
 import { icon, type IconName } from './ui/icons';
-import { go, route, startRouter } from './router';
+import { go, route, setErrorScreen, startRouter } from './router';
+import { errorScreen } from './ui/error-screen';
+import { toast } from './ui/toast';
 import { setupPwa } from './pwa';
 import { installGlobalKeys, openShortcuts } from './ui/shortcuts';
 
@@ -86,6 +88,23 @@ route(/^\/mestres\/([\w-]+)$/, 'masters', async () => (await v.masters()).master
 route(/^\/mestres\/([\w-]+)\/partida\/([\w-]+)$/, 'masters', async () => (await v.masters()).gameView);
 route(/^\/estilo$/, 'masters', async () => (await v.masters()).styleQuizView);
 route(/^\/ajustes$/, 'settings', async () => (await v.settings()).settingsView);
+
+setErrorScreen(errorScreen);
+// Erros não tratados: a tela continua utilizável e a pessoa recebe um aviso, sem perder nada.
+let lastErrorAt = 0;
+function onUnexpected(err: unknown): void {
+  console.error(err);
+  const now = Date.now();
+  if (now - lastErrorAt < 4000) return;
+  lastErrorAt = now;
+  toast(t('error.unexpected'), { id: 'unexpected' });
+}
+window.addEventListener('error', (e) => onUnexpected(e.error ?? e.message));
+window.addEventListener('unhandledrejection', (e) => onUnexpected(e.reason));
+store.onProblem((p) => {
+  if (p === 'save-failed') toast(t('store.saveFailed'), { ms: 0, id: 'save-failed' });
+  if (p === 'recovered-corrupt') toast(t('store.recovered'), { ms: 0, id: 'recovered' });
+});
 
 applySettings();
 window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applySettings);

@@ -73,7 +73,8 @@ export async function loadTheme(theme: string): Promise<Puzzle[]> {
 
 export async function loadAll(): Promise<Map<string, Puzzle>> {
   const all = new Map<string, Puzzle>();
-  for (const theme of THEMES) for (const p of await loadTheme(theme)) all.set(p.id, p);
+  const lists = await Promise.all(THEMES.map((theme) => loadTheme(theme)));
+  for (const list of lists) for (const p of list) all.set(p.id, p);
   return all;
 }
 

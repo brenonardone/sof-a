@@ -1,14 +1,15 @@
 import { t } from '../i18n';
 import { store } from '../state';
 import { append, h } from '../ui/dom';
-import { announce } from '../ui/announce';
 import { icon } from '../ui/icons';
 import { heatmapChart, lineChart, percentBars, stackedBars } from '../ui/charts';
 import { toDateStr } from '../core/dates';
 import { accuracy, heatmap, lastDays, streak, weakPoints, weekly } from '../core/stats';
 import { THEMES } from '../core/puzzles';
 import { openingIndex } from '../core/openings';
-import { CURRENT_VERSION } from '../core/storage';
+import { CURRENT_VERSION, Store } from '../core/storage';
+import { confirmAction } from '../ui/confirm';
+import { toast } from '../ui/toast';
 import { accuracyNote, streakText } from './home';
 import type { View } from '../router';
 
@@ -156,22 +157,41 @@ export const progressView: View = (root) => {
             {
               type: 'button',
               class: 'btn btn-quiet',
-              onclick: () => {
-                if (confirm(t('progress.resetConfirm'))) {
-                  store.reset();
-                  render();
-                  announce(t('progress.resetDone'));
-                }
+              onclick: async () => {
+                const ok = await confirmAction({ title: t('progress.resetTitle'), message: t('progress.resetConfirm'), confirm: t('progress.resetDo'), danger: true });
+                if (!ok) return;
+                store.reset();
+                render();
+                toast(t('progress.resetDone'), { action: { label: t('common.undo'), run: restore } });
               },
             },
             icon('trash', 18),
             t('progress.reset'),
           ),
         ),
+        restoreButton(),
         status,
       ),
     ]);
   };
+
+  function restore(): void {
+    try {
+      if (store.restoreBackup()) {
+        render();
+        toast(t('progress.restored'));
+      }
+    } catch (err) {
+      toast(err instanceof Error ? err.message : t('progress.importError'));
+    }
+  }
+
+  function restoreButton(): HTMLElement | null {
+    const info = store.backupInfo();
+    if (!info) return null;
+    const date = new Date(info.savedAt).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
+    return h('p', {}, h('button', { type: 'button', class: 'btn btn-quiet', onclick: restore }, icon('retry', 18), t('progress.restore', { date })));
+  }
 
   function exportFile(): void {
     const blob = new Blob([store.exportJson()], { type: 'application/json' });
@@ -183,12 +203,30 @@ export const progressView: View = (root) => {
   }
 
   async function importFile(e: Event, status: HTMLElement): Promise<void> {
-    const file = (e.target as HTMLInputElement).files?.[0];
+    const input = e.target as HTMLInputElement;
+    const file = input.files?.[0];
+    // Permite escolher o mesmo arquivo de novo depois.
+    input.value = '';
     if (!file) return;
+    status.textContent = '';
     try {
-      store.importJson(await file.text());
+      if (file.size > 20 * 1024 * 1024) throw new Error('arquivo grande demais');
+      const text = await file.text();
+      const next = Store.parseImport(text);
+      const ok = await confirmAction({
+        title: t('progress.importTitle'),
+        message: h(
+          'div',
+          {},
+          h('p', {}, t('progress.importSummary', { puzzles: Object.keys(next.puzzles).length, cards: Object.keys(next.openingCards).length, days: Object.keys(next.activity).length })),
+          h('p', {}, t('progress.importWarn')),
+        ),
+        confirm: t('progress.importConfirm'),
+      });
+      if (!ok) return;
+      store.importJson(text);
       render();
-      announce(t('progress.imported'));
+      toast(t('progress.imported'), { action: { label: t('common.undo'), run: restore } });
     } catch (err) {
       status.textContent = err instanceof Error && err.message ? `${t('progress.importError')} (${err.message})` : t('progress.importError');
     }

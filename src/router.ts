@@ -21,15 +21,56 @@ export function go(hash: string): void {
   else location.hash = hash;
 }
 
+let renderId = 0;
+type ErrorScreen = (root: HTMLElement, err: unknown) => void;
+let showError: ErrorScreen = (root) => {
+  root.replaceChildren(document.createTextNode(t('error.title')));
+};
+/** Define a tela amigável mostrada quando uma tela falha ao carregar ou ao montar. */
+export function setErrorScreen(fn: ErrorScreen): void {
+  showError = fn;
+}
+
+function safeDecode(p: string | undefined): string {
+  try {
+    return decodeURIComponent(p ?? '');
+  } catch {
+    return p ?? '';
+  }
+}
+
 export async function render(): Promise<void> {
-  const main = document.getElementById('main')!;
+  const id = ++renderId;
+  const main = document.getElementById('main');
+  if (!main) return;
   const path = location.hash.replace(/^#/, '').split('?')[0] || '/';
   const match = routes.find((r) => r.pattern.test(path)) ?? routes[0];
-  const params = (match.pattern.exec(path) ?? []).slice(1).map((p) => decodeURIComponent(p ?? ''));
-  if (typeof cleanup === 'function') cleanup();
-  const view = await match.view();
+  const params = (match.pattern.exec(path) ?? []).slice(1).map(safeDecode);
+  try {
+    if (typeof cleanup === 'function') cleanup();
+  } catch (err) {
+    console.error(err);
+  }
+  cleanup = undefined;
+  let view: View;
+  try {
+    view = await match.view();
+  } catch (err) {
+    // Ex.: offline sem cache ou arquivo de uma versão antiga do app que já não existe.
+    if (id !== renderId) return;
+    console.error(err);
+    showError(main, err);
+    return;
+  }
+  // Se a pessoa já trocou de tela enquanto esta carregava, não desenha a antiga.
+  if (id !== renderId) return;
   main.replaceChildren();
-  cleanup = view(main, params);
+  try {
+    cleanup = view(main, params);
+  } catch (err) {
+    console.error(err);
+    showError(main, err);
+  }
 
   document.querySelectorAll<HTMLAnchorElement>('[data-nav]').forEach((a) => {
     if (a.dataset.nav === match.nav) a.setAttribute('aria-current', 'page');

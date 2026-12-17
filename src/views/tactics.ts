@@ -119,11 +119,26 @@ function loading(root: HTMLElement, title: string, load: () => Promise<{ queue: 
   root.append(h('p', { class: 'crumbs' }, h('a', { href: '#/taticas' }, icon('arrowLeft', 16), t('tactics.back'))), h('h1', {}, title), status);
   let stop: Cleanup | undefined;
   let alive = true;
-  void load().then(({ queue, opts }) => {
-    if (!alive) return;
-    status.remove();
-    stop = puzzleTrainer(root, queue, { backHref: '#/taticas', ...opts });
-  });
+  const run = () => {
+    status.replaceChildren(t('tactics.loading'));
+    load().then(
+      ({ queue, opts }) => {
+        if (!alive) return;
+        status.remove();
+        stop = puzzleTrainer(root, queue, { backHref: '#/taticas', ...opts });
+      },
+      (err: unknown) => {
+        if (!alive) return;
+        console.error(err);
+        status.replaceChildren(
+          h('span', { class: 'field-error' }, t('tactics.loadError')),
+          ' ',
+          h('button', { type: 'button', class: 'btn btn-ghost btn-sm', onclick: run }, icon('retry', 16), t('common.retry')),
+        );
+      },
+    );
+  };
+  run();
   return () => {
     alive = false;
     stop?.();
@@ -176,7 +191,8 @@ export const dailyView: View = (root) => {
   const level = store.state.settings.level;
   return loading(root, t('tactics.dailyTitle'), async () => {
     const byTheme: Record<string, Puzzle[]> = {};
-    for (const th of THEMES) byTheme[th] = await loadTheme(th);
+    const lists = await Promise.all(THEMES.map((th) => loadTheme(th)));
+    THEMES.forEach((th, i) => (byTheme[th] = lists[i]));
     let daily = store.state.daily;
     if (!daily || daily.date !== today || daily.level !== level) {
       const solved = new Set(Object.keys(store.state.puzzles));
@@ -236,7 +252,7 @@ export const lessonView: View = (root, [theme]) => {
     const easy = [...all].sort((a, b) => a.rating - b.rating);
     const pool = easy.filter((p) => p.moves.length <= 4).slice(0, 30);
     const examples = shuffle(pool.length >= 3 ? pool : easy.slice(0, 30), rng(Date.now())).slice(0, 3);
-    root.insertBefore(intro, root.querySelector('h1')!.nextSibling);
+    root.querySelector('h1')?.after(intro);
     return {
       queue: examples,
       opts: {
