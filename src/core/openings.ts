@@ -150,15 +150,20 @@ export interface LineStep extends PgnMove {
 }
 
 export function playLine(pgn: string, label = 'linha', fen = START_FEN): LineStep[] {
+  return playMoves(parsePgn(pgn), label, fen, 0);
+}
+
+/** Joga os lances a partir de `fen`; `firstPly` é o número do primeiro meio-lance (para a mensagem de erro). */
+function playMoves(moves: PgnMove[], label: string, fen: string, firstPly: number): LineStep[] {
   const chess = new Chess(fen);
   const steps: LineStep[] = [];
-  for (const mv of parsePgn(pgn)) {
+  for (const mv of moves) {
     const fenBefore = chess.fen();
     let move;
     try {
       move = chess.move(mv.san);
     } catch {
-      const n = Math.floor(steps.length / 2) + 1;
+      const n = Math.floor((firstPly + steps.length) / 2) + 1;
       const who = chess.turn() === 'w' ? `${n}.` : `${n}...`;
       throw new OpeningError(`${label}: o lance ${who} ${mv.san} é ilegal nesta posição (${fenBefore})`);
     }
@@ -167,23 +172,44 @@ export function playLine(pgn: string, label = 'linha', fen = START_FEN): LineSte
   return steps;
 }
 
+const bare = (san: string) => san.replace(/[+#]/g, '');
+
 export function buildOpening(data: OpeningData): Opening {
   const root: OpeningNode = { san: '', uci: '', fenBefore: START_FEN, fenAfter: START_FEN, ply: -1, children: [], lines: [] };
   for (const line of data.lines) {
+    const label = `${data.id} / "${line.name}"`;
+    const moves = parsePgn(line.pgn);
     let node = root;
-    for (const step of playLine(line.pgn, `${data.id} / "${line.name}"`)) {
-      let child = node.children.find((c) => c.san === step.san);
-      if (!child) {
-        child = { san: step.san, uci: step.uci, fenBefore: step.fenBefore, fenAfter: step.fenAfter, ply: node.ply + 1, children: [], parent: node, lines: [] };
-        node.children.push(child);
-      }
-      if (step.comment && !child.comment) child.comment = step.comment;
-      if (step.shapes && !child.shapes) child.shapes = step.shapes;
-      if (!child.lines.includes(line.name)) child.lines.push(line.name);
+    let i = 0;
+    // As variantes repetem o começo umas das outras: o prefixo já montado é reaproveitado
+    // sem passar pelo chess.js de novo (antes era o que mais pesava ao abrir uma abertura).
+    for (; i < moves.length; i++) {
+      const child = node.children.find((c) => bare(c.san) === bare(moves[i].san));
+      if (!child) break;
+      attach(child, moves[i], line.name);
       node = child;
+    }
+    if (i < moves.length) {
+      const rest = moves.slice(i);
+      const steps = playMoves(rest, label, node.fenAfter, node.ply + 1);
+      for (const step of steps) {
+        let child = node.children.find((c) => c.san === step.san);
+        if (!child) {
+          child = { san: step.san, uci: step.uci, fenBefore: step.fenBefore, fenAfter: step.fenAfter, ply: node.ply + 1, children: [], parent: node, lines: [] };
+          node.children.push(child);
+        }
+        attach(child, step, line.name);
+        node = child;
+      }
     }
   }
   return { ...data, root };
+}
+
+function attach(child: OpeningNode, mv: PgnMove, lineName: string): void {
+  if (mv.comment && !child.comment) child.comment = mv.comment;
+  if (mv.shapes && !child.shapes) child.shapes = mv.shapes;
+  if (!child.lines.includes(lineName)) child.lines.push(lineName);
 }
 
 export function isUserMove(op: Pick<OpeningData, 'side'>, node: OpeningNode): boolean {
@@ -364,7 +390,11 @@ let catalog: Map<string, { eco: string; name: string }> | undefined;
 
 export async function loadCatalog(): Promise<Map<string, { eco: string; name: string }>> {
   if (catalog) return catalog;
-  const data = (await import('../../data/eco/catalog.json')).default as unknown as { rows: CatalogRow[] };
+  // Baixado como JSON puro (não como módulo JS): JSON.parse é bem mais rápido de avaliar.
+  const { default: url } = await import('../../data/eco/catalog.json?url');
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`catálogo ECO: ${res.status}`);
+  const data = (await res.json()) as { rows: CatalogRow[] };
   catalog = new Map(data.rows.map(([eco, name, moves]) => [moves, { eco, name }]));
   return catalog;
 }

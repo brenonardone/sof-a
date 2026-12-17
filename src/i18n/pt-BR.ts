@@ -108,6 +108,7 @@ const ptBR = {
   'openings.deleteText': 'A linha "{name}" e o progresso de treino dela serão removidos deste aparelho.',
   'openings.deleteDo': 'Apagar linha',
   'openings.deleted': 'Linha "{name}" apagada.',
+  'openings.notStarted': 'ainda não iniciada',
   'openings.learn': 'Aprender',
   'openings.train': 'Treinar',
   'openings.due': '{n} para revisar',

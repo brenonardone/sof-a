@@ -37,7 +37,7 @@ import {
   type OpeningTrap,
   type TrainMode,
 } from '../core/openings';
-import { recordOpeningMove } from '../core/stats';
+import { dueOpeningCards, recordOpeningMove } from '../core/stats';
 import type { View } from '../router';
 
 function moveLabel(node: { ply: number; san: string }): string {
@@ -83,8 +83,26 @@ export const openingsListView: View = (root) => {
   const today = toDateStr();
   const cards = store.state.openingCards;
   const index = openingIndex(custom());
-  const counts = new Map(index.map((op) => [op.id, countCards(getOpening(op), cards, today)]));
-  const totalDue = [...counts.values()].reduce((n, c) => n + c.due, 0);
+  // Montar todas as árvores de uma vez travava a tela (~1 s). Os contadores são calculados
+  // depois, em fatias curtas; a lista aparece na hora.
+  const counts = new Map<string, ReturnType<typeof countCards>>();
+  const ids = new Set(index.map((o) => o.id));
+  const totalDue = dueOpeningCards(store.state, today).filter((k) => ids.has(k.split('|')[0])).length;
+  let alive = true;
+  // Só monta a árvore das aberturas já começadas (com algum cartão); as outras não têm o que contar.
+  const started = new Set(Object.keys(cards).map((k) => k.split('|')[0]));
+  const pending = index.filter((o) => started.has(o.id));
+  const fillCounts = () => {
+    const until = performance.now() + 12;
+    while (alive && pending.length && performance.now() < until) {
+      const op = pending.shift()!;
+      const c = countCards(getOpening(op), cards, today);
+      counts.set(op.id, c);
+      results.querySelector<HTMLElement>(`[data-count="${CSS.escape(op.id)}"]`)?.replaceWith(countLine(op, c));
+    }
+    if (alive && pending.length) window.setTimeout(fillCounts, 0);
+  };
+  window.setTimeout(fillCounts, 0);
 
   const results = h('ul', { class: 'grid op-grid', role: 'list' });
   const status = h('p', { class: 'muted', role: 'status' });
@@ -103,10 +121,25 @@ export const openingsListView: View = (root) => {
   });
   const favOnly = h('input', { type: 'checkbox', id: 'f-fav', checked: !!filter.onlyFavorites, onchange: () => ((filter.onlyFavorites = favOnly.checked), render()) });
 
+  function countLine(op: OpeningData, c: ReturnType<typeof countCards> | undefined): HTMLElement {
+    const pct = c?.total ? Math.round((c.learned / c.total) * 100) : 0;
+    return h(
+      'div',
+      { class: 'op-count', 'data-count': c || !started.has(op.id) ? undefined : op.id },
+      h(
+        'p',
+        { class: 'muted small' },
+        c
+          ? `${op.lines.length} variantes · ${c.learned}/${c.total} posições aprendidas${c.due ? ` · ${t('openings.due', { n: c.due })}` : ''}`
+          : `${op.lines.length} variantes${started.has(op.id) ? '' : ` · ${t('openings.notStarted')}`}`,
+      ),
+      h('div', { class: 'meter', role: 'progressbar', 'aria-label': `Progresso em ${op.name}`, 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('span', { style: `width:${pct}%` })),
+    );
+  }
+
   function card(op: OpeningData): HTMLLIElement {
-    const c = counts.get(op.id)!;
+    const c = counts.get(op.id);
     const hid = `op-${op.id}`;
-    const pct = c.total ? Math.round((c.learned / c.total) * 100) : 0;
     return h(
       'li',
       { class: 'card op-card' },
@@ -120,8 +153,7 @@ export const openingsListView: View = (root) => {
         h('span', { class: 'tag' }, t(`level.${op.level}`)),
       ),
       h('p', {}, op.idea),
-      h('p', { class: 'muted small' }, `${op.lines.length} variantes · ${c.learned}/${c.total} posições aprendidas${c.due ? ` · ${t('openings.due', { n: c.due })}` : ''}`),
-      h('div', { class: 'meter', role: 'progressbar', 'aria-label': `Progresso em ${op.name}`, 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('span', { style: `width:${pct}%` })),
+      countLine(op, c),
       h(
         'div',
         { class: 'actions btn-row', role: 'group', 'aria-labelledby': hid },
@@ -170,6 +202,9 @@ export const openingsListView: View = (root) => {
     results,
   );
   render();
+  return () => {
+    alive = false;
+  };
 };
 
 export const openingsReviewView: View = (root) => {
@@ -239,14 +274,17 @@ export const learnView: View = (root, [id]) => {
     },
   });
 
-  loadCatalog().then(
-    (c) => {
-      catalog = c;
-      refresh();
-    },
-    // O nome do catálogo ECO é um detalhe opcional: sem ele, a tela funciona normalmente.
-    () => undefined,
-  );
+  // O nome do catálogo ECO é um detalhe opcional: carrega depois da tela pronta e, se falhar,
+  // a tela funciona normalmente.
+  const catalogTimer = window.setTimeout(() => {
+    loadCatalog().then(
+      (c) => {
+        catalog = c;
+        refresh();
+      },
+      () => undefined,
+    );
+  }, 600);
 
   function goTo(target: OpeningNode, animate = false): void {
     const isChild = node.children.includes(target);
@@ -426,6 +464,7 @@ export const learnView: View = (root, [id]) => {
     if (target) goTo(target);
   } else refresh();
   return () => {
+    window.clearTimeout(catalogTimer);
     unbind();
     board.destroy();
   };
