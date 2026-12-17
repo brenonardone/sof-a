@@ -104,3 +104,36 @@ export function formatEval(l: EngineLine): string {
   const who = Math.abs(v) < 0.3 ? 'equilibrado' : v > 0 ? (v > 1.5 ? 'brancas bem melhor' : 'brancas um pouco melhor') : v < -1.5 ? 'pretas bem melhor' : 'pretas um pouco melhor';
   return `${s} (${who})`;
 }
+
+/** Arquivos do motor (o .js carrega o .wasm ao lado). */
+export function engineFiles(): string[] {
+  const js = engineUrl();
+  return [js, js.replace(/\.js$/, '.wasm')];
+}
+
+/** Mesmo nome do cache do service worker (vite.config.ts → runtimeCaching). */
+const ENGINE_CACHE = 'stockfish';
+
+/** O motor já está guardado para uso offline? */
+export async function isEngineCached(): Promise<boolean> {
+  if (typeof caches === 'undefined') return false;
+  try {
+    const cache = await caches.open(ENGINE_CACHE);
+    const hits = await Promise.all(engineFiles().map((u) => cache.match(new URL(u, location.href).href)));
+    return hits.every(Boolean);
+  } catch {
+    return false;
+  }
+}
+
+/** Baixa o motor e guarda no cache, para "Analisar posição" funcionar sem internet. */
+export async function cacheEngine(): Promise<void> {
+  if (typeof caches === 'undefined') throw new Error('Cache indisponível neste navegador');
+  const cache = await caches.open(ENGINE_CACHE);
+  for (const u of engineFiles()) {
+    const url = new URL(u, location.href).href;
+    const res = await fetch(url, { cache: 'no-cache' });
+    if (!res.ok) throw new Error(`Falha ao baixar ${url}: ${res.status}`);
+    await cache.put(url, res);
+  }
+}

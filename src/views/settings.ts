@@ -74,6 +74,38 @@ export const settingsView: View = (root) => {
   });
   const testBtn = h('button', { type: 'button', class: 'btn btn-ghost btn-sm', disabled: !s.sound, onclick: () => playSound('correct', true) }, icon('volume', 18), t('settings.soundTest'));
 
+  // Motor offline: confere se já está guardado e oferece o download.
+  const engineStatus = h('span', { class: 'muted small', role: 'status' });
+  const engineBtn = h(
+    'button',
+    {
+      type: 'button',
+      class: 'btn btn-ghost',
+      onclick: async () => {
+        engineBtn.disabled = true;
+        engineStatus.textContent = t('engine.downloading');
+        const { cacheEngine } = await import('../engine/stockfish');
+        try {
+          await cacheEngine();
+          engineStatus.textContent = t('engine.cached');
+          engineBtn.hidden = true;
+        } catch (err) {
+          console.error(err);
+          engineStatus.textContent = t('engine.downloadFailed');
+          engineBtn.disabled = false;
+        }
+      },
+    },
+    icon('download', 18),
+    t('engine.download'),
+  );
+  void import('../engine/stockfish').then(async ({ isEngineCached }) => {
+    if (await isEngineCached()) {
+      engineStatus.textContent = t('engine.cached');
+      engineBtn.hidden = true;
+    }
+  });
+
   const section = (id: string, title: string, ...children: (Node | null)[]) =>
     h('section', { class: 'card settings-section', 'aria-labelledby': `sec-${id}`, 'data-section': id }, h('h2', { id: `sec-${id}` }, title), ...children);
 
@@ -164,6 +196,12 @@ export const settingsView: View = (root) => {
         ...[30, 60, 120].map((n) => [n as Settings['timer'], t('settings.timerSec', { n })] as [Settings['timer'], string]),
       ]),
       checkbox('adaptive', t('settings.adaptive')),
+    ),
+    section(
+      'offline',
+      t('settings.offline'),
+      h('p', { class: 'setting small' }, t('engine.offlineText')),
+      h('div', { class: 'setting btn-row' }, engineBtn, engineStatus),
     ),
     section(
       'dados',
