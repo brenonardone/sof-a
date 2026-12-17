@@ -1,0 +1,4 @@
+# Quem revisa cada parte do projeto. O GitHub pede revisão automaticamente nos PRs.
+*                   @brenonardone
+/data/              @brenonardone
+/.github/workflows/ @brenonardone

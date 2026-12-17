@@ -1,0 +1,20 @@
+name: Ideia ou melhoria
+description: Sugira uma função nova ou uma melhoria
+title: '[ideia] '
+labels: [ideia]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Que problema isso resolve?
+      description: Ex.: "Quero treinar só as posições em que erro com as pretas".
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Como você imagina?
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas que você considerou

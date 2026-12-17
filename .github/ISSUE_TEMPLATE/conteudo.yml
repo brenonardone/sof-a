@@ -1,0 +1,31 @@
+name: Conteúdo de xadrez
+description: Abertura, variante, armadilha, puzzle, mestre ou partida (nova ou com erro)
+title: '[conteúdo] '
+labels: [conteúdo]
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options: [Abertura ou variante, Armadilha, Puzzle, Mestre, Partida, Glossário, Outro]
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que adicionar ou corrigir
+      description: Para lances, use PGN (ex. 1. e4 e5 2. Nf3 Nc6 3. Bc4).
+    validations:
+      required: true
+  - type: textarea
+    id: fonte
+    attributes:
+      label: Fonte
+      description: Fatos históricos só entram com fonte verificável (livro, base de partidas, FIDE…).
+  - type: checkboxes
+    id: licenca
+    attributes:
+      label: Licença
+      options:
+        - label: O texto é meu ou de domínio público (não copiei de livro ou site com direitos autorais).
+          required: true

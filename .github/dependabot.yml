@@ -1,0 +1,35 @@
+# Atualizações automáticas de dependências (abre PRs agrupados, uma vez por semana).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: '06:23'
+      timezone: America/Sao_Paulo
+    open-pull-requests-limit: 5
+    labels: [dependências]
+    commit-message:
+      prefix: 'deps'
+    groups:
+      # Ferramentas de desenvolvimento juntas, para não lotar a fila de PRs.
+      ferramentas:
+        dependency-type: development
+        update-types: [minor, patch]
+      app:
+        dependency-type: production
+        update-types: [minor, patch]
+    ignore:
+      # O Playwright precisa da mesma versão do navegador instalado no CI e no ambiente de testes.
+      - dependency-name: '@playwright/test'
+        update-types: [version-update:semver-minor]
+      - dependency-name: playwright-core
+        update-types: [version-update:semver-minor]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    labels: [dependências]
+    commit-message:
+      prefix: 'ci'

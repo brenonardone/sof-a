@@ -1,0 +1,51 @@
+name: Algo não funciona
+description: Relate um erro no app (tela quebrada, lance aceito errado, progresso perdido…)
+title: '[bug] '
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Obrigado por avisar! Quanto mais detalhes, mais rápido dá para corrigir.
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu?
+      description: E o que você esperava que acontecesse.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: |
+        1. Abra Aberturas → Italiana → Treinar
+        2. Jogue Cf3
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: tela
+    attributes:
+      label: Endereço da tela
+      description: O que aparece depois do # na barra de endereço (ex. #/taticas/fork/iniciante).
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Sofía
+      description: Em Ajustes → Sobre.
+  - type: dropdown
+    id: aparelho
+    attributes:
+      label: Aparelho
+      options: [Celular Android, iPhone ou iPad, Computador Windows, Computador Mac, Computador Linux, Outro]
+  - type: input
+    id: navegador
+    attributes:
+      label: Navegador e versão
+      placeholder: Chrome 140, Safari 18…
+  - type: checkboxes
+    id: a11y
+    attributes:
+      label: Acessibilidade
+      options:
+        - label: Uso leitor de tela, navegação só por teclado ou outra tecnologia assistiva
