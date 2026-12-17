@@ -86,7 +86,7 @@ describe('Store: nunca perder dados', () => {
   it('guarda o conteúdo ilegível antes de recomeçar', () => {
     const mem = mem2({ [KEY]: '{isso não é json' });
     const s = new Store(mem);
-    expect(s.state.version).toBe(2);
+    expect(s.state.version).toBe(3);
     expect(mem.data.get(CORRUPT_KEY)).toBe('{isso não é json');
     const seen: string[] = [];
     s.onProblem((p) => seen.push(p));
@@ -135,5 +135,67 @@ describe('Store: nunca perder dados', () => {
 
   it('rejeita arquivo que não é JSON com mensagem clara', () => {
     expect(() => Store.parseImport('não é json')).toThrow('o arquivo não é um JSON válido');
+  });
+});
+
+import { inspectState, migrate } from '../src/core/storage';
+
+describe('validação do progresso (schema)', () => {
+  it('descarta só os itens inválidos e conta quantos foram', () => {
+    const r = inspectState({
+      version: 3,
+      openingCards: {
+        ok: { ef: 2.5, interval: 1, reps: 1, lapses: 0, due: '2026-12-01' },
+        ruim: { ef: 'x' },
+      },
+      activity: { '2026-12-01': { puzzles: 3, puzzlesOk: 2, moves: 0, movesOk: 0 }, '2026-12-02': { puzzles: -1 } },
+      favorites: ['italiana', 42],
+      settings: { theme: 'dark', goalMinutes: 15, volume: 3 },
+      rating: { value: 'muito' },
+    });
+    expect(Object.keys(r.state.openingCards)).toEqual(['ok']);
+    expect(Object.keys(r.state.activity)).toEqual(['2026-12-01']);
+    expect(r.state.favorites).toEqual(['italiana']);
+    expect(r.state.settings.theme).toBe('dark');
+    expect(r.state.settings.goalMinutes).toBe(10);
+    expect(r.state.settings.volume).toBe(0.6);
+    expect(r.state.rating.value).toBe(1200);
+    expect(r.dropped).toBe(6);
+  });
+
+  it('recusa arquivos de outro app, sem versão ou de versão futura', () => {
+    expect(() => inspectState({ app: 'outro', version: 2 })).toThrow('não é um progresso');
+    expect(() => inspectState({ foo: 1 })).toThrow('formato de progresso desconhecido');
+    expect(() => inspectState({ version: 99 })).toThrow('mais nova');
+    expect(() => inspectState([])).toThrow('não é um progresso');
+  });
+
+  it('migra em cadeia v1 → v2 → v3 sem perder dados', () => {
+    const v1 = { version: 1, settings: { board: 'blue' }, activity: { '2026-01-05': { puzzles: 1, puzzlesOk: 1, moves: 0, movesOk: 0 } } };
+    const m = migrate(v1);
+    expect(m.version).toBe(3);
+    const s = inspectState(v1).state;
+    expect(s.settings.board).toBe('graphite');
+    expect(s.activity['2026-01-05'].puzzles).toBe(1);
+    // Quem já tinha atividade não vê a apresentação inicial de novo.
+    expect(s.profile).toEqual({ goal: 'tudo', at: '2026-01-05' });
+  });
+
+  it('estado novo começa sem apresentação feita', () => {
+    expect(inspectState({ version: 2 }).state.profile).toBeUndefined();
+    expect(inspectState({ version: 3 }).state.achievements).toEqual({});
+  });
+
+  it('exportar e importar devolve o mesmo progresso', () => {
+    const a = new Store(undefined);
+    a.update((st) => {
+      st.favorites = ['londres'];
+      st.activity['2026-12-10'] = { puzzles: 5, puzzlesOk: 4, moves: 2, movesOk: 1, seconds: 300 };
+      st.achievements['primeiro-puzzle'] = '2026-12-10';
+    });
+    const back = Store.parseImport(a.exportJson());
+    expect(back.favorites).toEqual(['londres']);
+    expect(back.activity['2026-12-10'].seconds).toBe(300);
+    expect(back.achievements['primeiro-puzzle']).toBe('2026-12-10');
   });
 });

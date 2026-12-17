@@ -12,6 +12,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "e2e": "playwright test --trace off",
     "lint": "eslint . && tsc --noEmit",
     "puzzles": "node scripts/build-puzzles.mjs",
     "openings": "node scripts/build-openings.mjs",
@@ -23,11 +25,15 @@
   "dependencies": {
     "chess.js": "^1.4.0",
     "chessground": "^9.2.1",
-    "lucide": "^1.93.0"
+    "lucide": "^1.93.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.63.0",
     "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.17.0",
     "globals": "^17.15.0",
     "jsdom": "^31.3.0",

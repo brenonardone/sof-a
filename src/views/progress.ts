@@ -212,13 +212,14 @@ export const progressView: View = (root) => {
     try {
       if (file.size > 20 * 1024 * 1024) throw new Error('arquivo grande demais');
       const text = await file.text();
-      const next = Store.parseImport(text);
+      const { state: next, dropped } = Store.inspectImport(text);
       const ok = await confirmAction({
         title: t('progress.importTitle'),
         message: h(
           'div',
           {},
           h('p', {}, t('progress.importSummary', { puzzles: Object.keys(next.puzzles).length, cards: Object.keys(next.openingCards).length, days: Object.keys(next.activity).length })),
+          dropped ? h('p', { class: 'small' }, t('progress.importDropped', { n: dropped })) : null,
           h('p', {}, t('progress.importWarn')),
         ),
         confirm: t('progress.importConfirm'),

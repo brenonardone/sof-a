@@ -2,6 +2,22 @@ import type { Card } from './srs';
 import type { DateStr } from './dates';
 import type { Level } from './puzzles';
 import type { OpeningData } from './openings';
+import {
+  cardSchema,
+  customOpeningSchema,
+  dailySchema,
+  dateStr,
+  dayActivitySchema,
+  lastSchema,
+  puzzleRecordSchema,
+  ratingSchema,
+  tallySchema,
+  trailProgressSchema,
+  validList,
+  validOr,
+  validRecord,
+  z,
+} from './schema';
 
 export interface Settings {
   theme: 'auto' | 'light' | 'dark';
@@ -21,7 +37,15 @@ export interface Settings {
   timer: 0 | 30 | 60 | 120;
   /** Puzzles no nível adaptativo (pelo rating) em vez do nível fixo. */
   adaptive: boolean;
+  /** Sons de lance, captura, xeque, acerto e erro. Desligados por padrão. */
+  sound: boolean;
+  /** Volume dos sons, de 0 a 1. */
+  volume: number;
+  /** Meta semanal: dias de estudo por semana. */
+  weeklyDays: 3 | 5 | 7;
 }
+
+export type StudyGoal = 'aberturas' | 'taticas' | 'tudo';
 
 export interface PuzzleRecord {
   attempts: number;
@@ -47,7 +71,7 @@ export interface Tally {
 }
 
 export interface AppState {
-  version: 2;
+  version: 3;
   settings: Settings;
   /** Cartões de abertura, chave "idDaAbertura|fen". */
   openingCards: Record<string, Card>;
@@ -62,6 +86,10 @@ export interface AppState {
   trails: Record<string, { start: DateStr; done: number[] }>;
   masters: { quiz: Record<string, number>; style?: string };
   daily?: { date: DateStr; level: Level; ids: string[]; results: Record<string, boolean> };
+  /** Respostas do primeiro acesso. Ausente = mostrar a apresentação. */
+  profile?: { goal: StudyGoal; at: DateStr };
+  /** Conquistas desbloqueadas (id → data). */
+  achievements: Record<string, DateStr>;
 }
 
 export const STORAGE_KEY = 'sofia:v1';
@@ -71,7 +99,7 @@ export const BACKUP_KEY = 'sofia:backup';
 export const CORRUPT_KEY = 'sofia:corrompido';
 
 export type StoreProblem = 'save-failed' | 'recovered-corrupt';
-export const CURRENT_VERSION = 2;
+export const CURRENT_VERSION = 3;
 
 export function defaultSettings(): Settings {
   return {
@@ -88,12 +116,15 @@ export function defaultSettings(): Settings {
     goalMinutes: 10,
     timer: 0,
     adaptive: false,
+    sound: false,
+    volume: 0.6,
+    weeklyDays: 5,
   };
 }
 
 export function defaultState(): AppState {
   return {
-    version: 2,
+    version: 3,
     settings: defaultSettings(),
     openingCards: {},
     puzzles: {},
@@ -105,6 +136,7 @@ export function defaultState(): AppState {
     customOpenings: [],
     trails: {},
     masters: { quiz: {} },
+    achievements: {},
   };
 }
 
@@ -113,9 +145,9 @@ function isObject(v: unknown): v is Record<string, unknown> {
 }
 
 /** Converte nomes antigos de tabuleiro (v1: classic/blue/colorblind; v2.0: sage/slate/contrast). */
-function migrateSettings(raw: Record<string, unknown>): Partial<Settings> {
-  const out: Record<string, unknown> = { ...raw };
-  const board = raw.board;
+function migrateBoard(settings: Record<string, unknown>): Record<string, unknown> {
+  const out: Record<string, unknown> = { ...settings };
+  const board = settings.board;
   if (board === 'classic' || board === 'sage') out.board = 'moss';
   if (board === 'blue' || board === 'slate') out.board = 'graphite';
   if (board === 'contrast') {
@@ -126,37 +158,119 @@ function migrateSettings(raw: Record<string, unknown>): Partial<Settings> {
     out.board = 'graphite';
     out.cvd = true;
   }
-  return out as Partial<Settings>;
+  return out;
 }
 
-/** Valida, migra (v1 → v2) e completa um estado vindo do localStorage ou de um arquivo importado. */
-export function normalizeState(raw: unknown): AppState {
+/**
+ * Migrações em cadeia: cada uma leva da versão N para N+1, sem apagar nada.
+ * Para mudar o formato, aumente CURRENT_VERSION e acrescente a migração aqui.
+ */
+const MIGRATIONS: Record<number, (raw: Record<string, unknown>) => Record<string, unknown>> = {
+  // v1 → v2: tabuleiros novos; campos novos ganham valor padrão na validação.
+  1: (raw) => ({ ...raw, version: 2 }),
+  // v2 → v3: apresentação inicial. Quem já usava o app não precisa vê-la.
+  2: (raw) => {
+    const used = isObject(raw.activity) && Object.keys(raw.activity).length > 0;
+    return { ...raw, version: 3, profile: raw.profile ?? (used ? { goal: 'tudo', at: Object.keys(raw.activity as object).sort()[0] } : undefined) };
+  },
+};
+
+export function migrate(raw: Record<string, unknown>): Record<string, unknown> {
+  let cur = raw;
+  let v = Number(cur.version);
+  while (v < CURRENT_VERSION) {
+    const step = MIGRATIONS[v];
+    if (!step) throw new Error(`não sei converter a versão ${v}`);
+    cur = step(cur);
+    v = Number(cur.version);
+  }
+  return cur;
+}
+
+const settingsSchemas: { [K in keyof Settings]: z.ZodMiniType<Settings[K]> } = {
+  theme: z.enum(['auto', 'light', 'dark']),
+  contrast: z.boolean(),
+  board: z.enum(['moss', 'sand', 'graphite']),
+  cvd: z.boolean(),
+  pieces: z.enum(['normal', 'outlined']),
+  fontSize: z.enum(['normal', 'large', 'xlarge']),
+  reduceMotion: z.boolean(),
+  coords: z.boolean(),
+  announce: z.boolean(),
+  level: z.enum(['iniciante', 'intermediario', 'avancado']) as z.ZodMiniType<Level>,
+  goalMinutes: z.union([z.literal(5), z.literal(10), z.literal(20)]),
+  timer: z.union([z.literal(0), z.literal(30), z.literal(60), z.literal(120)]),
+  adaptive: z.boolean(),
+  sound: z.boolean(),
+  volume: z.number().check(z.gte(0), z.lte(1)),
+  weeklyDays: z.union([z.literal(3), z.literal(5), z.literal(7)]),
+};
+
+/** Cada ajuste é conferido sozinho: um valor inválido volta ao padrão sem afetar os outros. */
+function validSettings(raw: unknown): { value: Settings; dropped: number } {
+  const value = defaultSettings();
+  let dropped = 0;
+  if (!isObject(raw)) return { value, dropped: raw === undefined ? 0 : 1 };
+  const src = migrateBoard(raw);
+  for (const key of Object.keys(settingsSchemas) as (keyof Settings)[]) {
+    if (!(key in src)) continue;
+    const r = settingsSchemas[key].safeParse(src[key]);
+    if (r.success) (value as unknown as Record<string, unknown>)[key] = r.data;
+    else dropped++;
+  }
+  return { value, dropped };
+}
+
+export interface Inspected {
+  state: AppState;
+  /** Quantos itens inválidos foram descartados (o resto foi mantido). */
+  dropped: number;
+}
+
+/** Valida, migra e completa um estado vindo do localStorage ou de um arquivo importado. */
+export function inspectState(raw: unknown): Inspected {
   if (!isObject(raw)) throw new Error('arquivo não é um progresso do Sofía');
-  if (typeof raw.version === 'number' && raw.version > CURRENT_VERSION) throw new Error(`arquivo da versão ${raw.version}, mais nova que este app (${CURRENT_VERSION}): atualize o app`);
-  if (raw.version !== 1 && raw.version !== 2) throw new Error('formato de progresso desconhecido');
-  const base = defaultState();
-  const obj = <K extends keyof AppState>(k: K): AppState[K] => (isObject(raw[k]) ? (raw[k] as AppState[K]) : base[k]);
-  const arr = <K extends keyof AppState>(k: K): AppState[K] => (Array.isArray(raw[k]) ? (raw[k] as AppState[K]) : base[k]);
-  const settings = { ...base.settings, ...(isObject(raw.settings) ? migrateSettings(raw.settings) : {}) };
-  const valid: Settings['board'][] = ['moss', 'sand', 'graphite'];
-  if (!valid.includes(settings.board)) settings.board = 'moss';
-  const rating = isObject(raw.rating) && typeof raw.rating.value === 'number' ? (raw.rating as AppState['rating']) : base.rating;
-  return {
-    version: 2,
-    settings,
-    openingCards: obj('openingCards'),
-    puzzles: obj('puzzles'),
-    activity: obj('activity'),
-    themeStats: obj('themeStats'),
-    openingStats: obj('openingStats'),
-    rating,
-    favorites: arr('favorites'),
-    last: isObject(raw.last) ? (raw.last as AppState['last']) : undefined,
-    customOpenings: arr('customOpenings'),
-    trails: obj('trails'),
-    masters: isObject(raw.masters) ? { ...(raw.masters as AppState['masters']), quiz: isObject(raw.masters.quiz) ? (raw.masters.quiz as Record<string, number>) : {} } : base.masters,
-    daily: isObject(raw.daily) ? (raw.daily as AppState['daily']) : undefined,
+  if (raw.app !== undefined && raw.app !== 'sofia') throw new Error('arquivo não é um progresso do Sofía');
+  const version = raw.version;
+  if (typeof version !== 'number' || !Number.isInteger(version)) throw new Error('formato de progresso desconhecido');
+  if (version > CURRENT_VERSION) throw new Error(`arquivo da versão ${version}, mais nova que este app (${CURRENT_VERSION}): atualize o app`);
+  if (version < 1) throw new Error('formato de progresso desconhecido');
+  const m = migrate(raw);
+  let dropped = 0;
+  const take = <T>(c: { value: T; dropped: number }): T => {
+    dropped += c.dropped;
+    return c.value;
   };
+  const base = defaultState();
+  const masters = isObject(m.masters) ? m.masters : {};
+  const state: AppState = {
+    version: 3,
+    settings: take(validSettings(m.settings)),
+    openingCards: take(validRecord(m.openingCards, cardSchema)),
+    puzzles: take(validRecord(m.puzzles, puzzleRecordSchema)),
+    activity: take(validRecord(m.activity, dayActivitySchema)),
+    themeStats: take(validRecord(m.themeStats, tallySchema)),
+    openingStats: take(validRecord(m.openingStats, tallySchema)),
+    rating: take(validOr(m.rating, ratingSchema, base.rating)),
+    favorites: take(validList(m.favorites, z.string())),
+    last: take(validOr(m.last, z.optional(lastSchema), undefined)),
+    customOpenings: take(validList(m.customOpenings, customOpeningSchema)) as OpeningData[],
+    trails: take(validRecord(m.trails, trailProgressSchema)),
+    masters: {
+      quiz: take(validRecord(masters.quiz, z.number())),
+      style: take(validOr(masters.style, z.optional(z.string()), undefined)),
+    },
+    daily: take(validOr(m.daily, z.optional(dailySchema), undefined)) as AppState['daily'],
+    profile: take(validOr(m.profile, z.optional(z.object({ goal: z.enum(['aberturas', 'taticas', 'tudo']), at: dateStr })), undefined)),
+    achievements: take(validRecord(m.achievements, dateStr)),
+  };
+  if (state.masters.style === undefined) delete state.masters.style;
+  for (const k of ['last', 'daily', 'profile'] as const) if (state[k] === undefined) delete state[k];
+  return { state, dropped };
+}
+
+export function normalizeState(raw: unknown): AppState {
+  return inspectState(raw).state;
 }
 
 export interface KeyValueStore {
@@ -250,13 +364,18 @@ export class Store {
 
   /** Lê e valida um arquivo exportado, sem aplicar nada (para conferir antes de sobrescrever). */
   static parseImport(text: string): AppState {
+    return Store.inspectImport(text).state;
+  }
+
+  /** Como parseImport, mas também diz quantos itens inválidos foram ignorados. */
+  static inspectImport(text: string): Inspected {
     let raw: unknown;
     try {
       raw = JSON.parse(text);
     } catch {
       throw new Error('o arquivo não é um JSON válido');
     }
-    return normalizeState(raw);
+    return inspectState(raw);
   }
 
   /** Guarda uma cópia do progresso atual (para desfazer uma importação ou exclusão). */

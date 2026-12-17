@@ -233,6 +233,7 @@ const ptBR = {
   'progress.importTitle': 'Importar progresso?',
   'progress.importSummary': 'O arquivo tem {puzzles} puzzles resolvidos, {cards} posições de abertura e {days} dias de estudo.',
   'progress.importWarn': 'Isso substitui o progresso atual deste aparelho. Uma cópia de segurança será feita antes.',
+  'progress.importDropped': '{n} {n|item inválido será ignorado|itens inválidos serão ignorados}; o resto será mantido.',
   'progress.importConfirm': 'Substituir progresso',
   'progress.resetTitle': 'Apagar todo o progresso?',
   'progress.resetDo': 'Apagar tudo',
