@@ -1,0 +1,19 @@
+{
+  "id": "siciliana-kan",
+  "name": "Siciliana Kan (Paulsen)",
+  "eco": "B41–B43",
+  "side": "black",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "Com 4...a6 as pretas adiam o desenvolvimento dos cavalos e mantêm tudo flexível. A estrutura lembra uma Taimanov, mas o cavalo de b8 pode ir a d7 ou c6.",
+  "plan": ["Controlar b5 com ...a6 e jogar ...Qc7.", "Fianquetar ou jogar ...b5 e ...Bb7 contra e4.", "Romper com ...d5 quando o centro estiver estável."],
+  "mistakes": ["Deixar o desenvolvimento muito atrasado.", "Permitir a estrutura Maroczy (c4) sem um plano contra ela.", "Esquecer o ponto d6 quando a dama sai de d8."],
+  "structure": "Peões a6 e e6 com o peão d ainda em d7: estrutura elástica que pode virar ...d6 (Scheveningen) ou ...d5.",
+  "planOther": ["Montar o Maroczy com c4 e sufocar as pretas.", "Jogar Bd3, O-O e Qe2 com ataque lento.", "Atacar d6 e b5 quando as pretas avançarem."],
+  "catalog": ["Sicilian Defense: Kan Variation"],
+  "lines": [
+    {"name": "5.Bd3", "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 {A Kan: controla b5 e espera.} 5. Bd3 {O bispo defende e4.} 5... Bc5 6. Nb3 Ba7 {O bispo fica na diagonal a7–g1, mirando f2.} 7. O-O Nc6 8. Qe2 d6"},
+    {"name": "5.c4 (Maroczy)", "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 5. c4 {O Maroczy: controla d5 e b5.} 5... Nf6 6. Nc3 Bb4 {A cravada ataca e4.} 7. Bd3 Nc6 8. Nxc6 dxc6"},
+    {"name": "5.Nc3", "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 5. Nc3 Qc7 6. Bd3 Nf6 7. O-O Bc5 8. Nb3 Be7"}
+  ]
+}

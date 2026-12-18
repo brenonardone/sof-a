@@ -1,0 +1,20 @@
+{
+  "id": "siciliana-sveshnikov",
+  "name": "Siciliana Sveshnikov",
+  "eco": "B33",
+  "side": "black",
+  "level": "avancado",
+  "group": "e4",
+  "idea": "As pretas jogam ...e5 cedo e aceitam a casa d5 fraca em troca de atividade das peças e do par de bispos. É uma defesa dinâmica, usada por Carlsen e Kramnik.",
+  "plan": ["Expulsar o cavalo com ...e5 e jogar ...a6 e ...b5.", "Trocar o bispo de casas pretas com ...Bg5 para aliviar d5.", "Atacar com ...f5 e abrir a coluna f."],
+  "mistakes": ["Deixar o cavalo branco ficar para sempre em d5.", "Esquecer o peão d6 atrasado no final.", "Jogar ...f5 sem preparação e abrir o próprio rei."],
+  "structure": "Peões pretos em d6, e5 e f7: a casa d5 é o grande buraco, mas as pretas ganham espaço e jogo ativo no flanco do rei.",
+  "planOther": ["Ocupar d5 com o cavalo e não deixá-lo ser trocado.", "Atacar o peão b5 com a4.", "Trocar peças e levar a partida a um final contra o peão d6."],
+  "catalog": ["Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation"],
+  "lines": [
+    {"name": "Principal 9.Bxf6", "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 {A Sveshnikov: ganha tempo sobre o cavalo.} 6. Ndb5 d6 7. Bg5 a6 8. Na3 b5 9. Bxf6 gxf6 {Peões dobrados, mas o par de bispos e controle de casas centrais.} 10. Nd5 f5"},
+    {"name": "9.Nd5", "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 6. Ndb5 d6 7. Bg5 a6 8. Na3 b5 9. Nd5 {O cavalo ocupa a casa-chave.} 9... Be7 10. Bxf6 Bxf6 11. c3 O-O 12. Nc2 Bg5"},
+    {"name": "7.Nd5", "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 6. Ndb5 d6 7. Nd5 {Ocupa d5 logo e evita a teoria principal.} 7... Nxd5 8. exd5 Nb8 {O cavalo recua para d7 e prepara ...a6.} 9. c4 a6"},
+    {"name": "6.Nf5", "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 6. Nf5 {Linha rara: o cavalo ameaça d6.} 6... d5 {Contra-golpe central.} 7. exd5 Bxf5 8. dxc6 bxc6"}
+  ]
+}

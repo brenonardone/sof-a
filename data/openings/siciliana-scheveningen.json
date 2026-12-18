@@ -1,0 +1,20 @@
+{
+  "id": "siciliana-scheveningen",
+  "name": "Siciliana Scheveningen",
+  "eco": "B80–B85",
+  "side": "black",
+  "level": "avancado",
+  "group": "e4",
+  "idea": "As pretas montam o pequeno centro d6–e6: uma muralha que controla d5 e e5. A posição é sólida e cheia de contra-ataque, mas exige cuidado com o Ataque Keres (g4).",
+  "plan": ["Pequeno centro d6–e6, ...a6, ...Qc7 e ...Be7.", "Contra-atacar na ala da dama com ...b5.", "Romper com ...d5 ou ...e5 no momento certo."],
+  "mistakes": ["Rocar pequeno cedo demais contra g4–g5.", "Ficar passivo e deixar as brancas avançarem f4–f5.", "Esquecer o ponto e6 depois de f5."],
+  "structure": "Peões d6 e e6 lado a lado: controlam as casas centrais, mas são um alvo para f4–f5 e e5.",
+  "planOther": ["Jogar o Ataque Keres com g4 cedo.", "Avançar f4 e f5 para atacar e6.", "Roque grande e avalanche de peões no flanco do rei."],
+  "catalog": ["Sicilian Defense: Scheveningen Variation"],
+  "lines": [
+    {"name": "Keres 6.g4", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e6 {A Scheveningen: pequeno centro d6–e6.} 6. g4 {O Ataque Keres: expulsa o cavalo de f6 já.} 6... h6 {Segura o avanço g5.} 7. h4 Nc6 8. Rg1 d5 {Contra-golpe central: a resposta clássica ao ataque de flanco.}"},
+    {"name": "Clássica 6.Be2", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e6 6. Be2 Be7 7. O-O O-O 8. f4 Nc6 9. Be3 a6 10. a4 Qc7 {Posição tradicional de manobras.}"},
+    {"name": "6.Be3", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e6 6. Be3 a6 7. f3 b5 {Expansão na ala da dama.} 8. g4 h6 9. Qd2 Nbd7 10. O-O-O Bb7"},
+    {"name": "6.f4", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e6 6. f4 {Prepara e5.} 6... a6 7. Be2 Qc7 8. O-O Be7 9. Kh1 O-O 10. a4 Nc6"}
+  ]
+}

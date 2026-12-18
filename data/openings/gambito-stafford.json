@@ -1,0 +1,24 @@
+{
+  "id": "gambito-stafford",
+  "name": "Gambito Stafford",
+  "eco": "C42",
+  "side": "black",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "Na Petrov, as pretas entregam o peão e5 com 3...Nc6 em troca de desenvolvimento rápido e armadilhas. É duvidoso contra quem conhece, mas muito eficaz em partidas rápidas.",
+  "plan": ["Recapturar com ...dxc6 e abrir as linhas para os bispos.", "Mirar f2 com ...Bc5 e ...Ng4.", "Aproveitar qualquer descuido em f2 ou no roque branco."],
+  "mistakes": ["Jogar o gambito contra quem responde com calma (d3, Nc3, Be2).", "Esquecer que está um peão atrás quando o ataque acaba.", "Atacar com a dama sozinha."],
+  "structure": "Depois de ...dxc6 as pretas ficam com peões dobrados na coluna c e colunas d e e abertas para as peças.",
+  "planOther": ["Defender e4 com d3 ou Nc3 e não cair em armadilhas em f2.", "Trocar peças: no final o peão a mais pesa.", "Rocar cedo e manter o cavalo de f3 bem defendido."],
+  "catalog": ["Russian Game: Stafford Gambit"],
+  "lines": [
+    {"name": "4.Nxc6 dxc6 5.d3", "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 {O gambito: entrega o peão por desenvolvimento.} 4. Nxc6 dxc6 {Recaptura para o lado do centro e abre a diagonal do bispo c8.} 5. d3 {Resposta calma: defende e4.} 5... Bc5 {Mira f2. [%cal Gc5f2]} 6. Be2 h5 {Ideia típica: ...Ng4 com o peão h apoiando.} 7. c3 Qe7"},
+    {"name": "5.Nc3", "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 {Defende e4 com uma peça.} 5... Bc5 6. Be2 h5 {Prepara ...Ng4 e ...Qd4.} 7. d3 Ng4"},
+    {"name": "5.e5", "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 {Expulsa o cavalo.} 5... Ne4 {O cavalo vai para o centro, mirando f2.} 6. d4 {A defesa correta: o peão fecha a diagonal do bispo c5.} 6... Qh4 {Ameaça mate em f2.} 7. g3 {Expulsa a dama.} 7... Nxg3"},
+    {"name": "4.Nf3", "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nf3 {Recusa a troca e mantém o peão.} 4... Nxe4 {Recupera o peão.} 5. Qe2 {Crava o cavalo na coluna e.} 5... Qe7 6. d3 Nf6 7. Bg5 {Tudo igual: as brancas devolveram o peão sem problemas.} 7... d5"}
+  ],
+  "traps": [
+    {"name": "Mate do Oh No My Queen", "side": "black", "summary": "Se as brancas cravam o cavalo com 6.Bg5, as pretas jogam ...Nxe4 assim mesmo: se a dama for capturada, o bispo de c5 e o de c8 dão mate.", "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Bg5 {Parece desenvolver e cravar o cavalo...} 6... Nxe4 {...mas o cavalo pula assim mesmo.} 7. Bxd8 {A dama cai.} 7... Bxf2+ {Xeque.} 8. Ke2 Bg4# {Mate: o bispo de c8 fecha o rei. [%cal Gg4e2]}"},
+    {"name": "A dama perdida em d1", "side": "black", "summary": "Depois de 5.e5 Ne4, o lance natural 6.d3 perde: se as brancas capturam o cavalo, os bispos dão xeques em sequência e a dama branca cai.", "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4 6. d3 {Parece expulsar o cavalo...} 6... Bc5 {...mas o cavalo nem precisa fugir: o bispo mira f2.} 7. dxe4 Bxf2+ {Xeque que tira o rei de perto da dama.} 8. Ke2 Bg4+ {Xeque descoberto pela coluna d: a dama de d1 está atacada pela dama preta. [%cal Gd8d1]} 9. Kxf2 Qxd1 {As pretas ganham a dama.}"}
+  ]
+}

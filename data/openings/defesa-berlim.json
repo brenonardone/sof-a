@@ -1,0 +1,20 @@
+{
+  "id": "defesa-berlim",
+  "name": "Defesa Berlim",
+  "eco": "C65–C67",
+  "side": "black",
+  "level": "avancado",
+  "group": "e4",
+  "idea": "Contra a Ruy López, as pretas jogam 3...Nf6 e atacam e4. A linha principal leva a um final sem damas muito sólido, famoso no match de 2000 entre Kramnik e Kasparov.",
+  "plan": ["Atacar e4 com ...Nf6 e recapturar com ...Nxe4.", "No final sem damas, usar o par de bispos.", "Levar o rei para e8–c8 e montar uma fortaleza."],
+  "mistakes": ["Ficar com o rei no centro e deixar a torre de e1 entrar.", "Avançar peões no flanco do rei e criar fraquezas.", "Jogar passivo no final e deixar a maioria branca avançar."],
+  "structure": "No final da Berlim, as brancas têm maioria de peões no flanco do rei (4 contra 3) e as pretas têm peões dobrados na coluna c, mas o par de bispos.",
+  "planOther": ["Avançar a maioria do flanco do rei com f4 e g4.", "Usar a casa e5 para o peão e pressionar f7.", "Trocar um bispo preto para tirar o par de bispos."],
+  "catalog": ["Ruy Lopez: Berlin Defense"],
+  "lines": [
+    {"name": "Final da Berlim", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 {A Berlim: ataca e4 em vez de jogar ...a6.} 4. O-O Nxe4 {Toma o peão: as brancas recuperam com d4.} 5. d4 Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 {O famoso final sem damas: o rei preto fica em d8, mas a posição é muito sólida.}"},
+    {"name": "Anti-Berlim 4.d3", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. d3 {Evita o final e mantém as peças.} 4... Bc5 {O bispo ativo mira f2.} 5. c3 O-O 6. O-O d6 7. h3 Ne7"},
+    {"name": "5.Re1", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. Re1 {A torre ataca o cavalo.} 5... Nd6 6. Nxe5 Be7 7. Bf1 Nxe5 8. Rxe5 O-O"},
+    {"name": "4.Qe2", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. Qe2 {Defende e4 com a dama.} 4... Bc5 5. c3 O-O 6. O-O d6 7. Bxc6 bxc6"}
+  ]
+}

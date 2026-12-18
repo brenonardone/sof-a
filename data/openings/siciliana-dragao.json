@@ -1,0 +1,21 @@
+{
+  "id": "siciliana-dragao",
+  "name": "Siciliana Dragão",
+  "eco": "B70–B79",
+  "side": "black",
+  "level": "avancado",
+  "group": "e4",
+  "idea": "As pretas fianquetam o bispo em g7, que vira o 'dragão' na diagonal longa contra c3 e b2. As partidas costumam ser corridas de ataque com roques opostos.",
+  "plan": ["Bispo em g7, roque pequeno e ...Nc6.", "Abrir a coluna c com ...Rc8 e às vezes sacrificar a qualidade em c3.", "Avançar ...b5 e ...a5 contra o roque grande branco."],
+  "mistakes": ["Trocar o bispo de g7 sem necessidade.", "Atrasar o contra-ataque enquanto as brancas jogam h4–h5.", "Deixar o cavalo branco chegar a d5 com o bispo de f6 ainda no tabuleiro."],
+  "structure": "Peões pretos a7, b7, d6, e7, f7, g6, h7: o bispo de g7 é a peça-chave. As brancas costumam atacar com f3, g4 e h4.",
+  "planOther": ["Jogar o Ataque Iugoslavo: Be3, f3, Qd2, O-O-O e h4–h5.", "Trocar o bispo de g7 com Bh6.", "Abrir a coluna h para mate."],
+  "catalog": ["Sicilian Defense: Dragon Variation"],
+  "lines": [
+    {"name": "Iugoslavo 9.Bc4", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 {O Dragão: o bispo vai para a diagonal longa.} 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. Bc4 {O bispo pressiona f7 e controla d5.} 9... Bd7 10. O-O-O Rc8 11. Bb3 Ne5 {O cavalo vai a c4, mirando o roque branco.}"},
+    {"name": "Iugoslavo 9.O-O-O", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. O-O-O {Roca logo para não perder tempo.} 9... d5 {A ruptura central: abre o jogo antes do ataque branco.} 10. exd5 Nxd5 11. Nxc6 bxc6 12. Bd4"},
+    {"name": "Clássica 6.Be2", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 {Sistema tranquilo.} 6... Bg7 7. O-O O-O 8. Nb3 Nc6 9. Kh1 a5 {Ameaça ...a4 e ganha espaço na ala da dama.}"},
+    {"name": "Levenfish 6.f4", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 {Ameaça e5 logo.} 6... Nbd7 {Segura e5.} 7. Nf3 Qc7 8. Bd3 Bg7"},
+    {"name": "Fianqueto 6.g3", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 {Fianqueto: o bispo branco também na diagonal longa.} 6... Nc6 7. Nde2 Bg7 8. Bg2 O-O 9. O-O"}
+  ]
+}

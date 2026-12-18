@@ -1,0 +1,24 @@
+{
+  "id": "gambito-letao",
+  "name": "Gambito Letão",
+  "eco": "C40",
+  "side": "black",
+  "level": "avancado",
+  "group": "e4",
+  "idea": "As pretas respondem a 2.Nf3 com 2...f5, um contra-gambito muito agressivo. Elas abrem a coluna f para atacar, mas o próprio rei fica exposto.",
+  "plan": ["Trocar o peão f por e4 e abrir a coluna f para a torre.", "Desenvolver rápido com ...Nc6, ...Nf6 e ...Qf6.", "Atacar e4 e f2 antes que as brancas consolidem."],
+  "mistakes": ["Abrir a diagonal h5–e8 sem cuidar do xeque Qh5+.", "Perder tempo com a dama enquanto o rei está no centro.", "Jogar o gambito contra 3.Nxe5 sem conhecer as respostas."],
+  "structure": "Peão f das pretas trocado cedo: coluna f semiaberta e diagonal e8–h5 frágil. As brancas costumam ficar com centro e4/d4.",
+  "planOther": ["Capturar em e5 com o cavalo e ameaçar Qh5+.", "Desenvolver com Bc4 mirando g8 e f7.", "Abrir o centro com d4 enquanto o rei preto não está seguro."],
+  "catalog": ["Latvian Gambit"],
+  "lines": [
+    {"name": "3.Nxe5 Qf6", "pgn": "1. e4 e5 2. Nf3 f5 {O contra-gambito: ataca e4 já no segundo lance.} 3. Nxe5 {A resposta mais forte: ocupa o centro e ameaça Qh5+.} 3... Qf6 {Defende contra o xeque e contra-ataca o cavalo.} 4. d4 d6 {Expulsa o cavalo.} 5. Nc4 fxe4 {Abre a coluna f: é o que as pretas queriam.} 6. Nc3 Qg6 7. f3 Be7"},
+    {"name": "3.Nc3", "pgn": "1. e4 e5 2. Nf3 f5 3. Nc3 {Recusa a briga e só se desenvolve.} 3... fxe4 4. Nxe4 d5 {Toma o centro com ganho de tempo sobre o cavalo.} 5. Nxe5 dxe4 6. Qh5+ g6 7. Nxg6 hxg6"},
+    {"name": "3.Bc4", "pgn": "1. e4 e5 2. Nf3 f5 3. Bc4 {Mira g8: o rei preto fica sem roque pequeno.} 3... fxe4 4. Nxe5 d5 {Contra-ataca o bispo e fecha a diagonal.} 5. Qh5+ g6 6. Nxg6 Nf6 {Desenvolve com ganho de tempo sobre a dama.} 7. Qe5+ Be7"},
+    {"name": "3.exf5", "pgn": "1. e4 e5 2. Nf3 f5 3. exf5 {Aceita o peão.} 3... e4 {Ganha espaço e expulsa o cavalo.} 4. Ne5 Nf6 5. Be2 d6 6. Bh5+ Ke7 {O rei vai para e7: estranho, mas seguro nessa posição.} 7. Nf7 Qe8"},
+    {"name": "3.d4", "pgn": "1. e4 e5 2. Nf3 f5 3. d4 {Abre o centro.} 3... fxe4 4. Nxe5 Nf6 5. Bg5 d6 {Expulsa o cavalo.} 6. Nc3 dxe5 7. dxe5 Qxd1+"}
+  ],
+  "traps": [
+    {"name": "O xeque em h5", "side": "white", "summary": "Se as pretas tomam e4 com o peão f sem pensar na diagonal, a dama entra com xeque em h5 e ganha material.", "pgn": "1. e4 e5 2. Nf3 f5 3. Nxe5 fxe4 {Gula: abre a diagonal do rei.} 4. Qh5+ {Xeque: a única defesa é ...g6.} 4... g6 5. Nxg6 {O cavalo ataca a torre de h8.} 5... Nf6 6. Qh4 {A dama segura o cavalo e ataca f6.} 6... hxg6 7. Qxh8 {As brancas ganham a torre.}"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "siciliana-najdorf",
+  "name": "Siciliana Najdorf",
+  "eco": "B90–B99",
+  "side": "black",
+  "level": "avancado",
+  "group": "e4",
+  "idea": "Com 5...a6 as pretas controlam b5 e guardam a opção de ...e5 ou ...e6. É a defesa mais estudada do xadrez: flexível, rica em contra-ataque e favorita de Fischer e Kasparov.",
+  "plan": ["Controlar b5 com ...a6 e expandir com ...b5 e ...Bb7.", "Escolher a estrutura: ...e5 (casa d5 vigiada) ou ...e6 (Scheveningen).", "Pressionar a coluna c com ...Rc8 e ...Qc7, às vezes com o sacrifício ...Rxc3."],
+  "mistakes": ["Demorar o desenvolvimento por causa do ...a6.", "Deixar a casa d5 para um cavalo branco depois de ...e5.", "Rocar no mesmo lado em que as brancas atacam com peões."],
+  "structure": "Com ...e5, as pretas ficam com peão atrasado em d6 e a casa d5 enfraquecida, mas ganham espaço e jogo de peças. Com ...e6, surge o pequeno centro d6–e6.",
+  "planOther": ["Atacar com g4–g5 e roque grande (Ataque Inglês).", "Ocupar d5 com um cavalo quando as pretas jogarem ...e5.", "Jogar Bg5 e f4 para quebrar com e5 e abrir o centro."],
+  "catalog": ["Sicilian Defense: Najdorf Variation"],
+  "lines": [
+    {"name": "6.Be3 e5 (Ataque Inglês)", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 {A Najdorf: controla b5 e prepara ...e5 ou ...b5.} 6. Be3 e5 {Ganha espaço e expulsa o cavalo.} 7. Nb3 Be6 {O bispo vigia d5. [%csl Gd5]} 8. f3 Be7 9. Qd2 O-O 10. O-O-O {Roques opostos: corrida de ataques.}"},
+    {"name": "6.Bg5 e6", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 {A linha mais afiada: prepara f4 e e5.} 6... e6 7. f4 Be7 8. Qf3 Qc7 9. O-O-O Nbd7 {Desenvolvimento cuidadoso antes do contra-ataque com ...b5.}"},
+    {"name": "6.Be2 e5 (Clássica)", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 {Sistema calmo, de manobras.} 6... e5 7. Nb3 Be7 8. O-O O-O 9. Be3 Be6 {Os dois lados disputam a casa d5.}"},
+    {"name": "6.Bc4 e6 (Fischer-Sozin)", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bc4 {O bispo mira e6 e f7.} 6... e6 {Fecha a diagonal.} 7. Bb3 b5 {Ganha espaço e ameaça ...b4.} 8. O-O Be7 9. Qf3 Qc7"},
+    {"name": "6.h3 e5", "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. h3 {Prepara g4 para atacar o cavalo de f6.} 6... e5 7. Nde2 h5 {Impede g4.} 8. g3 Be6"}
+  ]
+}
