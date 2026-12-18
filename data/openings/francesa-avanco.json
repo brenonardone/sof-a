@@ -1,0 +1,23 @@
+{
+  "id": "francesa-avanco",
+  "name": "Francesa: Variante do Avanço (com as brancas)",
+  "eco": "C02",
+  "side": "white",
+  "level": "iniciante",
+  "group": "e4",
+  "idea": "Com 3.e5 as brancas fecham o centro e ganham espaço no flanco do rei. O plano é segurar a cadeia de peões d4–e5 e atacar o roque preto.",
+  "plan": ["Segurar d4 com c3 e Nf3.", "Desenvolver com Bd3 ou Be2 e rocar pequeno.", "Atacar no flanco do rei aproveitando o espaço dado por e5."],
+  "mistakes": ["Deixar d4 cair por falta de defensores.", "Jogar Bd3 e perder o peão d4 com a armadilha ...Nxd4 seguida de Bb5+.", "Esquecer o contra-ataque ...f6 contra a ponta da cadeia."],
+  "structure": "Cadeia de peões brancos d4–e5 contra a cadeia preta d5–e6. As pretas atacam a base (d4) com ...c5; as brancas atacam no flanco do rei.",
+  "planOther": ["Atacar a base d4 com ...c5, ...Nc6 e ...Qb6.", "Quebrar a ponta e5 com ...f6.", "Trocar o bispo ruim de c8 com ...Bd7–b5."],
+  "catalog": ["French Defense: Advance Variation"],
+  "lines": [
+    {"name": "5...Qb6 6.a3", "pgn": "1. e4 e6 2. d4 d5 3. e5 {O Avanço: ganha espaço.} 3... c5 {Ataca a base da cadeia.} 4. c3 Nc6 5. Nf3 Qb6 {Pressiona d4 e b2.} 6. a3 {Prepara b4 e ganha espaço.} 6... c4 7. Nbd2 Na5 8. Rb1"},
+    {"name": "5...Qb6 6.Be2", "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. Be2 cxd4 7. cxd4 Nh6 {O cavalo vai a f5 para atacar d4.} 8. Nc3 Nf5 9. Na4 Qa5+"},
+    {"name": "5...Bd7", "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Bd7 {Prepara ...Qb6 e ...Rc8.} 6. Be2 Nge7 7. O-O Ng6 8. g3"},
+    {"name": "4...Qb6", "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Qb6 5. Nf3 Bd7 6. Be2 Bb5 {Troca o bispo ruim.} 7. O-O Bxe2 8. Qxe2"}
+  ],
+  "traps": [
+    {"name": "O xeque que ganha a dama", "side": "white", "summary": "Se as brancas jogam 6.Bd3 e as pretas tomam o peão d4 com o cavalo, o xeque Bb5+ descobre o ataque da dama branca contra a dama preta.", "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. Bd3 cxd4 7. cxd4 Nxd4 {Parece ganhar um peão...} 8. Nxd4 Qxd4 9. Bb5+ {Xeque descoberto: a dama de d1 ataca a dama de d4. [%cal Gd1d4]}"}
+  ]
+}

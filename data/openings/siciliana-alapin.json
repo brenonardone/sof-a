@@ -1,0 +1,21 @@
+{
+  "id": "siciliana-alapin",
+  "name": "Siciliana Alapin (2.c3)",
+  "eco": "B22",
+  "side": "white",
+  "level": "iniciante",
+  "group": "e4",
+  "idea": "Com 2.c3 as brancas preparam d4 com o apoio do peão e evitam a teoria da Siciliana aberta. O jogo é mais calmo e posicional, bom para quem quer um plano claro.",
+  "plan": ["Jogar d4 e, se as pretas trocarem, recapturar com o peão c.", "Desenvolver com Nf3, Bd3 ou Be2 e rocar pequeno.", "Explorar o centro forte ou jogar contra o peão isolado d5 das pretas."],
+  "mistakes": ["Deixar a dama ser incomodada por ...Qxd5 sem ganhar tempo com Nc3.", "Jogar e5 cedo demais e perder o peão.", "Esquecer que c3 tira a casa natural do cavalo b1."],
+  "structure": "Depois de d4 e cxd4, as brancas ficam com o centro d4–e4 ou com um peão isolado em d4. As pretas costumam mirar d4 com ...Nc6 e ...Bg4.",
+  "planOther": ["Atacar o centro já com 2...d5 ou 2...Nf6.", "Pressionar d4 com ...Nc6, ...Bg4 e ...Qd5.", "Trocar para um final em que o peão isolado branco é fraco."],
+  "catalog": ["Sicilian Defense: Alapin Variation"],
+  "lines": [
+    {"name": "2...Nf6", "pgn": "1. e4 c5 2. c3 {A Alapin: prepara d4.} 2... Nf6 {Ataca e4 já.} 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 {Ataca o peão e5.} 7. Bc4 Nb6 8. Bb5"},
+    {"name": "2...d5 3.exd5 Qxd5", "pgn": "1. e4 c5 2. c3 d5 {Contra-golpe central.} 3. exd5 Qxd5 4. d4 Nf6 5. Nf3 Bg4 {Pressiona d4 pela cravada.} 6. Be2 e6 7. O-O Nc6 8. h3"},
+    {"name": "2...e6", "pgn": "1. e4 c5 2. c3 e6 {Prepara ...d5 como numa Francesa.} 3. d4 d5 4. exd5 exd5 5. Nf3 Nc6 6. Bb5 Bd6 7. dxc5 Bxc5 8. O-O"},
+    {"name": "2...d6", "pgn": "1. e4 c5 2. c3 d6 3. d4 Nf6 4. Bd3 Nc6 5. Nf3 Bg4 {O bispo pressiona d4.} 6. d5 Ne5 7. Nxe5 Bxd1 8. Bb5+"},
+    {"name": "2...g6", "pgn": "1. e4 c5 2. c3 g6 3. d4 cxd4 4. cxd4 d5 {Ataca e4 antes que as brancas se desenvolvam.} 5. e5 Nc6 6. Nc3 Bg7 7. Bb5 Nh6"}
+  ]
+}

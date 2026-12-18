@@ -1,0 +1,19 @@
+{
+  "id": "siciliana-moscou",
+  "name": "Siciliana Moscou (3.Bb5+)",
+  "eco": "B51–B52",
+  "side": "white",
+  "level": "iniciante",
+  "group": "e4",
+  "idea": "Contra 2...d6, o xeque em b5 força trocas e evita a teoria da Najdorf e do Dragão. É simples, sólido e ótimo para quem joga 1.e4 sem querer decorar a Siciliana aberta.",
+  "plan": ["Trocar o bispo pelo bispo ou cavalo que cobre o xeque.", "Montar o centro com c3 e d4 ou com c4 (Maroczy).", "Rocar cedo e jogar com espaço."],
+  "mistakes": ["Recapturar com a dama e deixá-la ser incomodada.", "Jogar d4 cedo demais e entrar numa Siciliana aberta sem bispo.", "Esquecer que as pretas ficam com o par de bispos depois de ...Nd7."],
+  "structure": "Com c4 as brancas montam o Maroczy (e4 e c4), controlando d5. Com c3 e d4, ficam com um centro clássico.",
+  "planOther": ["Cobrir o xeque com ...Bd7 e trocar os bispos.", "Jogar ...Nd7 e manter o par de bispos.", "Contra-atacar o centro com ...Nf6 e ...g6."],
+  "catalog": ["Sicilian Defense: Canal Attack"],
+  "lines": [
+    {"name": "3...Bd7 4.Bxd7+ Qxd7", "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ {O xeque força uma decisão.} 3... Bd7 4. Bxd7+ Qxd7 5. c4 {O Maroczy: controle de d5.} 5... Nc6 6. Nc3 g6 7. d4 cxd4 8. Nxd4 Bg7"},
+    {"name": "3...Nd7", "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 {Mantém o par de bispos, mas fica mais passivo.} 4. d4 Nf6 5. Nc3 cxd4 6. Qxd4 e5 7. Qd3 h6 8. Nd2"},
+    {"name": "3...Nc6", "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ Nc6 4. O-O Bd7 5. Re1 Nf6 6. c3 a6 7. Bf1 Bg4 8. d3"}
+  ]
+}

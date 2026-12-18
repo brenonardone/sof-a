@@ -1,0 +1,23 @@
+{
+  "id": "nimzowitsch",
+  "name": "Defesa Nimzowitsch (1...Nc6)",
+  "eco": "B00",
+  "side": "black",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "As pretas respondem a 1.e4 com 1...Nc6, pressionando d4 e e5. É uma defesa rara, que leva a posições pouco estudadas.",
+  "plan": ["Pressionar d4 com ...Nc6 e ...Bg4.", "Jogar ...d5 ou ...e5 conforme o lance branco.", "Trocar o bispo de g4 pelo cavalo para enfraquecer d4."],
+  "mistakes": ["Deixar o cavalo ser expulso por d5 sem plano.", "Cair na armadilha do tipo Légal depois de ...Bg4 e d5.", "Ficar sem espaço no centro."],
+  "structure": "Depende da resposta: contra 2.d4 d5 3.e5 surge uma estrutura parecida com a Francesa do Avanço.",
+  "planOther": ["Ganhar espaço com d4 e d5.", "Fechar com e5 e jogar como na Francesa do Avanço.", "Jogar Nf3 e transpor para aberturas clássicas."],
+  "catalog": ["Nimzowitsch Defense"],
+  "lines": [
+    {"name": "2.Nf3 d6 3.d4 Nf6", "pgn": "1. e4 Nc6 {A Nimzowitsch: o cavalo pressiona d4.} 2. Nf3 d6 3. d4 Nf6 4. Nc3 Bg4 {Pressiona d4 pela cravada.} 5. Be3 e5 6. Bb5 exd4 7. Qxd4 Be7"},
+    {"name": "2.d4 d5 3.e5", "pgn": "1. e4 Nc6 2. d4 d5 3. e5 {Fecha o centro.} 3... Bf5 4. c3 e6 5. Nd2 f6 6. f4 Nh6 7. Ndf3 Qd7"},
+    {"name": "2.d4 d5 3.Nc3", "pgn": "1. e4 Nc6 2. d4 d5 3. Nc3 dxe4 4. d5 Ne5 5. f4 Ng6 6. Nxe4 Nf6 7. Bb5+ Bd7"},
+    {"name": "2.Nf3 e5", "pgn": "1. e4 Nc6 2. Nf3 e5 {Transpõe para as aberturas abertas.} 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. e5 Qe7 7. Qe2 Nd5"}
+  ],
+  "traps": [
+    {"name": "Mate de Légal à moda Nimzowitsch", "side": "white", "summary": "Um aviso: se as pretas jogam ...Bg4 e respondem a d5 com ...Ne5 sem cuidado, o cavalo entrega a dama e o mate aparece.", "pgn": "1. e4 Nc6 2. Nf3 d6 3. d4 Bg4 4. d5 Ne5 5. Nxe5 {Entrega a dama!} 5... Bxd1 6. Bb5+ c6 7. dxc6 Qc7 8. cxb7+ {Descoberto pelo bispo.} 8... Qc6 9. bxa8=Q#"}
+  ]
+}

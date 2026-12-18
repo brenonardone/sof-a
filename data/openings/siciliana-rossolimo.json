@@ -1,0 +1,20 @@
+{
+  "id": "siciliana-rossolimo",
+  "name": "Siciliana Rossolimo (3.Bb5)",
+  "eco": "B30–B31",
+  "side": "white",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "Contra 2...Nc6, o bispo vai a b5 e ameaça trocar o cavalo, dobrando os peões pretos. É sólida, evita a Siciliana aberta e é muito usada em alto nível.",
+  "plan": ["Trocar Bxc6 quando os peões dobrados ficarem fracos.", "Rocar cedo, jogar Re1 e c3 com d4.", "Em estruturas fechadas, jogar d3, h3 e Be3 contra o peão c5."],
+  "mistakes": ["Trocar em c6 sem motivo e dar o par de bispos de graça.", "Abrir o jogo quando as pretas têm dois bispos.", "Deixar o bispo de b5 ser preso por ...a6 e ...b5."],
+  "structure": "Depois de Bxc6 dxc6 as pretas ficam com peões dobrados em c6/c5 e as brancas com estrutura de peões melhor; em troca, as pretas têm o par de bispos.",
+  "planOther": ["Ficar com o par de bispos e abrir o jogo.", "Jogar ...g6, ...Bg7 e ...e5 com estrutura sólida.", "Atacar o bispo com ...a6 antes que ele troque."],
+  "catalog": ["Sicilian Defense: Nyezhmetdinov-Rossolimo Attack"],
+  "lines": [
+    {"name": "3...g6 4.Bxc6", "pgn": "1. e4 c5 2. Nf3 Nc6 3. Bb5 {A Rossolimo: ameaça trocar e dobrar os peões.} 3... g6 4. Bxc6 dxc6 {Recaptura para o centro e abre a coluna d.} 5. d3 Bg7 6. h3 Nf6 7. Nc3 O-O 8. Be3"},
+    {"name": "3...g6 4.O-O", "pgn": "1. e4 c5 2. Nf3 Nc6 3. Bb5 g6 4. O-O Bg7 5. Re1 e5 6. b4 {Um golpe típico: abre linhas na ala da dama.} 6... Nxb4 7. c3 Nc6 8. d4"},
+    {"name": "3...e6", "pgn": "1. e4 c5 2. Nf3 Nc6 3. Bb5 e6 4. O-O Nge7 {O cavalo vai a e7 para retomar em c6 com peça.} 5. Re1 a6 6. Bf1 d5 7. exd5 Nxd5 8. d4"},
+    {"name": "3...d6", "pgn": "1. e4 c5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bd7 5. Re1 Nf6 6. c3 a6 7. Bf1 Bg4 8. d3"}
+  ]
+}

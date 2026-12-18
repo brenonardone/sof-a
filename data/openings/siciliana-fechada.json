@@ -1,0 +1,20 @@
+{
+  "id": "siciliana-fechada",
+  "name": "Siciliana Fechada",
+  "eco": "B23–B26",
+  "side": "white",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "Com 2.Nc3 e g3, as brancas evitam abrir o centro e preparam um ataque lento no flanco do rei com f4. É um sistema de plano fixo, favorito de Spassky.",
+  "plan": ["Fianquetar com g3 e Bg2 e jogar d3.", "Avançar f4, Nf3 e O-O, depois f5 contra o roque preto.", "Usar a casa d5 para o cavalo quando possível."],
+  "mistakes": ["Abrir o centro cedo e perder o sentido do sistema.", "Deixar o bispo de g2 sem função depois de ...e5.", "Esquecer a expansão das pretas com ...b5–b4."],
+  "structure": "Peões brancos em e4, d3, g3 e f4: o centro fica fechado e as brancas atacam no flanco do rei. As pretas costumam jogar na ala da dama.",
+  "planOther": ["Fianquetar também e jogar ...Rb8 e ...b5–b4.", "Fechar o centro com ...e5 ou ...e6 e ...d6.", "Atacar a ala da dama enquanto as brancas jogam f4–f5."],
+  "catalog": ["Sicilian Defense: Closed Variation"],
+  "lines": [
+    {"name": "Principal com ...g6", "pgn": "1. e4 c5 2. Nc3 {A Siciliana Fechada: o cavalo apoia e4 e evita a abertura do centro.} 2... Nc6 3. g3 g6 4. Bg2 Bg7 5. d3 d6 6. Be3 e6 7. Qd2 Rb8 {As pretas atacam com ...b5.} 8. Nge2"},
+    {"name": "Com f4", "pgn": "1. e4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. d3 d6 6. f4 {Prepara f5 e o ataque.} 6... e6 7. Nf3 Nge7 8. O-O O-O 9. Be3"},
+    {"name": "Contra ...e6 e ...d5", "pgn": "1. e4 c5 2. Nc3 e6 3. g3 d5 {As pretas atacam o centro.} 4. exd5 exd5 5. Bg2 Nf6 6. d3 Be7 7. Nge2 O-O 8. O-O"},
+    {"name": "Contra ...a6", "pgn": "1. e4 c5 2. Nc3 a6 {Prepara ...b5.} 3. g3 b5 4. Bg2 Bb7 5. d3 e6 6. f4 d6 7. Nf3 Be7"}
+  ]
+}

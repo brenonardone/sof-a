@@ -1,0 +1,24 @@
+{
+  "id": "smith-morra",
+  "name": "Gambito Smith-Morra",
+  "eco": "B21",
+  "side": "white",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "As brancas entregam um peão com 3.c3 em troca de desenvolvimento rápido e colunas abertas. É um gambito perigoso em partidas rápidas e de clube.",
+  "plan": ["Desenvolver todas as peças: Nc3, Nf3, Bc4, O-O, Qe2 e Rd1.", "Usar as colunas c e d abertas para as torres.", "Atacar d6, f7 e e6 com sacrifícios como Nd5 e Bxe6."],
+  "mistakes": ["Recuperar o peão cedo e perder a iniciativa.", "Deixar as pretas completarem o desenvolvimento em paz.", "Esquecer a armadilha Siberiana com ...Nd4 contra a dama em e2."],
+  "structure": "Sem peões c e d brancos: colunas c e d abertas para as torres. As pretas ficam com um peão a mais e estrutura sólida.",
+  "planOther": ["Devolver o peão na hora certa para completar o desenvolvimento.", "Montar ...e6, ...a6, ...Nge7 e ...Ng6, estrutura difícil de quebrar.", "Recusar com 3...Nf6 ou 3...d5."],
+  "catalog": ["Sicilian Defense: Smith-Morra Gambit"],
+  "lines": [
+    {"name": "Aceito: ...Nc6 e ...d6", "pgn": "1. e4 c5 2. d4 cxd4 3. c3 {O gambito.} 3... dxc3 4. Nxc3 {Peão a menos, mas desenvolvimento rápido.} 4... Nc6 5. Nf3 d6 6. Bc4 e6 7. O-O Nf6 8. Qe2 Be7 9. Rd1 {A torre na coluna d mira d6.}"},
+    {"name": "Aceito: Siberiana ...Qc7", "pgn": "1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Qc7 7. O-O Nf6 8. Qe2 {Cuidado: com a dama em e2, ...Ng4 e ...Nd4 ficam perigosos.} 8... Ng4 9. Nb5 {A resposta certa: ataca a dama e vigia d6.} 9... Qb8 10. h3"},
+    {"name": "Aceito: ...e6 e ...Nge7", "pgn": "1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O Nge7 {O sistema moderno: o cavalo vai a g6.} 8. Bg5 h6 9. Be3"},
+    {"name": "Recusado 3...Nf6", "pgn": "1. e4 c5 2. d4 cxd4 3. c3 Nf6 {Recusa e transpõe para a Alapin.} 4. e5 Nd5 5. cxd4 d6 6. Nf3 Nc6 7. Bc4 Nb6 8. Bb5"},
+    {"name": "Recusado 3...d5", "pgn": "1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 Nc6 6. Nf3 Bg4 7. Nc3 Qd6 8. d5"}
+  ],
+  "traps": [
+    {"name": "Armadilha Siberiana", "side": "black", "summary": "Um aviso para as brancas: com a dama em e2, o salto ...Ng4 seguido de ...Nd4 ganha a dama ou dá mate em h2.", "pgn": "1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Qc7 7. O-O Nf6 8. Qe2 Ng4 {Ameaça mate em h2 com a dama e o cavalo. [%cal Gc7h2,Gg4h2]} 9. h3 {Parece defender...} 9... Nd4 {...mas o cavalo ataca a dama, e se ela sair aparece ...Qh2#.} 10. Nxd4 Qh2#"}
+  ]
+}
