@@ -1,0 +1,24 @@
+{
+  "id": "gambito-evans",
+  "name": "Gambito Evans",
+  "eco": "C51–C52",
+  "side": "white",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "As brancas entregam o peão de b4 para ganhar tempos com c3 e d4 e abrir o centro contra o rei preto. Foi a arma favorita de Morphy e voltou ao alto nível com Kasparov.",
+  "plan": ["Depois de ...Bxb4, jogar c3 e d4 com ganho de tempo sobre o bispo.", "Rocar cedo e abrir as colunas c e e contra o rei preto.", "Usar Qb3 e Ba3 para mirar f7 e impedir o roque pequeno.", "Preferir desenvolvimento e iniciativa a recuperar o peão."],
+  "mistakes": ["Recuperar o peão cedo demais e perder o ritmo do ataque.", "Esquecer que ...Nf6 ataca e4 depois de d4.", "Jogar Ng5 sem preparo: o cavalo volta e as pretas ganham tempo."],
+  "structure": "Centro aberto: as brancas trocam o peão b por peões em c3 e d4 e colunas abertas. Muitas vezes as pretas ficam com um peão a mais e as brancas com o centro e o desenvolvimento.",
+  "planOther": ["Aceitar e devolver o peão na hora certa (…d5) para terminar o desenvolvimento.", "Manter o bispo em a5 ou b6 pressionando d4.", "Rocar cedo: o maior perigo é o rei preso no centro."],
+  "catalog": ["Italian Game: Evans Gambit"],
+  "lines": [
+    {"name": "Aceito, 5...Ba5", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 {O gambito: o peão desvia o bispo e prepara c3 e d4 com ganho de tempo. [%cal Gb4c5]} 4... Bxb4 5. c3 {Ataca o bispo e prepara d4.} 5... Ba5 {A retirada mais sólida: mantém a cravada em c3.} 6. d4 {Abre o centro enquanto as pretas ainda não rocaram.} 6... exd4 7. O-O {Mais um peão pelo desenvolvimento.} 7... Nge7 8. cxd4 d5 {Devolver material para respirar: a ideia moderna das pretas.} 9. exd5 Nxd5 10. Ba3 {Impede o roque pequeno: o bispo mira f8. [%cal Ga3f8]} 10... Be6"},
+    {"name": "Aceito, 5...Bc5", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Bc5 6. d4 {O bispo é atacado de novo: as brancas ganham outro tempo.} 6... exd4 7. O-O d6 8. cxd4 Bb6 {O bispo recua mas continua mirando d4 e f2.} 9. Nc3 {Centro forte e todas as peças em jogo: essa é a compensação.} 9... Na5 {Quer trocar o bispo de c4.} 10. Bg5 f6 11. Bf4"},
+    {"name": "Aceito, 5...Be7", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Be7 {Recuo modesto, mas firme.} 6. d4 Na5 {Ataca o bispo de c4 para eliminar o atacante de f7.} 7. Be2 {Mantém o bispo e segura o centro.} 7... exd4 8. Qxd4 Nf6 9. e5 Nc6 10. Qh4 Nd5 11. Qg3 {A dama pressiona g7 e impede o roque tranquilo. [%cal Gg3g7]} 11... g6 12. O-O"},
+    {"name": "Defesa Lasker (6...d6 7.O-O Bb6)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Ba5 6. d4 d6 {Lasker: segura e5 em vez de capturar.} 7. O-O Bb6 8. dxe5 dxe5 9. Qxd8+ Nxd8 10. Nxe5 Be6 {Sem damas, a compensação branca diminui: as pretas ficam sólidas.}"},
+    {"name": "Recusado (4...Bb6)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bb6 {Recusa o gambito e deixa as brancas com o peão avançado.} 5. a4 {Ameaça a5, prendendo o bispo.} 5... a6 6. Nc3 Nf6 7. Nd5 {Troca o defensor e abre caminho para a5.} 7... Nxd5 8. exd5 Nd4 9. a5 Ba7 10. d6 {Rompe a estrutura preta e ganha espaço. [%cal Gd6c7]}"}
+  ],
+  "traps": [
+    {"name": "Sacrifício em f7", "side": "white", "summary": "Se as pretas jogam ...Nge7 e ...d5 sem cuidar de f7, o cavalo se sacrifica em f7 e a dama entra com xeque: o rei preto fica exposto e perde material.", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Ba5 6. d4 exd4 7. O-O Nge7 {Parece natural, mas o cavalo não defende mais f7 por f6.} 8. Ng5 {Dois atacantes em f7. [%cal Gg5f7,Gc4f7]} 8... d5 9. exd5 Nxd5 {O cavalo bloqueia o bispo... por pouco tempo.} 10. Nxf7 {Sacrifício: o rei é obrigado a sair.} 10... Kxf7 11. Qf3+ {Xeque e ataque ao cavalo cravado em d5: as brancas recuperam a peça com ataque decisivo. [%cal Gf3d5,Gc4d5]}"}
+  ]
+}

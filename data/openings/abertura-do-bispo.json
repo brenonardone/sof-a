@@ -1,0 +1,23 @@
+{
+  "id": "abertura-do-bispo",
+  "name": "Abertura do Bispo",
+  "eco": "C23–C24",
+  "side": "white",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "Com 2.Bc4 as brancas miram f7 e guardam a escolha do cavalo para depois. Pode virar uma Italiana tranquila ou o agudo Gambito Urusov.",
+  "plan": ["Contra ...Nf6, jogar d3 e um jogo lento tipo Italiana, ou d4 com o Gambito Urusov.", "Manter o bispo na diagonal a2–g8 apontando para f7.", "Rocar pequeno e preparar f4 em algumas linhas."],
+  "mistakes": ["Atacar f7 cedo demais com a dama sem apoio.", "Deixar e4 sem defesa contra ...Nxe4.", "Esquecer que ...d5 pode tirar o bispo da diagonal."],
+  "structure": "Varia: com d3 surge uma estrutura fechada de Italiana; com d4 (Urusov) o centro se abre e as brancas buscam ataque.",
+  "planOther": ["Atacar e4 com ...Nf6 logo cedo.", "Jogar ...c6 e ...d5 para ganhar o centro com tempo sobre o bispo.", "Trocar o bispo forte com ...Na5 ou ...Be6."],
+  "catalog": ["Bishop's Opening"],
+  "lines": [
+    {"name": "2...Nf6 3.d3", "pgn": "1. e4 e5 2. Bc4 {Mira f7 desde o início. [%cal Gc4f7]} 2... Nf6 3. d3 {Defende e4 e mantém tudo flexível.} 3... c6 {Prepara ...d5.} 4. Nf3 d5 5. Bb3 Bd6 6. Nc3 dxe4 7. Ng5 {Ataca f7 e e4 ao mesmo tempo.} 7... O-O 8. Ngxe4 Nxe4 9. Nxe4"},
+    {"name": "Gambito Urusov", "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 {O Gambito Urusov: abre o centro e entrega e4.} 3... exd4 4. Nf3 Nxe4 5. Qxd4 Nf6 6. Bg5 Be7 7. Nc3 c6 8. O-O-O d5 9. Rhe1 {Todas as peças em jogo e a coluna e aberta: ótima compensação.}"},
+    {"name": "2...Bc5", "pgn": "1. e4 e5 2. Bc4 Bc5 {Copia o bispo.} 3. c3 {Prepara d4.} 3... Nf6 4. d4 exd4 5. e5 {Avança com ganho de tempo sobre o cavalo.} 5... d5 6. Bb5+ c6 7. exf6 cxb5 8. fxg7 Rg8"},
+    {"name": "2...c6 (Defesa Philidor)", "pgn": "1. e4 e5 2. Bc4 c6 {Prepara ...d5 com tempo sobre o bispo.} 3. d4 d5 4. exd5 cxd5 5. Bb5+ Bd7 6. Bxd7+ Nxd7 7. dxe5 Nxe5 8. Ne2 {As pretas ficam com o peão isolado em d5, que as brancas podem bloquear.}"}
+  ],
+  "traps": [
+    {"name": "Mate do pastor contra o descuido", "side": "white", "summary": "Se as pretas deixam f7 defendido só pelo rei e bloqueiam a defesa com ...Nf6, a dama e o bispo dão mate em f7.", "pgn": "1. e4 e5 2. Bc4 Nc6 3. Qh5 {Ataca e5 e f7 ao mesmo tempo. [%cal Gh5f7,Gc4f7]} 3... Nf6 {Ataca a dama, mas esquece f7.} 4. Qxf7# {Mate: o bispo protege a dama e o rei não tem fuga.}"}
+  ]
+}

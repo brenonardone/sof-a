@@ -1,0 +1,23 @@
+{
+  "id": "tres-cavalos",
+  "name": "Abertura dos Três Cavalos",
+  "eco": "C46",
+  "side": "white",
+  "level": "iniciante",
+  "group": "e4",
+  "idea": "As brancas desenvolvem os dois cavalos antes de decidir o plano. Quando as pretas evitam ...Nf6 (que levaria aos Quatro Cavalos), surgem truques táticos como o garfo com Nxe5 e d4.",
+  "plan": ["Desenvolver Nf3 e Nc3, depois d4 para abrir o centro.", "Contra ...Bc5, conhecer o truque Nxe5 e d4 (o garfo).", "Rocar pequeno e usar as colunas abertas do centro."],
+  "mistakes": ["Jogar no automático e cair numa posição passiva depois de ...Nf6.", "Esquecer que Nc3 bloqueia o peão c: o centro se abre com d4, não com c3.", "Perder tempo com movimentos de dama no começo."],
+  "structure": "Centro aberto depois de d4 e ...exd4: cada lado fica com um peão central e jogo de peças.",
+  "planOther": ["Jogar ...Nf6 e entrar nos Quatro Cavalos, a resposta mais simples.", "Com ...g6 e ...Bg7, pressionar d4 em longo prazo.", "Não colocar o bispo em c5 sem conhecer o truque Nxe5."],
+  "catalog": ["Three Knights Opening"],
+  "lines": [
+    {"name": "3...Bc5 e o truque do garfo", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Bc5 4. Nxe5 {O truque do garfo: entrega o cavalo por um peão e recupera a peça com d4.} 4... Nxe5 5. d4 {Garfo de peão no bispo e no cavalo. [%cal Gd4c5,Gd4e5]} 5... Bd6 6. dxe5 Bxe5 7. Bd3 {Par de bispos e centro: as brancas ficam mais confortáveis.} 7... d6 8. O-O Nf6 9. f4 Bxc3 10. bxc3"},
+    {"name": "3...Bb4", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Bb4 {Crava o cavalo e pressiona e4.} 4. Nd5 {Ataca o bispo e vigia c7.} 4... Nf6 5. c3 {Prepara d4 e pergunta ao bispo para onde ele vai.} 5... Be7 {O bispo recua para não ser trocado pelo cavalo.} 6. Bd3 O-O 7. O-O d6 8. Bc2 {O bispo sai do caminho do peão d, que vai a d4.}"},
+    {"name": "3...g6 (Steinitz)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 g6 {Prepara ...Bg7 contra o centro.} 4. d4 {Abre o centro antes do fianqueto.} 4... exd4 5. Nd5 {O cavalo pula para d5, mirando f6 e c7.} 5... Bg7 6. Bg5 Nce7 7. Nxd4 c6 8. Nc3 {Recua com espaço e desenvolvimento livres.}"},
+    {"name": "3...d6", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 d6 {Defesa sólida tipo Philidor.} 4. d4 {Sempre que possível, d4 contra uma defesa passiva.} 4... exd4 5. Nxd4 Nf6 6. Be2 Be7 7. O-O O-O 8. Be3 {Mais espaço para as brancas; as pretas ficam sólidas, mas apertadas.}"}
+  ],
+  "traps": [
+    {"name": "O garfo que vira armadilha", "side": "white", "summary": "Depois do truque Nxe5 e d4, tomar o peão com o bispo perde material.", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Bc5 4. Nxe5 Nxe5 5. d4 Bxd4 {Parece ganhar um peão...} 6. Qxd4 {A dama retoma e ataca o cavalo de e5 e o peão de g7. [%cal Gd4e5,Gd4g7]} 6... Nc6 7. Qxg7 {As brancas recuperam o material com vantagem: o roque pequeno das pretas acabou.}"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "abertura-do-centro",
+  "name": "Abertura do Centro",
+  "eco": "C22",
+  "side": "white",
+  "level": "iniciante",
+  "group": "e4",
+  "idea": "As brancas abrem o centro com d4 e retomam com a dama. A dama leva um tempo para fugir, mas as brancas ganham jogo rápido com roque grande e ataque no flanco do rei.",
+  "plan": ["Depois de Qxd4 e ...Nc6, levar a dama para e3 (fora do caminho e ainda ativa).", "Jogar Bd2, Nc3 e roque grande.", "Avançar os peões do flanco do rei (f3, g4, h4) contra o roque preto."],
+  "mistakes": ["Deixar a dama em d4 para ser atacada de novo.", "Esquecer a defesa de e4 depois de ...Nf6.", "Rocar pequeno sem plano e perder a iniciativa."],
+  "structure": "Centro aberto: as brancas têm o peão e4 contra nenhum peão central preto. Coluna d aberta para a torre depois do roque grande.",
+  "planOther": ["Ganhar tempo atacando a dama com ...Nc6.", "Pressionar e4 com ...Nf6, ...Bb4 e ...Re8.", "Abrir o centro com ...d5 quando as brancas rocarem grande."],
+  "catalog": ["Center Game"],
+  "lines": [
+    {"name": "Principal (4...Nf6)", "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 {A dama retoma, mas vai ser atacada.} 3... Nc6 {Ganha tempo sobre a dama.} 4. Qe3 {Na terceira fileira a dama não atrapalha e mira o roque preto.} 4... Nf6 5. Nc3 Bb4 {Pressiona e4 através da cravada.} 6. Bd2 O-O 7. O-O-O Re8 8. Qg3 {Defende e4 indiretamente e mira g7.} 8... d6 9. f3"},
+    {"name": "4...g6", "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 g6 {O bispo em g7 vai mirar b2 e o roque grande.} 5. Bd2 Bg7 6. Nc3 Nge7 7. O-O-O O-O 8. h4 {Roques opostos: as brancas partem para o ataque com o peão h.}"},
+    {"name": "4...d6", "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 d6 {Desenvolvimento calmo e seguro.} 5. Nc3 Nf6 6. Bd2 Be7 7. O-O-O O-O 8. f3 {Segura e4 e prepara g4.}"}
+  ],
+  "traps": [
+    {"name": "O bispo esquecido em c4", "side": "black", "summary": "Se as brancas colocam o bispo em c4 sem cuidar de e4, as pretas ganham o peão e depois o bispo com uma tática simples.", "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Bc4 {Parece natural, mas e4 fica sem defesa.} 8... Nxe4 {A torre de e8 crava o peão contra a dama.} 9. Nxe4 Rxe4 {A torre ataca a dama.} 10. Qf3 Rxc4 {E o bispo de c4 cai: as pretas ganham uma peça. [%cal Ge4c4]}"}
+  ]
+}
