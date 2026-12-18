@@ -4,6 +4,22 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### Conteúdo: aberturas (fase 1)
+- **92 famílias e 455 variantes** (antes 44 e 184). Novas: Evans, Três Cavalos, Ponziani, Danês, Centro,
+  Bispo, Letão, Stafford, Elefante, Schliemann, Húngara, Berlim, Owen, Nimzowitsch, Hipopótamo, Falkbeer,
+  Fried Liver, seis Sicilianas com as pretas (Najdorf, Dragão, Sveshnikov, Taimanov, Kan, Scheveningen),
+  seis sistemas anti-Sicilianos (Alapin, Fechada, Rossolimo, Moscou, Smith-Morra, Grand Prix), Fantasia,
+  Francesa do Avanço e Austríaco com as brancas, Índia Antiga, Chigorin, Englund, Ragozin, Blumenfeld,
+  Semi-Tarrasch, Tango, Veresov, Stonewall, Staunton, Barry, Polonesa, Grob, From e Inglesas com as pretas.
+- Campos novos em todas as famílias: **estrutura de peões** e **plano do adversário**, mostrados na tela
+  da abertura (o formato continua compatível; os campos são opcionais).
+- 52 armadilhas em 49 famílias (antes 15). Todas conferidas com o Stockfish: terminam em mate ou com
+  vantagem de pelo menos +2 para quem aplica a armadilha.
+- Cada variante nova foi conferida com o Stockfish: nenhuma termina em posição ruim para o lado do repertório
+  (exceto gambitos duvidosos, que são avisados no texto). Linhas curtas foram completadas com a linha
+  principal do motor.
+
+
 ## [2.2.0] - 2026-12-17
 
 ### Repositório (fase 6)

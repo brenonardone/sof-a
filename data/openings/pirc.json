@@ -15,6 +15,7 @@
     {"name": "Ataque Austríaco", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 {Pirc: o bispo vai para g7.} 4. f4 {Austríaco: centro enorme.} Bg7 5. Nf3 O-O 6. Bd3 Na6 {O cavalo apoia ...c5.} 7. O-O c5 {Ataca o centro antes que ele avance. [%cal Gc5d4]}"},
     {"name": "Ataque 150 (Be3 e Qd2)", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Be3 c6 {Prepara ...b5 na ala da dama.} 5. Qd2 b5 6. Bd3 Nbd7 7. Nf3 e5 {Golpe central no momento certo.}"},
     {"name": "Clássica", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7 5. Be2 O-O 6. O-O c6 {Flexível: prepara ...b5 ou ...e5.} 7. a4 {Impede ...b5.} Nbd7"},
-    {"name": "Fianqueto 4.g3", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. g3 Bg7 5. Bg2 O-O 6. Nge2 e5 7. h3 exd4"}
+    {"name": "Fianqueto 4.g3", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. g3 Bg7 5. Bg2 O-O 6. Nge2 e5 7. h3 exd4"},
+    {"name": "4.Bg5", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Bg5 Bg7 5. Qd2 h6 6. Bh4 g5 7. Bg3 Nh5"}
   ]
 }

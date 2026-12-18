@@ -15,6 +15,7 @@
     {"name": "Com Be3 e Qd2", "pgn": "1. e4 g6 {Moderna: fianqueto imediato.} 2. d4 Bg7 3. Nc3 d6 4. Be3 a6 {Prepara ...b5.} 5. Qd2 b5 6. f3 Nd7 7. a4 b4 8. Nd1 {Jogo de flancos para os dois lados.}"},
     {"name": "Com f4", "pgn": "1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. f4 a6 5. Nf3 b5 6. Bd3 Bb7 {O bispo pressiona e4 pela grande diagonal. [%cal Gb7e4]}"},
     {"name": "Clássica com Nf3", "pgn": "1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. Nf3 c6 {Prepara ...b5 ou ...Qb6.} 5. Be2 Nf6 6. O-O O-O {Transpõe para a estrutura da Pirc.}"},
-    {"name": "Contra c4 (Averbakh)", "pgn": "1. e4 g6 2. d4 Bg7 3. c4 d6 4. Nc3 Nc6 5. Be3 e5 6. d5 Nce7 7. c5 Nf6"}
+    {"name": "Contra c4 (Averbakh)", "pgn": "1. e4 g6 2. d4 Bg7 3. c4 d6 4. Nc3 Nc6 5. Be3 e5 6. d5 Nce7 7. c5 Nf6"},
+    {"name": "Gurgenidze (3...c6)", "pgn": "1. e4 g6 2. d4 Bg7 3. Nc3 c6 {Prepara ...d5.} 4. f4 d5 5. e5 h5 6. Be2 Bf5 7. h3 e6"}
   ]
 }

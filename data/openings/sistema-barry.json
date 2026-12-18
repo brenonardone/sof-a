@@ -14,6 +14,7 @@
   "lines": [
     {"name": "Principal 5.e3", "pgn": "1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 {O Barry: os dois cavalos e o bispo saem rápido.} 4... Bg7 5. e3 O-O 6. Be2 c5 7. Ne5 Nc6 8. O-O"},
     {"name": "5...Ne4", "pgn": "1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 O-O 6. Be2 Ne4 {Ataca o cavalo de c3.} 7. Nxe4 dxe4 8. Nd2 c5"},
-    {"name": "Com h4", "pgn": "1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 O-O 6. Be2 b6 7. Ne5 Bb7 8. h4 {O ataque com o peão h.}"}
+    {"name": "Com h4", "pgn": "1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 O-O 6. Be2 b6 7. Ne5 Bb7 8. h4 {O ataque com o peão h.}"},
+    {"name": "Contra ...c6", "pgn": "1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 c6 6. Be2 O-O 7. h3 b6"}
   ]
 }

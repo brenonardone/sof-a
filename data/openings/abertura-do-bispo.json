@@ -15,7 +15,8 @@
     {"name": "2...Nf6 3.d3", "pgn": "1. e4 e5 2. Bc4 {Mira f7 desde o início. [%cal Gc4f7]} 2... Nf6 3. d3 {Defende e4 e mantém tudo flexível.} 3... c6 {Prepara ...d5.} 4. Nf3 d5 5. Bb3 Bd6 6. Nc3 dxe4 7. Ng5 {Ataca f7 e e4 ao mesmo tempo.} 7... O-O 8. Ngxe4 Nxe4 9. Nxe4"},
     {"name": "Gambito Urusov", "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 {O Gambito Urusov: abre o centro e entrega e4.} 3... exd4 4. Nf3 Nxe4 5. Qxd4 Nf6 6. Bg5 Be7 7. Nc3 c6 8. O-O-O d5 9. Rhe1 {Todas as peças em jogo e a coluna e aberta: ótima compensação.}"},
     {"name": "2...Bc5", "pgn": "1. e4 e5 2. Bc4 Bc5 {Copia o bispo.} 3. c3 {Prepara d4.} 3... Nf6 4. d4 exd4 5. e5 {Avança com ganho de tempo sobre o cavalo.} 5... d5 6. Bb5+ c6 7. exf6 cxb5 8. fxg7 Rg8"},
-    {"name": "2...c6 (Defesa Philidor)", "pgn": "1. e4 e5 2. Bc4 c6 {Prepara ...d5 com tempo sobre o bispo.} 3. d4 d5 4. exd5 cxd5 5. Bb5+ Bd7 6. Bxd7+ Nxd7 7. dxe5 Nxe5 8. Ne2 {As pretas ficam com o peão isolado em d5, que as brancas podem bloquear.}"}
+    {"name": "2...c6 (Defesa Philidor)", "pgn": "1. e4 e5 2. Bc4 c6 {Prepara ...d5 com tempo sobre o bispo.} 3. d4 d5 4. exd5 cxd5 5. Bb5+ Bd7 6. Bxd7+ Nxd7 7. dxe5 Nxe5 8. Ne2 {As pretas ficam com o peão isolado em d5, que as brancas podem bloquear.}"},
+    {"name": "2...Nf6 3.Nc3 (Vienense)", "pgn": "1. e4 e5 2. Bc4 Nf6 3. Nc3 {Transpõe para a Vienense.} 3... Nc6 4. d3 Bb4 5. Bg5 h6 6. Bxf6 Bxc3+ 7. bxc3 Qxf6"}
   ],
   "traps": [
     {"name": "Mate do pastor contra o descuido", "side": "white", "summary": "Se as pretas deixam f7 defendido só pelo rei e bloqueiam a defesa com ...Nf6, a dama e o bispo dão mate em f7.", "pgn": "1. e4 e5 2. Bc4 Nc6 3. Qh5 {Ataca e5 e f7 ao mesmo tempo. [%cal Gh5f7,Gc4f7]} 3... Nf6 {Ataca a dama, mas esquece f7.} 4. Qxf7# {Mate: o bispo protege a dama e o rei não tem fuga.}"}

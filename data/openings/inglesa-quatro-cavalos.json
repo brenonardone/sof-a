@@ -15,6 +15,7 @@
     {"name": "4.g3 Bb4", "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 Bb4 {Crava o cavalo e pressiona e4.} 5. Bg2 O-O 6. O-O e4 7. Ng5 Bxc3 8. bxc3 Re8"},
     {"name": "4.e3", "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e3 Bb4 5. Qc2 O-O 6. Nd5 Re8 7. Qf5 d6"},
     {"name": "4.d4", "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. d4 exd4 5. Nxd4 Bb4 6. Bg5 h6 7. Bh4 Bxc3+ 8. bxc3 Ne5"},
-    {"name": "4.g3 d5", "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 d5 {Abre o centro como numa Siciliana Dragão invertida.} 5. cxd5 Nxd5 6. Bg2 Nb6 7. O-O Be7"}
+    {"name": "4.g3 d5", "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 d5 {Abre o centro como numa Siciliana Dragão invertida.} 5. cxd5 Nxd5 6. Bg2 Nb6 7. O-O Be7"},
+    {"name": "4.a3", "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. a3 {Evita ...Bb4.} 4... d5 5. cxd5 Nxd5 6. Qc2 f5 7. e4 fxe4"}
   ]
 }

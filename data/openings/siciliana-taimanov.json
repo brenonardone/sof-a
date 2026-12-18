@@ -15,6 +15,7 @@
     {"name": "Inglês (6.Be3 a6 7.Qd2)", "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 {A Taimanov: o cavalo vigia d4 e e5.} 5. Nc3 Qc7 {A dama controla e5 e prepara ...a6.} 6. Be3 a6 7. Qd2 Nf6 8. O-O-O Bb4 {A cravada: pressiona e4.}"},
     {"name": "6.Be2", "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 Qc7 6. Be2 a6 7. O-O Nf6 8. Kh1 Nxd4 9. Qxd4 Bc5 {Ganha tempo sobre a dama.}"},
     {"name": "6.g3", "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 Qc7 6. g3 {Fianqueto: o bispo pressiona d5 e b7.} 6... a6 7. Bg2 Nf6 8. O-O Nxd4 9. Qxd4 Bc5"},
-    {"name": "5.Nb5", "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nb5 {Ameaça Nd6+.} 5... d6 {Fecha d6.} 6. c4 {Estrutura Maroczy: muito espaço para as brancas.} 6... Nf6 7. N1c3 a6 8. Na3 Be7"}
+    {"name": "5.Nb5", "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nb5 {Ameaça Nd6+.} 5... d6 {Fecha d6.} 6. c4 {Estrutura Maroczy: muito espaço para as brancas.} 6... Nf6 7. N1c3 a6 8. Na3 Be7"},
+    {"name": "5.Nc3 a6", "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 a6 6. Be2 Nge7 7. Bf4 Ng6"}
   ]
 }

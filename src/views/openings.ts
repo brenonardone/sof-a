@@ -238,6 +238,10 @@ function infoBlocks(op: Opening): HTMLElement {
     { class: 'info-blocks' },
     op.plan.length ? h('details', { class: 'disclosure' }, h('summary', {}, icon('target', 18), 'Plano de jogo'), h('ul', {}, ...op.plan.map((p) => h('li', {}, p)))) : null,
     op.mistakes.length ? h('details', { class: 'disclosure' }, h('summary', {}, icon('info', 18), 'Erros comuns'), h('ul', {}, ...op.mistakes.map((p) => h('li', {}, p)))) : null,
+    op.structure ? h('details', { class: 'disclosure' }, h('summary', {}, icon('layers', 18), t('openings.structure')), h('p', {}, op.structure)) : null,
+    op.planOther?.length
+      ? h('details', { class: 'disclosure' }, h('summary', {}, icon('swords', 18), t(op.side === 'white' ? 'openings.planBlack' : 'openings.planWhite')), h('ul', {}, ...op.planOther.map((p) => h('li', {}, p))))
+      : null,
   );
 }
 

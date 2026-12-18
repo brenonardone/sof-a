@@ -26,6 +26,8 @@ com `#` é mesmo xeque-mate.
 | `idea`     | sim | A ideia central, em até duas frases. |
 | `plan`     | sim | Lista com o plano de jogo (2 a 4 itens curtos). |
 | `mistakes` | sim | Lista de erros comuns (2 a 4 itens). |
+| `structure` | não | Estruturas de peões típicas da família, em uma ou duas frases. |
+| `planOther` | não | Plano do outro lado (o adversário de quem treina), 2 a 4 itens curtos. |
 | `catalog`  | não | Nomes (em inglês) do [catálogo do Lichess](https://github.com/lichess-org/chess-openings) que pertencem à família. Ajuda a busca. |
 | `lines`    | sim | De 3 a 8 variantes: `{ "name": "...", "pgn": "..." }`. Cada uma com pelo menos 6 lances (meios-lances). |
 | `traps`    | não | Armadilhas famosas: `{ "name", "side", "summary", "pgn" }`. `side` é quem aplica a armadilha. |

@@ -14,6 +14,7 @@
   "lines": [
     {"name": "Contra Nc3 e Be3", "pgn": "1. e4 g6 {O Hipopótamo começa como uma Moderna.} 2. d4 Bg7 3. Nc3 d6 4. Be3 a6 5. Qd2 b5 6. f3 Nd7 7. Nh3 Bb7"},
     {"name": "Contra Nf3 e Be2", "pgn": "1. e4 g6 2. d4 Bg7 3. Nf3 d6 4. Be2 e6 5. O-O Ne7 6. c4 b6 7. Nc3 Bb7"},
-    {"name": "Contra c4", "pgn": "1. e4 g6 2. d4 Bg7 3. c4 d6 4. Nc3 e6 5. Nf3 Ne7 6. Be2 b6 7. O-O Bb7"}
+    {"name": "Contra c4", "pgn": "1. e4 g6 2. d4 Bg7 3. c4 d6 4. Nc3 e6 5. Nf3 Ne7 6. Be2 b6 7. O-O Bb7"},
+    {"name": "Contra f4", "pgn": "1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. f4 a6 5. Nf3 b5 6. Bd3 Bb7 7. Qe2 Nd7"}
   ]
 }

@@ -78,3 +78,22 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
 - **Código de Conduta adaptado** (e não a tradução literal) do Contributor Covenant 2.1, com crédito.
   Os relatos vão pelo GitHub (denúncia ou relato privado), sem expor e-mail pessoal.
 - **CODEOWNERS** aponta para o dono do repositório.
+
+## Conteúdo — Fase 1 (aberturas)
+
+- **Fonte dos lances:** teoria conhecida, escrita para o Sofía, e completada pela linha principal do
+  Stockfish 16 quando a variante tinha menos de 14 meios-lances. Nomes e ECO conferidos no catálogo
+  CC0 `lichess-org/chess-openings`. Nenhum lance veio de livro ou base com direitos autorais.
+- **Conferência com o motor:** cada variante termina com avaliação de pelo menos −0,9 para o lado do
+  repertório (profundidade 16). Gambitos duvidosos pedidos para iniciantes (Letão, Stafford, Elefante,
+  Englund, Grob, From) e defesas um pouco passivas (Índia Antiga, Hipopótamo, Dragão, Schliemann, Tango,
+  Budapeste, Owen) têm tolerância maior, de −1,2 a −2,5. Isso está dito na ideia de cada uma.
+- **Armadilhas só quando comprovadas.** Uma armadilha entra se terminar em mate ou com +2 para quem a
+  aplica. As famosas foram escritas à mão; outras 18 foram achadas por busca automática: um lance que
+  parece bom para um motor raso (profundidade 4) mas perde para uma resposta concreta (profundidade 18).
+  O texto dessas é mais simples e diz qual é o erro e a resposta. **43 famílias ficaram sem armadilha**
+  porque nenhuma candidata passou nesse critério; preferimos não inventar.
+- **"Linhas anti-motor"** foram entendidas como sistemas surpresa pouco teóricos (Jobava, Barry,
+  Hipopótamo, Grob, Polonesa, Tango), porque o pedido não tinha uma definição precisa.
+- **Sicilianas em famílias próprias** além da família "Siciliana" antiga, que continua como resumo com
+  uma linha de cada sistema.

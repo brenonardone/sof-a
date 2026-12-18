@@ -15,6 +15,10 @@
     {"name": "Principal 9.Bxf6", "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 {A Sveshnikov: ganha tempo sobre o cavalo.} 6. Ndb5 d6 7. Bg5 a6 8. Na3 b5 9. Bxf6 gxf6 {Peões dobrados, mas o par de bispos e controle de casas centrais.} 10. Nd5 f5"},
     {"name": "9.Nd5", "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 6. Ndb5 d6 7. Bg5 a6 8. Na3 b5 9. Nd5 {O cavalo ocupa a casa-chave.} 9... Be7 10. Bxf6 Bxf6 11. c3 O-O 12. Nc2 Bg5"},
     {"name": "7.Nd5", "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 6. Ndb5 d6 7. Nd5 {Ocupa d5 logo e evita a teoria principal.} 7... Nxd5 8. exd5 Nb8 {O cavalo recua para d7 e prepara ...a6.} 9. c4 a6"},
-    {"name": "6.Nf5", "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 6. Nf5 {Linha rara: o cavalo ameaça d6.} 6... d5 {Contra-golpe central.} 7. exd5 Bxf5 8. dxc6 bxc6"}
+    {"name": "6.Nf5", "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 6. Nf5 {Linha rara: o cavalo ameaça d6.} 6... d5 {Contra-golpe central.} 7. exd5 Bxf5 8. dxc6 bxc6"},
+    {"name": "Sistema Kalashnikov (4...e5)", "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 e5 {Kalashnikov: ...e5 antes de ...Nf6.} 5. Nb5 d6 6. c4 Be7 7. N5c3 a6"}
+  ],
+  "traps": [
+    {"name": "O erro Be2", "side": "black", "summary": "Se as brancas jogam Be2, as pretas respondem b4 e ficam com vantagem decisiva. Parece natural, mas deixa uma tática concreta: o motor confirma a vantagem.", "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 6. Ndb5 d6 7. Bg5 a6 8. Na3 b5 9. Be2 {Parece um lance normal de desenvolvimento...} 9... b4 {A resposta que pune o lance.} 10. Bxf6 gxf6 11. Qd5 Qc7"}
   ]
 }

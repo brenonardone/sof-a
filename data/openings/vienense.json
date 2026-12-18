@@ -18,5 +18,8 @@
     {"name": "Mieses (3.g3)", "pgn": "1. e4 e5 2. Nc3 Nf6 3. g3 {Prepara o fianqueto: jogo posicional.} d5 4. exd5 Nxd5 5. Bg2 {O bispo pressiona o cavalo e a grande diagonal. [%cal Gg2b7]} Nxc3 6. bxc3 Bd6 7. Nf3 O-O 8. O-O"},
     {"name": "2...Bc5", "pgn": "1. e4 e5 2. Nc3 Bc5 3. Nf3 d6 4. d4 {Ataque central contra o bispo.} exd4 5. Nxd4 Nf6 6. Be2 O-O 7. O-O {Mais espaço para as brancas.}"},
     {"name": "2...Nc6 3.f4", "pgn": "1. e4 e5 2. Nc3 Nc6 3. f4 {O Gambito Vienense contra ...Nc6.} 3... exf4 4. Nf3 g5 5. h4 g4 6. Ng5 h6 7. Nxf7 Kxf7"}
+  ],
+  "traps": [
+    {"name": "O erro Bb4", "side": "white", "summary": "Se as pretas jogam Bb4, as brancas respondem fxe5 e ficam com vantagem decisiva. Parece natural, mas deixa uma tática concreta: o motor confirma a vantagem.", "pgn": "1. e4 e5 2. Nc3 Nf6 3. f4 Bb4 {Parece um lance normal de desenvolvimento...} 4. fxe5 {A resposta que pune o lance.} 4... Ng8 5. Nf3 d6 6. Nd5"}
   ]
 }

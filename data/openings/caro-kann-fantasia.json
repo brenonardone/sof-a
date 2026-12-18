@@ -15,7 +15,8 @@
     {"name": "3...e6", "pgn": "1. e4 c6 2. d4 d5 3. f3 {A Fantasia: defende e4 com peão.} 3... e6 {Estrutura Francesa: prepara ...c5.} 4. Nc3 Bb4 5. Bd2 Ne7 6. a3 Bxc3 7. Bxc3 b6"},
     {"name": "3...dxe4", "pgn": "1. e4 c6 2. d4 d5 3. f3 dxe4 4. fxe4 e5 {Contra-ataca o centro.} 5. Nf3 exd4 6. Bc4 {Mira f7.} 6... Nf6 7. O-O Be7 8. e5"},
     {"name": "3...g6", "pgn": "1. e4 c6 2. d4 d5 3. f3 g6 {Pressiona d4 pela diagonal longa.} 4. Nc3 Bg7 5. Be3 Qb6 6. Qd2 Qxb2 7. Rb1 Qa3 8. Nge2"},
-    {"name": "3...Qb6", "pgn": "1. e4 c6 2. d4 d5 3. f3 Qb6 {Mira a diagonal a7–g1 e b2.} 4. Nc3 {Defende e4 e se desenvolve; b2 pode ser entregue pela iniciativa.} 4... e6 5. Qd2 Nf6 6. a3 Be7 7. e5 Nfd7"}
+    {"name": "3...Qb6", "pgn": "1. e4 c6 2. d4 d5 3. f3 Qb6 {Mira a diagonal a7–g1 e b2.} 4. Nc3 {Defende e4 e se desenvolve; b2 pode ser entregue pela iniciativa.} 4... e6 5. Qd2 Nf6 6. a3 Be7 7. e5 Nfd7"},
+    {"name": "3...e5", "pgn": "1. e4 c6 2. d4 d5 3. f3 e5 {Ataca o centro direto.} 4. dxe5 dxe4 5. Qxd8+ Kxd8 6. Nc3 exf3 7. Nxf3 Be6"}
   ],
   "traps": [
     {"name": "O ponto f7", "side": "white", "summary": "Depois de 3...dxe4 4.fxe4 e5, se as pretas tomam peões e dão xeques em vez de se desenvolver, o sacrifício em f7 expõe o rei preto.", "pgn": "1. e4 c6 2. d4 d5 3. f3 dxe4 4. fxe4 e5 5. Nf3 exd4 6. Bc4 Bb4+ 7. c3 dxc3 {Mais um peão...} 8. Bxf7+ {Sacrifício: o rei é obrigado a ir para e7.} 8... Ke7 9. Qb3 {A dama e o bispo atacam o rei sem casas. [%cal Gb3f7]} 9... Nf6 10. O-O {A coluna f se abre contra o rei preto.}"}

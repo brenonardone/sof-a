@@ -17,5 +17,8 @@
     {"name": "Sämisch (4.a3)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. a3 {Sämisch: força a troca já.} Bxc3+ 5. bxc3 c5 {Ataca os peões dobrados.} 6. e3 Nc6 7. Bd3 O-O 8. Ne2 b6 {Plano: ...Ba6 contra c4.}"},
     {"name": "Kasparov (4.Nf3 c5 5.g3)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 c5 5. g3 {O bispo em g2 pressiona a diagonal longa.} cxd4 6. Nxd4 O-O 7. Bg2 d5 8. cxd5 Nxd5"},
     {"name": "Leningrado (4.Bg5)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Bg5 {Leningrado: dupla cravada.} h6 5. Bh4 c5 6. d5 d6 7. e3 exd5 8. cxd5 Nbd7 {Estrutura tipo Benoni.}"}
+  ],
+  "traps": [
+    {"name": "O erro Qa4", "side": "black", "summary": "Se as brancas jogam Qa4, as pretas respondem Nc6 e ganham material. Parece natural, mas deixa uma tática concreta: o motor confirma a vantagem.", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 c5 5. g3 cxd4 6. Qa4 {Parece um lance normal de desenvolvimento...} 6... Nc6 {A resposta que pune o lance.} 7. a3 Ba5 8. b4 dxc3"}
   ]
 }

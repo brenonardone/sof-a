@@ -14,7 +14,8 @@
   "lines": [
     {"name": "2.fxe5 d6 3.exd6", "pgn": "1. f4 e5 {O From: o peão e entra na diagonal do rei.} 2. fxe5 d6 3. exd6 Bxd6 {O bispo mira g3 e h2.} 4. Nf3 Nf6 5. d4 Ng4 6. Qd3 c5 7. dxc5 Bxc5"},
     {"name": "4.Nf3 g5", "pgn": "1. f4 e5 2. fxe5 d6 3. exd6 Bxd6 4. Nf3 g5 {O ataque Lasker: ameaça ...g4.} 5. d4 g4 6. Ng5 f5 7. e4 h6"},
-    {"name": "2.e4 (Gambito do Rei)", "pgn": "1. f4 e5 2. e4 {Transpõe para o Gambito do Rei.} 2... exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. d4 d6 7. Nd3 Nxe4"}
+    {"name": "2.e4 (Gambito do Rei)", "pgn": "1. f4 e5 2. e4 {Transpõe para o Gambito do Rei.} 2... exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. d4 d6 7. Nd3 Nxe4"},
+    {"name": "2.Nf3", "pgn": "1. f4 e5 2. Nf3 {Recusa o gambito.} 2... exf4 3. d4 d5 4. Bxf4 Bd6 5. e3 Nf6 6. Be2 c6 7. Ne5 Bc7"}
   ],
   "traps": [
     {"name": "Mate na diagonal h4–e1", "side": "black", "summary": "Se as brancas defendem g3 com o cavalo e depois jogam g3 sem pensar, a dama preta dá mate rápido.", "pgn": "1. f4 e5 2. fxe5 d6 3. exd6 Bxd6 4. Nc3 {Não cuida de g3.} 4... Qh4+ 5. g3 Qxg3+ {A dama toma g3 com xeque.} 6. hxg3 Bxg3#"}

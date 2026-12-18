@@ -14,6 +14,7 @@
   "lines": [
     {"name": "Com Bb5", "pgn": "1. e4 c5 2. Nc3 Nc6 3. f4 {O Grand Prix.} 3... g6 4. Nf3 Bg7 5. Bb5 Nd4 6. O-O Nxb5 7. Nxb5 d6 8. d3 Nf6"},
     {"name": "Com Bc4", "pgn": "1. e4 c5 2. Nc3 Nc6 3. f4 e6 4. Nf3 d5 5. Bb5 Nge7 6. exd5 exd5 7. O-O a6"},
-    {"name": "Contra ...d6", "pgn": "1. e4 c5 2. Nc3 d6 3. f4 Nc6 4. Nf3 g6 5. Bb5 Bd7 6. O-O Bg7 7. d3 Nf6"}
+    {"name": "Contra ...d6", "pgn": "1. e4 c5 2. Nc3 d6 3. f4 Nc6 4. Nf3 g6 5. Bb5 Bd7 6. O-O Bg7 7. d3 Nf6"},
+    {"name": "Contra ...e6 e ...Nge7", "pgn": "1. e4 c5 2. Nc3 Nc6 3. f4 e6 4. Nf3 Nge7 5. d3 d5 6. g3 g6 7. Bg2 b6"}
   ]
 }

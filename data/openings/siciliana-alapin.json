@@ -17,5 +17,8 @@
     {"name": "2...e6", "pgn": "1. e4 c5 2. c3 e6 {Prepara ...d5 como numa Francesa.} 3. d4 d5 4. exd5 exd5 5. Nf3 Nc6 6. Bb5 Bd6 7. dxc5 Bxc5 8. O-O"},
     {"name": "2...d6", "pgn": "1. e4 c5 2. c3 d6 3. d4 Nf6 4. Bd3 Nc6 5. Nf3 Bg4 {O bispo pressiona d4.} 6. d5 Ne5 7. Nxe5 Bxd1 8. Bb5+"},
     {"name": "2...g6", "pgn": "1. e4 c5 2. c3 g6 3. d4 cxd4 4. cxd4 d5 {Ataca e4 antes que as brancas se desenvolvam.} 5. e5 Nc6 6. Nc3 Bg7 7. Bb5 Nh6"}
+  ],
+  "traps": [
+    {"name": "O erro Ne4", "side": "white", "summary": "Se as pretas jogam Ne4, as brancas respondem d3 e ficam com vantagem decisiva. Parece natural, mas deixa uma tática concreta: o motor confirma a vantagem.", "pgn": "1. e4 c5 2. c3 Nf6 3. e5 Ne4 {Parece um lance normal de desenvolvimento...} 4. d3 {A resposta que pune o lance.} 4... Nxf2 5. Kxf2 d6 6. Nf3"}
   ]
 }

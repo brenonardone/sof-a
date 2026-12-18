@@ -18,5 +18,8 @@
     {"name": "Gambito do Bispo", "pgn": "1. e4 e5 2. f4 exf4 3. Bc4 {O bispo mira f7 e o rei pode ir a f1.} Nf6 4. Nc3 c6 5. Bb3 d5 6. exd5 cxd5 7. d4 {Centro forte; o plano é recuperar f4.}"},
     {"name": "Recusado Clássico (2...Bc5)", "pgn": "1. e4 e5 2. f4 Bc5 {Recusa e impede o roque branco pela diagonal g1. [%cal Gc5g1]} 3. Nf3 d6 4. c3 {Prepara d4 para tirar o bispo da diagonal.} Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Bd2 Bxd2+ 8. Nbxd2"},
     {"name": "Contragambito Falkbeer", "pgn": "1. e4 e5 2. f4 d5 {Falkbeer: contra-ataque no centro.} 3. exd5 exf4 4. Nf3 Nf6 5. Bc4 Nxd5 6. O-O Be7 {Posição equilibrada e aberta.}"}
+  ],
+  "traps": [
+    {"name": "O erro Nxe4", "side": "white", "summary": "Se as pretas capturam o peão em e4 com Nxe4, as brancas respondem Qe2 e ganham material. Parece natural, mas deixa uma tática concreta: o motor confirma a vantagem.", "pgn": "1. e4 e5 2. f4 exf4 3. Bc4 Nf6 4. Nc3 Nxe4 {Parece ganhar material...} 5. Qe2 {A resposta que pune o lance.} 5... Be7 6. Qxe4 c6 7. Qxf4"}
   ]
 }

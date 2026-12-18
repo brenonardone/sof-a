@@ -15,6 +15,10 @@
     {"name": "Principal com Nc3 e e4", "pgn": "1. d4 Nf6 2. c4 d6 {A Índia Antiga: ...d6 e ...e5 em vez de ...g6.} 3. Nc3 Nbd7 4. e4 e5 5. Nf3 Be7 6. Be2 O-O 7. O-O c6 {Prepara ...Qc7 e ...a6.}"},
     {"name": "Com fianqueto g3", "pgn": "1. d4 Nf6 2. c4 d6 3. Nc3 Nbd7 4. Nf3 e5 5. g3 c6 6. Bg2 Be7 7. O-O O-O 8. h3"},
     {"name": "3.Nf3 Bg4", "pgn": "1. d4 Nf6 2. c4 d6 3. Nf3 Bg4 {O bispo sai antes de ...e5 e pressiona d4 pela cravada.} 4. Nc3 Nbd7 5. e4 e5 6. Be2 Be7 7. Be3 a6"},
-    {"name": "3...e5 4.Nf3", "pgn": "1. d4 Nf6 2. c4 d6 3. Nc3 e5 {Ataca o centro logo.} 4. Nf3 Nbd7 5. e4 Be7 6. Be2 O-O 7. O-O Re8"}
+    {"name": "3...e5 4.Nf3", "pgn": "1. d4 Nf6 2. c4 d6 3. Nc3 e5 {Ataca o centro logo.} 4. Nf3 Nbd7 5. e4 Be7 6. Be2 O-O 7. O-O Re8"},
+    {"name": "Janowski (3...Bf5)", "pgn": "1. d4 Nf6 2. c4 d6 3. Nc3 Bf5 4. g3 e6 5. Nf3 d5 6. Nh4 Be4 7. f3 Bg6"}
+  ],
+  "traps": [
+    {"name": "O erro Nxe5", "side": "black", "summary": "Se as brancas capturam o peão em e5 com Nxe5, as pretas respondem Bxe2 e ganham material. Parece natural, mas deixa uma tática concreta: o motor confirma a vantagem.", "pgn": "1. d4 Nf6 2. c4 d6 3. Nf3 Bg4 4. Nc3 Nbd7 5. e4 e5 6. Be2 Be7 7. Nxe5 {Parece ganhar material...} 7... Bxe2 {A resposta que pune o lance.} 8. Nxf7 Bxd1 9. Nxd8 Rxd8"}
   ]
 }

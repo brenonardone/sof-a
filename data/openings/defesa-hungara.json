@@ -15,7 +15,8 @@
     {"name": "4.d4 d6", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 {A Húngara: o bispo fecha f7 por e7 e evita a teoria.} 4. d4 d6 {Segura e5.} 5. Nc3 Nf6 6. h3 O-O {Rocar antes de qualquer briga no centro.} 7. O-O Nxe4"},
     {"name": "4.d4 exd4", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 exd4 {Troca no centro.} 5. Nxd4 d6 6. O-O Nf6 7. Nc3 O-O {Posição sólida: as pretas aceitam menos espaço.}"},
     {"name": "4.O-O Nf6", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. O-O Nf6 5. d3 d6 {Tudo tranquilo, como numa Giuoco Pianissimo.} 6. c3 O-O 7. Re1 Na5"},
-    {"name": "4.d3", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d3 Nf6 5. Nc3 d6 6. h3 O-O 7. O-O Na5"}
+    {"name": "4.d3", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d3 Nf6 5. Nc3 d6 6. h3 O-O 7. O-O Na5"},
+    {"name": "4.c3", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 Na5"}
   ],
   "traps": [
     {"name": "O roque cedo demais", "side": "white", "summary": "Se as pretas jogam ...Nf6 e ...O-O sem defender e5 e as brancas trocam em e5, o cavalo de f6 fica atacado e um peão cai.", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 Nf6 {Ignora a tensão no centro.} 5. dxe5 Nxe4 6. Qd5 {Dupla ameaça: mate em f7 e o cavalo de e4. [%cal Gd5f7,Gd5e4]} 6... Ng5 7. Bxg5 Bxg5 8. Qxf7# {Mate: o bispo de c4 protege a dama.}"}

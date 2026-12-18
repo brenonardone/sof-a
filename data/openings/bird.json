@@ -15,7 +15,8 @@
     {"name": "Holandesa Invertida", "pgn": "1. f4 {Bird: controla e5. [%cal Gf4e5]} d5 2. Nf3 Nf6 3. e3 g6 4. b3 Bg7 5. Bb2 O-O 6. Be2 c5 7. O-O Nc6"},
     {"name": "Fianqueto (Leningrado invertida)", "pgn": "1. f4 d5 2. Nf3 Nf6 3. g3 g6 4. Bg2 Bg7 5. O-O O-O 6. d3 c5 7. Qe1 Nc6 8. e4 {Ruptura central.}"},
     {"name": "Contra o Gambito From", "pgn": "1. f4 e5 {Gambito From: perigoso.} 2. fxe5 d6 3. exd6 Bxd6 4. Nf3 g5 {Ameaça ...g4 e ...Bg3#.} 5. d4 g4 6. Ne5 {Bloqueia a diagonal.} Bxe5 7. dxe5 Qxd1+ 8. Kxd1"},
-    {"name": "Contra 1...d5 2.Nf3 g6", "pgn": "1. f4 d5 2. Nf3 g6 3. e3 Bg7 4. Be2 Nf6 5. O-O O-O 6. d3 c5 7. Nc3 d4"}
+    {"name": "Contra 1...d5 2.Nf3 g6", "pgn": "1. f4 d5 2. Nf3 g6 3. e3 Bg7 4. Be2 Nf6 5. O-O O-O 6. d3 c5 7. Nc3 d4"},
+    {"name": "Contra 1...Nf6 2...g6", "pgn": "1. f4 Nf6 2. Nf3 g6 3. g3 Bg7 4. Bg2 O-O 5. O-O d6 6. d3 {A Leningrado invertida.} 6... c5 7. e4 Nc6"}
   ],
   "traps": [
     {"name": "Mate do Gambito From", "side": "black", "summary": "Se as brancas defendem mal, o bispo preto dá mate em g3.", "pgn": "1. f4 e5 2. fxe5 d6 3. exd6 Bxd6 4. Nf3 g5 5. h3 {Erro: enfraquece g3.} Bg3# {Mate: a diagonal e1-h4 está aberta.}"}

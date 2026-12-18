@@ -14,7 +14,8 @@
   "lines": [
     {"name": "Principal (4...Nf6)", "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 {A dama retoma, mas vai ser atacada.} 3... Nc6 {Ganha tempo sobre a dama.} 4. Qe3 {Na terceira fileira a dama não atrapalha e mira o roque preto.} 4... Nf6 5. Nc3 Bb4 {Pressiona e4 através da cravada.} 6. Bd2 O-O 7. O-O-O Re8 8. Qg3 {Defende e4 indiretamente e mira g7.} 8... d6 9. f3"},
     {"name": "4...g6", "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 g6 {O bispo em g7 vai mirar b2 e o roque grande.} 5. Bd2 Bg7 6. Nc3 Nge7 7. O-O-O O-O 8. h4 {Roques opostos: as brancas partem para o ataque com o peão h.}"},
-    {"name": "4...d6", "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 d6 {Desenvolvimento calmo e seguro.} 5. Nc3 Nf6 6. Bd2 Be7 7. O-O-O O-O 8. f3 {Segura e4 e prepara g4.}"}
+    {"name": "4...d6", "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 d6 {Desenvolvimento calmo e seguro.} 5. Nc3 Nf6 6. Bd2 Be7 7. O-O-O O-O 8. f3 {Segura e4 e prepara g4.}"},
+    {"name": "3...Nc6 4.Qe3 Bb4+", "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Bb4+ {Xeque que obriga c3 ou Bd2.} 5. c3 Be7 6. Bd2 d5 7. exd5 Qxd5"}
   ],
   "traps": [
     {"name": "O bispo esquecido em c4", "side": "black", "summary": "Se as brancas colocam o bispo em c4 sem cuidar de e4, as pretas ganham o peão e depois o bispo com uma tática simples.", "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Bc4 {Parece natural, mas e4 fica sem defesa.} 8... Nxe4 {A torre de e8 crava o peão contra a dama.} 9. Nxe4 Rxe4 {A torre ataca a dama.} 10. Qf3 Rxc4 {E o bispo de c4 cai: as pretas ganham uma peça. [%cal Ge4c4]}"}

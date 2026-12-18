@@ -14,6 +14,10 @@
   "lines": [
     {"name": "3.Nf3 e6", "pgn": "1. d4 Nf6 2. c4 Nc6 {O Tango: os cavalos saem primeiro.} 3. Nf3 e6 4. a3 d6 5. Nc3 e5 6. d5 Ne7 7. e4 a6"},
     {"name": "3.Nc3 e5", "pgn": "1. d4 Nf6 2. c4 Nc6 3. Nc3 e5 4. d5 Ne7 5. e4 Ng6 6. Be3 Bb4 7. f3 Bxc3+"},
-    {"name": "3.d5", "pgn": "1. d4 Nf6 2. c4 Nc6 3. d5 Ne5 4. e4 e6 5. f4 Ng6 6. Nc3 exd5 7. cxd5 Bb4"}
+    {"name": "3.d5", "pgn": "1. d4 Nf6 2. c4 Nc6 3. d5 Ne5 4. e4 e6 5. f4 Ng6 6. Nc3 exd5 7. cxd5 Bb4"},
+    {"name": "3.Nf3 e6 4.Nc3", "pgn": "1. d4 Nf6 2. c4 Nc6 3. Nf3 e6 4. Nc3 Bb4 5. Qc2 d6 6. Bd2 a5 7. a3 Bxc3"}
+  ],
+  "traps": [
+    {"name": "O erro Nxe4", "side": "white", "summary": "Se as pretas capturam o peão em e4 com Nxe4, as brancas respondem Qd4 e ficam com vantagem decisiva. Parece natural, mas deixa uma tática concreta: o motor confirma a vantagem.", "pgn": "1. d4 Nf6 2. c4 Nc6 3. d5 Ne5 4. e4 Nxe4 {Parece ganhar material...} 5. Qd4 {A resposta que pune o lance.} 5... Nxf2 6. Qxf2 e6 7. Nc3"}
   ]
 }

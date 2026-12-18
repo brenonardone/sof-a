@@ -14,6 +14,7 @@
   "lines": [
     {"name": "4.Bg5", "pgn": "1. d4 f5 2. e4 {O Staunton: abre o centro contra o rei preto.} 2... fxe4 3. Nc3 Nf6 4. Bg5 {Pressiona o defensor de e4.} 4... Nc6 5. d5 Ne5 6. Qd4 Nf7 7. Bxf6 exf6 8. Nxe4"},
     {"name": "4.f3", "pgn": "1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. f3 {Recupera o peão abrindo a coluna f.} 4... d5 5. fxe4 dxe4 6. Bg5 Bf5 7. Bc4 Nc6"},
-    {"name": "4.Bg5 e6", "pgn": "1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. Bg5 e6 5. Nxe4 Be7 6. Bxf6 Bxf6 7. Nf3 O-O"}
+    {"name": "4.Bg5 e6", "pgn": "1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. Bg5 e6 5. Nxe4 Be7 6. Bxf6 Bxf6 7. Nf3 O-O"},
+    {"name": "4.Bg5 c6", "pgn": "1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. Bg5 c6 {Prepara ...Qb6 contra b2.} 5. f3 Qb6 6. Qd2 Qxb2 7. Rb1 e3"}
   ]
 }

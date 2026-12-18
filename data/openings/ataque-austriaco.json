@@ -15,6 +15,7 @@
     {"name": "5...O-O 6.Bd3", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 {O Ataque Austríaco: três peões no centro.} 4... Bg7 5. Nf3 O-O 6. Bd3 {Prepara O-O e e5.} 6... Na6 7. O-O c5 8. d5 Rb8"},
     {"name": "5...c5", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 c5 {Ataque imediato ao centro.} 6. Bb5+ Bd7 7. e5 Ng4 8. e6"},
     {"name": "6.e5", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 O-O 6. e5 {Expulsa o cavalo.} 6... Nfd7 7. h4 c5 8. h5"},
-    {"name": "5...O-O 6.Be3", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 O-O 6. Be3 b6 7. Qd2 c5 8. dxc5"}
+    {"name": "5...O-O 6.Be3", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 O-O 6. Be3 b6 7. Qd2 c5 8. dxc5"},
+    {"name": "5...O-O 6.Bd3 Nc6", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 O-O 6. Bd3 Nc6 {Pressiona d4 e prepara ...e5.} 7. O-O e5"}
   ]
 }

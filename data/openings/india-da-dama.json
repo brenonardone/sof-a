@@ -17,5 +17,8 @@
     {"name": "4.e3", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. e3 Bb7 5. Bd3 d5 6. O-O Bd6 7. b3 O-O 8. Bb2 {Simetria e jogo calmo.}"},
     {"name": "4.Nc3 Bb4", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Nc3 Bb4 {Ideia da Nimzo-Índia.} 5. Bg5 h6 6. Bh4 g5 7. Bg3 Ne4 8. Qc2 Bb7 {Controle de e4 a qualquer custo.}"},
     {"name": "4.g3 Bb7", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. O-O O-O 7. Nc3 Ne4"}
+  ],
+  "traps": [
+    {"name": "O erro Bg5", "side": "black", "summary": "Se as brancas jogam Bg5, as pretas respondem f6 e ficam com vantagem decisiva. Parece natural, mas deixa uma tática concreta: o motor confirma a vantagem.", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 d5 6. cxd5 Nxd5 7. Qc2 Nxc3 8. Bg5 {Parece um lance normal de desenvolvimento...} 8... f6 {A resposta que pune o lance.} 9. Qxc3 fxg5 10. h4 gxh4"}
   ]
 }

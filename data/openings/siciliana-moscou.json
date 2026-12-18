@@ -14,6 +14,7 @@
   "lines": [
     {"name": "3...Bd7 4.Bxd7+ Qxd7", "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ {O xeque força uma decisão.} 3... Bd7 4. Bxd7+ Qxd7 5. c4 {O Maroczy: controle de d5.} 5... Nc6 6. Nc3 g6 7. d4 cxd4 8. Nxd4 Bg7"},
     {"name": "3...Nd7", "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 {Mantém o par de bispos, mas fica mais passivo.} 4. d4 Nf6 5. Nc3 cxd4 6. Qxd4 e5 7. Qd3 h6 8. Nd2"},
-    {"name": "3...Nc6", "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ Nc6 4. O-O Bd7 5. Re1 Nf6 6. c3 a6 7. Bf1 Bg4 8. d3"}
+    {"name": "3...Nc6", "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ Nc6 4. O-O Bd7 5. Re1 Nf6 6. c3 a6 7. Bf1 Bg4 8. d3"},
+    {"name": "3...Bd7 4.Bxd7+ Nxd7", "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Nxd7 {Recaptura com o cavalo.} 5. O-O Ngf6 6. Qe2 e6 7. d4 cxd4"}
   ]
 }

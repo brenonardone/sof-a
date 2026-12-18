@@ -17,5 +17,8 @@
     {"name": "4.Nbd2", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Nbd2 O-O 5. a3 Be7 6. e4 d5 7. e5 Nfd7 {Estrutura francesa.}"},
     {"name": "4.Bd2 c5", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Bd2 c5 5. Bxb4 cxb4 6. g3 b6 7. Bg2 Bb7"},
     {"name": "4.Bd2 Bxd2+", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Bd2 Bxd2+ 5. Qxd2 d5 6. g3 O-O 7. Bg2 c6"}
+  ],
+  "traps": [
+    {"name": "O erro Ba6", "side": "white", "summary": "Se as pretas jogam Ba6, as brancas respondem Ne5 e ficam com vantagem decisiva. Parece natural, mas deixa uma tática concreta: o motor confirma a vantagem.", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Bd2 c5 5. Bxb4 cxb4 6. g3 b6 7. Bg2 Ba6 {Parece um lance normal de desenvolvimento...} 8. Ne5 {A resposta que pune o lance.} 8... d5 9. Qa4+ Kf8 10. Qxb4+"}
   ]
 }

@@ -14,6 +14,7 @@
   "lines": [
     {"name": "5.cxd5 Nxd5 6.e4", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 {A Semi-Tarrasch.} 5. cxd5 Nxd5 {Recaptura com o cavalo: sem peão isolado.} 6. e4 Nxc3 7. bxc3 cxd4 8. cxd4 Bb4+ 9. Bd2 Bxd2+ 10. Qxd2 O-O"},
     {"name": "6.e3", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5 Nxd5 6. e3 Nc6 7. Bd3 Be7 8. O-O O-O"},
-    {"name": "5.e3", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. e3 Nc6 6. a3 a6 7. dxc5 Bxc5 8. b4 Ba7"}
+    {"name": "5.e3", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. e3 Nc6 6. a3 a6 7. dxc5 Bxc5 8. b4 Ba7"},
+    {"name": "5.Bg5", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. Bg5 cxd4 6. Nxd4 e5 7. Qa4+ Bd7"}
   ]
 }

@@ -15,6 +15,10 @@
     {"name": "Contra 1...d5", "pgn": "1. d4 d5 2. Nc3 {Jobava: cavalo em c3.} Nf6 3. Bf4 {Ameaça Nb5. [%cal Gc3b5,Gf4c7]} c5 4. e3 Nc6 5. Nb5 {Ataque a c7.} e5 6. dxe5 Ne4 7. c3 a6 8. Nd4"},
     {"name": "Contra ...a6", "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 a6 {Previne Nb5.} 4. e3 e6 5. Nf3 c5 6. Bd3 Nc6 7. O-O {Estrutura sólida.}"},
     {"name": "Contra a Índia do Rei", "pgn": "1. d4 Nf6 2. Nc3 g6 3. Bf4 Bg7 4. e3 d6 5. h4 {Ataque imediato.} O-O 6. h5 Nxh5 7. Bh2 {Abre a coluna h.}"},
-    {"name": "Contra ...g6", "pgn": "1. d4 Nf6 2. Nc3 d5 3. Bf4 g6 4. e3 Bg7 5. h4 c5 6. h5 cxd4 7. exd4 Nxh5"}
+    {"name": "Contra ...g6", "pgn": "1. d4 Nf6 2. Nc3 d5 3. Bf4 g6 4. e3 Bg7 5. h4 c5 6. h5 cxd4 7. exd4 Nxh5"},
+    {"name": "Contra ...c5", "pgn": "1. d4 Nf6 2. Nc3 d5 3. Bf4 c5 4. e3 Nc6 5. Nb5 {Ameaça Nc7+.} 5... e5 6. Bxe5 cxd4 7. Nc7+ Kd7"}
+  ],
+  "traps": [
+    {"name": "O erro h6", "side": "white", "summary": "Se as pretas jogam h6, as brancas respondem Qxd5 e ficam com vantagem decisiva. Parece natural, mas deixa uma tática concreta: o motor confirma a vantagem.", "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c5 4. e3 Nc6 5. Nb5 e5 6. dxe5 Ne4 7. c3 h6 {Parece um lance normal de desenvolvimento...} 8. Qxd5 {A resposta que pune o lance.} 8... Qxd5 9. Nc7+ Kd8 10. Nxd5"}
   ]
 }

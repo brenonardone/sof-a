@@ -17,5 +17,8 @@
     {"name": "Ataque Taimanov", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. f4 {Ataque agressivo com e5.} Bg7 8. Bb5+ Nfd7 9. a4 O-O 10. Nf3 Na6"},
     {"name": "Benoni Checa", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e5 {Benoni Checa: centro fechado.} 4. Nc3 d6 5. e4 Be7 6. Nf3 O-O 7. Be2 Nbd7 {Plano: ...Ne8 e ...f5.}"},
     {"name": "Moderna 6.e4 g6 7.Nf3", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. Nf3 Bg7 8. Be2 O-O 9. O-O Re8"}
+  ],
+  "traps": [
+    {"name": "O erro Be7", "side": "white", "summary": "Se as pretas jogam Be7, as brancas respondem d6 e ficam com vantagem decisiva. Parece natural, mas deixa uma tática concreta: o motor confirma a vantagem.", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 Be7 {Parece um lance normal de desenvolvimento...} 5. d6 {A resposta que pune o lance.} 5... Bf8 6. e4 Qa5 7. f3"}
   ]
 }

@@ -32,10 +32,13 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
 ## O que tem
 
 ### Aberturas
-- **44 famílias e 184 variantes**: Italiana, Ruy López, Escocesa, Vienense, Gambito do Rei,
-  Siciliana (Najdorf, Dragão, Sveshnikov…), Francesa, Caro-Kann, Gambito da Dama, Eslava,
-  Catalã, Nimzo-Índia, Índia do Rei, Grünfeld, Londres, Inglesa, Réti e muitas outras.
-- Cada abertura tem lado, nível, código ECO, **ideia central**, **plano de jogo** e **erros comuns**.
+- **92 famílias e 455 variantes**: Italiana, Ruy López, Berlim, Escocesa, Vienense, Gambito do Rei,
+  Evans, Ponziani, Danês, Sicilianas (Najdorf, Dragão, Sveshnikov, Taimanov, Kan, Scheveningen e os
+  sistemas Alapin, Fechada, Rossolimo, Moscou, Smith-Morra e Grand Prix), Francesa, Caro-Kann,
+  Gambito da Dama, Eslava, Ragozin, Catalã, Nimzo-Índia, Índia do Rei, Grünfeld, Londres, Veresov,
+  Inglesa, Réti, Polonesa, gambitos para iniciantes (Letão, Stafford, Englund, Fried Liver) e muitas outras.
+- Cada abertura tem lado, nível, código ECO, **ideia central**, **plano de jogo**, **erros comuns**,
+  **estrutura de peões** e o **plano do adversário**.
 - **Aprender**: lance a lance, com o **porquê** de cada lance e setas no tabuleiro.
 - **Armadilhas famosas** (Légal, Fried Liver, Elefante, Lasker…) com o botão *Ver armadilha*.
 - **Treinar**: o Sofía joga o adversário e você acha o lance. Errou? Ele explica por que o lance
@@ -218,8 +221,7 @@ Para mestres e partidas, veja [docs/formato-mestres.md](docs/formato-mestres.md)
 
 O que vem por aí (a ordem pode mudar):
 
-- [ ] **Mais aberturas**: de 44 para mais de 90 famílias e 450 variantes, com estruturas de peões
-      e planos para os dois lados.
+- [x] **Mais aberturas**: 92 famílias e 455 variantes, com estruturas de peões e planos para os dois lados.
 - [ ] **Mais puzzles**: mais de 15 mil, em mais de 30 temas, separados por faixa de rating.
 - [ ] **Partidas comentadas**: seção própria, modo *Adivinhe o lance* e trilha *Finais essenciais*.
 - [ ] **Mais mestres**: mais de 60, com campeões e campeãs mundiais e brasileiros com fonte verificável.

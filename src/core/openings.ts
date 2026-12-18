@@ -37,6 +37,10 @@ export interface OpeningData {
   idea: string;
   plan: string[];
   mistakes: string[];
+  /** Estruturas de peões típicas da família. */
+  structure?: string;
+  /** Plano do outro lado (o adversário de quem treina). */
+  planOther?: string[];
   /** Prefixos de nomes do catálogo Lichess que pertencem a esta família. */
   catalog?: string[];
   lines: OpeningLine[];
@@ -425,6 +429,8 @@ function localize(d: OpeningData): OpeningData {
     idea: ptNotation(d.idea),
     plan: d.plan.map(ptNotation),
     mistakes: d.mistakes.map(ptNotation),
+    structure: d.structure === undefined ? undefined : ptNotation(d.structure),
+    planOther: d.planOther?.map(ptNotation),
     traps: d.traps?.map((tr) => ({ ...tr, summary: ptNotation(tr.summary) })),
   };
 }

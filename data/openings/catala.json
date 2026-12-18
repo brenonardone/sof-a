@@ -17,5 +17,8 @@
     {"name": "4...Bb4+", "pgn": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Bb4+ {Troca o bispo ruim ou desvia o bispo de c1.} 5. Bd2 Be7 6. Nf3 O-O 7. O-O c6 8. Qc2 b6 {Estrutura sólida.}"},
     {"name": "5...Nc6 6.Qa4", "pgn": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 dxc4 5. Nf3 Nc6 6. Qa4 {Recupera c4 com xeque potencial.} Bb4+ 7. Bd2 Nd5 8. Bxb4 Ndxb4 9. O-O Rb8 {Posição equilibrada.}"},
     {"name": "Aberta com 6...dxc4 7.Qc2", "pgn": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Be7 5. Nf3 O-O 6. O-O dxc4 7. Qc2 a6 8. Qxc4 b5"}
+  ],
+  "traps": [
+    {"name": "O erro a5", "side": "white", "summary": "Se as pretas jogam a5, as brancas respondem Bxb4 e ganham material. Parece natural, mas deixa uma tática concreta: o motor confirma a vantagem.", "pgn": "1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 dxc4 5. Nf3 Nc6 6. Qa4 Bb4+ 7. Bd2 a5 {Parece um lance normal de desenvolvimento...} 8. Bxb4 {A resposta que pune o lance.} 8... Rb8 9. Bc5 b5 10. Qc2"}
   ]
 }
