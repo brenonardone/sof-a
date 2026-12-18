@@ -1,0 +1,22 @@
+{
+  "id": "defesa-from",
+  "name": "Gambito From (contra a Bird)",
+  "eco": "A02",
+  "side": "black",
+  "level": "intermediario",
+  "group": "flanco",
+  "idea": "Contra 1.f4, as pretas entregam um peão com 1...e5 para atacar o rei branco, que fica sem o peão f. Há armadilhas rápidas na diagonal h4–e1.",
+  "plan": ["Recuperar o peão com ...d6 e ...Bd6.", "Atacar g3 e h2 com ...Bd6, ...Nf6 e ...Ng4.", "Explorar a diagonal h4–e1 com ...Qh4+."],
+  "mistakes": ["Ficar um peão atrás sem ataque.", "Jogar ...Qh4+ sem que haja mate.", "Deixar as brancas devolverem o peão com vantagem."],
+  "structure": "Sem o peão f branco: a diagonal h4–e1 e a casa g3 ficam fracas.",
+  "planOther": ["Devolver o peão para se desenvolver com Nf3 e d4.", "Fechar a diagonal com g3 ou Nf3.", "Transpor para o Gambito do Rei com 2.e4."],
+  "catalog": ["Bird Opening: From's Gambit"],
+  "lines": [
+    {"name": "2.fxe5 d6 3.exd6", "pgn": "1. f4 e5 {O From: o peão e entra na diagonal do rei.} 2. fxe5 d6 3. exd6 Bxd6 {O bispo mira g3 e h2.} 4. Nf3 Nf6 5. d4 Ng4 6. Qd3 c5 7. dxc5 Bxc5"},
+    {"name": "4.Nf3 g5", "pgn": "1. f4 e5 2. fxe5 d6 3. exd6 Bxd6 4. Nf3 g5 {O ataque Lasker: ameaça ...g4.} 5. d4 g4 6. Ng5 f5 7. e4 h6"},
+    {"name": "2.e4 (Gambito do Rei)", "pgn": "1. f4 e5 2. e4 {Transpõe para o Gambito do Rei.} 2... exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. d4 d6 7. Nd3 Nxe4"}
+  ],
+  "traps": [
+    {"name": "Mate na diagonal h4–e1", "side": "black", "summary": "Se as brancas defendem g3 com o cavalo e depois jogam g3 sem pensar, a dama preta dá mate rápido.", "pgn": "1. f4 e5 2. fxe5 d6 3. exd6 Bxd6 4. Nc3 {Não cuida de g3.} 4... Qh4+ 5. g3 Qxg3+ {A dama toma g3 com xeque.} 6. hxg3 Bxg3#"}
+  ]
+}

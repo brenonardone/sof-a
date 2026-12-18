@@ -1,0 +1,20 @@
+{
+  "id": "polonesa",
+  "name": "Abertura Polonesa (1.b4)",
+  "eco": "A00",
+  "side": "white",
+  "level": "intermediario",
+  "group": "flanco",
+  "idea": "Com 1.b4 as brancas ganham espaço na ala da dama e preparam Bb2 contra o centro preto. É uma abertura surpresa, fácil de jogar com planos simples.",
+  "plan": ["Fianquetar com Bb2 e pressionar e5 e g7.", "Jogar a3 ou b5 para manter o peão b.", "Desenvolver com e3, Nf3 e c4."],
+  "mistakes": ["Deixar o peão b4 sem defesa contra ...Bxb4.", "Esquecer o desenvolvimento do flanco do rei.", "Avançar b5 sem plano."],
+  "structure": "O peão b4 ganha espaço mas pode virar alvo; o bispo em b2 é a peça principal das brancas.",
+  "planOther": ["Atacar o peão b4 com ...Bxb4 ou ...a5.", "Ocupar o centro com ...e5 e ...d5.", "Fechar a diagonal do bispo com ...f6 ou ...d4."],
+  "catalog": ["Polish Opening"],
+  "lines": [
+    {"name": "1...e5 2.Bb2", "pgn": "1. b4 {A Polonesa: espaço na ala da dama.} 1... e5 2. Bb2 {Ataca e5 logo.} 2... Bxb4 3. Bxe5 Nf6 4. c4 O-O 5. Nf3 d5 6. e3 Bf5 7. cxd5 Nxd5"},
+    {"name": "1...d5", "pgn": "1. b4 d5 2. Bb2 Nf6 3. e3 e6 4. a3 Be7 5. Nf3 O-O 6. c4 b6 7. cxd5 Nxd5"},
+    {"name": "1...Nf6", "pgn": "1. b4 Nf6 2. Bb2 g6 3. g3 Bg7 4. Bg2 O-O 5. c4 d6 6. Nf3 e5 7. d3 a5"},
+    {"name": "1...e5 2.a3", "pgn": "1. b4 e5 2. a3 {Mantém o peão b4.} 2... d5 3. Bb2 Bd6 4. e3 Nf6 5. c4 c6 6. Nf3 e4 7. Nd4 O-O"}
+  ]
+}

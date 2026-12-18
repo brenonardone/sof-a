@@ -1,0 +1,19 @@
+{
+  "id": "grand-prix",
+  "name": "Ataque Grand Prix",
+  "eco": "B23",
+  "side": "white",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "Contra a Siciliana, as brancas jogam Nc3 e f4 e apontam todas as peças para o flanco do rei. É um ataque direto, com planos simples, muito usado em clubes.",
+  "plan": ["Jogar Nc3, f4, Nf3 e Bc4 ou Bb5.", "Rocar pequeno e jogar Qe1–h4 com f5.", "Abrir a coluna f contra o roque preto."],
+  "mistakes": ["Deixar o bispo de c4 ser trocado por ...e6 e ...d5.", "Esquecer que f4 enfraquece a diagonal g1–a7.", "Atacar sem trazer todas as peças."],
+  "structure": "Peões brancos em e4 e f4: centro pronto para f5 e coluna f semiaberta depois das trocas.",
+  "planOther": ["Fechar o centro com ...e6 e ...d5.", "Atacar a ala da dama com ...Rb8 e ...b5.", "Usar a diagonal a7–g1 contra o rei branco."],
+  "catalog": ["Sicilian Defense: Grand Prix Attack"],
+  "lines": [
+    {"name": "Com Bb5", "pgn": "1. e4 c5 2. Nc3 Nc6 3. f4 {O Grand Prix.} 3... g6 4. Nf3 Bg7 5. Bb5 Nd4 6. O-O Nxb5 7. Nxb5 d6 8. d3 Nf6"},
+    {"name": "Com Bc4", "pgn": "1. e4 c5 2. Nc3 Nc6 3. f4 e6 4. Nf3 d5 5. Bb5 Nge7 6. exd5 exd5 7. O-O a6"},
+    {"name": "Contra ...d6", "pgn": "1. e4 c5 2. Nc3 d6 3. f4 Nc6 4. Nf3 g6 5. Bb5 Bd7 6. O-O Bg7 7. d3 Nf6"}
+  ]
+}

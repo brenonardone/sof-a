@@ -1,0 +1,20 @@
+{
+  "id": "inglesa-quatro-cavalos",
+  "name": "Inglesa: Quatro Cavalos (com as pretas)",
+  "eco": "A28",
+  "side": "black",
+  "level": "intermediario",
+  "group": "flanco",
+  "idea": "Contra 1.c4, as pretas jogam ...e5 e os quatro cavalos saem. É como uma Siciliana Invertida: as pretas têm o centro e jogo ativo.",
+  "plan": ["Ocupar o centro com ...e5 e ...Nc6.", "Cravar o cavalo de c3 com ...Bb4.", "Responder d4 com ...e4 ou ...exd4."],
+  "mistakes": ["Deixar o peão e5 ser atacado sem defesa.", "Trocar o bispo em c3 sem motivo.", "Esquecer a casa d5 para o cavalo branco."],
+  "structure": "Peão preto em e5 contra c4: estrutura de Siciliana Invertida.",
+  "planOther": ["Jogar g3 e Bg2 contra a diagonal longa.", "Romper com d4.", "Ocupar d5 com o cavalo."],
+  "catalog": ["English Opening: King's English Variation, Four Knights Variation"],
+  "lines": [
+    {"name": "4.g3 Bb4", "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 Bb4 {Crava o cavalo e pressiona e4.} 5. Bg2 O-O 6. O-O e4 7. Ng5 Bxc3 8. bxc3 Re8"},
+    {"name": "4.e3", "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e3 Bb4 5. Qc2 O-O 6. Nd5 Re8 7. Qf5 d6"},
+    {"name": "4.d4", "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. d4 exd4 5. Nxd4 Bb4 6. Bg5 h6 7. Bh4 Bxc3+ 8. bxc3 Ne5"},
+    {"name": "4.g3 d5", "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 d5 {Abre o centro como numa Siciliana Dragão invertida.} 5. cxd5 Nxd5 6. Bg2 Nb6 7. O-O Be7"}
+  ]
+}

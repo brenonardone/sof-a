@@ -1,0 +1,19 @@
+{
+  "id": "tango",
+  "name": "Tango dos Cavalos Negros",
+  "eco": "A50",
+  "side": "black",
+  "level": "intermediario",
+  "group": "d4",
+  "idea": "As pretas respondem a 1.d4 e 2.c4 com os dois cavalos (...Nf6 e ...Nc6), fora da teoria. O plano é ...e5 e, às vezes, ...e6 e ...Bb4.",
+  "plan": ["Jogar ...Nc6 e ...e5 para atacar d4.", "Cravar com ...Bb4 se o cavalo branco for a c3.", "Fianquetar com ...g6 em algumas linhas."],
+  "mistakes": ["Deixar o cavalo de c6 ser expulso por d5 sem plano.", "Atrasar o desenvolvimento do bispo de f8.", "Abrir o centro com o rei preto no centro."],
+  "structure": "Depende do avanço d5: com d5 surge uma estrutura parecida com a Índia do Rei; sem ele, o jogo fica aberto.",
+  "planOther": ["Ganhar espaço com d5.", "Desenvolver com Nf3 e Nc3 e manter o centro.", "Atacar o cavalo de c6 com d5 e e4."],
+  "catalog": ["Indian Defense: Black Knights' Tango"],
+  "lines": [
+    {"name": "3.Nf3 e6", "pgn": "1. d4 Nf6 2. c4 Nc6 {O Tango: os cavalos saem primeiro.} 3. Nf3 e6 4. a3 d6 5. Nc3 e5 6. d5 Ne7 7. e4 a6"},
+    {"name": "3.Nc3 e5", "pgn": "1. d4 Nf6 2. c4 Nc6 3. Nc3 e5 4. d5 Ne7 5. e4 Ng6 6. Be3 Bb4 7. f3 Bxc3+"},
+    {"name": "3.d5", "pgn": "1. d4 Nf6 2. c4 Nc6 3. d5 Ne5 4. e4 e6 5. f4 Ng6 6. Nc3 exd5 7. cxd5 Bb4"}
+  ]
+}

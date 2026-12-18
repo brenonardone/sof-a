@@ -1,0 +1,19 @@
+{
+  "id": "hipopotamo",
+  "name": "Sistema Hipopótamo",
+  "eco": "B00",
+  "side": "black",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "As pretas montam peões na sexta fileira (a6, b6, d6, e6, g6, h6) com os bispos fianquetados. Elas esperam o adversário se comprometer e depois contra-atacam.",
+  "plan": ["Fianquetar os dois bispos e colocar os cavalos em d7 e e7.", "Esperar o melhor momento para ...e5, ...c5 ou ...f5.", "Rocar tarde, quando o adversário decidir o plano."],
+  "mistakes": ["Ficar passivo para sempre sem romper.", "Deixar as brancas montarem um ataque com f4–f5.", "Esquecer que pouco espaço exige paciência."],
+  "structure": "Peões pretos na terceira fileira: uma muralha flexível sem fraquezas imediatas, mas com pouco espaço.",
+  "planOther": ["Ocupar o centro e ganhar espaço com f4 ou a4.", "Atacar com g4–g5 e f4–f5.", "Não abrir o jogo cedo demais."],
+  "catalog": ["Modern Defense"],
+  "lines": [
+    {"name": "Contra Nc3 e Be3", "pgn": "1. e4 g6 {O Hipopótamo começa como uma Moderna.} 2. d4 Bg7 3. Nc3 d6 4. Be3 a6 5. Qd2 b5 6. f3 Nd7 7. Nh3 Bb7"},
+    {"name": "Contra Nf3 e Be2", "pgn": "1. e4 g6 2. d4 Bg7 3. Nf3 d6 4. Be2 e6 5. O-O Ne7 6. c4 b6 7. Nc3 Bb7"},
+    {"name": "Contra c4", "pgn": "1. e4 g6 2. d4 Bg7 3. c4 d6 4. Nc3 e6 5. Nf3 Ne7 6. Be2 b6 7. O-O Bb7"}
+  ]
+}

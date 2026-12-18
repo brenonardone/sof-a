@@ -1,0 +1,19 @@
+{
+  "id": "grob",
+  "name": "Abertura Grob (1.g4)",
+  "eco": "A00",
+  "side": "white",
+  "level": "intermediario",
+  "group": "flanco",
+  "idea": "Com 1.g4 as brancas abrem a diagonal do bispo g2 contra b7 e d5. É uma abertura provocativa e duvidosa, que funciona melhor em partidas rápidas.",
+  "plan": ["Bispo em g2 pressionando d5 e b7.", "Jogar c4 contra o centro preto.", "Usar o peão g para atacar o cavalo de f6 ou o bispo de f5."],
+  "mistakes": ["Esquecer que g4 enfraquece o rei branco e a diagonal h4–e1.", "Deixar o peão g4 cair sem compensação.", "Rocar pequeno com a ala do rei enfraquecida."],
+  "structure": "Peão g4 avançado: espaço no flanco do rei, mas o próprio rei fica sem abrigo.",
+  "planOther": ["Ocupar o centro com ...d5 e ...e5.", "Atacar o peão g4 com ...Bxg4 ou ...h5.", "Explorar a diagonal h4–e1 com ...Qh4."],
+  "catalog": ["Grob Opening"],
+  "lines": [
+    {"name": "1...d5 2.Bg2 Bxg4", "pgn": "1. g4 {A Grob: o bispo vai para a diagonal longa.} 1... d5 2. Bg2 Bxg4 3. c4 c6 4. cxd5 cxd5 5. Qb3 {Ataca d5 e b7 ao mesmo tempo.} 5... Nc6 6. Bxd5 e6 7. Qxb7 exd5"},
+    {"name": "1...d5 2.Bg2 c6", "pgn": "1. g4 d5 2. Bg2 c6 3. h3 e5 4. d3 Nf6 5. Nf3 Bd6 6. e4 d4 7. O-O c5"},
+    {"name": "1...e5", "pgn": "1. g4 e5 2. Bg2 {Mira b7 e d5.} 2... d5 3. d3 {Apoia e4 e abre o bispo de c1.} 3... Nc6 4. h3 h5 5. e4 dxe4 6. Bxe4 Qd6 7. g5 Be6"}
+  ]
+}

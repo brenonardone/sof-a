@@ -1,0 +1,23 @@
+{
+  "id": "fried-liver",
+  "name": "Ataque Fried Liver (contra os Dois Cavalos)",
+  "eco": "C57",
+  "side": "white",
+  "level": "iniciante",
+  "group": "e4",
+  "idea": "Contra a Defesa dos Dois Cavalos, as brancas atacam f7 com Ng5. Se as pretas recapturam em d5 com o cavalo, aparece o sacrifício Nxf7, um dos ataques mais famosos para iniciantes.",
+  "plan": ["Atacar f7 com Bc4 e Ng5.", "Contra ...Nxd5, sacrificar com Nxf7 ou jogar d4 (Lolli).", "Contra ...Na5, recuar com Bb5+ e Be2 e ficar com o peão."],
+  "mistakes": ["Sacrificar em f7 quando as pretas jogaram ...Na5.", "Recuar a dama e perder a iniciativa.", "Esquecer o desenvolvimento enquanto ataca."],
+  "structure": "Depois de exd5, o jogo fica aberto: as brancas têm um peão a mais ou o rei preto exposto.",
+  "planOther": ["Responder 5.exd5 com 5...Na5 e não com ...Nxd5.", "Contra-atacar com ...h6 e ...e4 ganhando tempo.", "Jogar a Traxler com 4...Bc5."],
+  "catalog": ["Italian Game: Two Knights Defense, Fried Liver Attack"],
+  "lines": [
+    {"name": "5...Na5 (principal)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 {Ataca f7 duas vezes. [%cal Gg5f7,Gc4f7]} 4... d5 5. exd5 Na5 {A melhor defesa: ataca o bispo.} 6. Bb5+ c6 7. dxc6 bxc6 8. Be2 h6 9. Nf3 e4 10. Ne5"},
+    {"name": "5...Nxd5 6.d4 (Lolli)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 {Recaptura arriscada.} 6. d4 {O Ataque Lolli: abre o centro.} 6... Bb4+ 7. c3 Be7 8. Nxf7 Kxf7 9. Qf3+ Ke6 10. Qe4"},
+    {"name": "4...Bc5 (Traxler)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5 {A Traxler: ignora f7 e ataca f2.} 5. Bxf7+ Ke7 6. Bd5 Rf8 7. O-O d6 8. c3"},
+    {"name": "5...b5 (Ulvestad)", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5 6. Bf1 Nd4 7. c3 Nxd5 8. cxd4 Qxg5 9. Bxb5+"}
+  ],
+  "traps": [
+    {"name": "O Fígado Frito", "side": "white", "summary": "Se as pretas recapturam com 5...Nxd5, o sacrifício Nxf7 tira o rei do abrigo e a dama entra com xeque. Se o rei volta para g8, a cravada no cavalo de d5 decide a partida.", "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 {Recaptura natural, mas perigosa.} 6. Nxf7 {O sacrifício do Fried Liver.} 6... Kxf7 7. Qf3+ {Xeque e ataque ao cavalo cravado de d5. [%cal Gf3d5,Gc4d5]} 7... Kg8 {O erro: o rei volta, mas o cavalo continua cravado.} 8. Bxd5+ {Xeque: a dama preta tem de se colocar na frente.} 8... Qxd5 9. Qxd5+ {As brancas ganham a dama e ficam com material decisivo.}"}
+  ]
+}

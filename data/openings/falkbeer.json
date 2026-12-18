@@ -1,0 +1,19 @@
+{
+  "id": "falkbeer",
+  "name": "Contra-Gambito Falkbeer",
+  "eco": "C31–C32",
+  "side": "black",
+  "level": "intermediario",
+  "group": "e4",
+  "idea": "Contra o Gambito do Rei, as pretas respondem a 2.f4 com 2...d5 e atacam o centro em vez de aceitar o peão. É uma forma ativa de recusar o gambito.",
+  "plan": ["Atacar o centro com ...d5 e ...e4.", "Usar o peão e4 como espinho na posição branca.", "Desenvolver com ...Nf6, ...Bc5 e ...O-O."],
+  "mistakes": ["Deixar o peão e4 ser cercado e perdido.", "Abrir a diagonal do próprio rei.", "Trocar peças e ficar sem compensação pelo peão."],
+  "structure": "Peão preto em e4 cravado no meio do campo branco: as brancas tentam cercá-lo com d3 e Qe2.",
+  "planOther": ["Atacar o peão e4 com d3 e Qe2.", "Desenvolver com Nf3 e Be2.", "Capturar em d5 e manter o peão a mais."],
+  "catalog": ["King's Gambit Declined: Falkbeer Countergambit"],
+  "lines": [
+    {"name": "3.exd5 e4 4.d3", "pgn": "1. e4 e5 2. f4 d5 {O Falkbeer: contra-ataque central.} 3. exd5 e4 {O espinho em e4.} 4. d3 Nf6 5. dxe4 Nxe4 6. Nf3 Bc5 7. Qe2 Bf5"},
+    {"name": "3.exd5 exf4", "pgn": "1. e4 e5 2. f4 d5 3. exd5 exf4 {Transpõe para o Gambito do Rei aceito com ...d5.} 4. Nf3 Nf6 5. Bb5+ c6 6. dxc6 Nxc6 7. d4 Bd6"},
+    {"name": "3.Nf3", "pgn": "1. e4 e5 2. f4 d5 3. Nf3 dxe4 4. Nxe5 Bd6 5. d4 exd3 6. Nxd3 Nf6 7. Qe2+ Be7"}
+  ]
+}
