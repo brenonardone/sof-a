@@ -8,13 +8,15 @@
   "idea": "As brancas controlam d5 pelo flanco com c4, sem ocupar o centro de imediato. Muitas vezes é uma Siciliana com as cores invertidas e um tempo a mais.",
   "plan": ["Controlar d5 com c4, Nc3 e o bispo em g2.", "Expandir na ala da dama com Rb1, b4 e b5.", "Preparar d4 ou e4 no momento certo."],
   "mistakes": ["Jogar passivamente e deixar as pretas tomarem o centro.", "Abrir o jogo antes de terminar o desenvolvimento.", "Esquecer a casa d4 contra ...Nd4."],
+  "structure": "Com 1.c4 as brancas controlam d5 e jogam pela ala da dama; muitas vezes surge uma Siciliana Invertida.",
+  "planOther": ["Ocupar o centro com ...e5 e ...d5.", "Fianquetar e disputar a diagonal longa.", "Copiar com ...c5 (Simétrica)."],
   "catalog": ["English Opening"],
   "lines": [
-    { "name": "Siciliana Invertida", "pgn": "1. c4 {Inglesa: controla d5 pelo flanco. [%cal Gc4d5]} e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 d5 5. cxd5 Nxd5 6. Bg2 Nb6 7. O-O Be7 8. d3 O-O {Siciliana Dragão com as cores invertidas.}" },
-    { "name": "Botvinnik", "pgn": "1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. e4 {Sistema Botvinnik: domina d5.} d6 6. Nge2 Nge7 7. O-O O-O 8. d3 f5" },
-    { "name": "Simétrica", "pgn": "1. c4 c5 {Simétrica.} 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Nf3 Nf6 6. O-O O-O 7. d4 cxd4 8. Nxd4 {Estrutura tipo Maróczy possível.}" },
-    { "name": "Contra ...Nf6 e ...e6", "pgn": "1. c4 Nf6 2. Nc3 e6 3. e4 {Mikenas: ocupa o centro.} d5 4. e5 d4 5. exf6 dxc3 6. bxc3 Qxf6 7. d4" },
-    { "name": "Ataque dos Quatro Cavalos", "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e3 Bb4 5. Qc2 Bxc3 6. Qxc3 Qe7 7. a3 d5 8. d4 exd4 9. Nxd4" }
-  ],
-  "traps": []
+    {"name": "Siciliana Invertida", "pgn": "1. c4 {Inglesa: controla d5 pelo flanco. [%cal Gc4d5]} e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 d5 5. cxd5 Nxd5 6. Bg2 Nb6 7. O-O Be7 8. d3 O-O {Siciliana Dragão com as cores invertidas.}"},
+    {"name": "Botvinnik", "pgn": "1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. e4 {Sistema Botvinnik: domina d5.} d6 6. Nge2 Nge7 7. O-O O-O 8. d3 f5"},
+    {"name": "Simétrica", "pgn": "1. c4 c5 {Simétrica.} 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Nf3 Nf6 6. O-O O-O 7. d4 cxd4 8. Nxd4 {Estrutura tipo Maróczy possível.}"},
+    {"name": "Contra ...Nf6 e ...e6", "pgn": "1. c4 Nf6 2. Nc3 e6 3. e4 {Mikenas: ocupa o centro.} d5 4. e5 d4 5. exf6 dxc3 6. bxc3 Qxf6 7. d4"},
+    {"name": "Ataque dos Quatro Cavalos", "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e3 Bb4 5. Qc2 Bxc3 6. Qxc3 Qe7 7. a3 d5 8. d4 exd4 9. Nxd4"},
+    {"name": "Contra 1...e6 2...d5", "pgn": "1. c4 e6 2. Nc3 d5 3. d4 Nf6 4. cxd5 exd5 5. Bg5 c6 6. e3 Bf5 7. Qf3 Bg6"}
+  ]
 }

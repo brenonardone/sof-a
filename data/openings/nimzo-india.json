@@ -8,13 +8,14 @@
   "idea": "O bispo crava o cavalo de c3 e controla e4. As pretas aceitam ceder o par de bispos para dobrar os peões brancos.",
   "plan": ["Controlar e4 com ...Bb4, ...b6 e ...Bb7.", "Trocar em c3 quando os peões dobrados forem fracos.", "Bloquear com ...d6 e ...e5 ou abrir com ...c5 e ...d5."],
   "mistakes": ["Trocar em c3 sem necessidade, entregando o par de bispos de graça.", "Deixar as brancas jogarem e4 livremente.", "Abrir o jogo quando o par de bispos branco é forte."],
+  "structure": "O bispo de b4 crava o cavalo de c3: as pretas muitas vezes trocam e dobram os peões brancos em c3.",
+  "planOther": ["Ficar com o par de bispos e abrir o jogo.", "Evitar peões dobrados com Qc2.", "Montar o centro com e4."],
   "catalog": ["Nimzo-Indian Defense"],
   "lines": [
-    { "name": "Rubinstein (4.e3)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 {Nimzo-Índia: crava o cavalo e controla e4. [%cal Gb4c3,Gf6e4]} 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O dxc4 8. Bxc4 Nc6 9. a3 Ba5 {Posição clássica com tensão central.}" },
-    { "name": "Clássica (4.Qc2)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 {Evita peões dobrados.} O-O 5. a3 Bxc3+ 6. Qxc3 b6 7. Bg5 Bb7 {Controle de e4.} 8. f3 h6 9. Bh4 d5" },
-    { "name": "Sämisch (4.a3)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. a3 {Sämisch: força a troca já.} Bxc3+ 5. bxc3 c5 {Ataca os peões dobrados.} 6. e3 Nc6 7. Bd3 O-O 8. Ne2 b6 {Plano: ...Ba6 contra c4.}" },
-    { "name": "Kasparov (4.Nf3 c5 5.g3)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 c5 5. g3 {O bispo em g2 pressiona a diagonal longa.} cxd4 6. Nxd4 O-O 7. Bg2 d5 8. cxd5 Nxd5" },
-    { "name": "Leningrado (4.Bg5)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Bg5 {Leningrado: dupla cravada.} h6 5. Bh4 c5 6. d5 d6 7. e3 exd5 8. cxd5 Nbd7 {Estrutura tipo Benoni.}" }
-  ],
-  "traps": []
+    {"name": "Rubinstein (4.e3)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 {Nimzo-Índia: crava o cavalo e controla e4. [%cal Gb4c3,Gf6e4]} 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O dxc4 8. Bxc4 Nc6 9. a3 Ba5 {Posição clássica com tensão central.}"},
+    {"name": "Clássica (4.Qc2)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 {Evita peões dobrados.} O-O 5. a3 Bxc3+ 6. Qxc3 b6 7. Bg5 Bb7 {Controle de e4.} 8. f3 h6 9. Bh4 d5"},
+    {"name": "Sämisch (4.a3)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. a3 {Sämisch: força a troca já.} Bxc3+ 5. bxc3 c5 {Ataca os peões dobrados.} 6. e3 Nc6 7. Bd3 O-O 8. Ne2 b6 {Plano: ...Ba6 contra c4.}"},
+    {"name": "Kasparov (4.Nf3 c5 5.g3)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 c5 5. g3 {O bispo em g2 pressiona a diagonal longa.} cxd4 6. Nxd4 O-O 7. Bg2 d5 8. cxd5 Nxd5"},
+    {"name": "Leningrado (4.Bg5)", "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Bg5 {Leningrado: dupla cravada.} h6 5. Bh4 c5 6. d5 d6 7. e3 exd5 8. cxd5 Nbd7 {Estrutura tipo Benoni.}"}
+  ]
 }

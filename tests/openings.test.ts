@@ -157,7 +157,7 @@ describe('dados de aberturas', () => {
     const all = files.map((f) => JSON.parse(readFileSync(new URL(f, dir), 'utf8')) as OpeningData);
     for (const g of ['e4', 'd4', 'flanco'] as const) expect(filterOpenings(all, { group: g }).length).toBeGreaterThanOrEqual(4);
     expect(filterOpenings(all, { side: 'black' }).length).toBeGreaterThanOrEqual(10);
-    expect(filterOpenings(all, { query: 'najdorf' }).map((o) => o.id)).toEqual(['siciliana']);
+    expect(filterOpenings(all, { query: 'najdorf' }).map((o) => o.id)).toEqual(expect.arrayContaining(['siciliana', 'siciliana-najdorf']));
     expect(filterOpenings(all, { query: 'GRUNFELD' }).map((o) => o.id)).toContain('grunfeld');
     expect(filterOpenings(all, { onlyFavorites: true, favorites: ['petrov'] }).map((o) => o.id)).toEqual(['petrov']);
   });

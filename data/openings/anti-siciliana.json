@@ -8,15 +8,19 @@
   "idea": "Sistemas para as brancas enfrentarem a Siciliana sem entrar na teoria principal. Planos claros e menos memorização.",
   "plan": ["Alapin: preparar d4 com c3 e recapturar com peão.", "Rossolimo e Moscou: trocar o bispo em c6/d7 e jogar com estrutura melhor.", "Smith-Morra: entregar um peão por desenvolvimento e colunas abertas."],
   "mistakes": ["No Smith-Morra, deixar a dama exposta a ...Nd4 (Armadilha Siberiana).", "No Rossolimo, trocar em c6 sem um plano para o centro.", "Jogar d4 cedo sem preparação na Alapin."],
+  "structure": "Cada sistema evita a Siciliana aberta: c3–d4 (Alapin), Bb5 (Rossolimo/Moscou) ou Nc3–f4 (Grand Prix).",
+  "planOther": ["Atacar o centro cedo com ...d5.", "Manter o par de bispos depois de Bb5.", "Fechar o centro e jogar na ala da dama."],
   "catalog": ["Sicilian Defense: Alapin", "Sicilian Defense: Smith-Morra", "Sicilian Defense: Nyezhmetdinov-Rossolimo", "Sicilian Defense: Canal", "Sicilian Defense: Grand Prix"],
   "lines": [
-    { "name": "Alapin com 2...d5", "pgn": "1. e4 c5 2. c3 {Prepara d4. [%cal Gd2d4]} d5 3. exd5 Qxd5 4. d4 {A dama não pode ser atacada por Nc3: c3 está ocupada.} Nf6 5. Nf3 e6 6. Be2 Nc6 7. O-O {Peão isolado em d4 em breve: atividade para as brancas.}" },
-    { "name": "Smith-Morra aceito", "pgn": "1. e4 c5 2. d4 cxd4 3. c3 {Gambito: um peão por desenvolvimento.} dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 7. O-O Nf6 8. Qe2 Be7 9. Rd1 {Torres nas colunas abertas contra d6.}" },
-    { "name": "Rossolimo", "pgn": "1. e4 c5 2. Nf3 Nc6 3. Bb5 {Rossolimo: pressiona o cavalo que controla d4.} g6 4. Bxc6 dxc6 {Peões dobrados, mas par de bispos para as pretas.} 5. d3 Bg7 6. h3 Nf6 7. Nc3 O-O 8. Be3 b6 9. Qd2 e5" },
-    { "name": "Moscou (3.Bb5+)", "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ {Moscou: evita a teoria da Najdorf.} Bd7 4. Bxd7+ Qxd7 5. O-O Nc6 6. c3 Nf6 7. Re1 e6 8. d4 {Centro clássico.}" },
-    { "name": "Grand Prix", "pgn": "1. e4 c5 2. Nc3 Nc6 3. f4 {Grand Prix: ataque na ala do rei.} g6 4. Nf3 Bg7 5. Bc4 e6 6. f5 {Abre a coluna f para o ataque. [%cal Gf5e6]}" }
+    {"name": "Alapin com 2...d5", "pgn": "1. e4 c5 2. c3 {Prepara d4. [%cal Gd2d4]} d5 3. exd5 Qxd5 4. d4 {A dama não pode ser atacada por Nc3: c3 está ocupada.} Nf6 5. Nf3 e6 6. Be2 Nc6 7. O-O {Peão isolado em d4 em breve: atividade para as brancas.}"},
+    {"name": "Smith-Morra aceito", "pgn": "1. e4 c5 2. d4 cxd4 3. c3 {Gambito: um peão por desenvolvimento.} dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 7. O-O Nf6 8. Qe2 Be7 9. Rd1 {Torres nas colunas abertas contra d6.}"},
+    {"name": "Rossolimo", "pgn": "1. e4 c5 2. Nf3 Nc6 3. Bb5 {Rossolimo: pressiona o cavalo que controla d4.} g6 4. Bxc6 dxc6 {Peões dobrados, mas par de bispos para as pretas.} 5. d3 Bg7 6. h3 Nf6 7. Nc3 O-O 8. Be3 b6 9. Qd2 e5"},
+    {"name": "Moscou (3.Bb5+)", "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ {Moscou: evita a teoria da Najdorf.} Bd7 4. Bxd7+ Qxd7 5. O-O Nc6 6. c3 Nf6 7. Re1 e6 8. d4 {Centro clássico.}"},
+    {"name": "Grand Prix", "pgn": "1. e4 c5 2. Nc3 Nc6 3. f4 {Grand Prix: ataque na ala do rei.} g6 4. Nf3 Bg7 5. Bc4 e6 6. f5 {Abre a coluna f para o ataque. [%cal Gf5e6]}"},
+    {"name": "Wing Gambit (2.b4)", "pgn": "1. e4 c5 2. b4 {Entrega o peão b para desviar o peão c.} 2... cxb4 3. a3 d5 4. exd5 Qxd5 5. Nf3 e5 6. axb4 Bxb4 7. c3 Bd6"},
+    {"name": "2.Nc3 com Bb5", "pgn": "1. e4 c5 2. Nc3 Nc6 3. Nf3 g6 4. Bb5 Bg7 5. O-O e5 6. Bxc6 dxc6 7. d3 b6"}
   ],
   "traps": [
-    { "name": "Armadilha Siberiana (evite!)", "side": "black", "summary": "No Smith-Morra, a dama branca em e2 não pode vigiar h2 e d4 ao mesmo tempo.", "pgn": "1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Qc7 7. O-O Nf6 8. Qe2 Ng4 9. h3 Nd4 10. Nxd4 Qh2#" }
+    {"name": "Armadilha Siberiana (evite!)", "side": "black", "summary": "No Smith-Morra, a dama branca em e2 não pode vigiar h2 e d4 ao mesmo tempo.", "pgn": "1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Qc7 7. O-O Nf6 8. Qe2 Ng4 9. h3 Nd4 10. Nxd4 Qh2#"}
   ]
 }

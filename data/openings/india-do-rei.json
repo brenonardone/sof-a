@@ -8,13 +8,15 @@
   "idea": "As pretas deixam as brancas montarem um grande centro e depois o atacam com ...e5 ou ...c5. Com o centro fechado, partem para o ataque na ala do rei com ...f5.",
   "plan": ["Fianquetar em g7, rocar e jogar ...e5.", "Com o centro fechado (d5), atacar com ...Ne8/...Nd7, ...f5 e ...f4.", "Contra fianqueto branco, jogar ...c6 e ...e5 com estrutura flexível."],
   "mistakes": ["Ficar passivo enquanto as brancas avançam c5 na ala da dama.", "Abrir o centro sem as peças prontas.", "Trocar o bispo de g7 sem necessidade."],
+  "structure": "Peões pretos em d6 e e5 contra d5, c4 e e4: as brancas atacam na ala da dama (c5), as pretas no flanco do rei (...f5).",
+  "planOther": ["Atacar na ala da dama com b4 e c5.", "Fechar o centro com d5 e jogar no flanco da dama.", "Atacar com f3, Be3, Qd2 (Sämisch)."],
   "catalog": ["King's Indian Defense"],
   "lines": [
-    { "name": "Clássica (Mar del Plata)", "pgn": "1. d4 Nf6 2. c4 g6 {Índia do Rei: fianqueto em g7.} 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 {Golpe central típico. [%cal Ge7e5]} 7. O-O Nc6 8. d5 Ne7 {Centro fechado: cada lado ataca onde tem espaço.} 9. Ne1 Nd7 10. Nd3 f5 {Ataque na ala do rei. [%cal Gf5f4]}" },
-    { "name": "Sämisch", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 {Sämisch: protege e4 e prepara Be3 e Qd2.} O-O 6. Be3 e5 7. d5 Nh5 8. Qd2 f5 9. O-O-O {Roques opostos: corrida de ataques.}" },
-    { "name": "Quatro Peões", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 {Quatro Peões: centro enorme.} O-O 6. Nf3 c5 {Ataca o centro na hora.} 7. d5 e6 8. Be2 exd5 9. cxd5 Re8 {Pressão contra e4.}" },
-    { "name": "Fianqueto", "pgn": "1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O Nbd7 7. Nc3 e5 8. e4 c6 {Estrutura flexível.}" },
-    { "name": "Averbakh", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 {Averbakh: impede ...e5 por enquanto.} c5 7. d5 h6 8. Be3 e6" }
-  ],
-  "traps": []
+    {"name": "Clássica (Mar del Plata)", "pgn": "1. d4 Nf6 2. c4 g6 {Índia do Rei: fianqueto em g7.} 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 {Golpe central típico. [%cal Ge7e5]} 7. O-O Nc6 8. d5 Ne7 {Centro fechado: cada lado ataca onde tem espaço.} 9. Ne1 Nd7 10. Nd3 f5 {Ataque na ala do rei. [%cal Gf5f4]}"},
+    {"name": "Sämisch", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 {Sämisch: protege e4 e prepara Be3 e Qd2.} O-O 6. Be3 e5 7. d5 Nh5 8. Qd2 f5 9. O-O-O {Roques opostos: corrida de ataques.}"},
+    {"name": "Quatro Peões", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 {Quatro Peões: centro enorme.} O-O 6. Nf3 c5 {Ataca o centro na hora.} 7. d5 e6 8. Be2 exd5 9. cxd5 Re8 {Pressão contra e4.}"},
+    {"name": "Fianqueto", "pgn": "1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O Nbd7 7. Nc3 e5 8. e4 c6 {Estrutura flexível.}"},
+    {"name": "Averbakh", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 {Averbakh: impede ...e5 por enquanto.} c5 7. d5 h6 8. Be3 e6"},
+    {"name": "Petrosian (7.d5)", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. d5 a5 8. Bg5 h6 9. Bh4"}
+  ]
 }

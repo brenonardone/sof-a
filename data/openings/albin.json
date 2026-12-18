@@ -8,13 +8,17 @@
   "idea": "Contra o Gambito da Dama, as pretas oferecem o peão de e5 e avançam com ...d4, que incomoda o desenvolvimento branco.",
   "plan": ["Instalar o peão em d4 e apoiá-lo com ...Nc6.", "Rocar grande e atacar na ala do rei com ...Bg4, ...Qd7 e ...h5.", "Recuperar o peão de e5 com ...Nge7-g6."],
   "mistakes": ["Esquecer que o peão de d4 pode ficar fraco.", "Deixar as brancas fianquetarem e devolverem bem.", "Jogar devagar: o Albin precisa de iniciativa."],
+  "structure": "O peão d4 avançado das pretas divide o campo branco: as brancas tentam cercá-lo, as pretas jogam ao redor dele.",
+  "planOther": ["Fianquetar com g3 e Bg2 e atacar d4.", "Devolver o peão com e3 para abrir o jogo.", "Rocar e atacar a ala da dama."],
   "catalog": ["Queen's Gambit Declined: Albin Countergambit"],
   "lines": [
-    { "name": "Principal (4.Nf3 Nc6 5.g3)", "pgn": "1. d4 d5 2. c4 e5 {Albin: contragambito.} 3. dxe5 d4 {O peão incomoda Nc3 e e3. [%csl Gd4]} 4. Nf3 Nc6 5. g3 Be6 6. Nbd2 Qd7 7. Bg2 O-O-O {Roque grande e ataque.}" },
-    { "name": "5.a3", "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. a3 Bg4 6. Nbd2 Qe7 7. h3 Bxf3 8. Nxf3 O-O-O" },
-    { "name": "4.e4", "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e4 Nc6 5. f4 g5 {Ataque ao apoio de e5.} 6. Nf3 gxf4 7. Bd3 Bg4" }
+    {"name": "Principal (4.Nf3 Nc6 5.g3)", "pgn": "1. d4 d5 2. c4 e5 {Albin: contragambito.} 3. dxe5 d4 {O peão incomoda Nc3 e e3. [%csl Gd4]} 4. Nf3 Nc6 5. g3 Be6 6. Nbd2 Qd7 7. Bg2 O-O-O {Roque grande e ataque.}"},
+    {"name": "5.a3", "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. a3 Bg4 6. Nbd2 Qe7 7. h3 Bxf3 8. Nxf3 O-O-O"},
+    {"name": "4.e4", "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e4 Nc6 5. f4 g5 {Ataque ao apoio de e5.} 6. Nf3 gxf4 7. Bd3 Bg4"},
+    {"name": "4.Nf3 Nc6 5.Nbd2", "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. Nbd2 Bg4 6. h3 Bxf3 7. Nxf3 Bb4+"},
+    {"name": "5...Be6", "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. g3 Be6 6. Nbd2 Qd7 7. Bg2 Bh3"}
   ],
   "traps": [
-    { "name": "Armadilha Lasker", "side": "black", "summary": "Um peão avança até promover a cavalo com xeque, ganhando material.", "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 {Natural, mas é um erro.} Bb4+ 5. Bd2 dxe3 {Ataca d2 e f2.} 6. Bxb4 exf2+ 7. Ke2 fxg1=N+ {Promoção a cavalo com xeque!} 8. Rxg1 Bg4+ {Ganha a dama.}" }
+    {"name": "Armadilha Lasker", "side": "black", "summary": "Um peão avança até promover a cavalo com xeque, ganhando material.", "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 {Natural, mas é um erro.} Bb4+ 5. Bd2 dxe3 {Ataca d2 e f2.} 6. Bxb4 exf2+ 7. Ke2 fxg1=N+ {Promoção a cavalo com xeque!} 8. Rxg1 Bg4+ {Ganha a dama.}"}
   ]
 }

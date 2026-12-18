@@ -8,11 +8,13 @@
   "idea": "As brancas fianquetam o bispo da dama logo no primeiro lance para pressionar e5 e a diagonal longa. Flexível e pouco teórica.",
   "plan": ["Pressionar e5 com o bispo de b2.", "Montar e3, Nf3 e Bb5 contra ...Nc6.", "Escolher a estrutura conforme a resposta das pretas."],
   "mistakes": ["Esquecer o centro e deixar as pretas ocuparem tudo.", "Deixar o bispo de b2 bloqueado por ...d4 e ...e5.", "Jogar sem plano."],
+  "structure": "Bispo em b2 contra e5 e g7: as brancas jogam pela diagonal longa e pressionam o centro de longe.",
+  "planOther": ["Ocupar o centro com ...e5 e ...d5.", "Fechar a diagonal com ...f6 ou ...d4.", "Atacar o peão b3 com ...a5–a4."],
   "catalog": ["Nimzo-Larsen Attack"],
   "lines": [
-    { "name": "Contra 1...e5", "pgn": "1. b3 {Larsen: fianqueto da dama.} e5 2. Bb2 Nc6 3. e3 d5 4. Bb5 {Pressiona e5 cravando o defensor. [%cal Gb5c6,Gb2e5]} Bd6 5. f4 Qh4+ 6. g3 Qe7 7. Nf3" },
-    { "name": "Contra 1...d5", "pgn": "1. b3 d5 2. Bb2 Nf6 3. e3 Bf5 4. Nf3 e6 5. Be2 h6 6. O-O Bd6 7. d3 O-O 8. Nbd2" },
-    { "name": "Contra 1...Nf6", "pgn": "1. b3 Nf6 2. Bb2 g6 3. Bxf6 {Troca para dobrar os peões.} exf6 4. c4 Bg7 5. Nc3 O-O 6. g3 f5" }
-  ],
-  "traps": []
+    {"name": "Contra 1...e5", "pgn": "1. b3 {Larsen: fianqueto da dama.} e5 2. Bb2 Nc6 3. e3 d5 4. Bb5 {Pressiona e5 cravando o defensor. [%cal Gb5c6,Gb2e5]} Bd6 5. f4 Qh4+ 6. g3 Qe7 7. Nf3"},
+    {"name": "Contra 1...d5", "pgn": "1. b3 d5 2. Bb2 Nf6 3. e3 Bf5 4. Nf3 e6 5. Be2 h6 6. O-O Bd6 7. d3 O-O 8. Nbd2"},
+    {"name": "Contra 1...Nf6", "pgn": "1. b3 Nf6 2. Bb2 g6 3. Bxf6 {Troca para dobrar os peões.} exf6 4. c4 Bg7 5. Nc3 O-O 6. g3 f5"},
+    {"name": "1...e5 2.Bb2 Nc6 3.e3 d5", "pgn": "1. b3 e5 2. Bb2 Nc6 3. e3 d5 4. Bb5 Bd6 5. f4 Qh4+ 6. g3 Qe7 7. Nf3 f6"}
+  ]
 }

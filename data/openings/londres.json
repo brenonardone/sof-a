@@ -8,12 +8,14 @@
   "idea": "Um sistema: as brancas montam quase sempre a mesma estrutura (d4, Bf4, e3, c3, Nf3, Nbd2, Bd3). Pouca teoria e planos claros.",
   "plan": ["Montar a pirâmide c3-d4-e3 com o bispo de f4 fora da cadeia.", "Instalar um cavalo em e5 e atacar na ala do rei.", "Responder a ...Qb6 com Qb3 ou Qc2 conforme a posição."],
   "mistakes": ["Esquecer b2 quando o bispo de c1 sai (...Qb6).", "Deixar o bispo de f4 ser trocado por ...Nh5 sem h3 ou Bg3.", "Jogar no piloto automático sem olhar o plano do adversário."],
+  "structure": "Triângulo c3–d4–e3 com o bispo em f4 fora da cadeia: estrutura muito sólida, que as pretas atacam com ...c5 e ...Qb6.",
+  "planOther": ["Atacar b2 com ...Qb6.", "Trocar o bispo de f4 com ...Bd6 ou ...Nh5.", "Romper com ...c5 e ...Nc6."],
   "catalog": ["Queen's Pawn Game: London System", "Indian Defense: London System"],
   "lines": [
-    { "name": "Contra 1...d5", "pgn": "1. d4 d5 2. Bf4 {Marca do Londres: o bispo sai antes de e3.} Nf6 3. e3 c5 4. c3 {A pirâmide c3-d4-e3. [%csl Gc3,Gd4,Ge3]} Nc6 5. Nd2 e6 6. Ngf3 Bd6 7. Bg3 {Mantém o bispo; se ...Bxg3, hxg3 abre a coluna h.} O-O 8. Bd3 {Plano: roque e, depois, Ne5 ou e4.}" },
-    { "name": "Contra a dama em b6", "pgn": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. c3 Qb6 {Ataca b2. [%cal Gb6b2]} 5. Qb3 {Defende e oferece a troca.} c4 6. Qc2 {A dama continua vigiando e4.}" },
-    { "name": "Contra a estrutura índia do rei", "pgn": "1. d4 Nf6 2. Bf4 g6 3. e3 Bg7 4. Nf3 O-O 5. Be2 {Contra o fianqueto, o bispo fica bem em e2.} d6 6. h3 {Casa de recuo para o bispo (h2).} c5 7. c3" },
-    { "name": "Contra ...e6 e ...b6", "pgn": "1. d4 Nf6 2. Bf4 e6 3. e3 b6 {Esquema da Índia da Dama.} 4. Nd2 Bb7 5. Ngf3 c5 6. c3 Be7 7. h3 O-O 8. Bd3 {Estrutura sólida; o plano é Qe2 e e4.}" }
-  ],
-  "traps": []
+    {"name": "Contra 1...d5", "pgn": "1. d4 d5 2. Bf4 {Marca do Londres: o bispo sai antes de e3.} Nf6 3. e3 c5 4. c3 {A pirâmide c3-d4-e3. [%csl Gc3,Gd4,Ge3]} Nc6 5. Nd2 e6 6. Ngf3 Bd6 7. Bg3 {Mantém o bispo; se ...Bxg3, hxg3 abre a coluna h.} O-O 8. Bd3 {Plano: roque e, depois, Ne5 ou e4.}"},
+    {"name": "Contra a dama em b6", "pgn": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. c3 Qb6 {Ataca b2. [%cal Gb6b2]} 5. Qb3 {Defende e oferece a troca.} c4 6. Qc2 {A dama continua vigiando e4.}"},
+    {"name": "Contra a estrutura índia do rei", "pgn": "1. d4 Nf6 2. Bf4 g6 3. e3 Bg7 4. Nf3 O-O 5. Be2 {Contra o fianqueto, o bispo fica bem em e2.} d6 6. h3 {Casa de recuo para o bispo (h2).} c5 7. c3"},
+    {"name": "Contra ...e6 e ...b6", "pgn": "1. d4 Nf6 2. Bf4 e6 3. e3 b6 {Esquema da Índia da Dama.} 4. Nd2 Bb7 5. Ngf3 c5 6. c3 Be7 7. h3 O-O 8. Bd3 {Estrutura sólida; o plano é Qe2 e e4.}"},
+    {"name": "Contra ...c5 e ...Qb6", "pgn": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. c3 Qb6 5. Qb3 c4 6. Qc2 Bf5 7. Qc1 e6"}
+  ]
 }

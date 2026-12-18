@@ -8,11 +8,13 @@
   "idea": "As pretas deixam as brancas montarem o centro e depois o atacam com peças e com ...c5 ou ...e5. É uma defesa hipermoderna.",
   "plan": ["Fianquetar o bispo em g7 para pressionar d4.", "Rocar e atacar o centro com ...c5 ou ...e5.", "Contra o Ataque Austríaco, reagir rápido antes de e5."],
   "mistakes": ["Ficar passivo enquanto as brancas avançam e5 e f5.", "Rocar sem preparar o contra-ataque central.", "Deixar o bispo de g7 trocado sem compensação."],
+  "structure": "Peões pretos em d6 e g6 com o bispo em g7: as brancas ocupam o centro e as pretas atacam depois com ...c5 ou ...e5.",
+  "planOther": ["Montar o centro com e4, d4 e f4 (Austríaco).", "Jogar Be3, Qd2 e Bh6 para trocar o bispo de g7.", "Atacar com h4–h5 e roque grande."],
   "catalog": ["Pirc Defense"],
   "lines": [
-    { "name": "Ataque Austríaco", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 {Pirc: o bispo vai para g7.} 4. f4 {Austríaco: centro enorme.} Bg7 5. Nf3 O-O 6. Bd3 Na6 {O cavalo apoia ...c5.} 7. O-O c5 {Ataca o centro antes que ele avance. [%cal Gc5d4]}" },
-    { "name": "Ataque 150 (Be3 e Qd2)", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Be3 c6 {Prepara ...b5 na ala da dama.} 5. Qd2 b5 6. Bd3 Nbd7 7. Nf3 e5 {Golpe central no momento certo.}" },
-    { "name": "Clássica", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7 5. Be2 O-O 6. O-O c6 {Flexível: prepara ...b5 ou ...e5.} 7. a4 {Impede ...b5.} Nbd7" }
-  ],
-  "traps": []
+    {"name": "Ataque Austríaco", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 {Pirc: o bispo vai para g7.} 4. f4 {Austríaco: centro enorme.} Bg7 5. Nf3 O-O 6. Bd3 Na6 {O cavalo apoia ...c5.} 7. O-O c5 {Ataca o centro antes que ele avance. [%cal Gc5d4]}"},
+    {"name": "Ataque 150 (Be3 e Qd2)", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Be3 c6 {Prepara ...b5 na ala da dama.} 5. Qd2 b5 6. Bd3 Nbd7 7. Nf3 e5 {Golpe central no momento certo.}"},
+    {"name": "Clássica", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7 5. Be2 O-O 6. O-O c6 {Flexível: prepara ...b5 ou ...e5.} 7. a4 {Impede ...b5.} Nbd7"},
+    {"name": "Fianqueto 4.g3", "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. g3 Bg7 5. Bg2 O-O 6. Nge2 e5 7. h3 exd4"}
+  ]
 }

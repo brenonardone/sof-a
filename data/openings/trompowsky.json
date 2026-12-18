@@ -8,11 +8,13 @@
   "idea": "As brancas atacam o cavalo de f6 no segundo lance. Se puderem, trocam o bispo pelo cavalo e dobram os peões pretos.",
   "plan": ["Trocar Bxf6 quando os peões dobrados forem fracos.", "Contra ...Ne4, recuar Bf4 ou Bh4 e atacar o cavalo.", "Jogar e3, c3 e Nd2 com estrutura sólida."],
   "mistakes": ["Esquecer b2 quando o bispo sai (...Qb6, ...c5).", "Trocar o bispo sem ganhar nada.", "Desenvolver sem plano depois da troca."],
+  "structure": "Bispo em g5 logo no segundo lance: as brancas ameaçam Bxf6 e dobrar os peões pretos.",
+  "planOther": ["Atacar o bispo com ...Ne4.", "Ignorar com ...e6 e ...c5.", "Jogar ...c5 e ...Qb6 contra b2."],
   "catalog": ["Trompowsky Attack"],
   "lines": [
-    { "name": "2...Ne4", "pgn": "1. d4 Nf6 2. Bg5 {Trompowsky.} Ne4 3. Bf4 c5 4. f3 Qa5+ 5. c3 Nf6 6. d5 {Ganha espaço.} Qb6 7. e4" },
-    { "name": "2...e6", "pgn": "1. d4 Nf6 2. Bg5 e6 3. e4 h6 4. Bxf6 Qxf6 {Par de bispos para as pretas; centro para as brancas.} 5. Nc3 d6 6. Qd2 g5 7. O-O-O" },
-    { "name": "2...d5", "pgn": "1. d4 Nf6 2. Bg5 d5 3. Bxf6 exf6 {Peões dobrados.} 4. e3 Bd6 5. c4 dxc4 6. Bxc4 O-O 7. Nc3" }
-  ],
-  "traps": []
+    {"name": "2...Ne4", "pgn": "1. d4 Nf6 2. Bg5 {Trompowsky.} Ne4 3. Bf4 c5 4. f3 Qa5+ 5. c3 Nf6 6. d5 {Ganha espaço.} Qb6 7. e4"},
+    {"name": "2...e6", "pgn": "1. d4 Nf6 2. Bg5 e6 3. e4 h6 4. Bxf6 Qxf6 {Par de bispos para as pretas; centro para as brancas.} 5. Nc3 d6 6. Qd2 g5 7. O-O-O"},
+    {"name": "2...d5", "pgn": "1. d4 Nf6 2. Bg5 d5 3. Bxf6 exf6 {Peões dobrados.} 4. e3 Bd6 5. c4 dxc4 6. Bxc4 O-O 7. Nc3"},
+    {"name": "2...c5", "pgn": "1. d4 Nf6 2. Bg5 c5 3. Bxf6 gxf6 4. d5 Qb6 5. Qc1 d6 6. c4 f5 7. e3 Nd7"}
+  ]
 }

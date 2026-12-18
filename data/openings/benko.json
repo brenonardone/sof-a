@@ -8,11 +8,14 @@
   "idea": "As pretas oferecem um peão da ala da dama para abrir as colunas a e b. A compensação é longa: pressão constante e o bispo de g7 na diagonal longa.",
   "plan": ["Pressionar as colunas a e b com as torres.", "Usar o bispo em g7 contra b2.", "Trocar peças: até em finais a pressão continua."],
   "mistakes": ["Recuperar o peão cedo e perder a compensação.", "Deixar as brancas consolidarem com a4 e Nd2-c4.", "Esquecer o centro (e4-e5)."],
+  "structure": "Depois do gambito, as pretas abrem as colunas a e b contra a ala da dama branca; o bispo de g7 completa a pressão.",
+  "planOther": ["Ficar com o peão e defender a ala da dama.", "Avançar no centro com e4–e5.", "Trocar peças para chegar a um final com peão a mais."],
   "catalog": ["Benko Gambit"],
   "lines": [
-    { "name": "Aceito", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 b5 {Benko: gambito na ala da dama.} 4. cxb5 a6 5. bxa6 Bxa6 {Colunas a e b abertas. [%cal Ga8a2,Gb8b2]} 6. Nc3 d6 7. e4 Bxf1 8. Kxf1 g6 9. g3 Bg7 10. Kg2 O-O" },
-    { "name": "5.b6", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 b5 4. cxb5 a6 5. b6 {Devolve o peão para fechar a coluna.} Qxb6 6. Nc3 d6 7. e4 g6 8. Nf3 Bg7" },
-    { "name": "Recusado (4.Nf3)", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 b5 4. Nf3 bxc4 5. Nc3 g6 6. e4 d6 7. Bxc4 Bg7" }
-  ],
-  "traps": []
+    {"name": "Aceito", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 b5 {Benko: gambito na ala da dama.} 4. cxb5 a6 5. bxa6 Bxa6 {Colunas a e b abertas. [%cal Ga8a2,Gb8b2]} 6. Nc3 d6 7. e4 Bxf1 8. Kxf1 g6 9. g3 Bg7 10. Kg2 O-O"},
+    {"name": "5.b6", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 b5 4. cxb5 a6 5. b6 {Devolve o peão para fechar a coluna.} Qxb6 6. Nc3 d6 7. e4 g6 8. Nf3 Bg7"},
+    {"name": "Recusado (4.Nf3)", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 b5 4. Nf3 bxc4 5. Nc3 g6 6. e4 d6 7. Bxc4 Bg7"},
+    {"name": "Aceito com g3", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 b5 4. cxb5 a6 5. bxa6 g6 6. Nc3 Bxa6 7. g3 d6"},
+    {"name": "4.a4", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 b5 4. a4 {Recusa e ataca o peão b5.} 4... b4 5. g3 g6 6. Bg2 Bg7 7. Nh3 d6"}
+  ]
 }

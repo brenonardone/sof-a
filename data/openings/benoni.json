@@ -8,12 +8,14 @@
   "idea": "As pretas aceitam menos espaço e uma estrutura assimétrica em troca de jogo ativo. A maioria de peões na ala da dama (...b5) e o bispo de g7 são as armas.",
   "plan": ["Avançar ...a6 e ...b5 na ala da dama.", "Usar a coluna e e o bispo de g7.", "Bloquear o avanço e4-e5 das brancas."],
   "mistakes": ["Deixar e4-e5 acontecer em boas condições para as brancas.", "Ficar passivo sem a ruptura ...b5.", "Ignorar o ataque f4-f5 das brancas."],
+  "structure": "Maioria branca no centro (e4 e d5) contra maioria preta na ala da dama (c5, b7, a7): as pretas jogam ...b5, as brancas e5.",
+  "planOther": ["Romper com e5 no centro.", "Bloquear ...b5 com a4.", "Ocupar c4 com o cavalo para atacar d6."],
   "catalog": ["Benoni Defense"],
   "lines": [
-    { "name": "Clássica", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 {Benoni Moderna.} 4. Nc3 exd5 5. cxd5 d6 {Estrutura assimétrica: maioria branca no centro, preta na ala da dama.} 6. e4 g6 7. Nf3 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Na6 {O cavalo vai para c7 e apoia ...b5.}" },
-    { "name": "Fianqueto", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. g3 Bg7 8. Bg2 O-O 9. O-O a6 10. a4 Nbd7 {Plano: ...Re8 e ...Ne5.}" },
-    { "name": "Ataque Taimanov", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. f4 {Ataque agressivo com e5.} Bg7 8. Bb5+ Nfd7 9. a4 O-O 10. Nf3 Na6" },
-    { "name": "Benoni Checa", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e5 {Benoni Checa: centro fechado.} 4. Nc3 d6 5. e4 Be7 6. Nf3 O-O 7. Be2 Nbd7 {Plano: ...Ne8 e ...f5.}" }
-  ],
-  "traps": []
+    {"name": "Clássica", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 {Benoni Moderna.} 4. Nc3 exd5 5. cxd5 d6 {Estrutura assimétrica: maioria branca no centro, preta na ala da dama.} 6. e4 g6 7. Nf3 Bg7 8. Be2 O-O 9. O-O Re8 10. Nd2 Na6 {O cavalo vai para c7 e apoia ...b5.}"},
+    {"name": "Fianqueto", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. g3 Bg7 8. Bg2 O-O 9. O-O a6 10. a4 Nbd7 {Plano: ...Re8 e ...Ne5.}"},
+    {"name": "Ataque Taimanov", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. f4 {Ataque agressivo com e5.} Bg7 8. Bb5+ Nfd7 9. a4 O-O 10. Nf3 Na6"},
+    {"name": "Benoni Checa", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e5 {Benoni Checa: centro fechado.} 4. Nc3 d6 5. e4 Be7 6. Nf3 O-O 7. Be2 Nbd7 {Plano: ...Ne8 e ...f5.}"},
+    {"name": "Moderna 6.e4 g6 7.Nf3", "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. Nf3 Bg7 8. Be2 O-O 9. O-O Re8"}
+  ]
 }

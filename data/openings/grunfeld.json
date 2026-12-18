@@ -8,12 +8,14 @@
   "idea": "As pretas deixam as brancas construírem um grande centro e então o atacam com peças: o bispo de g7, ...c5 e ...Nc6. É uma defesa hipermoderna e muito dinâmica.",
   "plan": ["Trocar o cavalo de d5 por c3 e atacar d4 com ...c5 e ...Bg7.", "Pressionar a diagonal longa a1-h8.", "Usar a maioria de peões da ala da dama no final."],
   "mistakes": ["Atacar o centro devagar e deixar d5 e e5 avançarem.", "Esquecer o desenvolvimento rápido (...Nc6, ...Bg4).", "Trocar o bispo de g7."],
+  "structure": "As pretas deixam as brancas montarem o centro c3–d4–e4 e depois o atacam com ...c5, ...Nc6 e o bispo de g7.",
+  "planOther": ["Manter o centro e atacar com d5 ou h4.", "Trocar o bispo de g7 com Be3 e Qd2.", "Jogar com o peão passado em d."],
   "catalog": ["Grünfeld Defense"],
   "lines": [
-    { "name": "Trocas", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 {Grünfeld: desafia o centro na hora.} 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 {O bispo mira c3 e d4. [%cal Gg7d4]} 7. Nf3 c5 8. Be2 O-O 9. O-O Nc6 {Pressão total sobre d4.}" },
-    { "name": "Trocas com Bc4", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 7. Bc4 c5 8. Ne2 Nc6 9. Be3 O-O 10. O-O {Plano clássico: ...Bg4 e ...Na5.}" },
-    { "name": "Russa (5.Qb3)", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3 Bg7 5. Qb3 {Russa: pressiona d5.} dxc4 6. Qxc4 O-O 7. e4 Bg4 {Ataca o cavalo que defende d4.} 8. Be3 Nfd7" },
-    { "name": "4.Bf4", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 O-O 6. Rc1 c5 {Golpe no centro.} 7. dxc5 Be6" }
-  ],
-  "traps": []
+    {"name": "Trocas", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 {Grünfeld: desafia o centro na hora.} 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 {O bispo mira c3 e d4. [%cal Gg7d4]} 7. Nf3 c5 8. Be2 O-O 9. O-O Nc6 {Pressão total sobre d4.}"},
+    {"name": "Trocas com Bc4", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 7. Bc4 c5 8. Ne2 Nc6 9. Be3 O-O 10. O-O {Plano clássico: ...Bg4 e ...Na5.}"},
+    {"name": "Russa (5.Qb3)", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3 Bg7 5. Qb3 {Russa: pressiona d5.} dxc4 6. Qxc4 O-O 7. e4 Bg4 {Ataca o cavalo que defende d4.} 8. Be3 Nfd7"},
+    {"name": "4.Bf4", "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 O-O 6. Rc1 c5 {Golpe no centro.} 7. dxc5 Be6"},
+    {"name": "Fianqueto 3.g3", "pgn": "1. d4 Nf6 2. c4 g6 3. g3 d5 4. Bg2 Bg7 5. cxd5 Nxd5 6. e4 Nb6 7. Ne2 c5"}
+  ]
 }

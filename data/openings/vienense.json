@@ -8,13 +8,15 @@
   "idea": "O cavalo vai a c3 e deixa o peão f livre para avançar a f4. É um Gambito do Rei mais preparado.",
   "plan": ["Preparar f4 para abrir a coluna f.", "Usar o bispo em c4 contra f7.", "Se as pretas tomarem e4, jogar ativamente com a dama."],
   "mistakes": ["Jogar f4 com o rei exposto na diagonal e1-h4.", "Ficar passivo depois de 2...Nf6 3.f4 d5.", "Cair em ...Nxe4 e perder o controle do centro."],
+  "structure": "Com 2.Nc3 o centro fica flexível: as brancas podem jogar f4 (abrindo a coluna f) ou g3 (fianqueto).",
+  "planOther": ["Contra-atacar com ...d5 depois de f4.", "Jogar ...Nf6 e ...Bc5 contra f2.", "Fechar o centro e atacar o rei branco depois do roque."],
   "catalog": ["Vienna Game"],
   "lines": [
-    { "name": "Gambito Vienense", "pgn": "1. e4 e5 2. Nc3 {Protege e4 e deixa o peão f livre.} Nf6 3. f4 {Gambito Vienense. [%cal Gf4e5]} d5 {O contragolpe correto no centro.} 4. fxe5 Nxe4 {O cavalo fica forte em e4.} 5. Nf3 Be7 6. d4 O-O 7. Bd3 f5 {Sustenta o cavalo de e4.}" },
-    { "name": "Com Bc4 e f4", "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 {Protege e4 com calma.} Bc5 5. f4 {Agora f4 vem com tudo protegido.} d6 6. Nf3 {Desenvolvimento harmônico; o plano é rocar e abrir a coluna f.}" },
-    { "name": "Frankenstein-Drácula", "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 {O truque do garfo: se Nxe4, ...d5.} 4. Qh5 {Ameaça mate em f7. [%cal Gh5f7]} Nd6 5. Bb3 Nc6 6. Nb5 {Ataca o cavalo e c7.} g6 7. Qf3 f5 8. Qd5 Qe7 9. Nxc7+ Kd8 10. Nxa8 b6 {As brancas ganham a torre, mas o cavalo de a8 fica preso. Posição caótica.}" },
-    { "name": "Mieses (3.g3)", "pgn": "1. e4 e5 2. Nc3 Nf6 3. g3 {Prepara o fianqueto: jogo posicional.} d5 4. exd5 Nxd5 5. Bg2 {O bispo pressiona o cavalo e a grande diagonal. [%cal Gg2b7]} Nxc3 6. bxc3 Bd6 7. Nf3 O-O 8. O-O" },
-    { "name": "2...Bc5", "pgn": "1. e4 e5 2. Nc3 Bc5 3. Nf3 d6 4. d4 {Ataque central contra o bispo.} exd4 5. Nxd4 Nf6 6. Be2 O-O 7. O-O {Mais espaço para as brancas.}" }
-  ],
-  "traps": []
+    {"name": "Gambito Vienense", "pgn": "1. e4 e5 2. Nc3 {Protege e4 e deixa o peão f livre.} Nf6 3. f4 {Gambito Vienense. [%cal Gf4e5]} d5 {O contragolpe correto no centro.} 4. fxe5 Nxe4 {O cavalo fica forte em e4.} 5. Nf3 Be7 6. d4 O-O 7. Bd3 f5 {Sustenta o cavalo de e4.}"},
+    {"name": "Com Bc4 e f4", "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 {Protege e4 com calma.} Bc5 5. f4 {Agora f4 vem com tudo protegido.} d6 6. Nf3 {Desenvolvimento harmônico; o plano é rocar e abrir a coluna f.}"},
+    {"name": "Frankenstein-Drácula", "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 {O truque do garfo: se Nxe4, ...d5.} 4. Qh5 {Ameaça mate em f7. [%cal Gh5f7]} Nd6 5. Bb3 Nc6 6. Nb5 {Ataca o cavalo e c7.} g6 7. Qf3 f5 8. Qd5 Qe7 9. Nxc7+ Kd8 10. Nxa8 b6 {As brancas ganham a torre, mas o cavalo de a8 fica preso. Posição caótica.}"},
+    {"name": "Mieses (3.g3)", "pgn": "1. e4 e5 2. Nc3 Nf6 3. g3 {Prepara o fianqueto: jogo posicional.} d5 4. exd5 Nxd5 5. Bg2 {O bispo pressiona o cavalo e a grande diagonal. [%cal Gg2b7]} Nxc3 6. bxc3 Bd6 7. Nf3 O-O 8. O-O"},
+    {"name": "2...Bc5", "pgn": "1. e4 e5 2. Nc3 Bc5 3. Nf3 d6 4. d4 {Ataque central contra o bispo.} exd4 5. Nxd4 Nf6 6. Be2 O-O 7. O-O {Mais espaço para as brancas.}"},
+    {"name": "2...Nc6 3.f4", "pgn": "1. e4 e5 2. Nc3 Nc6 3. f4 {O Gambito Vienense contra ...Nc6.} 3... exf4 4. Nf3 g5 5. h4 g4 6. Ng5 h6 7. Nxf7 Kxf7"}
+  ]
 }

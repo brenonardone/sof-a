@@ -8,14 +8,17 @@
   "idea": "As pretas controlam e4 com o peão de f5, criando uma posição desequilibrada e chances de ataque na ala do rei. Em troca, enfraquecem e8-h5.",
   "plan": ["Controlar e4 com ...f5, ...Nf6 e, às vezes, ...d6 e ...e5.", "Levar a dama para e8 e h5 no ataque.", "Escolher a estrutura: Leningrado (...g6), Stonewall (...d5) ou Clássica."],
   "mistakes": ["Esquecer a fragilidade da diagonal e8-h5.", "Deixar o cavalo branco se instalar em e5 na Stonewall.", "Roque tardio com a ala do rei enfraquecida."],
+  "structure": "Peão f5 controla e4: as pretas jogam pelo flanco do rei, com estrutura Stonewall (d5–e6–f5) ou Leningrado (g6).",
+  "planOther": ["Romper o controle de e4 com f3 ou e4.", "Atacar o buraco em e5 (no Stonewall).", "Trocar o bispo de casas pretas."],
   "catalog": ["Dutch Defense"],
   "lines": [
-    { "name": "Leningrado", "pgn": "1. d4 f5 {Holandesa: controla e4. [%cal Gf5e4]} 2. g3 Nf6 3. Bg2 g6 {Leningrado: fianqueto como na Índia do Rei.} 4. Nf3 Bg7 5. O-O O-O 6. c4 d6 7. Nc3 Qe8 {Prepara ...e5.} 8. d5 a5" },
-    { "name": "Stonewall", "pgn": "1. d4 f5 2. g3 Nf6 3. Bg2 e6 4. Nf3 d5 {Stonewall: muro de peões em f5, e6, d5. [%csl Gf5,Ge6,Gd5]} 5. O-O Bd6 6. c4 c6 7. b3 Qe7 8. Bb2 O-O {Plano: ...Ne4 e ataque com ...g5.}" },
-    { "name": "Clássica", "pgn": "1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d6 {Clássica: prepara ...e5.} 7. Nc3 Qe8 8. Re1 Qg6 {A dama vai para a ala do rei.}" },
-    { "name": "Contra o Staunton (2.e4)", "pgn": "1. d4 f5 2. e4 {Gambito Staunton.} fxe4 3. Nc3 Nf6 4. Bg5 Nc6 {Devolve com desenvolvimento.} 5. d5 Ne5 6. Qd4 Nf7" }
+    {"name": "Leningrado", "pgn": "1. d4 f5 {Holandesa: controla e4. [%cal Gf5e4]} 2. g3 Nf6 3. Bg2 g6 {Leningrado: fianqueto como na Índia do Rei.} 4. Nf3 Bg7 5. O-O O-O 6. c4 d6 7. Nc3 Qe8 {Prepara ...e5.} 8. d5 a5"},
+    {"name": "Stonewall", "pgn": "1. d4 f5 2. g3 Nf6 3. Bg2 e6 4. Nf3 d5 {Stonewall: muro de peões em f5, e6, d5. [%csl Gf5,Ge6,Gd5]} 5. O-O Bd6 6. c4 c6 7. b3 Qe7 8. Bb2 O-O {Plano: ...Ne4 e ataque com ...g5.}"},
+    {"name": "Clássica", "pgn": "1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d6 {Clássica: prepara ...e5.} 7. Nc3 Qe8 8. Re1 Qg6 {A dama vai para a ala do rei.}"},
+    {"name": "Contra o Staunton (2.e4)", "pgn": "1. d4 f5 2. e4 {Gambito Staunton.} fxe4 3. Nc3 Nf6 4. Bg5 Nc6 {Devolve com desenvolvimento.} 5. d5 Ne5 6. Qd4 Nf7"},
+    {"name": "Contra 2.Bg5", "pgn": "1. d4 f5 2. Bg5 {Ameaça e6 e o rei.} 2... g6 3. Nc3 d5 4. h4 Bg7 5. e3 c6 6. Nf3 Nf6 7. Ne2 Ne4"}
   ],
   "traps": [
-    { "name": "Armadilha da Holandesa", "side": "white", "summary": "As pretas avançam os peões da ala do rei com pressa e levam mate pela diagonal e8-h5.", "pgn": "1. d4 f5 2. Bg5 h6 3. Bh4 g5 4. Bg3 f4 {Parece prender o bispo.} 5. e3 h5 6. Bd3 {Ameaça Bg6#.} Rh6 {Defende g6, mas...} 7. Qxh5+ {Sacrifício: a torre é desviada.} Rxh5 8. Bg6# {Mate.}" }
+    {"name": "Armadilha da Holandesa", "side": "white", "summary": "As pretas avançam os peões da ala do rei com pressa e levam mate pela diagonal e8-h5.", "pgn": "1. d4 f5 2. Bg5 h6 3. Bh4 g5 4. Bg3 f4 {Parece prender o bispo.} 5. e3 h5 6. Bd3 {Ameaça Bg6#.} Rh6 {Defende g6, mas...} 7. Qxh5+ {Sacrifício: a torre é desviada.} Rxh5 8. Bg6# {Mate.}"}
   ]
 }

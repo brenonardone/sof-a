@@ -8,13 +8,16 @@
   "idea": "As pretas sacrificam o peão de e5 para atacar o peão avançado em e5 com as peças. Geralmente recuperam o peão com jogo ativo.",
   "plan": ["Recuperar e5 com ...Ng4, ...Nc6 e ...Qe7.", "Usar o bispo em b4 para cravar.", "Desenvolver rápido e jogar contra a estrutura branca."],
   "mistakes": ["Demorar a recuperar o peão.", "Esquecer o xeque Bb4+ em momentos certos.", "Cair na armadilha Kieninger ao contrário (descuidar d2)."],
+  "structure": "As pretas trocam o peão e5 pelo d4 e atacam o peão branco de e5 com ...Ng4, ...Nc6 e ...Qe7.",
+  "planOther": ["Defender e5 com Bf4 e Nf3.", "Devolver o peão e ficar com o par de bispos.", "Jogar e4 para expulsar o cavalo."],
   "catalog": ["Indian Defense: Budapest Defense"],
   "lines": [
-    { "name": "4.Bf4", "pgn": "1. d4 Nf6 2. c4 e5 {Budapeste: gambito no centro.} 3. dxe5 Ng4 {Ataca e5 de novo.} 4. Bf4 Nc6 5. Nf3 Bb4+ 6. Nbd2 Qe7 7. a3 Ngxe5 8. Nxe5 Nxe5 {Peão recuperado com desenvolvimento.}" },
-    { "name": "4.e4 (Alekhine)", "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e4 {Devolve o peão por centro.} Nxe5 5. f4 Nec6 6. Be3 Bb4+ 7. Nc3 Qe7 {Pressão sobre e4.}" },
-    { "name": "4.Nf3", "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 {Ataca f2.} 5. e3 Nc6 6. Be2 Ngxe5 7. Nxe5 Nxe5 8. O-O O-O" }
+    {"name": "4.Bf4", "pgn": "1. d4 Nf6 2. c4 e5 {Budapeste: gambito no centro.} 3. dxe5 Ng4 {Ataca e5 de novo.} 4. Bf4 Nc6 5. Nf3 Bb4+ 6. Nbd2 Qe7 7. a3 Ngxe5 8. Nxe5 Nxe5 {Peão recuperado com desenvolvimento.}"},
+    {"name": "4.e4 (Alekhine)", "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e4 {Devolve o peão por centro.} Nxe5 5. f4 Nec6 6. Be3 Bb4+ 7. Nc3 Qe7 {Pressão sobre e4.}"},
+    {"name": "4.Nf3", "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 {Ataca f2.} 5. e3 Nc6 6. Be2 Ngxe5 7. Nxe5 Nxe5 8. O-O O-O"},
+    {"name": "Fajarowicz (2...Ne4)", "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ne4 {A Fajarowicz: o cavalo vai a e4.} 4. Nf3 Nc6 5. a3 h6 6. Qc2 Ng5 7. Nc3 d6"}
   ],
   "traps": [
-    { "name": "Armadilha Kieninger", "side": "black", "summary": "O rei branco é sufocado e as pretas ganham a dama com um mate em d3.", "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Nc6 5. Nf3 Bb4+ 6. Nbd2 Qe7 7. a3 Ngxe5 8. axb4 {Erro: pega o bispo.} Nd3# {Mate sufocado: o rei não tem casa.}" }
+    {"name": "Armadilha Kieninger", "side": "black", "summary": "O rei branco é sufocado e as pretas ganham a dama com um mate em d3.", "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Nc6 5. Nf3 Bb4+ 6. Nbd2 Qe7 7. a3 Ngxe5 8. axb4 {Erro: pega o bispo.} Nd3# {Mate sufocado: o rei não tem casa.}"}
   ]
 }

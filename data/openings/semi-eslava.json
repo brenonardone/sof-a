@@ -8,12 +8,14 @@
   "idea": "As pretas combinam ...c6 e ...e6, criando uma posição muito sólida e cheia de possibilidades. Pode virar jogo calmo ou complicações enormes (Botvinnik).",
   "plan": ["Na Meran, pegar c4 e expandir com ...b5, ...Bb7 e ...c5.", "Contra Bg5, escolher entre a solidez (Moscou) ou a complicação (Botvinnik).", "Liberar o bispo de c8 pela diagonal longa."],
   "mistakes": ["Entrar na Botvinnik sem conhecer a teoria.", "Esquecer a ruptura ...c5 e ficar passivo.", "Deixar e4-e5 das brancas sem resposta."],
+  "structure": "Peões c6, d5 e e6: estrutura sólida e flexível. O bispo de c8 fica preso, mas as pretas jogam com ...dxc4 e ...b5.",
+  "planOther": ["Ganhar o centro com e4.", "Atacar com Bg5 e roque grande.", "Jogar Qc2 para evitar a Meran."],
   "catalog": ["Semi-Slav Defense"],
   "lines": [
-    { "name": "Meran", "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 {Semi-Eslava.} 5. e3 Nbd7 6. Bd3 dxc4 {Ganha tempo sobre o bispo.} 7. Bxc4 b5 {Expansão na ala da dama.} 8. Bd3 Bb7 9. O-O a6 {Prepara ...c5. [%cal Gc6c5]}" },
-    { "name": "Moscou (5.Bg5 h6)", "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 h6 {Moscou: pede a troca do bispo.} 6. Bxf6 Qxf6 7. e3 Nd7 8. Bd3 dxc4 9. Bxc4 g6 {Par de bispos e posição sólida.}" },
-    { "name": "Botvinnik", "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 dxc4 {Botvinnik: aceita complicações.} 6. e4 b5 7. e5 h6 8. Bh4 g5 9. Nxg5 hxg5 10. Bxg5 Nbd7 {Uma das linhas mais afiadas de todo o xadrez.}" },
-    { "name": "6.Qc2", "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Qc2 {Prepara e4.} Bd6 7. Bd3 O-O 8. O-O dxc4 9. Bxc4 b5 10. Bd3 {Plano das pretas: ...Bb7 e ...c5.}" }
-  ],
-  "traps": []
+    {"name": "Meran", "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 {Semi-Eslava.} 5. e3 Nbd7 6. Bd3 dxc4 {Ganha tempo sobre o bispo.} 7. Bxc4 b5 {Expansão na ala da dama.} 8. Bd3 Bb7 9. O-O a6 {Prepara ...c5. [%cal Gc6c5]}"},
+    {"name": "Moscou (5.Bg5 h6)", "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 h6 {Moscou: pede a troca do bispo.} 6. Bxf6 Qxf6 7. e3 Nd7 8. Bd3 dxc4 9. Bxc4 g6 {Par de bispos e posição sólida.}"},
+    {"name": "Botvinnik", "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 dxc4 {Botvinnik: aceita complicações.} 6. e4 b5 7. e5 h6 8. Bh4 g5 9. Nxg5 hxg5 10. Bxg5 Nbd7 {Uma das linhas mais afiadas de todo o xadrez.}"},
+    {"name": "6.Qc2", "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Qc2 {Prepara e4.} Bd6 7. Bd3 O-O 8. O-O dxc4 9. Bxc4 b5 10. Bd3 {Plano das pretas: ...Bb7 e ...c5.}"},
+    {"name": "Anti-Meran 6.Qc2", "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Qc2 Bd6 7. Bd3 O-O 8. O-O"}
+  ]
 }

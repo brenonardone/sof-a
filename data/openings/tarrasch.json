@@ -8,11 +8,13 @@
   "idea": "As pretas aceitam um peão isolado em d5 em troca de peças ativas e colunas abertas. É uma defesa dinâmica e de princípios claros.",
   "plan": ["Desenvolver rápido e usar as colunas c e e.", "Manter o peão isolado protegido e ativo (...d4 no momento certo).", "Evitar finais simples, onde o isolado fica fraco."],
   "mistakes": ["Trocar peças demais e ficar com o isolado fraco no final.", "Deixar o bloqueio branco em d4 se firmar.", "Atrasar o desenvolvimento do bispo de c8."],
+  "structure": "As pretas aceitam o peão isolado em d5 em troca de peças livres e boas casas para os bispos.",
+  "planOther": ["Bloquear e atacar o peão isolado de d5.", "Fianquetar com g3 e Bg2.", "Trocar peças e jogar o final contra o peão isolado."],
   "catalog": ["Tarrasch Defense"],
   "lines": [
-    { "name": "Clássica (fianqueto)", "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c5 {Tarrasch: ataque imediato ao centro.} 4. cxd5 exd5 5. Nf3 Nc6 6. g3 {O bispo em g2 pressiona d5. [%cal Gg2d5]} Nf6 7. Bg2 Be7 8. O-O O-O 9. Bg5 cxd4 10. Nxd4 h6 11. Be3 Re8 {Peão isolado com peças ativas.}" },
-    { "name": "Semi-Tarrasch", "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5 {Semi-Tarrasch: recaptura com cavalo e evita o isolado.} 5. cxd5 Nxd5 6. e4 Nxc3 7. bxc3 cxd4 8. cxd4 Bb4+ 9. Bd2 Bxd2+ 10. Qxd2 O-O {As brancas têm o centro; as pretas, a maioria na ala da dama.}" },
-    { "name": "Gambito Schara-Hennig", "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 cxd4 {Schara-Hennig: gambito ousado.} 5. Qxd4 Nc6 6. Qd1 exd5 7. Qxd5 Bd7 {Desenvolvimento rápido pelo peão.}" }
-  ],
-  "traps": []
+    {"name": "Clássica (fianqueto)", "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c5 {Tarrasch: ataque imediato ao centro.} 4. cxd5 exd5 5. Nf3 Nc6 6. g3 {O bispo em g2 pressiona d5. [%cal Gg2d5]} Nf6 7. Bg2 Be7 8. O-O O-O 9. Bg5 cxd4 10. Nxd4 h6 11. Be3 Re8 {Peão isolado com peças ativas.}"},
+    {"name": "Semi-Tarrasch", "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5 {Semi-Tarrasch: recaptura com cavalo e evita o isolado.} 5. cxd5 Nxd5 6. e4 Nxc3 7. bxc3 cxd4 8. cxd4 Bb4+ 9. Bd2 Bxd2+ 10. Qxd2 O-O {As brancas têm o centro; as pretas, a maioria na ala da dama.}"},
+    {"name": "Gambito Schara-Hennig", "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 cxd4 {Schara-Hennig: gambito ousado.} 5. Qxd4 Nc6 6. Qd1 exd5 7. Qxd5 Bd7 {Desenvolvimento rápido pelo peão.}"},
+    {"name": "Swedish (6...c4)", "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6 6. g3 c4 7. Bg2 Bb4"}
+  ]
 }

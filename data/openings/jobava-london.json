@@ -8,11 +8,13 @@
   "idea": "Londres com o cavalo em c3 em vez de d2. As brancas ameaçam Nb5 contra c7 e podem rocar grande para atacar.",
   "plan": ["Ameaçar Nb5 contra c7 com o bispo de f4.", "Jogar e3, Qd2 ou Qf3 e rocar grande.", "Atacar a ala do rei com h4 ou f3 e g4."],
   "mistakes": ["Jogar Nb5 sem preparo e perder tempo.", "Deixar ...Bb4 incomodar o cavalo.", "Esquecer o desenvolvimento da ala do rei."],
+  "structure": "Nc3 em vez de c3: as brancas atacam c7 com Nb5 e jogam e3, Bd3 e roque grande.",
+  "planOther": ["Atacar o bispo de f4 com ...Nh5.", "Romper com ...c5.", "Evitar Nb5 com ...a6."],
   "catalog": ["Queen's Pawn Game: Jobava London", "Rapport-Jobava System"],
   "lines": [
-    { "name": "Contra 1...d5", "pgn": "1. d4 d5 2. Nc3 {Jobava: cavalo em c3.} Nf6 3. Bf4 {Ameaça Nb5. [%cal Gc3b5,Gf4c7]} c5 4. e3 Nc6 5. Nb5 {Ataque a c7.} e5 6. dxe5 Ne4 7. c3 a6 8. Nd4" },
-    { "name": "Contra ...a6", "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 a6 {Previne Nb5.} 4. e3 e6 5. Nf3 c5 6. Bd3 Nc6 7. O-O {Estrutura sólida.}" },
-    { "name": "Contra a Índia do Rei", "pgn": "1. d4 Nf6 2. Nc3 g6 3. Bf4 Bg7 4. e3 d6 5. h4 {Ataque imediato.} O-O 6. h5 Nxh5 7. Bh2 {Abre a coluna h.}" }
-  ],
-  "traps": []
+    {"name": "Contra 1...d5", "pgn": "1. d4 d5 2. Nc3 {Jobava: cavalo em c3.} Nf6 3. Bf4 {Ameaça Nb5. [%cal Gc3b5,Gf4c7]} c5 4. e3 Nc6 5. Nb5 {Ataque a c7.} e5 6. dxe5 Ne4 7. c3 a6 8. Nd4"},
+    {"name": "Contra ...a6", "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 a6 {Previne Nb5.} 4. e3 e6 5. Nf3 c5 6. Bd3 Nc6 7. O-O {Estrutura sólida.}"},
+    {"name": "Contra a Índia do Rei", "pgn": "1. d4 Nf6 2. Nc3 g6 3. Bf4 Bg7 4. e3 d6 5. h4 {Ataque imediato.} O-O 6. h5 Nxh5 7. Bh2 {Abre a coluna h.}"},
+    {"name": "Contra ...g6", "pgn": "1. d4 Nf6 2. Nc3 d5 3. Bf4 g6 4. e3 Bg7 5. h4 c5 6. h5 cxd4 7. exd4 Nxh5"}
+  ]
 }
