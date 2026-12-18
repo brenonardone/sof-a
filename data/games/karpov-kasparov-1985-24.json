@@ -1,0 +1,221 @@
+{
+ "id": "karpov-kasparov-1985-24",
+ "white": "Anatoly Karpov",
+ "black": "Garry Kasparov",
+ "year": 1985,
+ "event": "World Championship 32th-KK2",
+ "site": "Moscow",
+ "round": "24",
+ "result": "0-1",
+ "why": "Karpov precisava vencer para manter o título; Kasparov defendeu e venceu na Siciliana Scheveningen.",
+ "context": "Partida 24, a última, do match pelo título mundial de 1985, em Moscou. Kasparov venceu e se tornou campeão mundial.",
+ "lessons": [
+  "Em partidas decisivas, o contra-ataque pode ser a melhor defesa."
+ ],
+ "theme": "ataque",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B84",
+  "name": "Sicilian Defense: Scheveningen Variation, Classical Variation",
+  "id": "siciliana-scheveningen",
+  "family": "Siciliana Scheveningen",
+  "line": "6.f4",
+  "depth": 20
+ },
+ "masters": [
+  "karpov",
+  "kasparov"
+ ],
+ "plies": 84,
+ "key": [
+  31,
+  65,
+  70,
+  71,
+  78
+ ],
+ "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e6 7. O-O Be7 8. f4 O-O 9. Kh1 Qc7 10. a4 Nc6 11. Be3 Re8 12. Bf3 Rb8 13. Qd2 Bd7 14. Nb3 b6 15. g4 Bc8 16. g5 Nd7 {Lance forte. É o melhor segundo o motor (vantagem de 0,7 ao adversário); a alternativa Na5 daria vantagem de 3,0 ao adversário. [%cal Gf6d7]} 17. Qf2 Bf8 18. Bg2 Bb7 19. Rad1 g6 20. Bc1 Rbc8 21. Rd3 Nb4 22. Rh3 Bg7 23. Be3 Re7 24. Kg1 Rce8 25. Rd1 f5 26. gxf6 Nxf6 27. Rg3 Rf7 28. Bxb6 Qb8 29. Be3 Nh5 30. Rg4 Nf6 31. Rh4 g5 32. fxg5 Ng4 33. Qd2 Nxe3 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Ne5 daria vantagem de 1,0 ao adversário. [%cal Gg4e3]} 34. Qxe3 Nxc2 35. Qb6 Ba8 36. Rxd6 {Erro: a avaliação do motor vai de -0,0 para -3,1. Melhor era Qxb8 (captura a dama). [%cal Rd1d6,Gb6b8]} Rb7 {Lance forte. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Ne1 daria só vantagem de 0,7. [%cal Gf7b7]} 37. Qxa6 Rxb3 38. Rxe6 Rxb2 39. Qc4 Kh8 40. e5 {Erro: a avaliação do motor vai de -0,2 para -5,9. Melhor era g6. [%cal Re4e5,Gg5g6]} Qa7+ 41. Kh1 Bxg2+ 42. Kxg2 Nd4+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "e5",
+    "a6"
+   ],
+   "9": [
+    "Nc6",
+    "g6"
+   ],
+   "11": [
+    "e5",
+    "Qc7"
+   ],
+   "13": [
+    "Nc6",
+    "Qc7"
+   ],
+   "15": [
+    "Nc6",
+    "Qc7"
+   ],
+   "17": [
+    "b5",
+    "Nc6"
+   ],
+   "19": [
+    "b6",
+    "Bd7"
+   ],
+   "21": [
+    "Nxd4",
+    "e5",
+    "Rd8"
+   ],
+   "23": [
+    "Nxd4",
+    "Bd7"
+   ],
+   "25": [
+    "Nxd4",
+    "e5",
+    "Nd7"
+   ],
+   "27": [
+    "Na5",
+    "b5"
+   ],
+   "29": [
+    "d5",
+    "h6"
+   ],
+   "33": [
+    "b5",
+    "Na5",
+    "Bb7"
+   ],
+   "35": [
+    "b5",
+    "g6"
+   ],
+   "37": [
+    "Ba8",
+    "Nc5",
+    "Qc8"
+   ],
+   "39": [
+    "Qc8",
+    "Bg7",
+    "Ba8"
+   ],
+   "41": [
+    "Ne7",
+    "Bg7",
+    "d5"
+   ],
+   "43": [
+    "f5"
+   ],
+   "45": [
+    "f5",
+    "Qc4"
+   ],
+   "47": [
+    "Ba8",
+    "f5",
+    "Rd8"
+   ],
+   "49": [
+    "Rc8",
+    "Ba8"
+   ],
+   "51": [
+    "Bxf6"
+   ],
+   "53": [
+    "Nh5",
+    "Qb8"
+   ],
+   "57": [
+    "Ba8",
+    "Ref8"
+   ],
+   "59": [
+    "d5",
+    "Bc8",
+    "Bh6"
+   ],
+   "61": [
+    "Qa8",
+    "h5"
+   ],
+   "63": [
+    "Nfd5",
+    "Nxe4"
+   ],
+   "69": [
+    "Rc8",
+    "Qd8",
+    "Qc7"
+   ],
+   "73": [
+    "Nb4",
+    "Ra7"
+   ],
+   "75": [
+    "Ne3",
+    "Rb4"
+   ],
+   "77": [
+    "Qa7+",
+    "Bd4+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1985-24",
+   "moveNo": 16,
+   "color": "b",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Nd7",
+    "Na5",
+    "Nxe4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,7 ao adversário); a alternativa Na5 daria vantagem de 3,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1985-24",
+   "moveNo": 33,
+   "color": "b",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Nxe3",
+    "Ne5",
+    "h5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Ne5 daria vantagem de 1,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1985-24",
+   "moveNo": 36,
+   "color": "b",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Rb7",
+    "Ne1",
+    "Qxb6+"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Ne1 daria só vantagem de 0,7."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

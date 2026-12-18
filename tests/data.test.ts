@@ -63,7 +63,7 @@ describe('data/lessons.json', () => {
 });
 
 describe('data/trails.json', () => {
-  const task = z.object({ kind: z.enum(['lesson', 'tactics', 'learn', 'train', 'daily', 'adaptive', 'review']), ref: z.optional(z.string()) }).strict();
+  const task = z.object({ kind: z.enum(['lesson', 'tactics', 'learn', 'train', 'daily', 'adaptive', 'review', 'endgame', 'game']), ref: z.optional(z.string()) }).strict();
   const schema = z.object({
     trails: z.array(
       z.object({ id: slug, name: text, description: text, level, days: z.array(z.object({ title: text, tasks: z.array(task).min(1) }).strict()).min(1) }).strict(),

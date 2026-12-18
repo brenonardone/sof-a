@@ -102,7 +102,11 @@ export class Board {
       this.drawCursor();
     });
     if (typeof ResizeObserver !== 'undefined') {
-      this.resizeObserver = new ResizeObserver(() => this.cg.redrawAll());
+      let frame = 0;
+      this.resizeObserver = new ResizeObserver(() => {
+        cancelAnimationFrame(frame);
+        frame = requestAnimationFrame(() => this.cg.redrawAll());
+      });
       this.resizeObserver.observe(cgEl);
     }
   }

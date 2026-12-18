@@ -1,0 +1,185 @@
+{
+ "id": "marshall-lasker-1907-15",
+ "white": "Frank James Marshall",
+ "black": "Emanuel Lasker",
+ "year": 1907,
+ "event": "World Championship 7th",
+ "site": "USA",
+ "round": "15",
+ "result": "0-1",
+ "why": "Vitória de Emanuel Lasker com as pretas em 37 lances.",
+ "context": "Partida do Campeonato Mundial de 1907 (World Championship 7th, partida 15), em USA.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 29. Qg3, a avaliação foi de -0,5 para -2,8. Confira as ameaças antes de cada lance.",
+  "Em 22... Nxf5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "D53",
+  "name": "Queen's Gambit Declined: Lasker Defense",
+  "id": "gambito-da-dama-recusado",
+  "family": "Gambito da Dama Recusado",
+  "line": "Ortodoxa (Tartakower)",
+  "depth": 9
+ },
+ "masters": [
+  "lasker"
+ ],
+ "plies": 74,
+ "key": [
+  43,
+  56,
+  57,
+  59
+ ],
+ "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 Ne4 6. Bxe7 Qxe7 7. cxd5 Nxc3 8. bxc3 exd5 9. Qb3 c6 10. c4 O-O 11. Nf3 Qc7 12. Rc1 Qa5+ 13. Rc3 Nd7 14. Nd2 c5 15. cxd5 cxd4 16. exd4 Re8+ 17. Re3 Rxe3+ 18. fxe3 Nf6 19. Be2 Ne4 20. Qd3 Bf5 21. O-O Ng3 22. Rxf5 Nxf5 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,0 para as pretas); a alternativa Nxe2+ daria vantagem de 4,4 ao adversário. [%cal Gg3f5]} 23. e4 Ne7 24. a3 Rc8 25. d6 Ng6 26. Nc4 Qg5 27. Bf1 b5 28. Na5 Nf4 29. Qg3 {Erro: a avaliação do motor vai de -0,5 para -2,8. Melhor era Qf3. [%cal Rd3g3,Gd3f3]} Qf6 {Lance forte. É o melhor segundo o motor (vantagem de 2,8 para as pretas); a alternativa Ne2+ daria igualdade. [%cal Gg5f6]} 30. Qe3 Qxd6 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 3,2 para as pretas); a alternativa Nh3+ daria igualdade. [%cal Gf6d6]} 31. Bxb5 Qb6 32. Bc4 Ne6 33. Bxe6 fxe6 34. Nb3 e5 35. Kf1 Rb8 36. Nc5 exd4 37. Qxd4 Rc8 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "dxc4",
+    "Bb4"
+   ],
+   "9": [
+    "O-O",
+    "h6",
+    "Nbd7"
+   ],
+   "15": [
+    "Qa3"
+   ],
+   "17": [
+    "Qd8",
+    "Qd6"
+   ],
+   "19": [
+    "Be6",
+    "dxc4"
+   ],
+   "21": [
+    "Be6",
+    "Rd8",
+    "Bf5"
+   ],
+   "23": [
+    "dxc4",
+    "Nd7"
+   ],
+   "25": [
+    "Na6",
+    "Bg4",
+    "Bf5"
+   ],
+   "27": [
+    "dxc4",
+    "Nf6"
+   ],
+   "31": [
+    "Nf6",
+    "b5"
+   ],
+   "33": [
+    "Nf6",
+    "Rf8"
+   ],
+   "35": [
+    "Nb6"
+   ],
+   "37": [
+    "Bf5",
+    "b6",
+    "Nxd5"
+   ],
+   "39": [
+    "f5"
+   ],
+   "45": [
+    "Nh4",
+    "Nh6"
+   ],
+   "47": [
+    "Ng6",
+    "Rd8"
+   ],
+   "51": [
+    "Qa6",
+    "Qe1+"
+   ],
+   "53": [
+    "Qc1",
+    "Nf4"
+   ],
+   "55": [
+    "Qc1",
+    "Qf4"
+   ],
+   "65": [
+    "Qb1+"
+   ],
+   "67": [
+    "Rb8"
+   ],
+   "69": [
+    "exd4",
+    "Kh8"
+   ],
+   "71": [
+    "Rf8+",
+    "Qb2"
+   ],
+   "73": [
+    "Kh8",
+    "Qb2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "marshall-lasker-1907-15",
+   "moveNo": 22,
+   "color": "b",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Nxf5",
+    "Nxe2+",
+    "Qxd2"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,0 para as pretas); a alternativa Nxe2+ daria vantagem de 4,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "marshall-lasker-1907-15",
+   "moveNo": 29,
+   "color": "b",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Qf6",
+    "Ne2+",
+    "Qh6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,8 para as pretas); a alternativa Ne2+ daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "marshall-lasker-1907-15",
+   "moveNo": 30,
+   "color": "b",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Nh3+",
+    "Qxd6",
+    "Ne6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 3,2 para as pretas); a alternativa Nh3+ daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

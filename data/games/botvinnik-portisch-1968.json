@@ -1,0 +1,141 @@
+{
+ "id": "botvinnik-portisch-1968",
+ "white": "Mikhail Botvinnik",
+ "black": "Lajos Portisch",
+ "year": 1968,
+ "event": "Monte Carlo",
+ "site": "Monte Carlo",
+ "round": "7",
+ "result": "1-0",
+ "why": "Botvinnik sacrifica as duas torres e entra com a dama no rei preto.",
+ "context": "Partida do torneio de Monte Carlo de 1968.",
+ "lessons": [
+  "A diagonal longa com bispo em fianqueto é uma arma de ataque.",
+  "Torres podem ser entregues se a dama e os bispos chegam ao rei."
+ ],
+ "theme": "sacrificio",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "famosa",
+ "opening": {
+  "eco": "A22",
+  "name": "English Opening: King's English Variation, Two Knights Variation, Reversed Dragon"
+ },
+ "masters": [
+  "botvinnik"
+ ],
+ "plies": 51,
+ "key": [
+  22,
+  29,
+  42,
+  44
+ ],
+ "pgn": "1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. Bg2 Be6 6. Nf3 Nc6 7. O-O Nb6 8. d3 Be7 9. a3 a5 10. Be3 O-O 11. Na4 Nxa4 12. Qxa4 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,3 para as brancas); a alternativa Rc1 daria vantagem de 4,0 ao adversário. [%cal Gd1a4]} Bd5 13. Rfc1 Re8 14. Rc2 Bf8 15. Rac1 Nb8 {Erro: a avaliação do motor vai de +0,5 para +2,3. Melhor era h6. [%cal Rc6b8,Gh7h6]} 16. Rxc7 Bc6 17. R1xc6 bxc6 18. Rxf7 h6 19. Rb7 Qc8 20. Qc4+ Kh8 21. Nh4 Qxb7 22. Ng6+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,5 para as brancas); a alternativa f4 daria igualdade. [%cal Gh4g6]} Kh7 23. Be4 {Lance forte. É o melhor segundo o motor (vantagem de 5,5 para as brancas); a alternativa Nh4 daria vantagem de 1,1 ao adversário. [%cal Gg2e4]} Bd6 24. Nxe5+ g6 25. Bxg6+ Kg7 26. Bxh6+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "8": [
+    "Nf3",
+    "d3"
+   ],
+   "10": [
+    "Qb3",
+    "d3"
+   ],
+   "12": [
+    "d3",
+    "Rb1"
+   ],
+   "14": [
+    "d4",
+    "a3"
+   ],
+   "16": [
+    "Be3",
+    "Rb1"
+   ],
+   "18": [
+    "Na4",
+    "Rb1"
+   ],
+   "20": [
+    "Rc1",
+    "Bxb6"
+   ],
+   "24": [
+    "Rac1",
+    "Rfe1"
+   ],
+   "26": [
+    "Rc3",
+    "Rab1"
+   ],
+   "28": [
+    "h4",
+    "Rb1"
+   ],
+   "36": [
+    "Rf5"
+   ],
+   "38": [
+    "Rb6",
+    "Rb3"
+   ],
+   "40": [
+    "Rf7",
+    "Rb6",
+    "Qf7"
+   ],
+   "46": [
+    "Nf8+",
+    "Ne7+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "botvinnik-portisch-1968",
+   "moveNo": 12,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Rc1",
+    "Qxa4",
+    "Ng5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,3 para as brancas); a alternativa Rc1 daria vantagem de 4,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "botvinnik-portisch-1968",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "f4",
+    "Bd4",
+    "Ng6+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,5 para as brancas); a alternativa f4 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "botvinnik-portisch-1968",
+   "moveNo": 23,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Nh4",
+    "Qe4",
+    "Be4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 5,5 para as brancas); a alternativa Nh4 daria vantagem de 1,1 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

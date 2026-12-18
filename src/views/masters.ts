@@ -4,7 +4,7 @@ import { append, h } from '../ui/dom';
 import { icon } from '../ui/icons';
 import { Board } from '../ui/board';
 import { announce } from '../ui/announce';
-import { bindKeys } from '../ui/shortcuts';
+import { replay } from '../ui/replay';
 import { sanToPt } from '../core/moves';
 import { openingIndex, playLine } from '../core/openings';
 import { allMasters, closestMasters, ERAS, findMaster, initials, lifespan, quizPosition, scoreAnswers, STYLES, styleOf, type Master, type QuizItem, type StyleQuestion } from '../core/masters';
@@ -79,6 +79,22 @@ export const mastersListView: View = (root) => {
       h('h2', {}, icon('sparkles', 20), 'Descubra seu estilo'),
       h('p', {}, saved ? `Seu último resultado: ${saved}. Refaça quando quiser.` : '10 perguntas rápidas para descobrir com qual mestre você mais se parece.'),
       h('div', { class: 'actions' }, h('a', { class: 'btn', href: '#/estilo' }, icon('play', 18), saved ? 'Refazer o quiz' : 'Fazer o quiz')),
+    ),
+    h(
+      'ul',
+      { class: 'grid', role: 'list' },
+      h(
+        'li',
+        { class: 'card card-link' },
+        h('h2', { class: 'h3' }, icon('games', 20), h('a', { href: '#/partidas', class: 'stretched' }, 'Partidas comentadas')),
+        h('p', {}, 'Partidas clássicas com contexto, momentos-chave, quiz e o modo "Adivinhe o lance".'),
+      ),
+      h(
+        'li',
+        { class: 'card card-link' },
+        h('h2', { class: 'h3' }, icon('flag', 20), h('a', { href: '#/finais', class: 'stretched' }, 'Finais essenciais')),
+        h('p', {}, 'Lucena, Philidor, oposição, regra do quadrado e outros finais, jogando contra o motor.'),
+      ),
     ),
     h(
       'search',
@@ -255,83 +271,15 @@ export const gameView: View = (root, [slug, gameId]) => {
     root.append(h('h1', {}, 'Partida não encontrada'), h('a', { class: 'btn', href: '#/mestres' }, 'Voltar'));
     return;
   }
-  const steps = playLine(g.pgn, g.id);
-  let i = 0;
   const myColor = g.black.includes(m.name.split(' (')[0]) ? 'black' : 'white';
-  const board = new Board({ fen: steps[0].fenBefore, orientation: myColor, textInput: false, label: `${g.white} x ${g.black}` });
-  const comment = h('div', { class: 'comment', 'aria-live': 'polite' });
-  const moveList = h('ol', { class: 'move-list', 'aria-label': 'Lances' });
-  const controls = h('div', { class: 'btn-row board-nav' });
-  let timer: number | undefined;
-
-  function go(n: number, animate = false): void {
-    const prev = i;
-    i = Math.max(0, Math.min(steps.length, n));
-    const st = steps[i - 1];
-    if (animate && i === prev + 1 && st) board.apply(st.uci, st.ply % 2 ? 'black' : 'white');
-    else board.setPosition(st ? st.fenAfter : steps[0].fenBefore, st ? [st.uci.slice(0, 2), st.uci.slice(2, 4)] as never : undefined);
-    board.showShapes((st?.shapes ?? []).map((s) => ({ from: s.orig, to: s.dest, brush: s.brush })));
-    comment.replaceChildren();
-    if (st) {
-      append(comment, [h('strong', {}, `${Math.floor(st.ply / 2) + 1}.${st.ply % 2 ? '..' : ''} ${sanToPt(st.san)} `), st.comment ?? '']);
-      announce(`${sanToPt(st.san)}. ${st.comment ?? ''}`);
-    } else comment.textContent = g!.why;
-    moveList.replaceChildren(
-      ...steps.map((s, k) =>
-        h(
-          'li',
-          { 'aria-current': k === i - 1 ? 'step' : null, class: s.comment ? 'has-comment' : null },
-          h('a', { href: '#', onclick: (e: Event) => (e.preventDefault(), go(k + 1)) }, `${s.ply % 2 ? '' : `${Math.floor(s.ply / 2) + 1}.`}${sanToPt(s.san)}`),
-        ),
-      ),
-    );
-    paintControls();
-  }
-
-  function paintControls(): void {
-    controls.replaceChildren(
-      h('button', { type: 'button', class: 'btn btn-ghost', disabled: i === 0, onclick: () => go(0), 'aria-label': 'Início' }, icon('first', 20)),
-      h('button', { type: 'button', class: 'btn btn-ghost', disabled: i === 0, onclick: () => go(i - 1), 'aria-label': 'Lance anterior' }, icon('prev', 20)),
-      h('button', { type: 'button', class: 'btn', disabled: i >= steps.length, onclick: () => go(i + 1, true), 'aria-label': 'Próximo lance' }, icon('next', 20)),
-      h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => toggleAuto(), 'aria-pressed': String(!!timer) }, icon(timer ? 'close' : 'play', 18), timer ? 'Parar' : 'Reproduzir'),
-      h('button', { type: 'button', class: 'btn btn-quiet', onclick: () => board.flip(), 'aria-label': 'Virar tabuleiro (F)' }, icon('flip', 20)),
-    );
-  }
-
-  function toggleAuto(): void {
-    if (timer) {
-      clearInterval(timer);
-      timer = undefined;
-    } else {
-      if (i >= steps.length) go(0);
-      timer = window.setInterval(() => {
-        if (i >= steps.length) return toggleAuto();
-        go(i + 1, true);
-      }, 1400);
-    }
-    paintControls();
-  }
-
-  const nextKey = () => go(i + 1, true);
-  const unbind = bindKeys({ arrowright: nextKey, arrowleft: () => go(i - 1), home: () => go(0), end: () => go(steps.length), f: () => board.flip() });
-
+  const r = replay({ steps: playLine(g.pgn, g.id), orientation: myColor, label: `${g.white} x ${g.black}`, intro: g.why });
   root.append(
     h('p', { class: 'crumbs' }, h('a', { href: `#/mestres/${m.slug}` }, icon('arrowLeft', 16), m.name)),
     h('h1', {}, `${g.white} x ${g.black}`),
     h('p', { class: 'muted' }, `${g.event}, ${g.year} · ${g.result}`),
-    h(
-      'div',
-      { class: 'trainer' },
-      h('div', { class: 'board-col' }, board.el, controls),
-      h('div', { class: 'panel' }, h('div', { class: 'panel-card' }, comment, h('h2', { class: 'h3' }, 'Lances'), moveList, h('p', { class: 'muted small' }, 'Lances com comentário estão destacados. Use ← e → para navegar.'))),
-    ),
+    r.el,
   );
-  go(0);
-  return () => {
-    if (timer) clearInterval(timer);
-    unbind();
-    board.destroy();
-  };
+  return r.destroy;
 };
 
 // ——— Descubra seu estilo ———

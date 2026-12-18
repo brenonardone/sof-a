@@ -1,0 +1,175 @@
+{
+ "id": "kramnik-anand-2008-10",
+ "white": "Vladimir Kramnik",
+ "black": "Viswanathan Anand",
+ "year": 2008,
+ "event": "WCh",
+ "site": "Bonn GER",
+ "round": "10",
+ "result": "1-0",
+ "why": "Vitória de Vladimir Kramnik com as brancas em 29 lances.",
+ "context": "Partida do Campeonato Mundial de 2008 (WCh, partida 10), em Bonn GER.",
+ "lessons": [
+  "Em 28. Rb7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "E20",
+  "name": "Nimzo-Indian Defense: Romanishin Variation, English Hybrid",
+  "id": "nimzo-india",
+  "family": "Defesa Nimzo-Índia",
+  "line": "Kasparov (4.Nf3 c5 5.g3)",
+  "depth": 16
+ },
+ "masters": [
+  "anand",
+  "kramnik"
+ ],
+ "plies": 57,
+ "key": [
+  54
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 c5 5. g3 cxd4 6. Nxd4 O-O 7. Bg2 d5 8. cxd5 Nxd5 9. Qb3 Qa5 10. Bd2 Nc6 11. Nxc6 bxc6 12. O-O Bxc3 13. bxc3 Ba6 14. Rfd1 Qc5 15. e4 Bc4 16. Qa4 Nb6 17. Qb4 Qh5 18. Re1 c5 19. Qa5 Rfc8 20. Be3 Be2 21. Bf4 e5 22. Be3 Bg4 23. Qa6 f6 24. a4 Qf7 25. Bf1 Be6 26. Rab1 c4 27. a5 Na4 28. Rb7 {Lance forte. É o melhor segundo o motor (vantagem de 2,3 para as brancas); a alternativa Rb4 daria só vantagem de 1,1. [%cal Gb1b7]} Qe8 29. Qd6 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "e3",
+    "Bd2"
+   ],
+   "8": [
+    "e3",
+    "dxc5"
+   ],
+   "10": [
+    "Qxd4"
+   ],
+   "12": [
+    "Qb3",
+    "Bd2"
+   ],
+   "14": [
+    "O-O",
+    "Qd3"
+   ],
+   "16": [
+    "Bd2",
+    "Qd2"
+   ],
+   "18": [
+    "O-O",
+    "a3"
+   ],
+   "20": [
+    "Qc4",
+    "Nc2"
+   ],
+   "22": [
+    "Qa4",
+    "Be4"
+   ],
+   "24": [
+    "Bxc3"
+   ],
+   "26": [
+    "Rfe1",
+    "Qc2"
+   ],
+   "28": [
+    "c4",
+    "Bf3"
+   ],
+   "30": [
+    "Qb2",
+    "Qc2",
+    "Qb1"
+   ],
+   "32": [
+    "Qc2"
+   ],
+   "34": [
+    "Be3",
+    "Bf4"
+   ],
+   "36": [
+    "Qa3",
+    "Qb2"
+   ],
+   "38": [
+    "Bf4",
+    "h3"
+   ],
+   "40": [
+    "h3",
+    "e5"
+   ],
+   "42": [
+    "Bxe5",
+    "Bc1"
+   ],
+   "44": [
+    "Qb5",
+    "a4"
+   ],
+   "48": [
+    "Rab1",
+    "a5"
+   ],
+   "50": [
+    "Reb1"
+   ],
+   "52": [
+    "Rb4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kramnik-anand-2008-10",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Kramnik jogou aqui?",
+   "options": [
+    "Rb4",
+    "Rb7",
+    "Rec1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,3 para as brancas); a alternativa Rb4 daria só vantagem de 1,1."
+  },
+  {
+   "type": "position",
+   "game": "kramnik-anand-2008-10",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Kramnik jogou aqui?",
+   "options": [
+    "Rb4",
+    "Red1",
+    "a5"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Kramnik jogou a5."
+  },
+  {
+   "type": "position",
+   "game": "kramnik-anand-2008-10",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Kramnik jogou aqui?",
+   "options": [
+    "Rab1",
+    "a4",
+    "Bf1"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Kramnik jogou a4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,119 @@
+{
+ "id": "larsen-spassky-1970",
+ "white": "Bent Larsen",
+ "black": "Boris Spassky",
+ "year": 1970,
+ "event": "Belgrade URS-World",
+ "site": "Belgrade",
+ "round": "2.1",
+ "result": "0-1",
+ "why": "Spassky vence em 17 lances com o sacrifício 14...Rh1!!.",
+ "context": "Partida do match URSS x Resto do Mundo, em Belgrado, 1970.",
+ "lessons": [
+  "Peões avançados contra o roque abrem linhas para as torres.",
+  "Um sacrifício de torre pode liberar o caminho do peão."
+ ],
+ "theme": "ataque",
+ "era": "posguerra",
+ "level": "iniciante",
+ "group": "famosa",
+ "opening": {
+  "eco": "A01",
+  "name": "Nimzo-Larsen Attack: Modern Variation"
+ },
+ "masters": [
+  "spassky"
+ ],
+ "plies": 34,
+ "key": [
+  25,
+  27,
+  29,
+  33
+ ],
+ "pgn": "1. b3 e5 2. Bb2 Nc6 3. c4 Nf6 4. Nf3 e4 5. Nd4 Bc5 6. Nxc6 dxc6 7. e3 Bf5 8. Qc2 Qe7 9. Be2 O-O-O 10. f4 Ng4 11. g3 h5 12. h3 h4 13. hxg4 hxg3 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 4,1 para as pretas); a alternativa Bg6 daria vantagem de 1,5 ao adversário. [%cal Gh4g3]} 14. Rg1 Rh1 {A torre se entrega para o peão de g3 avançar. [%cal Rh8h1]} 15. Rxh1 g2 {Lance forte. É o melhor segundo o motor (vantagem de 4,0 para as pretas); a alternativa Bxe3 daria vantagem de 1,2 ao adversário. [%cal Gg3g2]} 16. Rf1 Qh4+ 17. Kd1 gxf1=Q+ {O peão vira dama com xeque e Larsen abandona.} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "d6",
+    "d5"
+   ],
+   "9": [
+    "b6",
+    "h5",
+    "Be7"
+   ],
+   "11": [
+    "bxc6"
+   ],
+   "13": [
+    "Qe7",
+    "Bg4"
+   ],
+   "15": [
+    "Bg6",
+    "h5"
+   ],
+   "17": [
+    "h5",
+    "Bg6"
+   ],
+   "21": [
+    "Rd3",
+    "Rxd2"
+   ],
+   "23": [
+    "Nxe3"
+   ],
+   "33": [
+    "gxf1=R+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "larsen-spassky-1970",
+   "moveNo": 13,
+   "color": "b",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Bg6",
+    "hxg3",
+    "Bd7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 4,1 para as pretas); a alternativa Bg6 daria vantagem de 1,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "larsen-spassky-1970",
+   "moveNo": 14,
+   "color": "b",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Qh4",
+    "Rh1",
+    "g2"
+   ],
+   "answer": 1,
+   "explain": "A torre se entrega para o peão de g3 avançar."
+  },
+  {
+   "type": "position",
+   "game": "larsen-spassky-1970",
+   "moveNo": 15,
+   "color": "b",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Bxe3",
+    "g2",
+    "Bg6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,0 para as pretas); a alternativa Bxe3 daria vantagem de 1,2 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

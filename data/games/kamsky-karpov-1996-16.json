@@ -1,0 +1,243 @@
+{
+ "id": "kamsky-karpov-1996-16",
+ "white": "Gata Kamsky",
+ "black": "Anatoly Karpov",
+ "year": 1996,
+ "event": "FIDE-Wch",
+ "site": "Elista",
+ "round": "16",
+ "result": "1-0",
+ "why": "Vitória de Gata Kamsky com as brancas em 49 lances.",
+ "context": "Partida do Campeonato Mundial de 1996 (FIDE-Wch, partida 16), em Elista.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 48... Kg8, a avaliação foi de +2,4 para +5,5. Confira as ameaças antes de cada lance.",
+  "Em 34. Rxf8+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "E15",
+  "name": "Queen's Indian Defense: Fianchetto Variation, Check Variation, Intermezzo Line",
+  "id": "india-da-dama",
+  "family": "Defesa Índia da Dama",
+  "line": "Fianqueto (4.g3 Ba6)",
+  "depth": 18
+ },
+ "masters": [
+  "karpov"
+ ],
+ "plies": 97,
+ "key": [
+  48,
+  66,
+  95,
+  96
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Ba6 5. b3 Bb4+ 6. Bd2 Be7 7. Bg2 c6 8. Bc3 d5 9. Ne5 Nfd7 10. Nxd7 Nxd7 11. Nd2 O-O 12. O-O Rc8 13. e4 c5 14. exd5 exd5 15. dxc5 dxc4 16. c6 cxb3 17. Re1 Bb5 18. axb3 Bxc6 19. Bxc6 Rxc6 20. Rxa7 Bf6 21. Nc4 Bxc3 22. Rxd7 Qf6 23. Re4 Qf5 24. Rf4 Qe6 25. Rdxf7 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 2,4 para as brancas); a alternativa Qd3 daria só vantagem de 0,5. [%cal Gd7f7]} Re8 26. Qf3 Bf6 27. Rb7 h6 28. Kg2 Kh8 29. h4 Kg8 30. Kh2 Kh8 31. Qh5 Rd8 32. Rf7 Bd4 33. Rf8+ Rxf8 34. Rxf8+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Qf3 daria vantagem de 5,2 ao adversário. [%cal Gf4f8]} Kh7 35. Qf3 Bc5 36. Rf5 Rc8 37. h5 Rd8 38. Re5 Qd7 39. Qe4+ Kh8 40. Kg2 Rf8 41. f4 Rd8 42. Qf3 Bd4 43. Re2 b5 44. Nd2 Bb6 45. Ne4 Qd1 46. Nf2 Qb1 47. Ng4 Qf5 48. Ne5 Kg8 {Erro: a avaliação do motor vai de +2,4 para +5,5. Melhor era Bc7. [%cal Rh8g8,Gb6c7]} 49. Nc6 {Lance forte. É o melhor segundo o motor (vantagem de 5,5 para as brancas); a alternativa Qc6 daria só vantagem de 3,6. [%cal Ge5c6]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "a3",
+    "Bf4"
+   ],
+   "8": [
+    "Qc2",
+    "Qa4"
+   ],
+   "12": [
+    "Nc3",
+    "a3"
+   ],
+   "14": [
+    "Qc2",
+    "O-O",
+    "Ne5"
+   ],
+   "16": [
+    "Nbd2",
+    "Qc2"
+   ],
+   "18": [
+    "O-O",
+    "Ng4"
+   ],
+   "20": [
+    "O-O",
+    "Bb2"
+   ],
+   "22": [
+    "Rc1",
+    "Qc2"
+   ],
+   "24": [
+    "Rc1",
+    "Re1",
+    "Bb2"
+   ],
+   "28": [
+    "Qf3",
+    "Bxd5"
+   ],
+   "30": [
+    "cxb6",
+    "Nxc4"
+   ],
+   "32": [
+    "Nc4",
+    "Nxb3"
+   ],
+   "34": [
+    "Rc1"
+   ],
+   "36": [
+    "Bxg7",
+    "Rxa7"
+   ],
+   "38": [
+    "Nc4"
+   ],
+   "40": [
+    "Ne4",
+    "Bxf6"
+   ],
+   "44": [
+    "Re3",
+    "Ree7"
+   ],
+   "50": [
+    "Rb7",
+    "Rd7"
+   ],
+   "52": [
+    "Ra7"
+   ],
+   "54": [
+    "h4",
+    "Rg4"
+   ],
+   "56": [
+    "Rg4",
+    "h3"
+   ],
+   "58": [
+    "Rg4",
+    "Kg1"
+   ],
+   "60": [
+    "Kg2",
+    "Ne3",
+    "h5"
+   ],
+   "62": [
+    "Qf3",
+    "Ne3"
+   ],
+   "64": [
+    "Qf3",
+    "R7f5"
+   ],
+   "68": [
+    "Qd1",
+    "Rf4"
+   ],
+   "70": [
+    "Ra8",
+    "Rb8",
+    "Rd8"
+   ],
+   "72": [
+    "Qd3",
+    "Kg2",
+    "Re5"
+   ],
+   "74": [
+    "Kg2",
+    "Kg1"
+   ],
+   "76": [
+    "Rf5",
+    "Ne3"
+   ],
+   "78": [
+    "Rf5",
+    "Qe2"
+   ],
+   "80": [
+    "f3"
+   ],
+   "82": [
+    "Qg6",
+    "Qe2"
+   ],
+   "84": [
+    "Re1",
+    "Re4"
+   ],
+   "86": [
+    "Na5",
+    "Na3"
+   ],
+   "88": [
+    "Qe4",
+    "Nf1"
+   ],
+   "90": [
+    "Ra2",
+    "Rb2"
+   ],
+   "92": [
+    "Ne4",
+    "Nh3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kamsky-karpov-1996-16",
+   "moveNo": 25,
+   "color": "w",
+   "q": "Qual lance Kamsky jogou aqui?",
+   "options": [
+    "Qd3",
+    "Kg2",
+    "Rdxf7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 2,4 para as brancas); a alternativa Qd3 daria só vantagem de 0,5."
+  },
+  {
+   "type": "position",
+   "game": "kamsky-karpov-1996-16",
+   "moveNo": 34,
+   "color": "w",
+   "q": "Qual lance Kamsky jogou aqui?",
+   "options": [
+    "Rxf8+",
+    "Qf3",
+    "Qe5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Qf3 daria vantagem de 5,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kamsky-karpov-1996-16",
+   "moveNo": 49,
+   "color": "w",
+   "q": "Qual lance Kamsky jogou aqui?",
+   "options": [
+    "Qc6",
+    "Qb7",
+    "Nc6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 5,5 para as brancas); a alternativa Qc6 daria só vantagem de 3,6."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

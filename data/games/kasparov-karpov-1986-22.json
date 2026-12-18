@@ -1,0 +1,217 @@
+{
+ "id": "kasparov-karpov-1986-22",
+ "white": "Garry Kasparov",
+ "black": "Anatoly Karpov",
+ "year": 1986,
+ "event": "World Championship 33th-KK3",
+ "site": "London/Leningrad",
+ "round": "22",
+ "result": "1-0",
+ "why": "Vitória de Garry Kasparov com as brancas em 46 lances.",
+ "context": "Partida do Campeonato Mundial de 1986 (World Championship 33th-KK3, partida 22), em London/Leningrad.",
+ "lessons": [
+  "Em 28. Bxd5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "D55",
+  "name": "Queen's Gambit Declined: Anti-Tartakower Variation, Petrosian Variation",
+  "id": "gambito-da-dama-recusado",
+  "family": "Gambito da Dama Recusado",
+  "line": "5.Bf4",
+  "depth": 8
+ },
+ "masters": [
+  "karpov",
+  "kasparov"
+ ],
+ "plies": 91,
+ "key": [
+  52,
+  54,
+  90
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 h6 6. Bxf6 Bxf6 7. e3 O-O 8. Rc1 c6 9. Bd3 Nd7 10. O-O dxc4 11. Bxc4 e5 12. h3 exd4 13. exd4 Nb6 14. Bb3 Bf5 15. Re1 a5 16. a3 Re8 17. Rxe8+ Qxe8 18. Qd2 Nd7 19. Qf4 Bg6 20. h4 Qd8 21. Na4 h5 22. Re1 b5 23. Nc3 Qb8 24. Qe3 b4 25. Ne4 bxa3 26. Nxf6+ Nxf6 27. bxa3 {Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Ne5 daria vantagem de 2,1 ao adversário. [%cal Gb2a3]} Nd5 28. Bxd5 {Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Qc1 daria vantagem de 3,6 ao adversário. [%cal Gb3d5]} cxd5 29. Ne5 Qd8 30. Qf3 Ra6 31. Rc1 Kh7 32. Qh3 Rb6 33. Rc8 Qd6 34. Qg3 a4 35. Ra8 Qe6 36. Rxa4 Qf5 37. Ra7 Rb1+ 38. Kh2 Rc1 39. Rb7 Rc2 40. f3 Rd2 41. Nd7 Rxd4 42. Nf8+ Kh6 43. Rb4 Rc4 44. Rxc4 dxc4 45. Qd6 c3 46. Qd4 {Lance forte. É o melhor segundo o motor (vantagem de 2,4 para as brancas); a alternativa Qc7 daria vantagem de 0,9 ao adversário. [%cal Gd6d4]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bg5",
+    "cxd5"
+   ],
+   "8": [
+    "Bf4",
+    "a3"
+   ],
+   "10": [
+    "Bh4",
+    "Bf4"
+   ],
+   "12": [
+    "Rc1",
+    "Qc2"
+   ],
+   "14": [
+    "Qd2",
+    "Qc2"
+   ],
+   "16": [
+    "Be2",
+    "Qc2"
+   ],
+   "18": [
+    "cxd5",
+    "h3"
+   ],
+   "20": [
+    "Be4",
+    "Bb1"
+   ],
+   "22": [
+    "d5",
+    "Ne4"
+   ],
+   "24": [
+    "Nxd4"
+   ],
+   "26": [
+    "Bd3",
+    "Be2"
+   ],
+   "28": [
+    "Ne5",
+    "a4"
+   ],
+   "30": [
+    "Ne5",
+    "Bc2"
+   ],
+   "32": [
+    "Ne5",
+    "Ba2"
+   ],
+   "34": [
+    "Bc2",
+    "Ba2"
+   ],
+   "36": [
+    "Re1",
+    "Ba2"
+   ],
+   "38": [
+    "Re1",
+    "Rd1"
+   ],
+   "40": [
+    "Bc4",
+    "Qg4"
+   ],
+   "42": [
+    "Qg3",
+    "Rd1"
+   ],
+   "46": [
+    "Qc1",
+    "Ne2"
+   ],
+   "48": [
+    "Na4",
+    "Ne2"
+   ],
+   "56": [
+    "Qg5",
+    "Qc1"
+   ],
+   "58": [
+    "Nxg6",
+    "Nc6"
+   ],
+   "60": [
+    "Nxg6",
+    "g3"
+   ],
+   "62": [
+    "g3",
+    "Qf4",
+    "Qg3"
+   ],
+   "64": [
+    "Qg3",
+    "Kh2"
+   ],
+   "66": [
+    "Ra8",
+    "Qe3"
+   ],
+   "68": [
+    "Qg5",
+    "Kh2"
+   ],
+   "70": [
+    "Qg5",
+    "f3"
+   ],
+   "72": [
+    "Ra8",
+    "Ra5"
+   ],
+   "76": [
+    "a4",
+    "Nd7",
+    "Nxg6"
+   ],
+   "78": [
+    "Kg1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kasparov-karpov-1986-22",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Ne5",
+    "bxa3",
+    "Ba2"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Ne5 daria vantagem de 2,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-karpov-1986-22",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Bxd5",
+    "Qc1",
+    "Qg5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Qc1 daria vantagem de 3,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-karpov-1986-22",
+   "moveNo": 46,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Qc7",
+    "Qd4",
+    "Kg1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,4 para as brancas); a alternativa Qc7 daria vantagem de 0,9 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

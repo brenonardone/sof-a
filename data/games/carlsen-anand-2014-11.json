@@ -1,0 +1,211 @@
+{
+ "id": "carlsen-anand-2014-11",
+ "white": "Magnus Carlsen",
+ "black": "Viswanathan Anand",
+ "year": 2014,
+ "event": "WCh 2014",
+ "site": "Sochi RUS",
+ "round": "11",
+ "result": "1-0",
+ "why": "Vitória de Magnus Carlsen com as brancas em 45 lances.",
+ "context": "Partida do Campeonato Mundial de 2014 (WCh 2014, partida 11), em Sochi RUS.",
+ "lessons": [
+  "Em 37. Nxc7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "atual",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "C67",
+  "name": "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense",
+  "id": "defesa-berlim",
+  "family": "Defesa Berlim",
+  "line": "Final da Berlim",
+  "depth": 16
+ },
+ "masters": [
+  "anand",
+  "carlsen"
+ ],
+ "plies": 89,
+ "key": [
+  72,
+  76,
+  84
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 9. h3 Bd7 10. Nc3 h6 11. b3 Kc8 12. Bb2 c5 13. Rad1 b6 14. Rfe1 Be6 15. Nd5 g5 16. c4 Kb7 17. Kh2 a5 18. a4 Ne7 19. g4 Ng6 20. Kg3 Be7 21. Nd2 Rhd8 22. Ne4 Bf8 23. Nef6 b5 24. Bc3 bxa4 25. bxa4 Kc6 26. Kf3 Rdb8 27. Ke4 Rb4 28. Bxb4 cxb4 29. Nh5 Kb7 30. f4 gxf4 31. Nhxf4 Nxf4 32. Nxf4 Bxc4 33. Rd7 Ra6 34. Nd5 Rc6 35. Rxf7 Bc5 36. Rxc7+ Rxc7 37. Nxc7 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,1 para as brancas); a alternativa Rc1 daria vantagem de 4,2 ao adversário. [%cal Gd5c7]} Kc6 38. Nb5 Bxb5 39. axb5+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,9 para as brancas); a alternativa Ra1 daria vantagem de 3,3 ao adversário. [%cal Ga4b5]} Kxb5 40. e6 b3 41. Kd3 Be7 42. h4 a4 43. g5 {Lance forte. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa Re5+ daria só vantagem de 0,5. [%cal Gg4g5]} hxg5 44. hxg5 a3 45. Kc3 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d3",
+    "Nc3"
+   ],
+   "8": [
+    "Re1",
+    "Qe2"
+   ],
+   "10": [
+    "Ba4",
+    "Bg5"
+   ],
+   "12": [
+    "Nxe5",
+    "Bg5"
+   ],
+   "14": [
+    "Qe2",
+    "Nc3"
+   ],
+   "16": [
+    "Nc3",
+    "b3"
+   ],
+   "18": [
+    "Rd1",
+    "b3"
+   ],
+   "20": [
+    "Ne2",
+    "Rd1"
+   ],
+   "22": [
+    "Re1",
+    "a4"
+   ],
+   "24": [
+    "Rfd1",
+    "Nd5"
+   ],
+   "26": [
+    "Nd5",
+    "g4",
+    "Kh2"
+   ],
+   "28": [
+    "g4",
+    "Kh2"
+   ],
+   "30": [
+    "Nf6",
+    "g4"
+   ],
+   "32": [
+    "Nf6",
+    "g4"
+   ],
+   "34": [
+    "g4",
+    "Nf6"
+   ],
+   "36": [
+    "Nf6",
+    "g3"
+   ],
+   "38": [
+    "Kg2",
+    "Rd2"
+   ],
+   "40": [
+    "Rd2",
+    "Rd3"
+   ],
+   "42": [
+    "Nxe7",
+    "Nf1"
+   ],
+   "44": [
+    "Bc3",
+    "Ne3",
+    "Rf1"
+   ],
+   "46": [
+    "axb5",
+    "Ba1"
+   ],
+   "50": [
+    "h4",
+    "Rd3",
+    "f3"
+   ],
+   "52": [
+    "Rb1",
+    "Re2"
+   ],
+   "56": [
+    "h4",
+    "Rd2",
+    "Re2"
+   ],
+   "58": [
+    "Ne3",
+    "Nhf6"
+   ],
+   "60": [
+    "Rf1"
+   ],
+   "62": [
+    "Kxf4"
+   ],
+   "74": [
+    "e6"
+   ],
+   "78": [
+    "Kd3"
+   ],
+   "80": [
+    "h4"
+   ],
+   "88": [
+    "g6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "carlsen-anand-2014-11",
+   "moveNo": 37,
+   "color": "w",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "Nxc7",
+    "Rc1",
+    "e6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,1 para as brancas); a alternativa Rc1 daria vantagem de 4,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "carlsen-anand-2014-11",
+   "moveNo": 39,
+   "color": "w",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "Ra1",
+    "h4",
+    "axb5+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,9 para as brancas); a alternativa Ra1 daria vantagem de 3,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "carlsen-anand-2014-11",
+   "moveNo": 43,
+   "color": "w",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "Re5+",
+    "g5",
+    "Kc3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa Re5+ daria só vantagem de 0,5."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

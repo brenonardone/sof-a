@@ -1,0 +1,165 @@
+{
+ "id": "petrosian-spassky-1966-10",
+ "white": "Tigran Petrosian",
+ "black": "Boris Spassky",
+ "year": 1966,
+ "event": "World Championship 26th",
+ "site": "Moscow",
+ "round": "10",
+ "result": "1-0",
+ "why": "Petrosian, conhecido pela profilaxia, vence com sacrifícios de qualidade e de dama.",
+ "context": "Décima partida do match pelo título mundial de 1966, em Moscou.",
+ "lessons": [
+  "Até jogadores posicionais precisam calcular combinações.",
+  "Sacrifícios de qualidade mudam o equilíbrio das peças."
+ ],
+ "theme": "sacrificio",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "E63",
+  "name": "King's Indian Defense: Fianchetto Variation, Panno Variation, Blockade Line"
+ },
+ "masters": [
+  "petrosian",
+  "spassky"
+ ],
+ "plies": 59,
+ "key": [
+  42,
+  45,
+  48,
+  58
+ ],
+ "pgn": "1. Nf3 Nf6 2. g3 g6 3. c4 Bg7 4. Bg2 O-O 5. O-O Nc6 6. Nc3 d6 7. d4 a6 8. d5 Na5 9. Nd2 c5 10. Qc2 e5 11. b3 Ng4 12. e4 f5 13. exf5 gxf5 14. Nd1 b5 15. f3 e4 16. Bb2 exf3 17. Bxf3 Bxb2 18. Qxb2 Ne5 19. Be2 f4 20. gxf4 Bh3 21. Ne3 Bxf1 22. Rxf1 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa Ndxf1 daria vantagem de 2,4 ao adversário. [%cal Ga1f1]} Ng6 23. Bg4 Nxf4 {Erro: a avaliação do motor vai de +1,2 para +3,0. Melhor era Qf6. [%cal Rg6f4,Gd8f6]} 24. Rxf4 Rxf4 25. Be6+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,9 para as brancas); a alternativa h4 daria vantagem de 3,1 ao adversário. [%cal Gg4e6]} Rf7 26. Ne4 Qh4 27. Nxd6 Qg5+ 28. Kh1 Ra7 29. Bxf7+ Rxf7 30. Qh8+ {Lance forte — sacrifício: a dama pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,5 para as brancas); a alternativa Nxf7 daria só vantagem de 1,0. [%cal Gb2h8]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d4",
+    "Nc3"
+   ],
+   "8": [
+    "d4",
+    "Nc3"
+   ],
+   "10": [
+    "d4",
+    "e3"
+   ],
+   "12": [
+    "d3",
+    "h3"
+   ],
+   "14": [
+    "h3",
+    "Bf4"
+   ],
+   "16": [
+    "b3",
+    "Qd3"
+   ],
+   "18": [
+    "Rb1",
+    "a4"
+   ],
+   "20": [
+    "a3",
+    "Kh1"
+   ],
+   "22": [
+    "Rb1",
+    "h3"
+   ],
+   "24": [
+    "h3",
+    "a3"
+   ],
+   "26": [
+    "Bb2",
+    "Rb1",
+    "h3"
+   ],
+   "28": [
+    "Bb2",
+    "Rb1"
+   ],
+   "30": [
+    "Rb1"
+   ],
+   "32": [
+    "Nxf3",
+    "Rxf3"
+   ],
+   "36": [
+    "Ne3",
+    "Bg2"
+   ],
+   "38": [
+    "Rxf4",
+    "Kh1"
+   ],
+   "40": [
+    "Ne4",
+    "Rf2"
+   ],
+   "44": [
+    "Ne4"
+   ],
+   "46": [
+    "Ne4"
+   ],
+   "56": [
+    "Nef5",
+    "Nxf7",
+    "Qf2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "petrosian-spassky-1966-10",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Petrosian jogou aqui?",
+   "options": [
+    "Ndxf1",
+    "Rxf1",
+    "Bxf1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa Ndxf1 daria vantagem de 2,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "petrosian-spassky-1966-10",
+   "moveNo": 25,
+   "color": "w",
+   "q": "Qual lance Petrosian jogou aqui?",
+   "options": [
+    "Be6+",
+    "h4",
+    "Kh1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,9 para as brancas); a alternativa h4 daria vantagem de 3,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "petrosian-spassky-1966-10",
+   "moveNo": 30,
+   "color": "w",
+   "q": "Qual lance Petrosian jogou aqui?",
+   "options": [
+    "Nxf7",
+    "Qh8+",
+    "cxb5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — sacrifício: a dama pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,5 para as brancas); a alternativa Nxf7 daria só vantagem de 1,0."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

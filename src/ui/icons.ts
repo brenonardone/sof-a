@@ -1,7 +1,7 @@
 import {
   ArrowLeft, BookA, BookOpen, Brain, ChartColumn, Check, ChevronLeft, ChevronRight, ChevronsLeft, Clock, Cpu, createElement,
   Crown, Download, Eye, Flame, FlipVertical2, House, Info, Keyboard, Lightbulb, Map, Play, Plus, Puzzle, RefreshCw, RotateCcw,
-  Layers, Search, Settings, Shield, Volume2, Sparkles, Star, Swords, Target, Timer, Trash2, Trophy, Upload, X, Zap, type IconNode,
+  Layers, Flag, ScrollText, Search, Settings, Shield, Volume2, Sparkles, Star, Swords, Target, Timer, Trash2, Trophy, Upload, X, Zap, type IconNode,
 } from 'lucide';
 
 const ICONS = {
@@ -10,7 +10,7 @@ const ICONS = {
   eye: Eye, flame: Flame, flip: FlipVertical2, home: House, info: Info, keyboard: Keyboard, hint: Lightbulb, trail: Map,
   play: Play, plus: Plus, tactics: Puzzle, refresh: RefreshCw, retry: RotateCcw, search: Search, settings: Settings,
   shield: Shield, sparkles: Sparkles, star: Star, swords: Swords, target: Target, timer: Timer, trash: Trash2,
-  trophy: Trophy, upload: Upload, close: X, zap: Zap, volume: Volume2, layers: Layers,
+  trophy: Trophy, upload: Upload, close: X, zap: Zap, volume: Volume2, layers: Layers, flag: Flag, games: ScrollText,
 } satisfies Record<string, IconNode>;
 
 export type IconName = keyof typeof ICONS;

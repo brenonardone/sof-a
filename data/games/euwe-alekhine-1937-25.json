@@ -1,0 +1,189 @@
+{
+ "id": "euwe-alekhine-1937-25",
+ "white": "Max Euwe",
+ "black": "Alexander Alekhine",
+ "year": 1937,
+ "event": "World Championship 17th",
+ "site": "NLD",
+ "round": "25",
+ "result": "0-1",
+ "why": "Vitória de Alexander Alekhine com as pretas em 43 lances.",
+ "context": "Partida do Campeonato Mundial de 1937 (World Championship 17th, partida 25), em NLD.",
+ "lessons": [
+  "Em 11... dxc3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "E46",
+  "name": "Nimzo-Indian Defense: Reshevsky Variation",
+  "id": "nimzo-india",
+  "family": "Defesa Nimzo-Índia",
+  "line": "Rubinstein (4.e3)",
+  "depth": 8
+ },
+ "masters": [
+  "alekhine"
+ ],
+ "plies": 86,
+ "key": [
+  21,
+  75,
+  79
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Ne2 d5 6. a3 Be7 7. cxd5 exd5 8. Ng3 c5 9. dxc5 Bxc5 10. b4 d4 11. bxc5 dxc3 {Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Nc6 daria vantagem de 3,7 ao adversário. [%cal Gd4c3]} 12. Qc2 Qa5 13. Rb1 Bd7 14. Rb3 Ba4 15. Qxc3 Qd8 16. Bc4 Na6 17. Bxa6 bxa6 18. O-O Bxb3 19. Qxb3 Rb8 20. Qc2 Qd5 21. e4 Qb3 22. Qe2 Qb5 23. Qf3 Qxc5 24. Nf5 Rb1 25. Qf4 Nxe4 26. h4 Re8 27. Re1 Qc3 28. Rd1 Nd2 29. Rxd2 Rxc1+ 30. Kh2 Qc7 31. Rd6 Rc5 32. g3 Rf8 33. g4 f6 34. Kh3 h5 35. Qd2 hxg4+ 36. Kxg4 Qf7 37. h5 Rxf5 38. Kxf5 Qxh5+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,0 para as pretas); a alternativa Rc8 daria só vantagem de 1,0. [%cal Gf7h5]} 39. Kf4 Qh4+ 40. Kf3 Qh3+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,8 para as pretas); a alternativa Re8 daria só vantagem de 1,8. [%cal Gh4h3]} 41. Ke4 Re8+ 42. Kd5 Qb3+ 43. Kd4 Qxa3 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "c5",
+    "b6"
+   ],
+   "9": [
+    "c5",
+    "b6"
+   ],
+   "11": [
+    "Bd6",
+    "Bxc3+"
+   ],
+   "13": [
+    "Nxd5"
+   ],
+   "15": [
+    "Re8",
+    "Nbd7",
+    "a6"
+   ],
+   "17": [
+    "Nc6",
+    "a5"
+   ],
+   "19": [
+    "Bd6",
+    "Be7"
+   ],
+   "23": [
+    "h5",
+    "Be6"
+   ],
+   "31": [
+    "Bxb3",
+    "b5"
+   ],
+   "35": [
+    "Nd5"
+   ],
+   "37": [
+    "Qc7",
+    "Qa5"
+   ],
+   "41": [
+    "Qe5"
+   ],
+   "43": [
+    "Rb5",
+    "Qc3"
+   ],
+   "51": [
+    "h5",
+    "f6"
+   ],
+   "53": [
+    "Nd6",
+    "h5",
+    "Qe5"
+   ],
+   "55": [
+    "h5",
+    "Qf6",
+    "h6"
+   ],
+   "57": [
+    "Qxc1+"
+   ],
+   "59": [
+    "h6"
+   ],
+   "63": [
+    "Rxf5",
+    "Kf8",
+    "Kh8"
+   ],
+   "65": [
+    "Rd8",
+    "Rc4",
+    "Re8"
+   ],
+   "67": [
+    "Rc3+",
+    "Kh8"
+   ],
+   "69": [
+    "Qb7",
+    "Kh8"
+   ],
+   "71": [
+    "Qb7"
+   ],
+   "77": [
+    "Qh2+"
+   ],
+   "83": [
+    "Qf5+",
+    "Qh5+"
+   ],
+   "85": [
+    "Qa4+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "euwe-alekhine-1937-25",
+   "moveNo": 11,
+   "color": "b",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "Nc6",
+    "dxc3",
+    "Re8"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Nc6 daria vantagem de 3,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "euwe-alekhine-1937-25",
+   "moveNo": 38,
+   "color": "b",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "Rc8",
+    "Re8",
+    "Qxh5+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,0 para as pretas); a alternativa Rc8 daria só vantagem de 1,0."
+  },
+  {
+   "type": "position",
+   "game": "euwe-alekhine-1937-25",
+   "moveNo": 40,
+   "color": "b",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "Re8",
+    "Qh2",
+    "Qh3+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,8 para as pretas); a alternativa Re8 daria só vantagem de 1,8."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

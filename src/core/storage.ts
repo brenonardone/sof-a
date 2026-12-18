@@ -8,6 +8,7 @@ import {
   dailySchema,
   dateStr,
   dayActivitySchema,
+  gameProgressSchema,
   lastSchema,
   puzzleRecordSchema,
   ratingSchema,
@@ -18,6 +19,12 @@ import {
   validRecord,
   z,
 } from './schema';
+
+export interface GameProgress {
+  seen?: boolean;
+  quiz?: number;
+  guess?: number;
+}
 
 export interface Settings {
   theme: 'auto' | 'light' | 'dark';
@@ -85,6 +92,10 @@ export interface AppState {
   customOpenings: OpeningData[];
   trails: Record<string, { start: DateStr; done: number[] }>;
   masters: { quiz: Record<string, number>; style?: string };
+  /** Seção Partidas: favoritas e progresso (vista, acertos no quiz, % no "Adivinhe o lance"). */
+  games: { favorites: string[]; progress: Record<string, GameProgress> };
+  /** Finais essenciais concluídos (id → data). */
+  endgames: Record<string, DateStr>;
   daily?: { date: DateStr; level: Level; ids: string[]; results: Record<string, boolean> };
   /** Respostas do primeiro acesso. Ausente = mostrar a apresentação. */
   profile?: { goal: StudyGoal; at: DateStr };
@@ -136,6 +147,8 @@ export function defaultState(): AppState {
     customOpenings: [],
     trails: {},
     masters: { quiz: {} },
+    games: { favorites: [], progress: {} },
+    endgames: {},
     achievements: {},
   };
 }
@@ -243,6 +256,7 @@ export function inspectState(raw: unknown): Inspected {
   };
   const base = defaultState();
   const masters = isObject(m.masters) ? m.masters : {};
+  const games = isObject(m.games) ? m.games : {};
   const state: AppState = {
     version: 3,
     settings: take(validSettings(m.settings)),
@@ -260,6 +274,11 @@ export function inspectState(raw: unknown): Inspected {
       quiz: take(validRecord(masters.quiz, z.number())),
       style: take(validOr(masters.style, z.optional(z.string()), undefined)),
     },
+    games: {
+      favorites: take(validList(games.favorites, z.string())),
+      progress: take(validRecord(games.progress, gameProgressSchema)),
+    },
+    endgames: take(validRecord(m.endgames, dateStr)),
     daily: take(validOr(m.daily, z.optional(dailySchema), undefined)) as AppState['daily'],
     profile: take(validOr(m.profile, z.optional(z.object({ goal: z.enum(['aberturas', 'taticas', 'tudo']), at: dateStr })), undefined)),
     achievements: take(validRecord(m.achievements, dateStr)),

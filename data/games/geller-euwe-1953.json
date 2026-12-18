@@ -1,0 +1,154 @@
+{
+ "id": "geller-euwe-1953",
+ "white": "Efim P. Geller",
+ "black": "Max Euwe",
+ "year": 1953,
+ "event": "Candidats Tournament",
+ "site": "Zuerich",
+ "round": "2",
+ "result": "0-1",
+ "why": "Euwe deixa as brancas atacarem na ala do rei e vence com um contra-ataque calculado.",
+ "context": "Partida do Torneio de Candidatos de Zurique, 1953.",
+ "lessons": [
+  "Enquanto o adversário ataca, prepare o contragolpe.",
+  "Uma torre sacrificada abre o caminho para as outras peças."
+ ],
+ "theme": "combinacao",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "E26",
+  "name": "Nimzo-Indian Defense: Sämisch Variation, O'Kelly Variation",
+  "id": "nimzo-india",
+  "family": "Defesa Nimzo-Índia",
+  "line": "Sämisch (4.a3)",
+  "depth": 11
+ },
+ "masters": [],
+ "plies": 52,
+ "key": [
+  33,
+  45,
+  46,
+  47
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. a3 Bxc3+ 6. bxc3 b6 7. Bd3 Bb7 8. f3 Nc6 9. Ne2 O-O 10. O-O Na5 11. e4 Ne8 12. Ng3 cxd4 13. cxd4 Rc8 14. f4 Nxc4 15. f5 f6 16. Rf4 b5 17. Rh4 Qb6 {Lance forte. É o melhor segundo o motor (vantagem de 1,3 para as pretas); a alternativa h6 daria igualdade. [%cal Gd8b6]} 18. e5 Nxe5 19. fxe6 Nxd3 20. Qxd3 Qxe6 21. Qxh7+ Kf7 22. Bh6 Rh8 23. Qxh8 Rc2 {Lance forte. É o melhor segundo o motor (vantagem de 0,5 ao adversário); a alternativa gxh6 daria vantagem de 2,3 ao adversário. [%cal Gc8c2]} 24. Rc1 {Erro: a avaliação do motor vai de -0,2 para -2,4. Melhor era d5. [%cal Ra1c1,Gd4d5]} Rxg2+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,4 para as pretas); a alternativa Re2 daria vantagem de 0,3 ao adversário. [%cal Gc2g2]} 25. Kf1 Qb3 26. Ke1 Qf3 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "O-O",
+    "b6"
+   ],
+   "9": [
+    "cxd4",
+    "Ba5"
+   ],
+   "11": [
+    "O-O",
+    "d5"
+   ],
+   "13": [
+    "d5",
+    "Nc6"
+   ],
+   "15": [
+    "d6",
+    "Ba6"
+   ],
+   "17": [
+    "Na5",
+    "Ba6"
+   ],
+   "19": [
+    "Ne8",
+    "Ba6"
+   ],
+   "21": [
+    "Ba6",
+    "h6"
+   ],
+   "23": [
+    "Ba6",
+    "Rc8"
+   ],
+   "25": [
+    "Ba6",
+    "Qc7"
+   ],
+   "27": [
+    "Ba6",
+    "f5"
+   ],
+   "29": [
+    "b5"
+   ],
+   "31": [
+    "e5",
+    "Qc7"
+   ],
+   "35": [
+    "h6",
+    "fxe5"
+   ],
+   "37": [
+    "g6",
+    "dxe6"
+   ],
+   "39": [
+    "f5",
+    "dxe6"
+   ],
+   "43": [
+    "Rc3",
+    "Rg8"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "geller-euwe-1953",
+   "moveNo": 17,
+   "color": "b",
+   "q": "Qual lance Euwe jogou aqui?",
+   "options": [
+    "h6",
+    "Rf7",
+    "Qb6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,3 para as pretas); a alternativa h6 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "geller-euwe-1953",
+   "moveNo": 23,
+   "color": "b",
+   "q": "Qual lance Euwe jogou aqui?",
+   "options": [
+    "Rc2",
+    "gxh6",
+    "b4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,5 ao adversário); a alternativa gxh6 daria vantagem de 2,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "geller-euwe-1953",
+   "moveNo": 24,
+   "color": "b",
+   "q": "Qual lance Euwe jogou aqui?",
+   "options": [
+    "Re2",
+    "Rxg2+",
+    "Qa2"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,4 para as pretas); a alternativa Re2 daria vantagem de 0,3 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

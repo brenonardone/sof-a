@@ -1,0 +1,189 @@
+{
+ "id": "lasker-bauer-1889",
+ "white": "Emanuel Lasker",
+ "black": "Johann Bauer",
+ "year": 1889,
+ "event": "Amsterdam",
+ "site": "Amsterdam",
+ "round": null,
+ "result": "1-0",
+ "why": "É o exemplo mais conhecido do sacrifício duplo de bispos (15.Bxh7+ e 17.Bxg7).",
+ "context": "Partida do torneio de Amsterdã de 1889, com o jovem Emanuel Lasker.",
+ "lessons": [
+  "Dois bispos apontando para o roque podem ser sacrificados para destruir os peões do rei.",
+  "Depois do sacrifício, a dama e a torre precisam chegar rápido (Qg4+ e Rf3)."
+ ],
+ "theme": "sacrificio",
+ "era": "classica",
+ "level": "iniciante",
+ "group": "famosa",
+ "opening": {
+  "eco": "A03",
+  "name": "Bird Opening: Dutch Variation"
+ },
+ "masters": [
+  "lasker"
+ ],
+ "plies": 75,
+ "key": [
+  28,
+  30,
+  32,
+  36,
+  44
+ ],
+ "pgn": "1. f4 d5 2. e3 Nf6 3. b3 e6 4. Bb2 Be7 5. Bd3 b6 6. Nf3 Bb7 7. Nc3 Nbd7 8. O-O O-O 9. Ne2 c5 10. Ng3 Qc7 11. Ne5 Nxe5 12. Bxe5 Qc6 13. Qe2 a6 14. Nh5 Nxh5 15. Bxh7+ {Primeiro sacrifício: o bispo destrói o peão h7. [%cal Gd3h7]} Kxh7 16. Qxh5+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,4 para as brancas); a alternativa Rf3 daria vantagem de 4,4 ao adversário. [%cal Ge2h5]} Kg8 17. Bxg7 {Segundo sacrifício: agora o rei fica sem nenhum peão na frente. [%cal Gb2g7]} Kxg7 18. Qg4+ Kh7 19. Rf3 {A torre entra no ataque pela terceira fileira e ameaça Rh3+.} e5 20. Rh3+ Qh6 21. Rxh6+ Kxh6 22. Qd7 Bf6 23. Qxb7 {Depois do ataque, Lasker recupera o material com um garfo e fica com vantagem decisiva.} Kg7 24. Rf1 Rab8 25. Qd7 Rfd8 26. Qg4+ Kf8 27. fxe5 Bg7 28. e6 Rb7 29. Qg6 f6 30. Rxf6+ Bxf6 31. Qxf6+ Ke8 32. Qh8+ Ke7 33. Qg7+ Kxe6 34. Qxb7 Rd6 35. Qxa6 d4 36. exd4 cxd4 37. h4 d3 38. Qxd3 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nf3",
+    "g3"
+   ],
+   "8": [
+    "g3",
+    "Nf3",
+    "Qe2"
+   ],
+   "10": [
+    "g4",
+    "Qe2"
+   ],
+   "12": [
+    "Ne5",
+    "O-O"
+   ],
+   "14": [
+    "Rg1",
+    "a4"
+   ],
+   "16": [
+    "Ne5",
+    "a4",
+    "Qe1"
+   ],
+   "18": [
+    "c4",
+    "a4"
+   ],
+   "20": [
+    "Qe2",
+    "c4",
+    "a4"
+   ],
+   "22": [
+    "fxe5"
+   ],
+   "24": [
+    "f5",
+    "Nh5"
+   ],
+   "26": [
+    "f5"
+   ],
+   "36": [
+    "Qh5+",
+    "Qh3+"
+   ],
+   "40": [
+    "Qf5+"
+   ],
+   "42": [
+    "Qh3+"
+   ],
+   "44": [
+    "fxe5"
+   ],
+   "46": [
+    "fxe5",
+    "Qxb6"
+   ],
+   "48": [
+    "Qxd5",
+    "Qxa6",
+    "Qc6"
+   ],
+   "54": [
+    "Qg6",
+    "Qh5"
+   ],
+   "56": [
+    "Qh5",
+    "Rf5"
+   ],
+   "58": [
+    "Rf5",
+    "g4"
+   ],
+   "64": [
+    "Qh7+",
+    "Qh4+"
+   ],
+   "68": [
+    "h3",
+    "c3",
+    "g4"
+   ],
+   "70": [
+    "Qc8+",
+    "e4",
+    "Qb7"
+   ],
+   "72": [
+    "Qb7",
+    "Qa7",
+    "h3"
+   ],
+   "74": [
+    "c3",
+    "c4",
+    "Qc8+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "lasker-bauer-1889",
+   "moveNo": 15,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Bxh7+",
+    "Qxh5",
+    "f5"
+   ],
+   "answer": 0,
+   "explain": "Primeiro sacrifício: o bispo destrói o peão h7."
+  },
+  {
+   "type": "position",
+   "game": "lasker-bauer-1889",
+   "moveNo": 16,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Rf3",
+    "Qxh5+",
+    "Qg4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,4 para as brancas); a alternativa Rf3 daria vantagem de 4,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "lasker-bauer-1889",
+   "moveNo": 17,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Rf3",
+    "Bb2",
+    "Bxg7"
+   ],
+   "answer": 2,
+   "explain": "Segundo sacrifício: agora o rei fica sem nenhum peão na frente."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

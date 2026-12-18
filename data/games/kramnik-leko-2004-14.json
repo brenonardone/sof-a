@@ -1,0 +1,200 @@
+{
+ "id": "kramnik-leko-2004-14",
+ "white": "Vladimir Kramnik",
+ "black": "P. Leko",
+ "year": 2004,
+ "event": "WCh",
+ "site": "Brissago SUI",
+ "round": "14",
+ "result": "1-0",
+ "why": "Vitória de Vladimir Kramnik com as brancas em 41 lances.",
+ "context": "Partida do Campeonato Mundial de 2004 (WCh, partida 14), em Brissago SUI.",
+ "lessons": [
+  "Em 26. Kxd3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "B12",
+  "name": "Caro-Kann Defense: Advance Variation, Tal Variation",
+  "id": "caro-kann",
+  "family": "Defesa Caro-Kann",
+  "line": "Avanço",
+  "depth": 6
+ },
+ "masters": [
+  "kramnik"
+ ],
+ "plies": 81,
+ "key": [
+  30,
+  50,
+  66
+ ],
+ "pgn": "1. e4 c6 2. d4 d5 3. e5 Bf5 4. h4 h6 5. g4 Bd7 6. Nd2 c5 7. dxc5 e6 8. Nb3 Bxc5 9. Nxc5 Qa5+ 10. c3 Qxc5 11. Nf3 Ne7 12. Bd3 Nbc6 13. Be3 Qa5 14. Qd2 Ng6 15. Bd4 Nxd4 16. cxd4 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Nxd4 daria vantagem de 1,4 ao adversário. [%cal Gc3d4]} Qxd2+ 17. Kxd2 Nf4 18. Rac1 h5 19. Rhg1 Bc6 20. gxh5 Nxh5 21. b4 a6 22. a4 Kd8 23. Ng5 Be8 24. b5 Nf4 25. b6 Nxd3 26. Kxd3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Nxf7+ daria igualdade. [%cal Gd2d3]} Rc8 27. Rxc8+ Kxc8 28. Rc1+ Bc6 29. Nxf7 Rxh4 30. Nd6+ Kd8 31. Rg1 Rh3+ 32. Ke2 Ra3 33. Rxg7 Rxa4 34. f4 {Lance forte. É o melhor segundo o motor (vantagem de 3,1 para as brancas); a alternativa Rg8+ daria só vantagem de 1,6. [%cal Gf2f4]} Ra2+ 35. Kf3 Ra3+ 36. Kg4 Rd3 37. f5 Rxd4+ 38. Kg5 exf5 39. Kf6 Rg4 40. Rc7 Rh4 41. Nf7+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nd2",
+    "c3",
+    "Nf3"
+   ],
+   "8": [
+    "c4",
+    "Nc3"
+   ],
+   "10": [
+    "Nc3",
+    "Be3"
+   ],
+   "12": [
+    "Nb3",
+    "f4"
+   ],
+   "14": [
+    "Ngf3",
+    "a4"
+   ],
+   "16": [
+    "Bf4",
+    "Nf3"
+   ],
+   "18": [
+    "Qd2",
+    "Bd2"
+   ],
+   "20": [
+    "Be3",
+    "h5"
+   ],
+   "22": [
+    "h5",
+    "Bf4"
+   ],
+   "24": [
+    "O-O",
+    "Kf1"
+   ],
+   "26": [
+    "Qe2",
+    "Kf1"
+   ],
+   "34": [
+    "Rhc1",
+    "h5"
+   ],
+   "36": [
+    "g5",
+    "gxh5"
+   ],
+   "38": [
+    "g5",
+    "Ke3"
+   ],
+   "40": [
+    "a4",
+    "Rc5"
+   ],
+   "42": [
+    "Ke3",
+    "Rc5",
+    "Rc2"
+   ],
+   "44": [
+    "b5",
+    "Ra1"
+   ],
+   "46": [
+    "Ke3",
+    "Rg4"
+   ],
+   "52": [
+    "f3"
+   ],
+   "54": [
+    "f3",
+    "a5"
+   ],
+   "56": [
+    "Ke3",
+    "a5"
+   ],
+   "58": [
+    "Ke3",
+    "f3"
+   ],
+   "60": [
+    "Ke3",
+    "f3"
+   ],
+   "68": [
+    "Ke3",
+    "Ke1"
+   ],
+   "70": [
+    "Ke2",
+    "Kf2"
+   ],
+   "72": [
+    "Rg8+",
+    "Nf7+"
+   ],
+   "78": [
+    "Rh7"
+   ],
+   "80": [
+    "e6",
+    "Rc8+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kramnik-leko-2004-14",
+   "moveNo": 16,
+   "color": "w",
+   "q": "Qual lance Kramnik jogou aqui?",
+   "options": [
+    "Nxd4",
+    "Rh3",
+    "cxd4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Nxd4 daria vantagem de 1,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kramnik-leko-2004-14",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Kramnik jogou aqui?",
+   "options": [
+    "Nxf7+",
+    "Kxd3",
+    "Rc7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Nxf7+ daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "kramnik-leko-2004-14",
+   "moveNo": 34,
+   "color": "w",
+   "q": "Qual lance Kramnik jogou aqui?",
+   "options": [
+    "Rg8+",
+    "f4",
+    "Ke3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,1 para as brancas); a alternativa Rg8+ daria só vantagem de 1,6."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

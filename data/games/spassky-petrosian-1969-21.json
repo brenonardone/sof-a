@@ -1,0 +1,244 @@
+{
+ "id": "spassky-petrosian-1969-21",
+ "white": "Boris Spassky",
+ "black": "Tigran Petrosian",
+ "year": 1969,
+ "event": "World Championship 27th",
+ "site": "Moscow",
+ "round": "21",
+ "result": "1-0",
+ "why": "Vitória de Boris Spassky com as brancas em 53 lances.",
+ "context": "Partida do Campeonato Mundial de 1969 (World Championship 27th, partida 21), em Moscow.",
+ "lessons": [
+  "Em 50. Qxb8+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Ataques ao rei funcionam quando mais peças atacam do que defendem."
+ ],
+ "theme": "ataque",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "C92",
+  "name": "Ruy Lopez: Closed, Karpov Variation",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Fechada",
+  "depth": 17
+ },
+ "masters": [
+  "petrosian",
+  "spassky"
+ ],
+ "plies": 105,
+ "key": [
+  12,
+  50,
+  98
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 {Lance forte. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa d4 daria vantagem de 2,0 ao adversário. [%cal Ga4b3]} O-O 8. c3 d6 9. h3 Nd7 10. d4 Bf6 11. Be3 Na5 12. Bc2 Nc4 13. Bc1 Bb7 14. b3 Ncb6 15. Be3 Re8 16. d5 Rc8 17. Nbd2 c6 18. c4 cxd5 19. cxd5 Qc7 20. Rc1 Qb8 21. a4 Nc5 22. axb5 axb5 23. Ra1 b4 24. Qe2 Nbd7 25. Bd3 Nxd3 26. Qxd3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa Ba7 daria vantagem de 2,1 ao adversário. [%cal Ge2d3]} Ba8 27. Nc4 Nc5 28. Bxc5 Rxc5 29. Ra4 h6 30. Qd2 Be7 31. Rea1 Bb7 32. Qxb4 f5 33. Ra7 Rc7 34. exf5 Qc8 35. Ne3 e4 36. Nd4 Bf6 37. Rf1 Ba6 38. Rxc7 Qxc7 39. Qa4 Ra8 40. Rd1 Qb8 41. Nc6 Qb7 42. Qxe4 Qxb3 43. Re1 Bc3 44. Rb1 Qa2 45. Nb4 Qa4 46. Qe6+ Kh8 47. Qxd6 Be2 48. Nc6 Qa2 49. Rb8+ Rxb8 50. Qxb8+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa f6 daria vantagem de 0,8 ao adversário. [%cal Gd6b8]} Kh7 51. Qg3 Bh5 52. Kh2 Be1 53. f6 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bxc6",
+    "Bc4"
+   ],
+   "8": [
+    "d3",
+    "Nc3"
+   ],
+   "10": [
+    "d3",
+    "Bxc6"
+   ],
+   "14": [
+    "a4",
+    "d3"
+   ],
+   "16": [
+    "a4",
+    "d3"
+   ],
+   "18": [
+    "d3",
+    "Bc2"
+   ],
+   "20": [
+    "a4",
+    "d5"
+   ],
+   "22": [
+    "a4",
+    "Nbd2"
+   ],
+   "24": [
+    "Nbd2",
+    "Bb3"
+   ],
+   "26": [
+    "a4",
+    "d5"
+   ],
+   "28": [
+    "a4",
+    "Nbd2"
+   ],
+   "30": [
+    "Nbd2",
+    "a4"
+   ],
+   "32": [
+    "c4",
+    "Nfd2"
+   ],
+   "34": [
+    "a4"
+   ],
+   "36": [
+    "exd5"
+   ],
+   "38": [
+    "Bd3"
+   ],
+   "40": [
+    "Nf1",
+    "g4"
+   ],
+   "42": [
+    "a5",
+    "Ra1"
+   ],
+   "44": [
+    "Nf1",
+    "Qe2"
+   ],
+   "46": [
+    "Ra5",
+    "Nc4",
+    "Nf1"
+   ],
+   "48": [
+    "Nc4",
+    "Rec1",
+    "Bb1"
+   ],
+   "52": [
+    "Ra4",
+    "Ra7"
+   ],
+   "54": [
+    "Qb1",
+    "Qc2"
+   ],
+   "56": [
+    "Nfd2",
+    "Ra6"
+   ],
+   "58": [
+    "Qe2",
+    "Nfd2"
+   ],
+   "66": [
+    "Nfd2"
+   ],
+   "68": [
+    "Qb5",
+    "R1a5"
+   ],
+   "70": [
+    "Nd2"
+   ],
+   "72": [
+    "Ne6",
+    "Re1",
+    "Qd2"
+   ],
+   "76": [
+    "Rd1"
+   ],
+   "78": [
+    "Ne6",
+    "Re1"
+   ],
+   "80": [
+    "Nc4",
+    "Qd7"
+   ],
+   "82": [
+    "Na5"
+   ],
+   "84": [
+    "Na5",
+    "Qe6+"
+   ],
+   "86": [
+    "Ne7+",
+    "f6"
+   ],
+   "88": [
+    "Ne7+",
+    "Ng4"
+   ],
+   "94": [
+    "Qc6",
+    "Qc5",
+    "Qb6"
+   ],
+   "96": [
+    "Rb7"
+   ],
+   "100": [
+    "Kh2",
+    "Qe8"
+   ],
+   "102": [
+    "Ng4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "spassky-petrosian-1969-21",
+   "moveNo": 7,
+   "color": "w",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "d4",
+    "Bb3",
+    "Nxe5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa d4 daria vantagem de 2,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "spassky-petrosian-1969-21",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Qxd3",
+    "Ba7",
+    "Reb1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa Ba7 daria vantagem de 2,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "spassky-petrosian-1969-21",
+   "moveNo": 50,
+   "color": "w",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Qxb8+",
+    "f6",
+    "Qe6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa f6 daria vantagem de 0,8 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

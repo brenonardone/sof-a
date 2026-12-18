@@ -1,0 +1,269 @@
+{
+ "id": "gaprindashvili-uhlmann-1977-3",
+ "white": "Nona Gaprindashvili",
+ "black": "Wolfgang Uhlmann",
+ "year": 1977,
+ "event": "DSV-Turnier+",
+ "site": "Leipzig",
+ "round": "3",
+ "result": "1-0",
+ "why": "Vitória de Nona Gaprindashvili com as brancas em 51 lances.",
+ "context": "Partida do evento DSV-Turnier+, rodada 3, em Leipzig, 1977.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 24... Bxb5, a avaliação foi de +1,5 para +3,3. Confira as ameaças antes de cada lance.",
+  "Em 6. bxc3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mulheres",
+ "opening": {
+  "eco": "C19",
+  "name": "French Defense: Winawer Variation, Positional Variation",
+  "id": "francesa",
+  "family": "Defesa Francesa",
+  "line": "Winawer",
+  "depth": 12
+ },
+ "masters": [
+  "gaprindashvili"
+ ],
+ "plies": 101,
+ "key": [
+  10,
+  45,
+  47,
+  48,
+  88
+ ],
+ "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 Ne7 5. a3 Bxc3+ 6. bxc3 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,5 para as brancas); a alternativa Ke2 daria vantagem de 4,2 ao adversário. [%cal Gb2c3]} c5 7. Nf3 Bd7 8. Bd3 Ba4 9. O-O Qc7 10. Re1 h6 11. Nh4 Nd7 12. f4 O-O-O 13. Nf3 Kb8 14. Be3 Qa5 15. Qd2 Rc8 16. Rab1 cxd4 17. Nxd4 Nc5 18. Rb4 Rhd8 19. Reb1 Rd7 20. f5 Ne4 21. Qe1 Nc5 22. fxe6 fxe6 23. Qf2 Rdc7 {Erro: a avaliação do motor vai de +1,0 para +2,6. Melhor era b6. [%cal Rd7c7,Gb7b6]} 24. Bb5 Bxb5 {Erro: a avaliação do motor vai de +1,5 para +3,3. Melhor era b6. [%cal Ra4b5,Gb7b6]} 25. Nxb5 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa Rxb5 daria só vantagem de 0,7. [%cal Gd4b5]} Rc6 26. Bxc5 Rxc5 27. Nd6 b6 28. Nxc8 Kxc8 29. Qf8+ Kd7 30. Qxg7 Rxc3 31. Rf4 Rxc2 32. Rbf1 Qc5+ 33. Kh1 Rc1 34. h4 Qe3 35. Kh2 Re1 36. Rxe1 Qxf4+ 37. Qg3 Qc4 38. Qf2 Nf5 39. Rf1 Qxh4+ 40. Qxh4 Nxh4 41. Rf7+ Kc6 42. Rf6 d4 43. Rxh6 Nf5 44. Rxe6+ Kd5 45. Re8 {Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Rg6 daria vantagem de 1,1 ao adversário. [%cal Ge6e8]} Ng7 46. Re7 Nf5 47. Rxa7 Kxe5 48. Kg1 d3 49. Kf2 Kd6 50. Ra8 Kc7 51. Ra4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "exd5",
+    "Bd3"
+   ],
+   "8": [
+    "Bd2",
+    "Nf3"
+   ],
+   "12": [
+    "Qg4",
+    "h4",
+    "Nh3"
+   ],
+   "14": [
+    "a4",
+    "dxc5",
+    "Rb1"
+   ],
+   "16": [
+    "dxc5",
+    "h4",
+    "Rb1"
+   ],
+   "18": [
+    "dxc5",
+    "Ng5",
+    "h4"
+   ],
+   "20": [
+    "dxc5",
+    "c4",
+    "h4"
+   ],
+   "22": [
+    "dxc5",
+    "Rb1",
+    "Nf3"
+   ],
+   "24": [
+    "f5",
+    "dxc5",
+    "g4"
+   ],
+   "26": [
+    "dxc5",
+    "Bd2",
+    "g3"
+   ],
+   "28": [
+    "dxc5",
+    "c4",
+    "Bd2"
+   ],
+   "30": [
+    "Bf1",
+    "Bf2",
+    "Kh1"
+   ],
+   "32": [
+    "Bxd4"
+   ],
+   "34": [
+    "f5",
+    "Qf2"
+   ],
+   "36": [
+    "f5",
+    "h3"
+   ],
+   "38": [
+    "Bf1",
+    "Kh1"
+   ],
+   "40": [
+    "Qc1"
+   ],
+   "42": [
+    "Qg3",
+    "f6",
+    "Bf1"
+   ],
+   "44": [
+    "Bf1",
+    "Be2",
+    "Bf2"
+   ],
+   "46": [
+    "Nb5",
+    "h3"
+   ],
+   "50": [
+    "Qf7",
+    "Nd6"
+   ],
+   "52": [
+    "Qf7",
+    "Nd4"
+   ],
+   "54": [
+    "h3",
+    "a4"
+   ],
+   "56": [
+    "c4",
+    "Qf7"
+   ],
+   "58": [
+    "c4",
+    "Rf1",
+    "Rf4"
+   ],
+   "60": [
+    "Qxh6",
+    "h3"
+   ],
+   "62": [
+    "h4",
+    "h3"
+   ],
+   "66": [
+    "Rf7",
+    "h3",
+    "Rf6"
+   ],
+   "68": [
+    "Rf8",
+    "Rf3"
+   ],
+   "70": [
+    "Rf8",
+    "h5",
+    "Rf7"
+   ],
+   "72": [
+    "Kh3"
+   ],
+   "74": [
+    "h5",
+    "Rb1"
+   ],
+   "76": [
+    "g3",
+    "h5"
+   ],
+   "80": [
+    "Rf6",
+    "g4"
+   ],
+   "82": [
+    "Re7",
+    "Kg3"
+   ],
+   "84": [
+    "Rxe6+",
+    "g4"
+   ],
+   "90": [
+    "Ra8",
+    "Rg8"
+   ],
+   "92": [
+    "Re8",
+    "Rb7"
+   ],
+   "94": [
+    "g4"
+   ],
+   "96": [
+    "Rd7"
+   ],
+   "98": [
+    "Ra4",
+    "Rf7"
+   ],
+   "100": [
+    "Ra7+",
+    "Rg8"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "gaprindashvili-uhlmann-1977-3",
+   "moveNo": 6,
+   "color": "w",
+   "q": "Qual lance Gaprindashvili jogou aqui?",
+   "options": [
+    "Ke2",
+    "Bd2",
+    "bxc3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,5 para as brancas); a alternativa Ke2 daria vantagem de 4,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "gaprindashvili-uhlmann-1977-3",
+   "moveNo": 25,
+   "color": "w",
+   "q": "Qual lance Gaprindashvili jogou aqui?",
+   "options": [
+    "Nxb5",
+    "Rxb5",
+    "Nf5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa Rxb5 daria só vantagem de 0,7."
+  },
+  {
+   "type": "position",
+   "game": "gaprindashvili-uhlmann-1977-3",
+   "moveNo": 45,
+   "color": "w",
+   "q": "Qual lance Gaprindashvili jogou aqui?",
+   "options": [
+    "Rg6",
+    "Re8",
+    "Rf6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Rg6 daria vantagem de 1,1 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

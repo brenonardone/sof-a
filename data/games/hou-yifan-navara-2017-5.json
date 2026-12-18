@@ -1,0 +1,213 @@
+{
+ "id": "hou-yifan-navara-2017-5",
+ "white": "Hou Yifan",
+ "black": "D. Navara",
+ "year": 2017,
+ "event": "50th Biel GM 2017",
+ "site": "Biel SUI",
+ "round": "5.5",
+ "result": "1-0",
+ "why": "Vitória de Hou Yifan com as brancas em 40 lances.",
+ "context": "Partida do evento 50th Biel GM 2017, rodada 5.5, em Biel SUI, 2017.",
+ "lessons": [
+  "Em 24. exd5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "mulheres",
+ "opening": {
+  "eco": "B90",
+  "name": "Sicilian Defense: Najdorf Variation, English Attack, Anti-English",
+  "id": "siciliana-najdorf",
+  "family": "Siciliana Najdorf",
+  "line": "6.Be3 e5 (Ataque Inglês)",
+  "depth": 11
+ },
+ "masters": [
+  "hou-yifan"
+ ],
+ "plies": 79,
+ "key": [
+  46
+ ],
+ "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 Ng4 7. Bg5 h6 8. Bc1 Nc6 9. Nxc6 bxc6 10. Bc4 e5 11. b3 Be7 12. Bb2 O-O 13. Qe2 Nf6 14. O-O-O Be6 15. Bxe6 fxe6 16. f4 Nd7 17. f5 Nb6 18. Rhf1 Qd7 19. g4 a5 20. a4 Rab8 21. Kb1 d5 22. fxe6 Qxe6 23. Rxf8+ Bxf8 24. exd5 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Kc1 daria vantagem de 1,1 ao adversário. [%cal Ge4d5]} cxd5 25. Nb5 e4 26. Qe3 Rb7 27. h3 Rf7 28. Nd4 Bc5 29. Qd2 Bxd4 30. Bxd4 Nd7 31. Qxa5 Rf3 32. Qb5 e3 33. Re1 Rxh3 34. a5 Qxg4 35. Qxd5+ Kh7 36. a6 Rh5 37. Qd6 e2 38. a7 Ra5 39. Kb2 Qh4 40. Qxd7 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bc4",
+    "Qxd4"
+   ],
+   "8": [
+    "f3",
+    "Bd3"
+   ],
+   "10": [
+    "f3",
+    "Bg5"
+   ],
+   "12": [
+    "Bc1",
+    "Bd2"
+   ],
+   "14": [
+    "Bh4",
+    "Bd2"
+   ],
+   "16": [
+    "Be2",
+    "h3"
+   ],
+   "18": [
+    "f3",
+    "h3"
+   ],
+   "20": [
+    "Qd3",
+    "f3",
+    "h3"
+   ],
+   "22": [
+    "Qe2",
+    "Qd3"
+   ],
+   "24": [
+    "Qd3",
+    "h3"
+   ],
+   "26": [
+    "g3",
+    "h3"
+   ],
+   "28": [
+    "g3",
+    "Kb1",
+    "f3"
+   ],
+   "30": [
+    "h4",
+    "Kb1",
+    "Na4"
+   ],
+   "32": [
+    "fxe5",
+    "Rhf1"
+   ],
+   "34": [
+    "g4",
+    "fxe6"
+   ],
+   "36": [
+    "a4",
+    "fxe6"
+   ],
+   "38": [
+    "fxe6",
+    "Qf2"
+   ],
+   "40": [
+    "h3",
+    "Rf3"
+   ],
+   "42": [
+    "g5"
+   ],
+   "44": [
+    "exd5"
+   ],
+   "48": [
+    "h4"
+   ],
+   "50": [
+    "h4",
+    "g5",
+    "h3"
+   ],
+   "52": [
+    "Nd4",
+    "g5"
+   ],
+   "54": [
+    "Bc3",
+    "Qe2"
+   ],
+   "56": [
+    "Qc3",
+    "Qe1"
+   ],
+   "58": [
+    "Qxd4"
+   ],
+   "62": [
+    "Kb2"
+   ],
+   "64": [
+    "Kb2"
+   ],
+   "66": [
+    "Rxe3",
+    "g5",
+    "Bxe3"
+   ],
+   "70": [
+    "Bb2",
+    "Qc4"
+   ],
+   "74": [
+    "Kb2",
+    "Bc3"
+   ],
+   "76": [
+    "Bg1",
+    "Be3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "hou-yifan-navara-2017-5",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Yifan jogou aqui?",
+   "options": [
+    "Kc1",
+    "Nxd5",
+    "exd5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Kc1 daria vantagem de 1,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "hou-yifan-navara-2017-5",
+   "moveNo": 35,
+   "color": "w",
+   "q": "Qual lance Yifan jogou aqui?",
+   "options": [
+    "Bxe3",
+    "Qd3",
+    "Qxd5+"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Yifan jogou Qxd5+."
+  },
+  {
+   "type": "position",
+   "game": "hou-yifan-navara-2017-5",
+   "moveNo": 32,
+   "color": "w",
+   "q": "Qual lance Yifan jogou aqui?",
+   "options": [
+    "Qb5",
+    "Kb2",
+    "Re1"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Yifan jogou Qb5."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

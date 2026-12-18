@@ -1,0 +1,240 @@
+{
+ "id": "topalov-anand-2010-12",
+ "white": "Veselin Topalov",
+ "black": "Viswanathan Anand",
+ "year": 2010,
+ "event": "WCh",
+ "site": "Sofia BUL",
+ "round": "12",
+ "result": "0-1",
+ "why": "Vitória de Viswanathan Anand com as pretas em 56 lances.",
+ "context": "Partida do Campeonato Mundial de 2010 (WCh, partida 12), em Sofia BUL.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 32. fxe4, a avaliação foi de -0,7 para -2,4. Confira as ameaças antes de cada lance.",
+  "Em 46... Bxg2, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "D56",
+  "name": "Queen's Gambit Declined: Lasker Defense",
+  "id": "gambito-da-dama-recusado",
+  "family": "Gambito da Dama Recusado",
+  "line": "Lasker",
+  "depth": 16
+ },
+ "masters": [
+  "anand"
+ ],
+ "plies": 112,
+ "key": [
+  62,
+  85,
+  89,
+  91
+ ],
+ "pgn": "1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 Be7 5. Bg5 h6 6. Bh4 O-O 7. e3 Ne4 8. Bxe7 Qxe7 9. Rc1 c6 10. Be2 Nxc3 11. Rxc3 dxc4 12. Bxc4 Nd7 13. O-O b6 14. Bd3 c5 15. Be4 Rb8 16. Qc2 Nf6 17. dxc5 Nxe4 18. Qxe4 bxc5 19. Qc2 Bb7 20. Nd2 Rfd8 21. f3 Ba6 22. Rf2 Rd7 23. g3 Rbd8 24. Kg2 Bd3 25. Qc1 Ba6 26. Ra3 Bb7 27. Nb3 Rc7 28. Na5 Ba8 29. Nc4 e5 30. e4 f5 31. exf5 e4 32. fxe4 {Erro: a avaliação do motor vai de -0,7 para -2,4. Melhor era Kh3. [%cal Rf3e4,Gg2h3]} Qxe4+ 33. Kh3 Rd4 34. Ne3 Qe8 35. g4 h5 36. Kh4 g5+ 37. fxg6 Qxg6 38. Qf1 Rxg4+ 39. Kh3 Re7 40. Rf8+ Kg7 41. Nf5+ Kh7 42. Rg3 Rxg3+ 43. hxg3 Qg4+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,9 para as pretas); a alternativa Rf7 daria vantagem de 0,3 ao adversário. [%cal Gg6g4]} 44. Kh2 Re2+ 45. Kg1 Rg2+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Bd5 daria igualdade. [%cal Ge2g2]} 46. Qxg2 Bxg2 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Qd1+ daria vantagem de 4,8 ao adversário. [%cal Ga8g2]} 47. Kxg2 Qe2+ 48. Kh3 c4 49. a4 a5 50. Rf6 Kg8 51. Nh6+ Kg7 52. Rb6 Qe4 53. Kh2 Kh7 54. Rd6 Qe5 55. Nf7 Qxb2+ 56. Kh3 Qg7 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "c5",
+    "Bb4"
+   ],
+   "9": [
+    "O-O",
+    "Nbd7"
+   ],
+   "11": [
+    "b6",
+    "dxc4"
+   ],
+   "13": [
+    "b6",
+    "Nbd7",
+    "dxc4"
+   ],
+   "17": [
+    "Rd8",
+    "Nxc3",
+    "Nf6"
+   ],
+   "19": [
+    "Nd7",
+    "Rd8"
+   ],
+   "21": [
+    "Nd7",
+    "Rd8"
+   ],
+   "23": [
+    "Rd8",
+    "b6"
+   ],
+   "25": [
+    "c5",
+    "Rb8"
+   ],
+   "27": [
+    "Bb7",
+    "e5"
+   ],
+   "29": [
+    "Ba6"
+   ],
+   "31": [
+    "a5",
+    "Ba6"
+   ],
+   "33": [
+    "bxc5",
+    "Ba6"
+   ],
+   "35": [
+    "Ba6"
+   ],
+   "37": [
+    "Ba6",
+    "Rd8"
+   ],
+   "39": [
+    "Qg5",
+    "Rfc8"
+   ],
+   "41": [
+    "Rd7",
+    "Rd5"
+   ],
+   "43": [
+    "Rd5",
+    "Rb7"
+   ],
+   "45": [
+    "e5",
+    "h5"
+   ],
+   "47": [
+    "g5",
+    "h5"
+   ],
+   "49": [
+    "Bb5",
+    "Rc7"
+   ],
+   "51": [
+    "Bd3",
+    "Bb5"
+   ],
+   "53": [
+    "Rc8",
+    "c4"
+   ],
+   "55": [
+    "Bc8",
+    "Ba6"
+   ],
+   "57": [
+    "f5",
+    "g5"
+   ],
+   "71": [
+    "Qd8+",
+    "Qe5"
+   ],
+   "73": [
+    "hxg4"
+   ],
+   "77": [
+    "Qg5",
+    "Bc6"
+   ],
+   "79": [
+    "Kh7"
+   ],
+   "95": [
+    "Qd1",
+    "Qg4+"
+   ],
+   "97": [
+    "Qe4",
+    "Qxb2",
+    "Qd1"
+   ],
+   "99": [
+    "Qd1",
+    "Qxb2"
+   ],
+   "101": [
+    "Kh7"
+   ],
+   "103": [
+    "Kh7",
+    "Qf2"
+   ],
+   "105": [
+    "Qe2+",
+    "Qc2+"
+   ],
+   "107": [
+    "Qe2+",
+    "Qb1",
+    "Qc2+"
+   ],
+   "109": [
+    "Qf5"
+   ],
+   "111": [
+    "c3",
+    "Kg7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "topalov-anand-2010-12",
+   "moveNo": 43,
+   "color": "b",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Qg4+",
+    "Rf7",
+    "Re8"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,9 para as pretas); a alternativa Rf7 daria vantagem de 0,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "topalov-anand-2010-12",
+   "moveNo": 45,
+   "color": "b",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Rg2+",
+    "Bd5",
+    "Qe4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Bd5 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "topalov-anand-2010-12",
+   "moveNo": 46,
+   "color": "b",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Bxg2",
+    "Qd1+",
+    "Be4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Qd1+ daria vantagem de 4,8 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

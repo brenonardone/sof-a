@@ -1,0 +1,208 @@
+{
+ "id": "karpov-timman-1993-20",
+ "white": "Anatoly Karpov",
+ "black": "Jan H. Timman",
+ "year": 1993,
+ "event": "FIDE-Wch",
+ "site": "NLD/INA",
+ "round": "20",
+ "result": "0-1",
+ "why": "Vitória de Jan H. Timman com as pretas em 40 lances.",
+ "context": "Partida do Campeonato Mundial de 1993 (FIDE-Wch, partida 20), em NLD/INA.",
+ "lessons": [
+  "Em 20... Bxd3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "A33",
+  "name": "English Opening: Symmetrical Variation, Anti-Benoni Variation, Spielmann Defense"
+ },
+ "masters": [
+  "karpov"
+ ],
+ "plies": 80,
+ "key": [
+  39,
+  61
+ ],
+ "pgn": "1. Nf3 c5 2. c4 Nc6 3. Nc3 Nf6 4. d4 cxd4 5. Nxd4 e6 6. a3 Nxd4 7. Qxd4 b6 8. Bf4 Bc5 9. Qd2 O-O 10. Rd1 Bb7 11. Bd6 Bxd6 12. Qxd6 Rc8 13. e3 Re8 14. f3 Rc6 15. Qd4 Ba6 16. Ne4 Nxe4 17. Qxe4 Qc7 18. Bd3 g6 19. b3 d5 20. cxd5 Bxd3 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,0 para as pretas); a alternativa f5 daria vantagem de 2,3 ao adversário. [%cal Ga6d3]} 21. Qxd3 exd5 22. Kf2 Rc3 23. Qxd5 Rcxe3 24. Rd2 Qe7 25. Kg3 Rxb3 26. a4 Rb4 27. Rd4 Rxd4 28. Qxd4 Qg5+ 29. Kh3 Re2 30. Rg1 Qh5+ 31. Kg3 Qg5+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,8 para as pretas); a alternativa Qe5+ daria só vantagem de 1,5. [%cal Gh5g5]} 32. Kh3 Rd2 33. Qc3 Ra2 34. Qd4 h6 35. Qc4 Qh5+ 36. Kg3 Qe5+ 37. Kh3 Rd2 38. Qh4 Qf5+ 39. Kg3 g5 40. Qxh6 Qf4+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nxd4",
+    "d5"
+   ],
+   "9": [
+    "b6",
+    "d5"
+   ],
+   "11": [
+    "d5",
+    "Be7",
+    "Qb6"
+   ],
+   "13": [
+    "d5",
+    "d6"
+   ],
+   "15": [
+    "Ba6",
+    "d5"
+   ],
+   "17": [
+    "Bb7",
+    "Nh5"
+   ],
+   "19": [
+    "h6",
+    "a5"
+   ],
+   "21": [
+    "Re8",
+    "Ng4"
+   ],
+   "23": [
+    "Ne4",
+    "Bc6"
+   ],
+   "25": [
+    "Ba6",
+    "Rc6"
+   ],
+   "27": [
+    "Ba6",
+    "Bc6"
+   ],
+   "29": [
+    "e5"
+   ],
+   "31": [
+    "e5"
+   ],
+   "33": [
+    "Qc8",
+    "Qe7",
+    "Rc8"
+   ],
+   "35": [
+    "f5"
+   ],
+   "37": [
+    "Rb8"
+   ],
+   "41": [
+    "Rd6",
+    "Rc3"
+   ],
+   "43": [
+    "Rc2+",
+    "h5"
+   ],
+   "45": [
+    "Rc2+"
+   ],
+   "47": [
+    "Qf4",
+    "h5"
+   ],
+   "51": [
+    "Ra3",
+    "Qe3"
+   ],
+   "55": [
+    "Qc7+",
+    "Rd8"
+   ],
+   "57": [
+    "Qf5+",
+    "Qh5+"
+   ],
+   "59": [
+    "Qh6+",
+    "Rd2"
+   ],
+   "63": [
+    "h5",
+    "Qf5+"
+   ],
+   "65": [
+    "Qh5+",
+    "Qh6+",
+    "h5"
+   ],
+   "67": [
+    "Rd2",
+    "Qh5+",
+    "Qh6+"
+   ],
+   "69": [
+    "Qf5+"
+   ],
+   "71": [
+    "Qg5+"
+   ],
+   "73": [
+    "Qf5+",
+    "Qh5+"
+   ],
+   "75": [
+    "Qe6+"
+   ],
+   "77": [
+    "Qc5",
+    "Kg7",
+    "Qe5+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "karpov-timman-1993-20",
+   "moveNo": 20,
+   "color": "b",
+   "q": "Qual lance Timman jogou aqui?",
+   "options": [
+    "f5",
+    "Rc1",
+    "Bxd3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,0 para as pretas); a alternativa f5 daria vantagem de 2,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "karpov-timman-1993-20",
+   "moveNo": 31,
+   "color": "b",
+   "q": "Qual lance Timman jogou aqui?",
+   "options": [
+    "Qg5+",
+    "Qe5+",
+    "h6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,8 para as pretas); a alternativa Qe5+ daria só vantagem de 1,5."
+  },
+  {
+   "type": "position",
+   "game": "karpov-timman-1993-20",
+   "moveNo": 40,
+   "color": "b",
+   "q": "Qual lance Timman jogou aqui?",
+   "options": [
+    "Qf4+",
+    "Qe5+",
+    "b5"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Timman jogou Qf4+."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

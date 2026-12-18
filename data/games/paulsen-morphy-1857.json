@@ -1,0 +1,146 @@
+{
+ "id": "paulsen-morphy-1857",
+ "white": "Louis Paulsen",
+ "black": "Paul Morphy",
+ "year": 1857,
+ "event": "USA-01.Congress",
+ "site": "New York",
+ "round": "6",
+ "result": "0-1",
+ "why": "Morphy entrega a dama em 17...Qxf3 para abrir o rei branco e vence com bispos e torres.",
+ "context": "Partida do Primeiro Congresso Americano de Xadrez, Nova York, 1857, torneio que Morphy venceu.",
+ "lessons": [
+  "Um sacrifício de dama só funciona se as outras peças estiverem prontas para atacar.",
+  "O rei sem peões na frente é um alvo permanente."
+ ],
+ "theme": "sacrificio",
+ "era": "romantica",
+ "level": "iniciante",
+ "group": "famosa",
+ "opening": {
+  "eco": "C48",
+  "name": "Four Knights Game: Spanish Variation, Classical Variation",
+  "id": "quatro-cavalos",
+  "family": "Abertura dos Quatro Cavalos",
+  "line": "Espanhola (4.Bb5)",
+  "depth": 7
+ },
+ "masters": [
+  "morphy"
+ ],
+ "plies": 56,
+ "key": [
+  19,
+  30,
+  33,
+  35
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bc5 5. O-O O-O 6. Nxe5 Re8 7. Nxc6 dxc6 8. Bc4 b5 9. Be2 Nxe4 10. Nxe4 Rxe4 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,3 ao adversário); a alternativa Bb6 daria vantagem de 5,0 ao adversário. [%cal Ge8e4]} 11. Bf3 Re6 12. c3 Qd3 13. b4 Bb6 14. a4 bxa4 15. Qxa4 Bd7 16. Ra2 {Erro: a avaliação do motor vai de +0,8 para -1,5. Melhor era Qa6. [%cal Ra1a2,Ga4a6]} Rae8 17. Qa6 Qxf3 {O famoso sacrifício de dama: as pretas destroem a cobertura do rei branco. [%cal Rd3f3]} 18. gxf3 Rg6+ {As torres e os bispos entram no ataque com xeques: a dama branca, longe em a6, não ajuda na defesa.} 19. Kh1 Bh3 20. Rd1 Bg2+ 21. Kg1 Bxf3+ 22. Kf1 Bg2+ 23. Kg1 Bh3+ 24. Kh1 Bxf2 25. Qf1 Bxf1 26. Rxf1 Re2 27. Ra1 Rh6 28. d4 Be3 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nd4",
+    "Bb4",
+    "Bd6"
+   ],
+   "9": [
+    "Nd4",
+    "d6"
+   ],
+   "11": [
+    "Nd4",
+    "Nxe5"
+   ],
+   "15": [
+    "Ng4",
+    "Qd6",
+    "a5"
+   ],
+   "17": [
+    "b4"
+   ],
+   "21": [
+    "Rh4",
+    "Ra4"
+   ],
+   "23": [
+    "Bd6",
+    "a5"
+   ],
+   "25": [
+    "Bf8",
+    "Bd6"
+   ],
+   "29": [
+    "Rb8",
+    "Bb7",
+    "h6"
+   ],
+   "31": [
+    "Rf6",
+    "a5"
+   ],
+   "33": [
+    "Qxa6",
+    "Qf5"
+   ],
+   "41": [
+    "Bh3+"
+   ],
+   "45": [
+    "Bf3+",
+    "Bd5+"
+   ],
+   "47": [
+    "Bg2+",
+    "Bg4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "paulsen-morphy-1857",
+   "moveNo": 10,
+   "color": "b",
+   "q": "Qual lance Morphy jogou aqui?",
+   "options": [
+    "Bb6",
+    "Rxe4",
+    "Bg4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,3 ao adversário); a alternativa Bb6 daria vantagem de 5,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "paulsen-morphy-1857",
+   "moveNo": 17,
+   "color": "b",
+   "q": "Qual lance Morphy jogou aqui?",
+   "options": [
+    "Qxa6",
+    "Qxf3",
+    "Qf5"
+   ],
+   "answer": 1,
+   "explain": "O famoso sacrifício de dama: as pretas destroem a cobertura do rei branco."
+  },
+  {
+   "type": "position",
+   "game": "paulsen-morphy-1857",
+   "moveNo": 18,
+   "color": "b",
+   "q": "Qual lance Morphy jogou aqui?",
+   "options": [
+    "Rg6+",
+    "Bc8",
+    "h5"
+   ],
+   "answer": 0,
+   "explain": "As torres e os bispos entram no ataque com xeques: a dama branca, longe em a6, não ajuda na defesa."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

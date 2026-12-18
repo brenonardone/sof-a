@@ -1,0 +1,227 @@
+{
+ "id": "fischer-spassky-1972-6",
+ "white": "Bobby Fischer",
+ "black": "Boris Spassky",
+ "year": 1972,
+ "event": "World Championship 28th",
+ "site": "Reykjavik",
+ "round": "6",
+ "result": "1-0",
+ "why": "Fischer abriu com 1.c4, algo raro para ele, e venceu de forma tão limpa que, segundo os relatos, Spassky aplaudiu.",
+ "context": "Sexta partida do match pelo título mundial entre Fischer e Spassky, em Reykjavik, 1972.",
+ "lessons": [
+  "Uma vitória posicional se constrói com pequenas vantagens.",
+  "Trocar no momento certo deixa o adversário sem contrajogo."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "D59",
+  "name": "Queen's Gambit Declined: Tartakower Defense",
+  "id": "gambito-da-dama-recusado",
+  "family": "Gambito da Dama Recusado",
+  "line": "Ortodoxa (Tartakower)",
+  "depth": 20
+ },
+ "masters": [
+  "fischer",
+  "spassky"
+ ],
+ "plies": 81,
+ "key": [
+  76
+ ],
+ "pgn": "1. c4 e6 2. Nf3 d5 3. d4 Nf6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 8. cxd5 Nxd5 9. Bxe7 Qxe7 10. Nxd5 exd5 11. Rc1 Be6 12. Qa4 c5 13. Qa3 Rc8 14. Bb5 a6 15. dxc5 bxc5 16. O-O Ra7 17. Be2 Nd7 18. Nd4 Qf8 19. Nxe6 fxe6 20. e4 d4 21. f4 Qe7 22. e5 Rb8 23. Bc4 Kh8 24. Qh3 Nf8 25. b3 a5 26. f5 exf5 27. Rxf5 Nh7 28. Rcf1 Qd8 29. Qg3 Re7 30. h4 Rbb7 31. e6 Rbc7 32. Qe5 Qe8 33. a4 Qd8 34. R1f2 Qe8 35. R2f3 Qd8 36. Bd3 Qe8 37. Qe4 Nf6 38. Rxf6 gxf6 39. Rxf6 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 5,1 para as brancas); a alternativa Qf4 daria só vantagem de 2,8. [%cal Gf3f6]} Kg8 40. Bc4 Kh8 41. Qf4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "g3",
+    "cxd5"
+   ],
+   "8": [
+    "Bf4",
+    "e3"
+   ],
+   "10": [
+    "Rc1",
+    "Qc2"
+   ],
+   "12": [
+    "Bxf6",
+    "Bf4"
+   ],
+   "14": [
+    "Be2",
+    "Rc1"
+   ],
+   "16": [
+    "Nxd5",
+    "Bg3"
+   ],
+   "18": [
+    "Rc1",
+    "Qb3"
+   ],
+   "20": [
+    "Bd3",
+    "b3"
+   ],
+   "22": [
+    "Be2",
+    "Bd3",
+    "b3"
+   ],
+   "24": [
+    "b3",
+    "dxc5"
+   ],
+   "26": [
+    "Be2",
+    "dxc5"
+   ],
+   "28": [
+    "Be2",
+    "Bd3"
+   ],
+   "30": [
+    "Be2",
+    "h3"
+   ],
+   "32": [
+    "Bd3",
+    "Ba4"
+   ],
+   "34": [
+    "Rfd1",
+    "b3"
+   ],
+   "36": [
+    "Qc3",
+    "Nb3"
+   ],
+   "38": [
+    "g3",
+    "h3"
+   ],
+   "40": [
+    "h3"
+   ],
+   "42": [
+    "Qh3",
+    "Qg3"
+   ],
+   "44": [
+    "Qh3",
+    "Qf3"
+   ],
+   "46": [
+    "Qg3"
+   ],
+   "48": [
+    "Rc2",
+    "Rf2"
+   ],
+   "50": [
+    "a4",
+    "Rce1"
+   ],
+   "52": [
+    "Qxf5",
+    "Rce1"
+   ],
+   "54": [
+    "Qg3",
+    "e6"
+   ],
+   "56": [
+    "e6",
+    "a4"
+   ],
+   "58": [
+    "e6",
+    "h3"
+   ],
+   "60": [
+    "Qd3",
+    "Qf3"
+   ],
+   "62": [
+    "Qg6",
+    "Rd5",
+    "a4"
+   ],
+   "64": [
+    "R1f3",
+    "Qg3"
+   ],
+   "66": [
+    "R1f3",
+    "Bd3",
+    "R5f3"
+   ],
+   "68": [
+    "Rf1",
+    "R2f4"
+   ],
+   "70": [
+    "Rh5",
+    "Rf2",
+    "g3"
+   ],
+   "72": [
+    "Rf7"
+   ],
+   "74": [
+    "Qf4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "fischer-spassky-1972-6",
+   "moveNo": 39,
+   "color": "w",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Rxf6",
+    "Qf4",
+    "Bc4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 5,1 para as brancas); a alternativa Qf4 daria só vantagem de 2,8."
+  },
+  {
+   "type": "position",
+   "game": "fischer-spassky-1972-6",
+   "moveNo": 37,
+   "color": "w",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Rf7",
+    "Bc4",
+    "Qe4"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Fischer jogou Qe4."
+  },
+  {
+   "type": "position",
+   "game": "fischer-spassky-1972-6",
+   "moveNo": 40,
+   "color": "w",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Rxh6",
+    "Qd5",
+    "Bc4"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Fischer jogou Bc4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,160 @@
+{
+ "id": "lasker-janowsky-1910-11",
+ "white": "Emanuel Lasker",
+ "black": "Dawid Markelowicz Janowsky",
+ "year": 1910,
+ "event": "World Championship 11th",
+ "site": "Berlin",
+ "round": "11",
+ "result": "1-0",
+ "why": "Vitória de Emanuel Lasker com as brancas em 30 lances.",
+ "context": "Partida do Campeonato Mundial de 1910 (World Championship 11th, partida 11), em Berlin.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 27... Qh4, a avaliação foi de +1,1 para +5,8. Confira as ameaças antes de cada lance.",
+  "Em 28. exf5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "C30",
+  "name": "King's Gambit Declined: Classical Variation",
+  "id": "gambito-do-rei",
+  "family": "Gambito do Rei",
+  "line": "Recusado Clássico (2...Bc5)",
+  "depth": 7
+ },
+ "masters": [
+  "lasker"
+ ],
+ "plies": 59,
+ "key": [
+  20,
+  46,
+  51,
+  53,
+  54
+ ],
+ "pgn": "1. e4 e5 2. f4 Bc5 3. Nf3 d6 4. c3 Bg4 5. d4 Bxf3 6. gxf3 Qh4+ 7. Ke2 Bb6 8. Na3 f5 9. Nc4 fxe4 10. fxe5 dxe5 11. Nxe5 {Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Qe1 daria vantagem de 1,3 ao adversário. [%cal Gc4e5]} Nc6 12. Nxc6 bxc6 13. Bg2 Qh5 14. Be3 Qb5+ 15. Kf2 Ne7 16. fxe4 Qxb2+ 17. Qd2 O-O+ 18. Ke2 Qb5+ 19. Qd3 Qh5+ 20. Kd2 c5 21. Qc4+ Kh8 22. dxc5 Ba5 23. Raf1 Qg4 24. Rhg1 {Lance forte. É o melhor segundo o motor (vantagem de 0,7 ao adversário); a alternativa Rxf8+ daria vantagem de 1,9 ao adversário. [%cal Gh1g1]} Nf5 25. Rxf5 Rxf5 26. Kc2 Rb8 {Erro: a avaliação do motor vai de -1,0 para +1,2. Melhor era Raf8. [%cal Ra8b8,Ga8f8]} 27. Bf1 Qh4 {Erro: a avaliação do motor vai de +1,1 para +5,8. Melhor era Qf3. [%cal Rg4h4,Gg4f3]} 28. exf5 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 5,8 para as brancas); a alternativa Be2 daria vantagem de 0,3 ao adversário. [%cal Ge4f5]} Qxh2+ 29. Rg2 Qe5 30. Bd4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nc3",
+    "Bc4"
+   ],
+   "8": [
+    "fxe5",
+    "h3",
+    "d3"
+   ],
+   "10": [
+    "Qxf3",
+    "Bb5+"
+   ],
+   "14": [
+    "a4",
+    "dxe5",
+    "fxe5"
+   ],
+   "16": [
+    "fxe5",
+    "Qe1"
+   ],
+   "22": [
+    "Qb3"
+   ],
+   "24": [
+    "Kd2",
+    "a4",
+    "Qe1"
+   ],
+   "26": [
+    "Qd2",
+    "h4"
+   ],
+   "28": [
+    "Ke1"
+   ],
+   "30": [
+    "a4",
+    "Qb3",
+    "Qe2"
+   ],
+   "32": [
+    "Bd2"
+   ],
+   "34": [
+    "Bf3",
+    "Kg3"
+   ],
+   "36": [
+    "Kd1",
+    "Ke1"
+   ],
+   "40": [
+    "Qe2",
+    "h4"
+   ],
+   "42": [
+    "Qe2",
+    "d5"
+   ],
+   "44": [
+    "Rhf1",
+    "Rhe1"
+   ],
+   "50": [
+    "Bf1",
+    "Bd4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "lasker-janowsky-1910-11",
+   "moveNo": 11,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Nxe5",
+    "Qe1",
+    "Bg2"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Qe1 daria vantagem de 1,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "lasker-janowsky-1910-11",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Rhg1",
+    "Rxf8+",
+    "Bd4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,7 ao adversário); a alternativa Rxf8+ daria vantagem de 1,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "lasker-janowsky-1910-11",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Be2",
+    "Qd4",
+    "exf5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 5,8 para as brancas); a alternativa Be2 daria vantagem de 0,3 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

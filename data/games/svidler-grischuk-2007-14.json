@@ -1,0 +1,189 @@
+{
+ "id": "svidler-grischuk-2007-14",
+ "white": "P. Svidler",
+ "black": "A. Grischuk",
+ "year": 2007,
+ "event": "WCh",
+ "site": "Mexico City MEX",
+ "round": "14",
+ "result": "1-0",
+ "why": "Vitória de P. Svidler com as brancas em 42 lances.",
+ "context": "Partida do Campeonato Mundial de 2007 (WCh, partida 14), em Mexico City MEX.",
+ "lessons": [
+  "Em 39. Kb1, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "B90",
+  "name": "Sicilian Defense: Najdorf Variation, English Attack, Anti-English",
+  "id": "siciliana-najdorf",
+  "family": "Siciliana Najdorf",
+  "line": "6.Be3 e5 (Ataque Inglês)",
+  "depth": 11
+ },
+ "masters": [],
+ "plies": 83,
+ "key": [
+  62,
+  70,
+  76
+ ],
+ "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 Ng4 7. Bg5 h6 8. Bh4 g5 9. Bg3 Bg7 10. h3 Ne5 11. Nf5 Bxf5 12. exf5 Nbc6 13. Nd5 e6 14. fxe6 fxe6 15. Ne3 Qa5+ 16. c3 Nf3+ 17. Qxf3 Bxc3+ 18. Kd1 Qa4+ 19. Nc2 Bxb2 20. Rc1 Bxc1 21. Qf6 Kd7 22. Kxc1 Qxa2 23. Bd3 Rac8 24. Rd1 d5 25. Bf5 Rhe8 26. Qf7+ Kd8 27. Re1 Qa3+ 28. Nxa3 Ne5+ 29. Kd2 Nxf7 30. Bxe6 Rc6 31. Bxf7 Rxe1 32. Kxe1 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa Bxd5 daria vantagem de 0,8 ao adversário. [%cal Gd2e1]} b5 33. Kd2 b4 34. Nc2 b3 35. Nd4 Rb6 36. Kc1 {Lance forte. É o melhor segundo o motor (vantagem de 4,3 para as brancas); a alternativa Nxb3 daria só vantagem de 1,7. [%cal Gd2c1]} a5 37. Bxd5 a4 38. Be5 b2+ 39. Kb1 {Lance forte. É o melhor segundo o motor (vantagem de 4,8 para as brancas); a alternativa Kd2 daria vantagem de 6,1 ao adversário. [%cal Gc1b1]} a3 40. Ba2 Rb7 41. Bd6 Rd7 42. Nb5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Qxd4",
+    "Bc4"
+   ],
+   "8": [
+    "f3",
+    "Qd3"
+   ],
+   "10": [
+    "f3",
+    "Bg5"
+   ],
+   "12": [
+    "Bc1"
+   ],
+   "14": [
+    "Bc1",
+    "Bd2"
+   ],
+   "16": [
+    "h3",
+    "Be2"
+   ],
+   "18": [
+    "Be2",
+    "Qd2"
+   ],
+   "20": [
+    "h4",
+    "Nd5"
+   ],
+   "24": [
+    "h4"
+   ],
+   "26": [
+    "Ne3"
+   ],
+   "28": [
+    "Nc3"
+   ],
+   "30": [
+    "Qd2"
+   ],
+   "32": [
+    "gxf3"
+   ],
+   "36": [
+    "Kc1"
+   ],
+   "38": [
+    "Qb3",
+    "Qg4"
+   ],
+   "40": [
+    "Kxc1"
+   ],
+   "44": [
+    "Be2",
+    "Qg7+"
+   ],
+   "48": [
+    "Kd2",
+    "Qg7+",
+    "Rd2"
+   ],
+   "52": [
+    "Qf6+"
+   ],
+   "54": [
+    "Kd1"
+   ],
+   "64": [
+    "Ke2",
+    "Kd1"
+   ],
+   "66": [
+    "Nb1"
+   ],
+   "68": [
+    "Na3"
+   ],
+   "72": [
+    "Kb1",
+    "Be5"
+   ],
+   "74": [
+    "Kb1",
+    "f3"
+   ],
+   "78": [
+    "Bc4",
+    "f3",
+    "Nc2"
+   ],
+   "80": [
+    "Bc4",
+    "Bd5",
+    "Nc2"
+   ],
+   "82": [
+    "Bc5",
+    "Ne6+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "svidler-grischuk-2007-14",
+   "moveNo": 32,
+   "color": "w",
+   "q": "Qual lance Svidler jogou aqui?",
+   "options": [
+    "Kxe1",
+    "Bxd5",
+    "Nc4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa Bxd5 daria vantagem de 0,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "svidler-grischuk-2007-14",
+   "moveNo": 36,
+   "color": "w",
+   "q": "Qual lance Svidler jogou aqui?",
+   "options": [
+    "Kc1",
+    "Nxb3",
+    "Nc2"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,3 para as brancas); a alternativa Nxb3 daria só vantagem de 1,7."
+  },
+  {
+   "type": "position",
+   "game": "svidler-grischuk-2007-14",
+   "moveNo": 39,
+   "color": "w",
+   "q": "Qual lance Svidler jogou aqui?",
+   "options": [
+    "Kb1",
+    "Kd2",
+    "Kd1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,8 para as brancas); a alternativa Kd2 daria vantagem de 6,1 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

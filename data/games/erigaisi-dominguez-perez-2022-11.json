@@ -1,0 +1,245 @@
+{
+ "id": "erigaisi-dominguez-perez-2022-11",
+ "white": "Arjun Erigaisi",
+ "black": "L. Dominguez Perez",
+ "year": 2022,
+ "event": "44th Olympiad 2022",
+ "site": "Chennai IND",
+ "round": "11.4",
+ "result": "1-0",
+ "why": "Vitória de Arjun Erigaisi com as brancas em 49 lances.",
+ "context": "Partida do evento 44th Olympiad 2022, rodada 11.4, em Chennai IND, 2022.",
+ "lessons": [
+  "Em 21. Nxf4, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "avancado",
+ "group": "jovens",
+ "opening": {
+  "eco": "E20",
+  "name": "Nimzo-Indian Defense: Kmoch Variation",
+  "id": "nimzo-india",
+  "family": "Defesa Nimzo-Índia",
+  "line": "Rubinstein (4.e3)",
+  "depth": 6
+ },
+ "masters": [],
+ "plies": 97,
+ "key": [
+  40,
+  88,
+  90
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. f3 d5 5. a3 Be7 6. e4 dxe4 7. fxe4 c5 8. d5 exd5 9. exd5 O-O 10. Be2 a6 11. Nf3 Bd6 12. O-O h6 13. h3 Re8 14. Bd3 Nbd7 15. a4 Nf8 16. b3 Bc7 17. Re1 Rxe1+ 18. Qxe1 Qd6 19. Ne2 Qe7 20. Bf4 Bxf4 21. Nxf4 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,9 para as brancas); a alternativa Bh7+ daria vantagem de 4,2 ao adversário. [%cal Ge2f4]} Qxe1+ 22. Rxe1 Bd7 23. a5 Re8 24. Rd1 Bc8 25. Ne2 N8d7 26. Nc3 Kf8 27. Kf2 Ke7 28. Re1+ Kd8 29. Na4 Rxe1 30. Nxe1 g6 31. Ke3 Ke7 32. Bc2 Kd6 33. Nd3 Ng8 34. b4 cxb4 35. Kd4 Ngf6 36. Nxb4 Nh5 37. c5+ Kc7 38. Bb3 f6 39. d6+ Kd8 40. c6 bxc6 41. Nxc6+ Ke8 42. Nb6 Nxb6 43. axb6 Kd7 44. Ne7 Bb7 45. Kc5 {Lance forte. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa Bd5 daria só vantagem de 1,5. [%cal Gd4c5]} Nf4 46. Ba4+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa Bc4 daria só vantagem de 1,4. [%cal Gb3a4]} Kd8 47. Bc6 Ne6+ 48. Kd5 Nf4+ 49. Kc4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nf3",
+    "e3",
+    "Qc2"
+   ],
+   "8": [
+    "e3",
+    "Qa4+"
+   ],
+   "10": [
+    "cxd5",
+    "e3"
+   ],
+   "12": [
+    "Bf4",
+    "Be3"
+   ],
+   "14": [
+    "e5",
+    "Nf3"
+   ],
+   "16": [
+    "cxd5",
+    "e5"
+   ],
+   "18": [
+    "Nf3",
+    "Qc2"
+   ],
+   "20": [
+    "Bf4",
+    "Qc2"
+   ],
+   "22": [
+    "Bg5",
+    "Qc2"
+   ],
+   "24": [
+    "a4",
+    "Bd3"
+   ],
+   "26": [
+    "Bd2",
+    "a4"
+   ],
+   "28": [
+    "Re1",
+    "Bd2"
+   ],
+   "30": [
+    "Qc2",
+    "Nd2",
+    "Bd2"
+   ],
+   "32": [
+    "Qc2",
+    "Ba3",
+    "Ne2"
+   ],
+   "36": [
+    "Qf2",
+    "Ba3"
+   ],
+   "38": [
+    "Qf2",
+    "Nc3"
+   ],
+   "42": [
+    "Nxe1"
+   ],
+   "44": [
+    "Bc2",
+    "Kf2"
+   ],
+   "46": [
+    "Rxe8",
+    "Kf2",
+    "Bc2"
+   ],
+   "48": [
+    "Bb1",
+    "Rf1"
+   ],
+   "50": [
+    "Kf2",
+    "Nc1"
+   ],
+   "52": [
+    "Bc2",
+    "g4"
+   ],
+   "54": [
+    "g4",
+    "Bc2"
+   ],
+   "56": [
+    "Rxe8+",
+    "Rd1"
+   ],
+   "58": [
+    "Kxe1"
+   ],
+   "60": [
+    "Bc2",
+    "Be2"
+   ],
+   "62": [
+    "Be2",
+    "Bb1"
+   ],
+   "64": [
+    "b4",
+    "Nf3"
+   ],
+   "66": [
+    "g4",
+    "Nf2"
+   ],
+   "68": [
+    "Nxb4",
+    "Bb3"
+   ],
+   "70": [
+    "c5+",
+    "Bb3"
+   ],
+   "72": [
+    "Bd3",
+    "Nb6"
+   ],
+   "74": [
+    "d6+",
+    "Nb6",
+    "Bd3"
+   ],
+   "76": [
+    "c6",
+    "Nb6"
+   ],
+   "78": [
+    "Nb6"
+   ],
+   "82": [
+    "Nc5",
+    "Ne7"
+   ],
+   "86": [
+    "Kc5"
+   ],
+   "92": [
+    "Nc6+"
+   ],
+   "94": [
+    "Kc4"
+   ],
+   "96": [
+    "Kc5",
+    "Kd4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "erigaisi-dominguez-perez-2022-11",
+   "moveNo": 21,
+   "color": "w",
+   "q": "Qual lance Erigaisi jogou aqui?",
+   "options": [
+    "Bh7+",
+    "Nc3",
+    "Nxf4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,9 para as brancas); a alternativa Bh7+ daria vantagem de 4,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "erigaisi-dominguez-perez-2022-11",
+   "moveNo": 45,
+   "color": "w",
+   "q": "Qual lance Erigaisi jogou aqui?",
+   "options": [
+    "Kc5",
+    "Bd5",
+    "Nxg6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa Bd5 daria só vantagem de 1,5."
+  },
+  {
+   "type": "position",
+   "game": "erigaisi-dominguez-perez-2022-11",
+   "moveNo": 46,
+   "color": "w",
+   "q": "Qual lance Erigaisi jogou aqui?",
+   "options": [
+    "Ba4+",
+    "Bc4",
+    "Bd5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa Bc4 daria só vantagem de 1,4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,214 @@
+{
+ "id": "ju-wenjun-rapport-2015-3",
+ "white": "Ju Wenjun",
+ "black": "R. Rapport",
+ "year": 2015,
+ "event": "Gibraltar Masters 2015",
+ "site": "Caleta ENG",
+ "round": "3.6",
+ "result": "1-0",
+ "why": "Vitória de Ju Wenjun com as brancas em 40 lances.",
+ "context": "Partida do evento Gibraltar Masters 2015, rodada 3.6, em Caleta ENG, 2015.",
+ "lessons": [
+  "Em 20. Bh2, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "mulheres",
+ "opening": {
+  "eco": "D07",
+  "name": "Queen's Gambit Declined: Chigorin Defense, Main Line",
+  "id": "chigorin",
+  "family": "Defesa Chigorin",
+  "line": "3.Nf3 Bg4 4.cxd5",
+  "depth": 6
+ },
+ "masters": [],
+ "plies": 79,
+ "key": [
+  38,
+  64
+ ],
+ "pgn": "1. d4 d5 2. c4 Nc6 3. Nf3 Bg4 4. Bf4 Bxf3 5. gxf3 e6 6. e3 Nge7 7. Nc3 a6 8. Qb3 Ra7 9. Rc1 g6 10. cxd5 Nxd5 11. Bg3 Nxc3 12. bxc3 Bd6 13. c4 Qg5 14. Bg2 Qa5+ 15. Ke2 h5 16. f4 O-O 17. Bh4 Qf5 18. h3 Be7 19. Bg3 h4 20. Bh2 {Lance forte. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa d5 daria vantagem de 0,3 ao adversário. [%cal Gg3h2]} Qa5 21. Rhd1 Bd6 22. d5 exd5 23. cxd5 Nb8 24. e4 Re8 25. e5 b6 26. Kf1 Bc5 27. Kg1 Qb5 28. Qc2 Nd7 29. Re1 Bb4 30. Re3 Bc5 31. Re4 Bf8 32. Rc4 Nc5 33. f5 {Lance forte. É o melhor segundo o motor (vantagem de 5,0 para as brancas); a alternativa Rd1 daria só vantagem de 3,8. [%cal Gf4f5]} Bg7 34. fxg6 c6 35. dxc6 Bxe5 36. gxf7+ Rxf7 37. Bd5 Bxh2+ 38. Kxh2 Ne6 39. Qg6+ Kf8 40. Qh6+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nc3",
+    "e3",
+    "cxd5"
+   ],
+   "8": [
+    "exf3"
+   ],
+   "10": [
+    "Nc3",
+    "cxd5"
+   ],
+   "12": [
+    "a3",
+    "Nd2"
+   ],
+   "14": [
+    "a3",
+    "h4",
+    "Qc2"
+   ],
+   "16": [
+    "cxd5",
+    "a3",
+    "h4"
+   ],
+   "18": [
+    "h4",
+    "Bg5"
+   ],
+   "20": [
+    "Nxd5",
+    "Be5"
+   ],
+   "24": [
+    "Be2",
+    "Qb2"
+   ],
+   "26": [
+    "d5",
+    "Be2"
+   ],
+   "28": [
+    "Kf1",
+    "Kd1"
+   ],
+   "30": [
+    "Rhd1",
+    "a4"
+   ],
+   "32": [
+    "h3",
+    "h4",
+    "Bf3"
+   ],
+   "34": [
+    "Bf3",
+    "Ke1"
+   ],
+   "36": [
+    "Bxe7",
+    "Bxc6"
+   ],
+   "40": [
+    "d5",
+    "Rhg1"
+   ],
+   "42": [
+    "a4",
+    "c5",
+    "Rb1"
+   ],
+   "44": [
+    "Rxd5",
+    "c5"
+   ],
+   "46": [
+    "Qd3",
+    "Qc2"
+   ],
+   "48": [
+    "Kf1",
+    "Qd3"
+   ],
+   "50": [
+    "Rc4"
+   ],
+   "52": [
+    "a4",
+    "Rc4"
+   ],
+   "54": [
+    "Qf3",
+    "Qc3"
+   ],
+   "56": [
+    "Rb1",
+    "e6"
+   ],
+   "58": [
+    "Re4",
+    "Re2"
+   ],
+   "60": [
+    "Ree1",
+    "Rb1",
+    "Rc3"
+   ],
+   "62": [
+    "Rb1",
+    "Re3"
+   ],
+   "66": [
+    "f6",
+    "Rb1"
+   ],
+   "68": [
+    "e6",
+    "Rb1"
+   ],
+   "70": [
+    "Rb1",
+    "Bxe5"
+   ],
+   "72": [
+    "Qg6+",
+    "Bxe5",
+    "Rg4+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "ju-wenjun-rapport-2015-3",
+   "moveNo": 20,
+   "color": "w",
+   "q": "Qual lance Wenjun jogou aqui?",
+   "options": [
+    "d5",
+    "Bxc6",
+    "Bh2"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa d5 daria vantagem de 0,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "ju-wenjun-rapport-2015-3",
+   "moveNo": 33,
+   "color": "w",
+   "q": "Qual lance Wenjun jogou aqui?",
+   "options": [
+    "Rd1",
+    "f5",
+    "Rb1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 5,0 para as brancas); a alternativa Rd1 daria só vantagem de 3,8."
+  },
+  {
+   "type": "position",
+   "game": "ju-wenjun-rapport-2015-3",
+   "moveNo": 40,
+   "color": "w",
+   "q": "Qual lance Wenjun jogou aqui?",
+   "options": [
+    "Qh6+",
+    "Rf4",
+    "Qh5"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Wenjun jogou Qh6+."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

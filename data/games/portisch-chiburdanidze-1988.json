@@ -1,0 +1,257 @@
+{
+ "id": "portisch-chiburdanidze-1988",
+ "white": "Lajos Portisch",
+ "black": "Maia Chiburdanidze",
+ "year": 1988,
+ "event": "Linares",
+ "site": "Linares",
+ "round": null,
+ "result": "0-1",
+ "why": "Vitória de Maia Chiburdanidze com as pretas em 54 lances.",
+ "context": "Partida do evento Linares, em Linares, 1988.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 50. Bc5, a avaliação foi de -0,4 para -2,1. Confira as ameaças antes de cada lance.",
+  "Em 52... b4+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mulheres",
+ "opening": {
+  "eco": "D78",
+  "name": "Neo-Grünfeld Defense: Classical Variation, Original Defense",
+  "id": "india-do-rei",
+  "family": "Defesa Índia do Rei",
+  "line": "Fianqueto",
+  "depth": 9
+ },
+ "masters": [],
+ "plies": 108,
+ "key": [
+  79,
+  98,
+  99,
+  103
+ ],
+ "pgn": "1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 c6 6. O-O d5 7. Nbd2 Ne4 8. Qb3 Nxd2 9. Bxd2 dxc4 10. Qxc4 Bg4 11. Qb4 Qd7 12. Ne5 Bxe5 13. dxe5 Na6 14. Qc3 Bxe2 15. Bh6 Qd3 16. Bxf8 Bxf1 17. Bxe7 Qxc3 18. bxc3 Bxg2 19. Kxg2 Re8 20. Bd6 Rd8 21. a4 Rd7 22. Rb1 f6 23. f4 Kf7 24. Kf3 Ke6 25. Ke4 b6 26. a5 b5 27. g4 fxe5 28. fxe5 Rf7 29. Ke3 g5 30. h4 gxh4 31. Rh1 Kd5 32. Rxh4 Nc7 33. Rh6 Ne6 34. a6 c5 35. Bb8 Rg7 36. Rh1 Kc4 37. Ke4 Rf7 38. Rb1 Rf8 39. Bd6 Rf4+ 40. Ke3 Rxg4 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,8 para as pretas); a alternativa h6 daria igualdade. [%cal Gf4g4]} 41. Rh1 Rg7 42. Rh6 Kd5 43. Kd3 Nf4+ 44. Kc2 Rg2+ 45. Kb3 Nd3 46. Rh1 c4+ 47. Ka3 Rc2 48. Bb4 Nc1 49. Rd1+ Kxe5 50. Bc5 {Erro: a avaliação do motor vai de -0,4 para -2,1. Melhor era Ba5. [%cal Rb4c5,Gb4a5]} Nd3 {Lance forte. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa Ra2+ daria igualdade. [%cal Gc1d3]} 51. Bd4+ Kd5 52. Rh1 b4+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,0 para as pretas); a alternativa Rb2 daria só vantagem de 0,9. [%cal Gb5b4]} 53. Ka4 b3 54. Bxa7 b2 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "c6",
+    "d5"
+   ],
+   "9": [
+    "d5",
+    "Nc6"
+   ],
+   "11": [
+    "d6",
+    "Ne4"
+   ],
+   "13": [
+    "a5",
+    "Bf5"
+   ],
+   "15": [
+    "a5",
+    "Nd6",
+    "Qb6"
+   ],
+   "17": [
+    "Qb6",
+    "a5"
+   ],
+   "19": [
+    "Nd7",
+    "Bf5",
+    "Be6"
+   ],
+   "21": [
+    "Qc7",
+    "Bc8"
+   ],
+   "25": [
+    "Bxe2",
+    "a5"
+   ],
+   "27": [
+    "Rfd8",
+    "Qe6"
+   ],
+   "29": [
+    "Rfd8",
+    "Qg4"
+   ],
+   "31": [
+    "Qxc3"
+   ],
+   "33": [
+    "Re8",
+    "Be2"
+   ],
+   "35": [
+    "Re8",
+    "Bd3"
+   ],
+   "37": [
+    "Nc7",
+    "Rc8"
+   ],
+   "39": [
+    "Nb8",
+    "Rc8"
+   ],
+   "41": [
+    "f6",
+    "h5"
+   ],
+   "43": [
+    "Kg7",
+    "h5"
+   ],
+   "45": [
+    "b6",
+    "h5"
+   ],
+   "47": [
+    "b6",
+    "h5"
+   ],
+   "49": [
+    "f5+",
+    "h5"
+   ],
+   "51": [
+    "f5+",
+    "fxe5"
+   ],
+   "53": [
+    "f5+"
+   ],
+   "57": [
+    "h6",
+    "Nc7"
+   ],
+   "59": [
+    "Nc7",
+    "h6"
+   ],
+   "61": [
+    "Rg7",
+    "c5"
+   ],
+   "63": [
+    "c5",
+    "Rg7"
+   ],
+   "65": [
+    "c5",
+    "a6"
+   ],
+   "67": [
+    "Rg7",
+    "Rd7"
+   ],
+   "69": [
+    "b4",
+    "Re7",
+    "Rd7"
+   ],
+   "71": [
+    "b4",
+    "Re7"
+   ],
+   "73": [
+    "Nd8"
+   ],
+   "77": [
+    "Ng5+"
+   ],
+   "81": [
+    "Rg3+",
+    "Kxc3",
+    "h5"
+   ],
+   "83": [
+    "Rg6",
+    "Nc7"
+   ],
+   "85": [
+    "c4+",
+    "Nd8"
+   ],
+   "91": [
+    "Nb2",
+    "Rb2+",
+    "h5"
+   ],
+   "93": [
+    "Rb2",
+    "h6"
+   ],
+   "95": [
+    "Rc1",
+    "h5"
+   ],
+   "97": [
+    "Nd3",
+    "Ke6"
+   ],
+   "105": [
+    "Ra2+"
+   ],
+   "107": [
+    "Ra2+",
+    "Kc6",
+    "Nc1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "portisch-chiburdanidze-1988",
+   "moveNo": 40,
+   "color": "b",
+   "q": "Qual lance Chiburdanidze jogou aqui?",
+   "options": [
+    "Rxg4",
+    "h6",
+    "Rf7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,8 para as pretas); a alternativa h6 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "portisch-chiburdanidze-1988",
+   "moveNo": 50,
+   "color": "b",
+   "q": "Qual lance Chiburdanidze jogou aqui?",
+   "options": [
+    "Ra2+",
+    "Ke4",
+    "Nd3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa Ra2+ daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "portisch-chiburdanidze-1988",
+   "moveNo": 52,
+   "color": "b",
+   "q": "Qual lance Chiburdanidze jogou aqui?",
+   "options": [
+    "b4+",
+    "Rb2",
+    "Rc1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,0 para as pretas); a alternativa Rb2 daria só vantagem de 0,9."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

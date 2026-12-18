@@ -1,0 +1,189 @@
+{
+ "id": "kasparov-kramnik-1994",
+ "white": "Vladimir Kramnik",
+ "black": "Garry Kasparov",
+ "year": 1994,
+ "event": "Linares",
+ "site": "Linares",
+ "round": "10",
+ "result": "1-0",
+ "why": "Kramnik vence Kasparov numa partida tática.",
+ "context": "Partida do torneio de Linares, 1994.",
+ "lessons": [
+  "O jogador que calcula melhor vence posições abertas."
+ ],
+ "theme": "ataque",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "E93",
+  "name": "King's Indian Defense: Petrosian Variation, Keres Defense",
+  "id": "india-do-rei",
+  "family": "Defesa Índia do Rei",
+  "line": "Petrosian (7.d5)",
+  "depth": 13
+ },
+ "masters": [
+  "kasparov",
+  "kramnik"
+ ],
+ "plies": 79,
+ "key": [
+  24,
+  36,
+  44,
+  61,
+  75
+ ],
+ "pgn": "1. Nf3 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. d4 O-O 6. Be2 e5 7. d5 Nbd7 8. Bg5 h6 9. Bh4 g5 10. Bg3 Nh5 11. h4 g4 12. Nh2 Nxg3 13. fxg3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Rg1 daria vantagem de 5,1 ao adversário. [%cal Gf2g3]} h5 14. O-O f5 15. exf5 Nc5 16. b4 e4 17. Rc1 Nd3 18. Bxd3 exd3 19. f6 {Lance forte. É o melhor segundo o motor (vantagem de 0,9 para as brancas); a alternativa Qxd3 daria vantagem de 0,7 ao adversário. [%cal Gf5f6]} Rxf6 20. Qxd3 Qf8 21. Nb5 Bf5 22. Rxf5 Rxf5 23. Nxc7 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Nf1 daria vantagem de 0,8 ao adversário. [%cal Gb5c7]} Rc8 24. Ne6 Qf6 25. Nf1 Re5 26. Rd1 Qf5 27. Qxf5 Rxf5 28. c5 Bf8 29. Ne3 Rf6 30. Nc4 dxc5 31. b5 Bh6 {Erro: a avaliação do motor vai de -0,6 para +0,9. Melhor era Re8. [%cal Rf8h6,Gc8e8]} 32. Re1 Re8 33. Re5 Re7 34. Rxh5 Ref7 35. Kh2 Bc1 36. Re5 Rf1 37. Re4 Rd1 38. Rxg4+ Kh7 {Erro: a avaliação do motor vai de +0,0 para +4,5. Melhor era Kh8. [%cal Rg8h7,Gg8h8]} 39. Ne5 Re7 40. Nf8+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d4",
+    "e3"
+   ],
+   "8": [
+    "Be2",
+    "h3"
+   ],
+   "10": [
+    "Be3",
+    "Bf4"
+   ],
+   "12": [
+    "O-O",
+    "Be3",
+    "dxe5"
+   ],
+   "14": [
+    "Be3",
+    "Qc2",
+    "h3"
+   ],
+   "16": [
+    "Bd2",
+    "Bc1",
+    "Be3"
+   ],
+   "18": [
+    "Nxg5"
+   ],
+   "20": [
+    "O-O",
+    "h3"
+   ],
+   "22": [
+    "Nd2"
+   ],
+   "26": [
+    "Qd2"
+   ],
+   "30": [
+    "f6",
+    "Rc1"
+   ],
+   "32": [
+    "f6",
+    "Qd2"
+   ],
+   "40": [
+    "Ne2",
+    "Rce1"
+   ],
+   "48": [
+    "c5",
+    "Re1",
+    "Rd1"
+   ],
+   "50": [
+    "c5",
+    "Ne3"
+   ],
+   "52": [
+    "Qd2"
+   ],
+   "54": [
+    "Ne3"
+   ],
+   "56": [
+    "b5"
+   ],
+   "58": [
+    "Rc1",
+    "b5"
+   ],
+   "60": [
+    "Ne5"
+   ],
+   "66": [
+    "Kh2",
+    "d6"
+   ],
+   "68": [
+    "Ne5",
+    "Nd6"
+   ],
+   "70": [
+    "Nd6",
+    "b6"
+   ],
+   "72": [
+    "Nd8",
+    "b6"
+   ],
+   "74": [
+    "Ne5"
+   ],
+   "76": [
+    "Nd6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kasparov-kramnik-1994",
+   "moveNo": 13,
+   "color": "w",
+   "q": "Qual lance Kramnik jogou aqui?",
+   "options": [
+    "Rg1",
+    "fxg3",
+    "Rf1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Rg1 daria vantagem de 5,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-kramnik-1994",
+   "moveNo": 19,
+   "color": "w",
+   "q": "Qual lance Kramnik jogou aqui?",
+   "options": [
+    "f6",
+    "Qxd3",
+    "Nxg4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,9 para as brancas); a alternativa Qxd3 daria vantagem de 0,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-kramnik-1994",
+   "moveNo": 23,
+   "color": "w",
+   "q": "Qual lance Kramnik jogou aqui?",
+   "options": [
+    "Nxc7",
+    "Nf1",
+    "c5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Nf1 daria vantagem de 0,8 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

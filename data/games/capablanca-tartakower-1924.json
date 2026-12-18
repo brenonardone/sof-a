@@ -1,0 +1,233 @@
+{
+ "id": "capablanca-tartakower-1924",
+ "white": "José Raúl Capablanca",
+ "black": "Saviely Tartakower",
+ "year": 1924,
+ "event": "New York",
+ "site": "New York",
+ "round": null,
+ "result": "1-0",
+ "why": "Um final de torres famoso: Capablanca entrega peões para ativar o rei.",
+ "context": "Partida do torneio de Nova York de 1924.",
+ "lessons": [
+  "No final, o rei é uma peça de ataque.",
+  "Torre ativa vale mais que um peão."
+ ],
+ "theme": "final",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "A40",
+  "name": "Horwitz Defense"
+ },
+ "masters": [
+  "capablanca"
+ ],
+ "plies": 103,
+ "key": [
+  50,
+  74,
+  86
+ ],
+ "pgn": "1. d4 e6 2. Nf3 f5 3. c4 Nf6 4. Bg5 Be7 5. Nc3 O-O 6. e3 b6 7. Bd3 Bb7 8. O-O Qe8 9. Qe2 Ne4 10. Bxe7 Nxc3 11. bxc3 Qxe7 12. a4 Bxf3 13. Qxf3 Nc6 14. Rfb1 Rae8 15. Qh3 Rf6 16. f4 Na5 17. Qf3 d6 18. Re1 Qd7 19. e4 fxe4 20. Qxe4 g6 21. g3 Kf8 22. Kg2 Rf7 23. h4 d5 24. cxd5 exd5 25. Qxe8+ Qxe8 26. Rxe8+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,0 para as brancas); a alternativa Bxg6 daria vantagem de 3,7 ao adversário. [%cal Ge1e8]} Kxe8 27. h5 Rf6 28. hxg6 hxg6 29. Rh1 Kf8 30. Rh7 Rc6 31. g4 Nc4 32. g5 Ne3+ 33. Kf3 Nf5 34. Bxf5 gxf5 35. Kg3 Rxc3+ 36. Kh4 Rf3 37. g6 Rxf4+ 38. Kg5 {Lance forte — ataque duplo. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Kh5 daria igualdade. [%cal Gh4g5]} Re4 39. Kf6 Kg8 40. Rg7+ Kh8 41. Rxc7 Re8 42. Kxf5 Re4 43. Kf6 Rf4+ 44. Ke5 {Lance forte — ataque duplo. É o melhor segundo o motor (vantagem de 4,8 para as brancas); a alternativa Ke7 daria igualdade. [%cal Gf6e5]} Rg4 45. g7+ Kg8 46. Rxa7 Rg1 47. Kxd5 Rc1 48. Kd6 Rc2 49. d5 Rc1 50. Rc7 Ra1 51. Kc6 Rxa4 52. d6 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "g3",
+    "Qb3",
+    "a3"
+   ],
+   "8": [
+    "g3",
+    "e3"
+   ],
+   "10": [
+    "Qc2",
+    "g3"
+   ],
+   "12": [
+    "Be2",
+    "Qc2"
+   ],
+   "14": [
+    "Rc1",
+    "h3"
+   ],
+   "16": [
+    "h3",
+    "Rc1",
+    "a3"
+   ],
+   "18": [
+    "Bf4",
+    "h4"
+   ],
+   "20": [
+    "Qc2"
+   ],
+   "22": [
+    "Rae1",
+    "Rfe1"
+   ],
+   "26": [
+    "Qh3",
+    "e4",
+    "Rfe1"
+   ],
+   "28": [
+    "Re1",
+    "Qd1",
+    "h3"
+   ],
+   "30": [
+    "Re1",
+    "Qf3"
+   ],
+   "32": [
+    "Re1",
+    "c5"
+   ],
+   "34": [
+    "e4",
+    "Rf1"
+   ],
+   "36": [
+    "h3"
+   ],
+   "38": [
+    "Rxe4",
+    "Bxe4"
+   ],
+   "40": [
+    "h4",
+    "Re2",
+    "Ra2"
+   ],
+   "42": [
+    "h4",
+    "Re2",
+    "Re3"
+   ],
+   "44": [
+    "Re2",
+    "Ra2"
+   ],
+   "46": [
+    "Qe2",
+    "Qe5"
+   ],
+   "52": [
+    "Rh1",
+    "Kf3"
+   ],
+   "54": [
+    "Rh1",
+    "Kh3"
+   ],
+   "56": [
+    "g4",
+    "Kf3"
+   ],
+   "58": [
+    "Rh8+",
+    "Bb5"
+   ],
+   "60": [
+    "Kf2",
+    "Rd7"
+   ],
+   "62": [
+    "Kf2",
+    "Rd7"
+   ],
+   "64": [
+    "Kf2",
+    "Kg1"
+   ],
+   "78": [
+    "Rh6"
+   ],
+   "80": [
+    "Rh7+"
+   ],
+   "82": [
+    "g7+",
+    "Kf7"
+   ],
+   "88": [
+    "Kf6"
+   ],
+   "92": [
+    "Kd6",
+    "Ke6"
+   ],
+   "94": [
+    "Ke6",
+    "Rb7"
+   ],
+   "96": [
+    "Rb7",
+    "Ke6"
+   ],
+   "98": [
+    "Ke6",
+    "Ke5"
+   ],
+   "100": [
+    "Rc4",
+    "Ke6"
+   ],
+   "102": [
+    "Kxb6",
+    "Re7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "capablanca-tartakower-1924",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Capablanca jogou aqui?",
+   "options": [
+    "Bxg6",
+    "Re5",
+    "Rxe8+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,0 para as brancas); a alternativa Bxg6 daria vantagem de 3,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "capablanca-tartakower-1924",
+   "moveNo": 38,
+   "color": "w",
+   "q": "Qual lance Capablanca jogou aqui?",
+   "options": [
+    "Kg5",
+    "Kh5",
+    "Kg3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — ataque duplo. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Kh5 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "capablanca-tartakower-1924",
+   "moveNo": 44,
+   "color": "w",
+   "q": "Qual lance Capablanca jogou aqui?",
+   "options": [
+    "Ke7",
+    "Ke5",
+    "Kg5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — ataque duplo. É o melhor segundo o motor (vantagem de 4,8 para as brancas); a alternativa Ke7 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

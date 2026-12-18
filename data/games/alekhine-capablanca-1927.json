@@ -1,0 +1,227 @@
+{
+ "id": "alekhine-capablanca-1927",
+ "white": "Alexander Alekhine",
+ "black": "José Raúl Capablanca",
+ "year": 1927,
+ "event": "World Championship 13th",
+ "site": "Buenos Aires",
+ "round": "12",
+ "result": "1-0",
+ "why": "Alekhine vence com técnica posicional, o estilo de Capablanca.",
+ "context": "Partida 12 do match pelo título mundial de 1927, em Buenos Aires, que Alekhine venceu.",
+ "lessons": [
+  "Vencer o adversário no estilo dele mostra domínio completo."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "D64",
+  "name": "Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack",
+  "id": "gambito-da-dama-recusado",
+  "family": "Gambito da Dama Recusado",
+  "line": "Ortodoxa (Tartakower)",
+  "depth": 7
+ },
+ "masters": [
+  "alekhine",
+  "capablanca"
+ ],
+ "plies": 81,
+ "key": [
+  70
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. Bg5 Nbd7 5. e3 Be7 6. Nf3 O-O 7. Rc1 c6 8. Qc2 a6 9. a3 h6 10. Bh4 Re8 11. Rd1 b5 12. cxb5 cxb5 13. Bd3 Bb7 14. O-O Rc8 15. Qb1 Qa5 16. Ne2 Nb6 17. Ne5 Nc4 18. Bxf6 Bxf6 19. Bh7+ Kf8 20. Nd7+ Ke7 21. Nc5 Qb6 22. Nxb7 Qxb7 23. Bd3 Rc7 24. Qa2 Rec8 25. b3 Nd6 26. Qd2 Qb6 27. Rc1 Kd7 28. Rxc7+ Rxc7 29. Bb1 Be7 30. Nf4 Kc8 31. Qe2 g6 32. Nd3 Ne4 33. b4 Rc3 34. Qb2 Qc7 35. Nc5 Bxc5 36. dxc5 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa bxc5 daria vantagem de 0,4 ao adversário. [%cal Gd4c5]} Qe5 37. f4 Qg7 38. Bxe4 dxe4 39. Kf2 Qf6 40. g3 g5 41. Rc1 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "cxd5",
+    "Nf3"
+   ],
+   "8": [
+    "Nf3",
+    "cxd5"
+   ],
+   "10": [
+    "cxd5",
+    "h3"
+   ],
+   "12": [
+    "Qc2",
+    "Qb3"
+   ],
+   "14": [
+    "a3",
+    "h3"
+   ],
+   "16": [
+    "cxd5",
+    "c5"
+   ],
+   "18": [
+    "h4",
+    "cxd5"
+   ],
+   "20": [
+    "cxd5",
+    "h3",
+    "b4"
+   ],
+   "22": [
+    "cxd5",
+    "Bxf6"
+   ],
+   "24": [
+    "Qb1",
+    "Be2"
+   ],
+   "26": [
+    "Rc1",
+    "Qb1"
+   ],
+   "28": [
+    "Qe2",
+    "Rc1"
+   ],
+   "30": [
+    "Rc1",
+    "h3"
+   ],
+   "32": [
+    "h3",
+    "Rc1"
+   ],
+   "34": [
+    "Rfe1",
+    "Bg6"
+   ],
+   "36": [
+    "Ng4",
+    "Nd7"
+   ],
+   "40": [
+    "Nxf6",
+    "b4"
+   ],
+   "42": [
+    "Bd3",
+    "e4",
+    "a4"
+   ],
+   "44": [
+    "Nf4",
+    "Bc2"
+   ],
+   "46": [
+    "Rc1",
+    "Qa1"
+   ],
+   "48": [
+    "Rc1",
+    "g3"
+   ],
+   "50": [
+    "g3",
+    "Rc1",
+    "a4"
+   ],
+   "52": [
+    "g3",
+    "Rb1"
+   ],
+   "54": [
+    "g3",
+    "Qa2"
+   ],
+   "56": [
+    "g3",
+    "Qa2",
+    "Ra1"
+   ],
+   "58": [
+    "Bd3",
+    "g3",
+    "Rc1"
+   ],
+   "60": [
+    "Nd3",
+    "g3",
+    "Bd3"
+   ],
+   "62": [
+    "Qb2",
+    "g3",
+    "Qa2"
+   ],
+   "64": [
+    "Qb2"
+   ],
+   "66": [
+    "Ne5",
+    "Nc5"
+   ],
+   "68": [
+    "g3",
+    "h3"
+   ],
+   "74": [
+    "a4"
+   ],
+   "76": [
+    "a4",
+    "Qa1",
+    "Ra1"
+   ],
+   "78": [
+    "h3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "alekhine-capablanca-1927",
+   "moveNo": 36,
+   "color": "w",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "bxc5",
+    "dxc5",
+    "Bxe4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa bxc5 daria vantagem de 0,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "alekhine-capablanca-1927",
+   "moveNo": 37,
+   "color": "w",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "Bxe4",
+    "h3",
+    "f4"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Alekhine jogou f4."
+  },
+  {
+   "type": "position",
+   "game": "alekhine-capablanca-1927",
+   "moveNo": 35,
+   "color": "w",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "g3",
+    "Nc5",
+    "h3"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Alekhine jogou Nc5."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

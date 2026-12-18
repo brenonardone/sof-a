@@ -1,0 +1,239 @@
+{
+ "id": "deepblue-kasparov-1997-2",
+ "white": "Deep Blue (computador)",
+ "black": "Garry Kasparov",
+ "year": 1997,
+ "event": "New York man vs machine",
+ "site": "New York",
+ "round": "2",
+ "result": "1-0",
+ "why": "O Deep Blue joga de forma posicional e Kasparov abandona numa posição que, depois, se viu que poderia ser empatada.",
+ "context": "Segunda partida da revanche de 1997, em Nova York.",
+ "lessons": [
+  "Abandonar cedo demais pode custar meio ponto: verifique as defesas.",
+  "O lado psicológico conta, até contra uma máquina."
+ ],
+ "theme": "maquina",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "C93",
+  "name": "Ruy Lopez: Closed, Smyslov Defense",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Fechada",
+  "depth": 17
+ },
+ "masters": [
+  "kasparov"
+ ],
+ "plies": 90,
+ "key": [
+  12,
+  74,
+  89
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 {Lance forte. É o melhor segundo o motor (vantagem de 0,3 para as brancas); a alternativa d4 daria vantagem de 1,7 ao adversário. [%cal Ga4b3]} d6 8. c3 O-O 9. h3 h6 10. d4 Re8 11. Nbd2 Bf8 12. Nf1 Bd7 13. Ng3 Na5 14. Bc2 c5 15. b3 Nc6 16. d5 Ne7 17. Be3 Ng6 18. Qd2 Nh7 19. a4 Nh4 20. Nxh4 Qxh4 21. Qe2 Qd8 22. b4 Qc7 23. Rec1 c4 24. Ra3 Rec8 25. Rca1 Qd8 26. f4 Nf6 27. fxe5 dxe5 28. Qf1 Ne8 29. Qf2 Nd6 30. Bb6 Qe8 31. R3a2 Be7 32. Bc5 Bf8 33. Nf5 Bxf5 34. exf5 f6 35. Bxd6 Bxd6 36. axb5 axb5 37. Be4 Rxa2 38. Qxa2 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,6 para as brancas); a alternativa Rxa2 daria igualdade. [%cal Gf2a2]} Qd7 39. Qa7 Rc7 40. Qb6 Rb7 41. Ra8+ Kf7 42. Qa6 Qc7 43. Qc6 Qb6+ 44. Kf1 Rb8 45. Ra6 h5 {Erro: a avaliação do motor vai de +0,8 para +6,8. Melhor era Qe3. [%cal Rh6h5,Gb6e3]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bxc6",
+    "Bc4"
+   ],
+   "8": [
+    "d4",
+    "Nc3"
+   ],
+   "10": [
+    "d4",
+    "d3"
+   ],
+   "14": [
+    "a4",
+    "Nc3"
+   ],
+   "16": [
+    "d4",
+    "a4"
+   ],
+   "18": [
+    "a4",
+    "a3"
+   ],
+   "20": [
+    "a3",
+    "Bc2"
+   ],
+   "22": [
+    "Bc2",
+    "a3"
+   ],
+   "24": [
+    "Bc2",
+    "N1d2"
+   ],
+   "26": [
+    "Be3"
+   ],
+   "28": [
+    "d5",
+    "Rb1"
+   ],
+   "30": [
+    "Bb2",
+    "a3"
+   ],
+   "32": [
+    "a4",
+    "a3"
+   ],
+   "34": [
+    "a4",
+    "Bd3",
+    "Qd3"
+   ],
+   "36": [
+    "Bd3",
+    "b4"
+   ],
+   "40": [
+    "Bd3",
+    "axb5"
+   ],
+   "42": [
+    "Bd3",
+    "Ra2",
+    "Nf1"
+   ],
+   "44": [
+    "bxc5",
+    "Red1"
+   ],
+   "46": [
+    "Ra2",
+    "Qe1"
+   ],
+   "48": [
+    "Bd1",
+    "Rf1"
+   ],
+   "50": [
+    "Bd1",
+    "axb5",
+    "Nf1"
+   ],
+   "52": [
+    "Qf2",
+    "a5"
+   ],
+   "54": [
+    "a5",
+    "axb5",
+    "Bf2"
+   ],
+   "56": [
+    "axb5",
+    "a5"
+   ],
+   "58": [
+    "R3a2",
+    "Bc5"
+   ],
+   "60": [
+    "Qe3",
+    "Kh2"
+   ],
+   "62": [
+    "Kh2",
+    "Qf3",
+    "axb5"
+   ],
+   "64": [
+    "axb5",
+    "Kh2",
+    "Bb6"
+   ],
+   "68": [
+    "axb5",
+    "Kh2"
+   ],
+   "70": [
+    "Qb6"
+   ],
+   "76": [
+    "Qa6",
+    "Kh2"
+   ],
+   "78": [
+    "Qb8+",
+    "Qa8+"
+   ],
+   "80": [
+    "Qc6"
+   ],
+   "82": [
+    "Qc6"
+   ],
+   "84": [
+    "Kh2",
+    "Kf2"
+   ],
+   "86": [
+    "Kh2",
+    "Qxb6"
+   ],
+   "88": [
+    "Qxb6",
+    "Ra2",
+    "Qd7+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "deepblue-kasparov-1997-2",
+   "moveNo": 7,
+   "color": "w",
+   "q": "Qual lance Blue jogou aqui?",
+   "options": [
+    "Bb3",
+    "d4",
+    "Nxe5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,3 para as brancas); a alternativa d4 daria vantagem de 1,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "deepblue-kasparov-1997-2",
+   "moveNo": 38,
+   "color": "w",
+   "q": "Qual lance Blue jogou aqui?",
+   "options": [
+    "Qxa2",
+    "Rxa2",
+    "Qf1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,6 para as brancas); a alternativa Rxa2 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "deepblue-kasparov-1997-2",
+   "moveNo": 20,
+   "color": "w",
+   "q": "Qual lance Blue jogou aqui?",
+   "options": [
+    "Nh2",
+    "Qe2",
+    "Nxh4"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Blue jogou Nxh4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

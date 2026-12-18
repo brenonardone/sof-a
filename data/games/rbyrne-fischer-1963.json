@@ -1,0 +1,130 @@
+{
+ "id": "rbyrne-fischer-1963",
+ "white": "Robert E. Byrne",
+ "black": "Bobby Fischer",
+ "year": 1963,
+ "event": "USA-ch",
+ "site": "New York",
+ "round": "3",
+ "result": "0-1",
+ "why": "Fischer sacrifica o cavalo em f2 e as brancas abandonam quando muitos comentaristas ainda achavam que elas estavam melhor.",
+ "context": "Partida do Campeonato dos Estados Unidos de 1963/64, que Fischer venceu com 11 vitórias em 11 partidas.",
+ "lessons": [
+  "Sacrifício no f2 (ou f7) contra o rei com roque pode abrir as diagonais.",
+  "Antes de comemorar a vantagem, confira os xeques e as ameaças do adversário."
+ ],
+ "theme": "sacrificio",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "E60",
+  "name": "King's Indian Defense: Fianchetto Variation, Immediate Fianchetto"
+ },
+ "masters": [
+  "fischer"
+ ],
+ "plies": 42,
+ "key": [
+  29,
+  37,
+  41
+ ],
+ "pgn": "1. d4 Nf6 2. c4 g6 3. g3 c6 4. Bg2 d5 5. cxd5 cxd5 6. Nc3 Bg7 7. e3 O-O 8. Nge2 Nc6 9. O-O b6 10. b3 Ba6 11. Ba3 Re8 12. Qd2 e5 13. dxe5 Nxe5 14. Rfd1 Nd3 15. Qc2 Nxf2 {O sacrifício que abre o rei branco. [%cal Rd3f2]} 16. Kxf2 Ng4+ 17. Kg1 Nxe3 18. Qd2 Nxg2 19. Kxg2 d4 {Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as pretas); a alternativa Bxe2 daria igualdade. [%cal Gd5d4]} 20. Nxd4 Bb7+ 21. Kf1 Qd7 {As brancas abandonaram: o ataque das pretas na diagonal e na coluna d é decisivo.} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Bg7",
+    "d6"
+   ],
+   "9": [
+    "Nxd5",
+    "Bg7"
+   ],
+   "11": [
+    "Nc6",
+    "Bf5"
+   ],
+   "13": [
+    "Nc6",
+    "Bf5"
+   ],
+   "15": [
+    "Re8",
+    "a5"
+   ],
+   "17": [
+    "Bf5",
+    "Re8"
+   ],
+   "19": [
+    "Re8",
+    "a5"
+   ],
+   "21": [
+    "Rc8",
+    "Qd7"
+   ],
+   "23": [
+    "Rc8",
+    "e6"
+   ],
+   "27": [
+    "Rc8"
+   ],
+   "35": [
+    "d4",
+    "b5"
+   ],
+   "41": [
+    "Qc8"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "rbyrne-fischer-1963",
+   "moveNo": 15,
+   "color": "b",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Ne5",
+    "Nc5",
+    "Nxf2"
+   ],
+   "answer": 2,
+   "explain": "O sacrifício que abre o rei branco."
+  },
+  {
+   "type": "position",
+   "game": "rbyrne-fischer-1963",
+   "moveNo": 19,
+   "color": "b",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Bxe2",
+    "Qd7",
+    "d4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as pretas); a alternativa Bxe2 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "rbyrne-fischer-1963",
+   "moveNo": 21,
+   "color": "b",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Qd7",
+    "Qc8",
+    "Ba6+"
+   ],
+   "answer": 0,
+   "explain": "As brancas abandonaram: o ataque das pretas na diagonal e na coluna d é decisivo."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

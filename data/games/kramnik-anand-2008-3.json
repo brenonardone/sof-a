@@ -1,0 +1,166 @@
+{
+ "id": "kramnik-anand-2008-3",
+ "white": "Vladimir Kramnik",
+ "black": "Viswanathan Anand",
+ "year": 2008,
+ "event": "WCh",
+ "site": "Bonn GER",
+ "round": "3",
+ "result": "0-1",
+ "why": "Anand vence com as pretas numa Semi-Eslava preparada.",
+ "context": "Terceira partida do match pelo título mundial de 2008, em Bonn, Alemanha.",
+ "lessons": [
+  "Preparação profunda de abertura é decisiva em matches."
+ ],
+ "theme": "ataque",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "D49",
+  "name": "Semi-Slav Defense: Meran Variation, Blumenfeld Variation",
+  "id": "semi-eslava",
+  "family": "Defesa Semi-Eslava",
+  "line": "Meran",
+  "depth": 15
+ },
+ "masters": [
+  "anand",
+  "kramnik"
+ ],
+ "plies": 82,
+ "key": [
+  41,
+  45,
+  64,
+  67
+ ],
+ "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6 9. e4 c5 10. e5 cxd4 11. Nxb5 axb5 12. exf6 gxf6 13. O-O Qb6 14. Qe2 Bb7 15. Bxb5 Bd6 16. Rd1 Rg8 17. g3 Rg4 18. Bf4 Bxf4 19. Nxd4 h5 20. Nxe6 fxe6 21. Rxd7 Kf8 {Lance forte. É o melhor segundo o motor (igualdade); a alternativa Ba6 daria vantagem de 2,9 ao adversário. [%cal Ge8f8]} 22. Qd3 Rg7 23. Rxg7 Kxg7 {Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa Rxa2 daria vantagem de 3,7 ao adversário. [%cal Gf8g7]} 24. gxf4 Rd8 25. Qe2 Kh6 26. Kf1 Rg8 27. a4 Bg2+ 28. Ke1 Bh3 29. Ra3 Rg1+ 30. Kd2 Qd4+ 31. Kc2 Bg4 32. f3 Bf5+ 33. Bd3 {Erro: a avaliação do motor vai de -1,5 para -5,5. Melhor era Kb3. [%cal Rb5d3,Gc2b3]} Bh3 34. a5 Rg2 {Lance forte. É o melhor segundo o motor (vantagem de 4,1 para as pretas); a alternativa Bf1 daria só vantagem de 1,7. [%cal Gg1g2]} 35. a6 Rxe2+ 36. Bxe2 Bf5+ 37. Kb3 Qe3+ 38. Ka2 Qxe2 39. a7 Qc4+ 40. Ka1 Qf1+ 41. Ka2 Bb1+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "dxc4",
+    "Ne4"
+   ],
+   "9": [
+    "Bd6",
+    "Bb4"
+   ],
+   "11": [
+    "Be7",
+    "Qc7"
+   ],
+   "13": [
+    "c5",
+    "Be7"
+   ],
+   "15": [
+    "Bb7",
+    "b4"
+   ],
+   "17": [
+    "b4"
+   ],
+   "21": [
+    "Qb6",
+    "Bb4+"
+   ],
+   "23": [
+    "Qb6",
+    "Bb4+"
+   ],
+   "27": [
+    "b4",
+    "Ba6"
+   ],
+   "29": [
+    "Rg8",
+    "Rd8"
+   ],
+   "35": [
+    "d3",
+    "Rxf4"
+   ],
+   "37": [
+    "Rg6",
+    "Rg5"
+   ],
+   "43": [
+    "Bxg3"
+   ],
+   "47": [
+    "Kh6",
+    "Rg8"
+   ],
+   "51": [
+    "Bf3",
+    "Qc5"
+   ],
+   "55": [
+    "Bd5",
+    "Bc6"
+   ],
+   "61": [
+    "Bf5+",
+    "Rg2"
+   ],
+   "65": [
+    "Bxd3+"
+   ],
+   "79": [
+    "Qd5",
+    "Qc1+"
+   ],
+   "81": [
+    "Qc4+",
+    "Qd1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kramnik-anand-2008-3",
+   "moveNo": 21,
+   "color": "b",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Ba6",
+    "Bf3",
+    "Kf8"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (igualdade); a alternativa Ba6 daria vantagem de 2,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kramnik-anand-2008-3",
+   "moveNo": 23,
+   "color": "b",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Rxa2",
+    "Kxg7",
+    "Be3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa Rxa2 daria vantagem de 3,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kramnik-anand-2008-3",
+   "moveNo": 34,
+   "color": "b",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Bf1",
+    "Rg2",
+    "h4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,1 para as pretas); a alternativa Bf1 daria só vantagem de 1,7."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

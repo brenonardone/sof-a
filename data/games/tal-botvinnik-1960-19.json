@@ -1,0 +1,218 @@
+{
+ "id": "tal-botvinnik-1960-19",
+ "white": "Mikhail Tal",
+ "black": "Mikhail Botvinnik",
+ "year": 1960,
+ "event": "World Championship 23th",
+ "site": "Moscow",
+ "round": "19",
+ "result": "1-0",
+ "why": "Vitória de Mikhail Tal com as brancas em 41 lances.",
+ "context": "Partida do Campeonato Mundial de 1960 (World Championship 23th, partida 19), em Moscow.",
+ "lessons": [
+  "Em 14. Qxe4, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "A87",
+  "name": "Dutch Defense: Leningrad Variation"
+ },
+ "masters": [
+  "botvinnik",
+  "tal"
+ ],
+ "plies": 82,
+ "key": [
+  26,
+  68,
+  74
+ ],
+ "pgn": "1. c4 f5 2. Nf3 Nf6 3. g3 g6 4. Bg2 Bg7 5. d4 d6 6. Nc3 e6 7. O-O O-O 8. Qc2 Nc6 9. Rd1 Qe7 10. Rb1 a5 11. a3 Nd8 12. e4 fxe4 13. Nxe4 Nxe4 14. Qxe4 {Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa b4 daria vantagem de 3,7 ao adversário. [%cal Gc2e4]} Nf7 15. Bh3 Qf6 16. Bd2 d5 17. Qe2 dxc4 18. Bf4 Nd6 19. Ng5 Re8 20. Bg2 Ra6 21. Ne4 Nxe4 22. Bxe4 b5 23. b3 cxb3 24. Qxb5 Rf8 25. Qxb3 Rb6 26. Qe3 Rxb1 27. Bxb1 Bb7 28. Ba2 Bd5 29. Bxd5 exd5 30. Bxc7 a4 31. Rd3 Qf5 32. Be5 Bh6 33. Qe2 Rc8 34. Rf3 Qh3 35. Bc7 {Lance forte — sacrifício: o bispo pode ser tomado(a), mas isso custa caro. É o melhor segundo o motor (vantagem de 1,6 para as brancas); a alternativa Rd3 daria igualdade. [%cal Ge5c7]} Bf8 36. Qb5 Qe6 37. Be5 Qc6 38. Qa5 {Lance forte. É o melhor segundo o motor (vantagem de 2,4 para as brancas); a alternativa Qe2 daria só vantagem de 0,6. [%cal Gb5a5]} Ra8 39. Qd2 Rc8 40. Kg2 Qd7 41. h4 Qg4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d4",
+    "Nc3"
+   ],
+   "8": [
+    "O-O",
+    "Nc3"
+   ],
+   "10": [
+    "O-O",
+    "Qc2"
+   ],
+   "12": [
+    "b4",
+    "Rb1",
+    "Qc2"
+   ],
+   "14": [
+    "Re1",
+    "b3",
+    "Bd2"
+   ],
+   "16": [
+    "Rb1",
+    "a3"
+   ],
+   "18": [
+    "a3",
+    "b3"
+   ],
+   "20": [
+    "b3",
+    "Be3"
+   ],
+   "22": [
+    "b4",
+    "Be3",
+    "Bf4"
+   ],
+   "28": [
+    "d5",
+    "Be3"
+   ],
+   "30": [
+    "b3",
+    "b4"
+   ],
+   "32": [
+    "Qe3",
+    "Qf4"
+   ],
+   "34": [
+    "b4",
+    "Bg2",
+    "Bc3"
+   ],
+   "36": [
+    "b3",
+    "a4",
+    "Ne5"
+   ],
+   "38": [
+    "Ne4",
+    "Rbc1"
+   ],
+   "40": [
+    "h4",
+    "Rbc1"
+   ],
+   "44": [
+    "a4"
+   ],
+   "46": [
+    "Rxb3",
+    "Rdc1"
+   ],
+   "48": [
+    "Rxb3",
+    "Qa4"
+   ],
+   "50": [
+    "Qc2",
+    "Qa2",
+    "Qd3"
+   ],
+   "52": [
+    "Rxb1"
+   ],
+   "54": [
+    "h4",
+    "a4"
+   ],
+   "56": [
+    "Qe2",
+    "Qd2"
+   ],
+   "58": [
+    "h4",
+    "a4",
+    "Rc1"
+   ],
+   "60": [
+    "Bf4",
+    "Kg2"
+   ],
+   "62": [
+    "Bf4",
+    "Bd6",
+    "Qe2"
+   ],
+   "64": [
+    "f4"
+   ],
+   "66": [
+    "Bd6",
+    "h4"
+   ],
+   "70": [
+    "Bf4"
+   ],
+   "72": [
+    "Re3"
+   ],
+   "76": [
+    "Qe1"
+   ],
+   "78": [
+    "Qa5"
+   ],
+   "80": [
+    "Qa5",
+    "Qg5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "tal-botvinnik-1960-19",
+   "moveNo": 14,
+   "color": "w",
+   "q": "Qual lance Tal jogou aqui?",
+   "options": [
+    "Qxe4",
+    "b4",
+    "Re1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa b4 daria vantagem de 3,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "tal-botvinnik-1960-19",
+   "moveNo": 35,
+   "color": "w",
+   "q": "Qual lance Tal jogou aqui?",
+   "options": [
+    "Rd3",
+    "Bc7",
+    "Rc3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — sacrifício: o bispo pode ser tomado(a), mas isso custa caro. É o melhor segundo o motor (vantagem de 1,6 para as brancas); a alternativa Rd3 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "tal-botvinnik-1960-19",
+   "moveNo": 38,
+   "color": "w",
+   "q": "Qual lance Tal jogou aqui?",
+   "options": [
+    "Qa5",
+    "Qe2",
+    "Qd3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,4 para as brancas); a alternativa Qe2 daria só vantagem de 0,6."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

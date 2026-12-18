@@ -1,0 +1,154 @@
+{
+ "id": "nimzowitsch-tarrasch-1914",
+ "white": "Aaron Nimzowitsch",
+ "black": "Siegbert Tarrasch",
+ "year": 1914,
+ "event": "St Petersburg prel",
+ "site": "St Petersburg",
+ "round": null,
+ "result": "0-1",
+ "why": "Tarrasch sacrifica os dois bispos contra o roque branco, um dos exemplos clássicos do tema.",
+ "context": "Partida da fase preliminar do torneio de São Petersburgo de 1914.",
+ "lessons": [
+  "Dois bispos apontando para o roque podem ser sacrificados juntos.",
+  "Lasker-Bauer 1889 e esta partida mostram o mesmo padrão."
+ ],
+ "theme": "combinacao",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "D30",
+  "name": "Queen's Gambit Declined: Tarrasch Defense, Pseudo-Tarrasch"
+ },
+ "masters": [],
+ "plies": 64,
+ "key": [
+  36,
+  41,
+  45,
+  47
+ ],
+ "pgn": "1. d4 d5 2. Nf3 c5 3. c4 e6 4. e3 Nf6 5. Bd3 Nc6 6. O-O Bd6 7. b3 O-O 8. Bb2 b6 9. Nbd2 Bb7 10. Rc1 Qe7 11. cxd5 exd5 12. Nh4 g6 13. Nhf3 Rad8 14. dxc5 bxc5 15. Bb5 Ne4 16. Bxc6 Bxc6 17. Qc2 Nxd2 18. Nxd2 d4 19. exd4 {Erro: a avaliação do motor vai de -0,5 para -2,9. Melhor era Nc4. [%cal Re3d4,Gd2c4]} Bxh2+ 20. Kxh2 Qh4+ 21. Kg1 Bxg2 {Lance forte — sacrifício: o bispo pode ser tomado(a), mas isso custa caro, captura o peão. É o melhor segundo o motor (vantagem de 3,5 para as pretas); a alternativa Rfe8 daria vantagem de 4,0 ao adversário. [%cal Gc6g2]} 22. f3 Rfe8 23. Ne4 Qh1+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,3 para as pretas); a alternativa Bxf3 daria só vantagem de 0,9. [%cal Gh4h1]} 24. Kf2 Bxf1 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 5,6 para as pretas); a alternativa Qh2 daria vantagem de 2,6 ao adversário. [%cal Gg2f1]} 25. d5 f5 26. Qc3 Qg2+ 27. Ke3 Rxe4+ 28. fxe4 f4+ 29. Kxf4 Rf8+ 30. Ke5 Qh2+ 31. Ke6 Re8+ 32. Kd7 Bb5# 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "a6",
+    "cxd4"
+   ],
+   "9": [
+    "dxc4",
+    "cxd4"
+   ],
+   "11": [
+    "dxc4",
+    "a6",
+    "cxd4"
+   ],
+   "13": [
+    "dxc4",
+    "cxd4"
+   ],
+   "15": [
+    "cxd4",
+    "dxc4"
+   ],
+   "17": [
+    "cxd4",
+    "Nb4"
+   ],
+   "19": [
+    "cxd4",
+    "Rc8"
+   ],
+   "21": [
+    "Nxd5",
+    "Nb4"
+   ],
+   "23": [
+    "Bc8"
+   ],
+   "25": [
+    "Ne4",
+    "Nb4",
+    "Rfd8"
+   ],
+   "27": [
+    "Bxc5"
+   ],
+   "29": [
+    "a6",
+    "Rc8"
+   ],
+   "33": [
+    "d4",
+    "Bb5"
+   ],
+   "35": [
+    "Bb7",
+    "Rc8"
+   ],
+   "37": [
+    "Bxg2"
+   ],
+   "53": [
+    "Qg5+",
+    "Qg1+"
+   ],
+   "55": [
+    "Qg3+",
+    "Qxe4+",
+    "Qg5+"
+   ],
+   "63": [
+    "Rd8+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "nimzowitsch-tarrasch-1914",
+   "moveNo": 21,
+   "color": "b",
+   "q": "Qual lance Tarrasch jogou aqui?",
+   "options": [
+    "Bxg2",
+    "Rfe8",
+    "Bd5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — sacrifício: o bispo pode ser tomado(a), mas isso custa caro, captura o peão. É o melhor segundo o motor (vantagem de 3,5 para as pretas); a alternativa Rfe8 daria vantagem de 4,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "nimzowitsch-tarrasch-1914",
+   "moveNo": 23,
+   "color": "b",
+   "q": "Qual lance Tarrasch jogou aqui?",
+   "options": [
+    "Qh1+",
+    "Bxf3",
+    "Bxf1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,3 para as pretas); a alternativa Bxf3 daria só vantagem de 0,9."
+  },
+  {
+   "type": "position",
+   "game": "nimzowitsch-tarrasch-1914",
+   "moveNo": 24,
+   "color": "b",
+   "q": "Qual lance Tarrasch jogou aqui?",
+   "options": [
+    "Bxf1",
+    "Qh2",
+    "Qh3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 5,6 para as pretas); a alternativa Qh2 daria vantagem de 2,6 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,177 @@
+{
+ "id": "bronstein-ljubojevic-1973",
+ "white": "David I. Bronstein",
+ "black": "Ljubomir Ljubojevic",
+ "year": 1973,
+ "event": "Petropolis Interzonal",
+ "site": "Petropolis",
+ "round": "11",
+ "result": "1-0",
+ "why": "Bronstein vence com uma combinação conhecida contra a Alekhine.",
+ "context": "Partida do Interzonal de Petrópolis, no Brasil, em 1973.",
+ "lessons": [
+  "Peças ativas criam combinações."
+ ],
+ "theme": "sacrificio",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B03",
+  "name": "Alekhine Defense: Four Pawns Attack",
+  "id": "alekhine",
+  "family": "Defesa Alekhine",
+  "line": "Quatro Peões",
+  "depth": 11
+ },
+ "masters": [],
+ "plies": 81,
+ "key": [
+  37,
+  44,
+  46,
+  52
+ ],
+ "pgn": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. f4 dxe5 6. fxe5 c5 7. d5 e6 8. Nc3 exd5 9. cxd5 c4 10. Nf3 Bg4 11. Qd4 Bxf3 12. gxf3 Bb4 13. Bxc4 O-O 14. Rg1 g6 15. Bg5 Qc7 16. Bb3 Bc5 17. Qf4 Bxg1 18. d6 Qc8 19. Ke2 Bc5 {Erro: a avaliação do motor vai de -1,2 para +1,0. Melhor era Qc5. [%cal Rg1c5,Gc8c5]} 20. Ne4 N8d7 21. Rc1 Qc6 22. Rxc5 Nxc5 23. Nf6+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,6 para as brancas); a alternativa Nxc5 daria vantagem de 2,1 ao adversário. [%cal Ge4f6]} Kh8 24. Qh4 {Lance forte. É o melhor segundo o motor (vantagem de 5,0 para as brancas); a alternativa Qd4 daria vantagem de 2,3 ao adversário. [%cal Gf4h4]} Qb5+ 25. Ke3 h5 26. Nxh5 Qxb3+ 27. axb3 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 5,9 para as brancas); a alternativa Ke2 daria vantagem de 7,3 ao adversário. [%cal Ga2b3]} Nd5+ 28. Kd4 Ne6+ 29. Kxd5 Nxg5 30. Nf6+ Kg7 31. Qxg5 Rfd8 32. e6 fxe6+ 33. Kxe6 Rf8 34. d7 a5 35. Ng4 Ra6+ 36. Ke5 Rf5+ 37. Qxf5 gxf5 38. d8=Q fxg4 39. Qd7+ Kh6 40. Qxb7 Rg6 41. f4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "exd6",
+    "Nf3"
+   ],
+   "8": [
+    "exd6",
+    "Nf3"
+   ],
+   "10": [
+    "c5"
+   ],
+   "18": [
+    "d6",
+    "Be2"
+   ],
+   "20": [
+    "d6",
+    "Be2",
+    "Bxc4"
+   ],
+   "24": [
+    "e6",
+    "Qg4",
+    "Kf2"
+   ],
+   "26": [
+    "Bh6",
+    "Be3"
+   ],
+   "28": [
+    "Be3",
+    "Rg4"
+   ],
+   "30": [
+    "Be2",
+    "Rg4"
+   ],
+   "32": [
+    "Qd2",
+    "d6"
+   ],
+   "36": [
+    "O-O-O",
+    "Ne4",
+    "Bh6"
+   ],
+   "40": [
+    "Bf6"
+   ],
+   "58": [
+    "f4",
+    "Qxg5"
+   ],
+   "60": [
+    "Ng4",
+    "Nh5+"
+   ],
+   "62": [
+    "Ng4",
+    "Nh5+",
+    "Ne4"
+   ],
+   "64": [
+    "Ke4",
+    "Ke5"
+   ],
+   "66": [
+    "Nh5+",
+    "h4"
+   ],
+   "68": [
+    "Nh5+",
+    "Ne4",
+    "Ke5"
+   ],
+   "70": [
+    "Kd5"
+   ],
+   "76": [
+    "Qc7+",
+    "fxg4"
+   ],
+   "78": [
+    "fxg4",
+    "Qxg4",
+    "f4"
+   ],
+   "80": [
+    "Qa8",
+    "fxg4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "bronstein-ljubojevic-1973",
+   "moveNo": 23,
+   "color": "w",
+   "q": "Qual lance Bronstein jogou aqui?",
+   "options": [
+    "Nf6+",
+    "Nxc5",
+    "h4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,6 para as brancas); a alternativa Nxc5 daria vantagem de 2,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "bronstein-ljubojevic-1973",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Bronstein jogou aqui?",
+   "options": [
+    "Qd4",
+    "Qg3",
+    "Qh4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 5,0 para as brancas); a alternativa Qd4 daria vantagem de 2,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "bronstein-ljubojevic-1973",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Bronstein jogou aqui?",
+   "options": [
+    "Ke2",
+    "Kf2",
+    "axb3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 5,9 para as brancas); a alternativa Ke2 daria vantagem de 7,3 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

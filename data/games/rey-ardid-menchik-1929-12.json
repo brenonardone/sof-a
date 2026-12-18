@@ -1,0 +1,192 @@
+{
+ "id": "rey-ardid-menchik-1929-12",
+ "white": "Ramon Rey Ardid",
+ "black": "Vera Menchik",
+ "year": 1929,
+ "event": "Barcelona",
+ "site": "Barcelona",
+ "round": "12",
+ "result": "0-1",
+ "why": "Vitória de Vera Menchik com as pretas em 34 lances.",
+ "context": "Partida do evento Barcelona, rodada 12, em Barcelona, 1929.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 22. f3, a avaliação foi de -0,9 para -2,4. Confira as ameaças antes de cada lance.",
+  "Em 15... Qxe7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "intermediario",
+ "group": "mulheres",
+ "opening": {
+  "eco": "D30",
+  "name": "Queen's Gambit Declined: Traditional Variation",
+  "id": "ragozin",
+  "family": "Defesa Ragozin",
+  "line": "5.Bg5 h6",
+  "depth": 6
+ },
+ "masters": [
+  "vera-menchik"
+ ],
+ "plies": 68,
+ "key": [
+  29,
+  42,
+  55,
+  57
+ ],
+ "pgn": "1. d4 Nf6 2. Nf3 e6 3. c4 d5 4. Bg5 Nbd7 5. e3 Be7 6. Nbd2 O-O 7. Bd3 c5 8. O-O h6 9. Bh4 b6 10. Rc1 Bb7 11. Bb1 Rc8 12. Qe2 dxc4 13. Nxc4 Be4 14. Bxe4 Nxe4 15. Bxe7 Qxe7 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Nc3 daria vantagem de 5,2 ao adversário. [%cal Gd8e7]} 16. Qd3 Ndf6 17. Qa3 Rfd8 18. Qa6 cxd4 19. exd4 Rc7 20. a3 Rdc8 21. Nfe5 Nd5 22. f3 {Erro: a avaliação do motor vai de -0,9 para -2,4. Melhor era Rce1. [%cal Rf2f3,Gc1e1]} Nd2 23. Rfd1 Nb3 24. Rc2 Na5 25. Rdc1 Nb3 26. Rd1 Kh7 27. Qa4 Na5 28. Nxa5 Rxc2 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,7 para as pretas); a alternativa bxa5 daria igualdade. [%cal Gc7c2]} 29. Nac6 R2xc6 {Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o cavalo. É o melhor segundo o motor (vantagem de 3,3 para as pretas); a alternativa Rxg2+ daria igualdade. [%cal Gc2c6]} 30. Nxc6 Qg5 31. h4 Qg3 32. Qc2+ f5 33. Rc1 Ne7 34. Qd3 Qf4 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "dxc4",
+    "h6",
+    "Be7"
+   ],
+   "9": [
+    "h6",
+    "dxc4"
+   ],
+   "11": [
+    "c5",
+    "h6"
+   ],
+   "13": [
+    "b6",
+    "h6"
+   ],
+   "15": [
+    "cxd4",
+    "b6"
+   ],
+   "17": [
+    "cxd4",
+    "a5"
+   ],
+   "19": [
+    "cxd4",
+    "dxc4"
+   ],
+   "21": [
+    "dxc4",
+    "Ne4"
+   ],
+   "23": [
+    "Ne4",
+    "cxd4"
+   ],
+   "25": [
+    "Ne4",
+    "b5",
+    "Bxf3"
+   ],
+   "31": [
+    "Nef6",
+    "Ng5"
+   ],
+   "33": [
+    "Rc7",
+    "Qb7"
+   ],
+   "35": [
+    "Rc7",
+    "g5"
+   ],
+   "37": [
+    "Qc7",
+    "Ng4",
+    "Nd5"
+   ],
+   "39": [
+    "Ng4",
+    "Ng5"
+   ],
+   "41": [
+    "Nd2",
+    "Qd8"
+   ],
+   "45": [
+    "Nxc4",
+    "f6"
+   ],
+   "47": [
+    "f6",
+    "Qg5"
+   ],
+   "49": [
+    "Qh4"
+   ],
+   "51": [
+    "f6",
+    "Qg5",
+    "Na5"
+   ],
+   "59": [
+    "Qd7",
+    "Qe8"
+   ],
+   "61": [
+    "Qe3+"
+   ],
+   "63": [
+    "Kh8",
+    "g6"
+   ],
+   "65": [
+    "Qd6",
+    "Qf4"
+   ],
+   "67": [
+    "Rxc6",
+    "Qd6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "rey-ardid-menchik-1929-12",
+   "moveNo": 15,
+   "color": "b",
+   "q": "Qual lance Menchik jogou aqui?",
+   "options": [
+    "Nc3",
+    "Ng3",
+    "Qxe7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Nc3 daria vantagem de 5,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "rey-ardid-menchik-1929-12",
+   "moveNo": 28,
+   "color": "b",
+   "q": "Qual lance Menchik jogou aqui?",
+   "options": [
+    "Rxc2",
+    "bxa5",
+    "f6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,7 para as pretas); a alternativa bxa5 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "rey-ardid-menchik-1929-12",
+   "moveNo": 29,
+   "color": "b",
+   "q": "Qual lance Menchik jogou aqui?",
+   "options": [
+    "Rxg2+",
+    "R2xc6",
+    "R8xc6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o cavalo. É o melhor segundo o motor (vantagem de 3,3 para as pretas); a alternativa Rxg2+ daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

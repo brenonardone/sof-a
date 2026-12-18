@@ -1,0 +1,173 @@
+{
+ "id": "ivanchuk-jussupow-1991",
+ "white": "Vassily Ivanchuk",
+ "black": "Artur Yusupov",
+ "year": 1991,
+ "event": "Candidats qf3",
+ "site": "Brussels",
+ "round": "5",
+ "result": "1-0",
+ "why": "Uma partida de ataques mútuos com sacrifícios dos dois lados.",
+ "context": "Quinta partida das quartas de final dos Candidatos, em Bruxelas, 1991.",
+ "lessons": [
+  "Em posições de ataques mútuos, a velocidade decide.",
+  "Calcule as ameaças do adversário antes de sacrificar."
+ ],
+ "theme": "ataque",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "A21",
+  "name": "English Opening: King's English Variation, Reversed Sicilian"
+ },
+ "masters": [],
+ "plies": 55,
+ "key": [
+  51,
+  52,
+  54
+ ],
+ "pgn": "1. c4 e5 2. Nc3 d6 3. g3 g6 4. d4 Nd7 5. Bg2 Bg7 6. Nf3 Nh6 7. c5 O-O 8. cxd6 cxd6 9. e4 exd4 10. Nxd4 Nc5 11. O-O Ng4 12. Rb1 h5 13. Nd5 Bd7 14. h4 Ne6 15. Nxe6 Bxe6 16. Bg5 f6 17. Bf4 Ne5 18. Rc1 Rf7 19. Qd2 Kh7 20. Rc3 Rc8 21. Rfc1 Rxc3 22. Rxc3 Bg4 23. Be3 Qa5 24. b3 f5 25. exf5 Rxf5 26. Bd4 Nf3+ {Erro: a avaliação do motor vai de +0,5 para +3,7. Melhor era Bf3. [%cal Re5f3,Gg4f3]} 27. Bxf3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 3,7 para as brancas); a alternativa Rxf3 daria vantagem de 5,2 ao adversário. [%cal Gg2f3]} Bxf3 28. Bxg7 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 4,9 para as brancas); a alternativa Nf4 daria só vantagem de 0,5. [%cal Gd4g7]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d3",
+    "Nf3"
+   ],
+   "8": [
+    "Nf3",
+    "dxe5"
+   ],
+   "10": [
+    "dxe5",
+    "e3"
+   ],
+   "12": [
+    "e4",
+    "dxe5",
+    "O-O"
+   ],
+   "14": [
+    "Bg5",
+    "O-O"
+   ],
+   "16": [
+    "O-O",
+    "Bg5"
+   ],
+   "20": [
+    "Nde2"
+   ],
+   "22": [
+    "h3",
+    "Bf4"
+   ],
+   "24": [
+    "h3",
+    "Ndb5",
+    "b4"
+   ],
+   "26": [
+    "h3",
+    "b4"
+   ],
+   "28": [
+    "Ne2",
+    "Nc2"
+   ],
+   "30": [
+    "b4",
+    "a4"
+   ],
+   "32": [
+    "Bc1"
+   ],
+   "34": [
+    "Be3",
+    "b3"
+   ],
+   "36": [
+    "Be3",
+    "b3"
+   ],
+   "38": [
+    "Be3",
+    "b3",
+    "Rcd1"
+   ],
+   "40": [
+    "Rxc8",
+    "Rcc1"
+   ],
+   "42": [
+    "Nxc3",
+    "Qxc3"
+   ],
+   "44": [
+    "a3",
+    "Rc2",
+    "Rc1"
+   ],
+   "46": [
+    "Qc1",
+    "a3"
+   ],
+   "48": [
+    "Bd4",
+    "Bf4",
+    "b4"
+   ],
+   "50": [
+    "b4",
+    "Rc7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "ivanchuk-jussupow-1991",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Ivanchuk jogou aqui?",
+   "options": [
+    "Bxf3",
+    "Rxf3",
+    "Kh1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 3,7 para as brancas); a alternativa Rxf3 daria vantagem de 5,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "ivanchuk-jussupow-1991",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Ivanchuk jogou aqui?",
+   "options": [
+    "Nf4",
+    "Ne3",
+    "Bxg7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 4,9 para as brancas); a alternativa Nf4 daria só vantagem de 0,5."
+  },
+  {
+   "type": "position",
+   "game": "ivanchuk-jussupow-1991",
+   "moveNo": 11,
+   "color": "w",
+   "q": "Qual lance Ivanchuk jogou aqui?",
+   "options": [
+    "O-O",
+    "Nde2",
+    "h4"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Ivanchuk jogou O-O."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

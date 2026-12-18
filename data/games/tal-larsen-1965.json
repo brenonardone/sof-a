@@ -1,0 +1,164 @@
+{
+ "id": "tal-larsen-1965",
+ "white": "Mikhail Tal",
+ "black": "Bent Larsen",
+ "year": 1965,
+ "event": "Candidats sf1",
+ "site": "Bled",
+ "round": "10",
+ "result": "1-0",
+ "why": "O sacrifício 16.Nd5 é o exemplo clássico do estilo de Tal: material em troca de iniciativa duradoura.",
+ "context": "Décima partida da semifinal dos Candidatos entre Tal e Larsen, em Bled, 1965.",
+ "lessons": [
+  "Sacrifícios sem cálculo completo podem ser certos quando dão iniciativa duradoura.",
+  "Abrir linhas contra o rei vale mais que uma peça."
+ ],
+ "theme": "sacrificio",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B82",
+  "name": "Sicilian Defense: Scheveningen Variation, Tal Variation",
+  "id": "siciliana-taimanov",
+  "family": "Siciliana Taimanov",
+  "line": "Inglês (6.Be3 a6 7.Qd2)",
+  "depth": 9
+ },
+ "masters": [
+  "tal"
+ ],
+ "plies": 73,
+ "key": [
+  30,
+  35,
+  50,
+  55,
+  62
+ ],
+ "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 e6 5. Nc3 d6 6. Be3 Nf6 7. f4 Be7 8. Qf3 O-O 9. O-O-O Qc7 10. Ndb5 Qb8 11. g4 a6 12. Nd4 Nxd4 13. Bxd4 b5 14. g5 Nd7 15. Bd3 b4 16. Nd5 {O sacrifício típico de Tal: abre a coluna e e as linhas rumo ao rei preto. [%cal Gc3d5]} exd5 17. exd5 f5 18. Rde1 Rf7 {Erro: a avaliação do motor vai de -0,7 para +1,3. Melhor era Bd8. [%cal Rf8f7,Ge7d8]} 19. h4 Bb7 20. Bxf5 Rxf5 21. Rxe7 Ne5 22. Qe4 Qf8 23. fxe5 Rf4 24. Qe3 Rf3 25. Qe2 Qxe7 26. Qxf3 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,3 para as brancas); a alternativa c4 daria vantagem de 3,6 ao adversário. [%cal Ge2f3]} dxe5 27. Re1 Rd8 28. Rxe5 Qd6 {Erro: a avaliação do motor vai de +2,3 para +3,9. Melhor era Qf7. [%cal Re7d6,Ge7f7]} 29. Qf4 Rf8 30. Qe4 b3 31. axb3 Rf1+ 32. Kd2 {Lance forte. É o melhor segundo o motor (vantagem de 5,1 para as brancas); a alternativa Qe1 daria vantagem de 4,6 ao adversário. [%cal Gc1d2]} Qb4+ 33. c3 Qd6 34. Bc5 Qxc5 35. Re8+ Rf8 36. Qe6+ Kh8 37. Qf7 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "c3"
+   ],
+   "8": [
+    "c3",
+    "Nxc6"
+   ],
+   "10": [
+    "g4",
+    "Be2"
+   ],
+   "12": [
+    "Qe2",
+    "Qf3",
+    "h3"
+   ],
+   "14": [
+    "Nb3",
+    "Qd2"
+   ],
+   "16": [
+    "Nb3",
+    "Bc4"
+   ],
+   "18": [
+    "g4",
+    "Rg1"
+   ],
+   "20": [
+    "Na3",
+    "Na4"
+   ],
+   "24": [
+    "Rxd4"
+   ],
+   "26": [
+    "Rg1",
+    "Bd3"
+   ],
+   "28": [
+    "Kb1",
+    "h4",
+    "Ne2"
+   ],
+   "30": [
+    "Na4",
+    "Ne2"
+   ],
+   "34": [
+    "Qe2",
+    "Qe3",
+    "Rhe1"
+   ],
+   "38": [
+    "h5",
+    "g6"
+   ],
+   "42": [
+    "Qh3"
+   ],
+   "48": [
+    "Qe4"
+   ],
+   "54": [
+    "Qe3"
+   ],
+   "56": [
+    "Qe3"
+   ],
+   "66": [
+    "b4",
+    "c4",
+    "Re8+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "tal-larsen-1965",
+   "moveNo": 16,
+   "color": "w",
+   "q": "Qual lance Tal jogou aqui?",
+   "options": [
+    "Na4",
+    "Ne2",
+    "Nd5"
+   ],
+   "answer": 2,
+   "explain": "O sacrifício típico de Tal: abre a coluna e e as linhas rumo ao rei preto."
+  },
+  {
+   "type": "position",
+   "game": "tal-larsen-1965",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Tal jogou aqui?",
+   "options": [
+    "Qxf3",
+    "c4",
+    "g6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,3 para as brancas); a alternativa c4 daria vantagem de 3,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "tal-larsen-1965",
+   "moveNo": 35,
+   "color": "w",
+   "q": "Qual lance Tal jogou aqui?",
+   "options": [
+    "b4",
+    "Re8+",
+    "Qe3"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Tal jogou Re8+."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

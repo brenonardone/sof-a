@@ -1,0 +1,148 @@
+{
+ "id": "aronian-anand-2013",
+ "white": "Levon Aronian",
+ "black": "Viswanathan Anand",
+ "year": 2013,
+ "event": "75th Tata Steel GpA",
+ "site": "Wijk aan Zee NED",
+ "round": "4.5",
+ "result": "0-1",
+ "why": "Anand sacrifica peças e torre numa Semi-Eslava e vence em 23 lances.",
+ "context": "Partida do torneio de Wijk aan Zee (Tata Steel), 2013.",
+ "lessons": [
+  "Preparação de abertura e cálculo concreto se combinam.",
+  "Peças sacrificadas são devolvidas pela iniciativa."
+ ],
+ "theme": "sacrificio",
+ "era": "atual",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "D46",
+  "name": "Semi-Slav Defense: Chigorin Defense",
+  "id": "semi-eslava",
+  "family": "Defesa Semi-Eslava",
+  "line": "6.Qc2",
+  "depth": 19
+ },
+ "masters": [
+  "anand"
+ ],
+ "plies": 46,
+ "key": [
+  25,
+  35,
+  41,
+  45
+ ],
+ "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 Bd6 9. O-O O-O 10. Qc2 Bb7 11. a3 Rc8 12. Ng5 c5 13. Nxh7 Ng4 {Anand responde ao ataque com sacrifício: o cavalo vai para o rei branco.} 14. f4 cxd4 15. exd4 Bc5 16. Be2 Nde5 17. Bxg4 Bxd4+ 18. Kh1 Nxg4 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,2 para as pretas); a alternativa Bxc3 daria vantagem de 1,2 ao adversário. [%cal Ge5g4]} 19. Nxf8 f5 20. Ng6 Qf6 21. h3 Qxg6 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 3,2 para as pretas); a alternativa Bb6 daria só vantagem de 1,8. [%cal Gf6g6]} 22. Qe2 Qh5 23. Qd3 Be3 {As brancas abandonaram: o bispo corta a defesa e não há como parar as ameaças.} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "dxc4",
+    "g6"
+   ],
+   "9": [
+    "Be7",
+    "Bd6"
+   ],
+   "11": [
+    "Be7",
+    "Bd6"
+   ],
+   "13": [
+    "Be7",
+    "c5"
+   ],
+   "15": [
+    "a6",
+    "Bb7",
+    "b4"
+   ],
+   "17": [
+    "a6",
+    "b4"
+   ],
+   "19": [
+    "h6",
+    "Qc7"
+   ],
+   "21": [
+    "Qe7",
+    "a5",
+    "h6"
+   ],
+   "23": [
+    "h6",
+    "Bxh2+"
+   ],
+   "25": [
+    "c4",
+    "Re8"
+   ],
+   "27": [
+    "Qh4"
+   ],
+   "31": [
+    "Qh4",
+    "Bxd4+"
+   ],
+   "33": [
+    "Qxd4+"
+   ],
+   "43": [
+    "Qh6",
+    "Bb6"
+   ],
+   "45": [
+    "Qh4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "aronian-anand-2013",
+   "moveNo": 13,
+   "color": "b",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "c4",
+    "Ng4",
+    "Re8"
+   ],
+   "answer": 1,
+   "explain": "Anand responde ao ataque com sacrifício: o cavalo vai para o rei branco."
+  },
+  {
+   "type": "position",
+   "game": "aronian-anand-2013",
+   "moveNo": 18,
+   "color": "b",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Bxc3",
+    "Nxg4",
+    "Qh4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,2 para as pretas); a alternativa Bxc3 daria vantagem de 1,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "aronian-anand-2013",
+   "moveNo": 21,
+   "color": "b",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Bb6",
+    "b4",
+    "Qxg6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 3,2 para as pretas); a alternativa Bb6 daria só vantagem de 1,8."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

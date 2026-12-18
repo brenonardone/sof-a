@@ -1,0 +1,176 @@
+{
+ "id": "anand-carlsen-2013-9",
+ "white": "Viswanathan Anand",
+ "black": "Magnus Carlsen",
+ "year": 2013,
+ "event": "WCh 2013",
+ "site": "Chennai IND",
+ "round": "9",
+ "result": "0-1",
+ "why": "Vitória de Magnus Carlsen com as pretas em 28 lances.",
+ "context": "Partida do Campeonato Mundial de 2013 (WCh 2013, partida 9), em Chennai IND.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 28. Nf1, a avaliação foi de +1,1 para -4,1. Confira as ameaças antes de cada lance.",
+  "Em 28... Qe1, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "E25",
+  "name": "Nimzo-Indian Defense: Sämisch Variation",
+  "id": "nimzo-india",
+  "family": "Defesa Nimzo-Índia",
+  "line": "Rubinstein (4.e3)",
+  "depth": 6
+ },
+ "masters": [
+  "anand",
+  "carlsen"
+ ],
+ "plies": 56,
+ "key": [
+  39,
+  53,
+  54,
+  55
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. f3 d5 5. a3 Bxc3+ 6. bxc3 c5 7. cxd5 exd5 8. e3 c4 9. Ne2 Nc6 10. g4 O-O 11. Bg2 Na5 12. O-O Nb3 13. Ra2 b5 14. Ng3 a5 15. g5 Ne8 16. e4 Nxc1 17. Qxc1 Ra6 18. e5 Nc7 19. f4 b4 20. axb4 axb4 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 0,3 ao adversário); a alternativa Nb5 daria vantagem de 2,4 ao adversário. [%cal Ga5b4]} 21. Rxa6 Nxa6 22. f5 b3 23. Qf4 Nc7 24. f6 g6 25. Qh4 Ne8 26. Qh6 b2 27. Rf4 b1=Q+ {Lance forte — xeque, que tira a escolha do adversário, promoção. É o melhor segundo o motor (vantagem de 1,1 ao adversário); a alternativa Qxf6 daria vantagem de 3,3 ao adversário. [%cal Gb2b1]} 28. Nf1 {Erro: a avaliação do motor vai de +1,1 para -4,1. Melhor era Bf1. [%cal Rg3f1,Gg2f1]} Qe1 {Lance forte. É o melhor segundo o motor (vantagem de 4,1 para as pretas); a alternativa Bg4 daria igualdade. [%cal Gb1e1]} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "c5",
+    "O-O"
+   ],
+   "9": [
+    "Be7",
+    "Bf8"
+   ],
+   "11": [
+    "O-O",
+    "dxc4"
+   ],
+   "13": [
+    "Nxd5"
+   ],
+   "15": [
+    "Qc7",
+    "O-O",
+    "b6"
+   ],
+   "17": [
+    "h5",
+    "Bd7"
+   ],
+   "19": [
+    "Na5",
+    "h6"
+   ],
+   "21": [
+    "Rb8",
+    "b5"
+   ],
+   "23": [
+    "b5",
+    "h6"
+   ],
+   "25": [
+    "Rb8",
+    "a5"
+   ],
+   "27": [
+    "h6",
+    "a6"
+   ],
+   "29": [
+    "Nxc1"
+   ],
+   "31": [
+    "Ra6",
+    "Nc7"
+   ],
+   "33": [
+    "Rb8",
+    "g6"
+   ],
+   "35": [
+    "g6",
+    "Rb6",
+    "b4"
+   ],
+   "37": [
+    "g6",
+    "Rb6"
+   ],
+   "41": [
+    "Bxa6"
+   ],
+   "43": [
+    "g6",
+    "bxc3"
+   ],
+   "45": [
+    "Qa5"
+   ],
+   "47": [
+    "gxf6"
+   ],
+   "49": [
+    "Ne6",
+    "Kh8",
+    "Be6"
+   ],
+   "51": [
+    "Bg4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "anand-carlsen-2013-9",
+   "moveNo": 20,
+   "color": "b",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "Nb5",
+    "axb4",
+    "h5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 0,3 ao adversário); a alternativa Nb5 daria vantagem de 2,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "anand-carlsen-2013-9",
+   "moveNo": 27,
+   "color": "b",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "b1=Q+",
+    "Qxf6",
+    "Qd6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário, promoção. É o melhor segundo o motor (vantagem de 1,1 ao adversário); a alternativa Qxf6 daria vantagem de 3,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "anand-carlsen-2013-9",
+   "moveNo": 28,
+   "color": "b",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "Qe1",
+    "Bg4",
+    "Qd1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,1 para as pretas); a alternativa Bg4 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

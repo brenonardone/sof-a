@@ -1,0 +1,162 @@
+{
+ "id": "short-timman-1991",
+ "white": "Nigel D. Short",
+ "black": "Jan H. Timman",
+ "year": 1991,
+ "event": "Tilburg",
+ "site": "Tilburg",
+ "round": "4",
+ "result": "1-0",
+ "why": "Short leva o rei branco de g1 até h6 (Kh2, Kg3, Kf4, Kg5 e Kh6) para dar mate.",
+ "context": "Partida do torneio de Tilburg de 1991.",
+ "lessons": [
+  "Com as peças adversárias presas, o próprio rei pode participar do ataque.",
+  "Casas escuras enfraquecidas em volta do rei são uma porta de entrada."
+ ],
+ "theme": "ataque",
+ "era": "moderna",
+ "level": "intermediario",
+ "group": "famosa",
+ "opening": {
+  "eco": "B04",
+  "name": "Alekhine Defense: Modern Variation, Alburt Variation",
+  "id": "alekhine",
+  "family": "Defesa Alekhine",
+  "line": "Moderna 4...g6",
+  "depth": 12
+ },
+ "masters": [],
+ "plies": 67,
+ "key": [
+  20,
+  60,
+  64,
+  66
+ ],
+ "pgn": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. Nf3 g6 5. Bc4 Nb6 6. Bb3 Bg7 7. Qe2 Nc6 8. O-O O-O 9. h3 a5 10. a4 dxe5 11. dxe5 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa c3 daria vantagem de 1,4 ao adversário. [%cal Gd4e5]} Nd4 12. Nxd4 Qxd4 13. Re1 e6 14. Nd2 Nd5 15. Nf3 Qc5 16. Qe4 Qb4 17. Bc4 Nb6 18. b3 Nxc4 19. bxc4 Re8 20. Rd1 Qc5 21. Qh4 b6 22. Be3 Qc6 23. Bh6 Bh8 24. Rd8 Bb7 25. Rad1 Bg7 26. R8d7 Rf8 27. Bxg7 Kxg7 28. R1d4 Rae8 29. Qf6+ Kg8 30. h4 h5 31. Kh2 {Começa a famosa marcha do rei: ele vai participar do mate. [%cal Gh2g3,Gg3f4,Gf4g5]} Rc8 32. Kg3 Rce8 33. Kf4 {Lance forte. É o melhor segundo o motor (vantagem de 5,2 para as brancas); a alternativa Qf4 daria só vantagem de 2,4. [%cal Gg3f4]} Bc8 34. Kg5 {As pretas abandonaram: Kh6 e Qg7# é imparável.} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "c4",
+    "exd6"
+   ],
+   "8": [
+    "c4",
+    "exd6"
+   ],
+   "10": [
+    "Be2",
+    "Bb5+"
+   ],
+   "12": [
+    "Ng5",
+    "O-O"
+   ],
+   "14": [
+    "a4",
+    "Nc3"
+   ],
+   "16": [
+    "Nbd2"
+   ],
+   "18": [
+    "c3",
+    "a3"
+   ],
+   "26": [
+    "c3",
+    "Qf3"
+   ],
+   "28": [
+    "c3",
+    "Bc4"
+   ],
+   "30": [
+    "c3",
+    "h4"
+   ],
+   "32": [
+    "Qe2",
+    "Qd3"
+   ],
+   "38": [
+    "c3",
+    "Qh4"
+   ],
+   "40": [
+    "Ra3",
+    "Rd4",
+    "Be3"
+   ],
+   "42": [
+    "Qf4"
+   ],
+   "46": [
+    "Rd3",
+    "Ra3"
+   ],
+   "52": [
+    "Qg5"
+   ],
+   "56": [
+    "Qg5",
+    "Kf1"
+   ],
+   "58": [
+    "Qf4",
+    "Qh4"
+   ],
+   "60": [
+    "c3",
+    "Qf4",
+    "Rd1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "short-timman-1991",
+   "moveNo": 11,
+   "color": "w",
+   "q": "Qual lance Short jogou aqui?",
+   "options": [
+    "c3",
+    "dxe5",
+    "Re1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa c3 daria vantagem de 1,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "short-timman-1991",
+   "moveNo": 31,
+   "color": "w",
+   "q": "Qual lance Short jogou aqui?",
+   "options": [
+    "Kh2",
+    "c3",
+    "Qf4"
+   ],
+   "answer": 0,
+   "explain": "Começa a famosa marcha do rei: ele vai participar do mate."
+  },
+  {
+   "type": "position",
+   "game": "short-timman-1991",
+   "moveNo": 33,
+   "color": "w",
+   "q": "Qual lance Short jogou aqui?",
+   "options": [
+    "Qf4",
+    "Kh2",
+    "Kf4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 5,2 para as brancas); a alternativa Qf4 daria só vantagem de 2,4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

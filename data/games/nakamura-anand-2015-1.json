@@ -1,0 +1,242 @@
+{
+ "id": "nakamura-anand-2015-1",
+ "white": "Hikaru Nakamura",
+ "black": "Viswanathan Anand",
+ "year": 2015,
+ "event": "3rd Sinquefield Cup 2015",
+ "site": "Saint Louis USA",
+ "round": "1.2",
+ "result": "1-0",
+ "why": "Vitória de Hikaru Nakamura com as brancas em 43 lances.",
+ "context": "Partida do evento 3rd Sinquefield Cup 2015, rodada 1.2, em Saint Louis USA, 2015.",
+ "lessons": [
+  "Em 26. Bxc4, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "avancado",
+ "group": "jovens",
+ "opening": {
+  "eco": "E05",
+  "name": "Catalan Opening: Open Defense, Classical Line",
+  "id": "catala",
+  "family": "Abertura Catalã",
+  "line": "Aberta (5...Be7)",
+  "depth": 14
+ },
+ "masters": [
+  "anand",
+  "nakamura"
+ ],
+ "plies": 85,
+ "key": [
+  50,
+  80
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. g3 Be7 5. Bg2 O-O 6. O-O dxc4 7. Qc2 a6 8. a4 Bd7 9. Qxc4 Bc6 10. Bg5 Bd5 11. Qc2 Be4 12. Qd1 c5 13. dxc5 Bxc5 14. Qxd8 Rxd8 15. Nbd2 Bc6 16. Nb3 Be7 17. Na5 h6 18. Be3 Nd5 19. Bd2 Nb6 20. Bf4 Nd5 21. Ne5 g5 22. Bd2 Bf6 23. Nd3 b6 24. Nc4 b5 25. Bxd5 bxc4 26. Bxc4 {Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Bxc6 daria vantagem de 1,9 ao adversário. [%cal Gd5c4]} Bxb2 27. Ra2 Bg7 28. Rc1 Be8 29. Nc5 Bf8 30. Bd3 Nc6 31. Be4 Rdc8 32. Kf1 Ra7 33. Nb3 Rac7 34. Rac2 Bd6 35. f4 f5 36. Bd3 Nb8 37. Rxc7 Rxc7 38. Rxc7 Bxc7 39. fxg5 hxg5 40. Nc5 Bd6 41. Nxe6 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,5 para as brancas); a alternativa Nxa6 daria igualdade. [%cal Gc5e6]} Bxa4 42. Nxg5 Bd7 43. Bc3 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bg5",
+    "e3"
+   ],
+   "8": [
+    "Nc3",
+    "Nbd2"
+   ],
+   "10": [
+    "Nc3",
+    "Qd3"
+   ],
+   "12": [
+    "Ne5",
+    "Qa4"
+   ],
+   "14": [
+    "Qxc4",
+    "Ne5"
+   ],
+   "16": [
+    "Bf4",
+    "Ne5"
+   ],
+   "18": [
+    "Be3",
+    "Bf4"
+   ],
+   "20": [
+    "Qd3",
+    "Qc1"
+   ],
+   "22": [
+    "Qc4",
+    "Qc1"
+   ],
+   "24": [
+    "Nbd2",
+    "Bxf6"
+   ],
+   "26": [
+    "Nbd2",
+    "Nc3"
+   ],
+   "28": [
+    "Rc1",
+    "Nc3"
+   ],
+   "30": [
+    "Nc4",
+    "Rfc1",
+    "Rfd1"
+   ],
+   "32": [
+    "Rfc1",
+    "Ne5"
+   ],
+   "34": [
+    "Bf4",
+    "Bc1"
+   ],
+   "36": [
+    "Bd4",
+    "Bf4"
+   ],
+   "38": [
+    "Bc3",
+    "Be3"
+   ],
+   "40": [
+    "Bd2",
+    "Bxb8"
+   ],
+   "42": [
+    "Naxc6",
+    "Nexc6"
+   ],
+   "44": [
+    "Ng4",
+    "Naxc6",
+    "Nexc6"
+   ],
+   "46": [
+    "Nxc6",
+    "Nb3"
+   ],
+   "48": [
+    "axb5",
+    "Ne3"
+   ],
+   "52": [
+    "Ba5",
+    "Rab1"
+   ],
+   "54": [
+    "a5",
+    "Be3"
+   ],
+   "56": [
+    "a5",
+    "Kf1"
+   ],
+   "58": [
+    "Ba5",
+    "Be3"
+   ],
+   "60": [
+    "a5",
+    "h4"
+   ],
+   "62": [
+    "h4",
+    "h3"
+   ],
+   "64": [
+    "Nd3",
+    "Rac2"
+   ],
+   "66": [
+    "Bd3",
+    "a5"
+   ],
+   "68": [
+    "Bd3",
+    "a5",
+    "Be3"
+   ],
+   "70": [
+    "Bg2",
+    "Bh1"
+   ],
+   "72": [
+    "Bc4"
+   ],
+   "74": [
+    "Rb1",
+    "Bc4"
+   ],
+   "76": [
+    "Nc5",
+    "Nd4"
+   ],
+   "78": [
+    "Bc4",
+    "a5"
+   ],
+   "82": [
+    "Bxg5",
+    "Bxf5"
+   ],
+   "84": [
+    "Bc4+",
+    "Nf3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "nakamura-anand-2015-1",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Nakamura jogou aqui?",
+   "options": [
+    "Bxc6",
+    "Bxg5",
+    "Bxc4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Bxc6 daria vantagem de 1,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "nakamura-anand-2015-1",
+   "moveNo": 41,
+   "color": "w",
+   "q": "Qual lance Nakamura jogou aqui?",
+   "options": [
+    "Nxe6",
+    "Nxa6",
+    "Be3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,5 para as brancas); a alternativa Nxa6 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "nakamura-anand-2015-1",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Nakamura jogou aqui?",
+   "options": [
+    "a5",
+    "Be3",
+    "Rc1"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Nakamura jogou Rc1."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

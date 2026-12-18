@@ -1,0 +1,160 @@
+{
+ "id": "capablanca-marshall-1918",
+ "white": "José Raúl Capablanca",
+ "black": "Frank James Marshall",
+ "year": 1918,
+ "event": "New York",
+ "site": "New York",
+ "round": null,
+ "result": "1-0",
+ "why": "Capablanca aceita o gambito, sofre um ataque forte e se defende com precisão até vencer.",
+ "context": "Partida do torneio de Nova York de 1918. Marshall estreou aqui o seu gambito na Ruy López, preparado há anos segundo os relatos.",
+ "lessons": [
+  "Aceitar um gambito exige saber se defender: troque as peças atacantes.",
+  "Uma defesa sólida transforma a vantagem material em vitória."
+ ],
+ "theme": "defesa",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "C89",
+  "name": "Ruy Lopez: Marshall Attack, Original Marshall Attack",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Ataque Marshall",
+  "depth": 21
+ },
+ "masters": [
+  "capablanca"
+ ],
+ "plies": 71,
+ "key": [
+  20,
+  44,
+  66
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d5 9. exd5 Nxd5 10. Nxe5 Nxe5 11. Rxe5 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa Qh5 daria vantagem de 4,0 ao adversário. [%cal Ge1e5]} Nf6 12. Re1 Bd6 13. h3 Ng4 14. Qf3 Qh4 15. d4 Nxf2 16. Re2 Bg4 17. hxg4 Bh2+ 18. Kf1 Bg3 19. Rxf2 Qh1+ 20. Ke2 Bxf2 21. Bd2 Bh4 22. Qh3 Rae8+ 23. Kd3 {Lance forte. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Be6 daria vantagem de 4,3 ao adversário. [%cal Ge2d3]} Qf1+ 24. Kc2 Bf2 25. Qf3 Qg1 26. Bd5 c5 27. dxc5 Bxc5 28. b4 Bd6 29. a4 a5 30. axb5 axb4 31. Ra6 bxc3 32. Nxc3 Bb4 33. b6 Bxc3 34. Bxc3 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 5,0 para as brancas); a alternativa Qxc3 daria só vantagem de 1,8. [%cal Gd2c3]} h6 35. b7 Re3 36. Bxf7+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bc4",
+    "Bxc6"
+   ],
+   "8": [
+    "d3",
+    "Nc3"
+   ],
+   "10": [
+    "d3",
+    "Qe2"
+   ],
+   "14": [
+    "h3",
+    "a4"
+   ],
+   "16": [
+    "d4",
+    "d3"
+   ],
+   "18": [
+    "h3",
+    "d4"
+   ],
+   "22": [
+    "d4",
+    "h3"
+   ],
+   "24": [
+    "d4",
+    "d3"
+   ],
+   "28": [
+    "d3",
+    "Re4"
+   ],
+   "30": [
+    "Qxf2",
+    "Re3"
+   ],
+   "36": [
+    "Re3"
+   ],
+   "40": [
+    "Kd2"
+   ],
+   "42": [
+    "Bd5",
+    "Kd3"
+   ],
+   "48": [
+    "a4",
+    "Bd5"
+   ],
+   "50": [
+    "a4",
+    "a3"
+   ],
+   "54": [
+    "a4"
+   ],
+   "56": [
+    "Kb2"
+   ],
+   "60": [
+    "cxb4",
+    "Ra4",
+    "Ra2"
+   ],
+   "62": [
+    "Bxc3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "capablanca-marshall-1918",
+   "moveNo": 11,
+   "color": "w",
+   "q": "Qual lance Capablanca jogou aqui?",
+   "options": [
+    "Qh5",
+    "d4",
+    "Rxe5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa Qh5 daria vantagem de 4,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "capablanca-marshall-1918",
+   "moveNo": 23,
+   "color": "w",
+   "q": "Qual lance Capablanca jogou aqui?",
+   "options": [
+    "Kd3",
+    "Be6",
+    "Be3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Be6 daria vantagem de 4,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "capablanca-marshall-1918",
+   "moveNo": 34,
+   "color": "w",
+   "q": "Qual lance Capablanca jogou aqui?",
+   "options": [
+    "Bxc3",
+    "Qxc3",
+    "Kxc3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 5,0 para as brancas); a alternativa Qxc3 daria só vantagem de 1,8."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

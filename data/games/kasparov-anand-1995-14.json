@@ -1,0 +1,222 @@
+{
+ "id": "kasparov-anand-1995-14",
+ "white": "Garry Kasparov",
+ "black": "Viswanathan Anand",
+ "year": 1995,
+ "event": "PCA-World Championship",
+ "site": "New York",
+ "round": "14",
+ "result": "1-0",
+ "why": "Vitória de Garry Kasparov com as brancas em 41 lances.",
+ "context": "Partida do Campeonato Mundial de 1995 (PCA-World Championship, partida 14), em New York.",
+ "lessons": [
+  "Em 39. Nxg4, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "B01",
+  "name": "Scandinavian Defense: Main Line, Mieses Variation",
+  "id": "escandinava",
+  "family": "Defesa Escandinava",
+  "line": "Principal (3...Qa5)",
+  "depth": 10
+ },
+ "masters": [
+  "anand",
+  "kasparov"
+ ],
+ "plies": 81,
+ "key": [
+  56,
+  76
+ ],
+ "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Ne5 Be6 7. Bd3 Nbd7 8. f4 g6 9. O-O Bg7 10. Kh1 Bf5 11. Bc4 e6 12. Be2 h5 13. Be3 Rd8 14. Bg1 O-O 15. Bf3 Nd5 16. Nxd5 exd5 17. Bf2 Qc7 18. Rc1 f6 19. Nd3 Rfe8 20. b3 Nb6 21. a4 Nc8 22. c4 Qf7 23. a5 Bf8 24. cxd5 cxd5 25. Bh4 Nd6 26. a6 b6 27. Ne5 Qe6 28. g4 hxg4 29. Nxg4 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 0,5 ao adversário); a alternativa Bxg4 daria vantagem de 2,6 ao adversário. [%cal Ge5g4]} Bg7 30. Rc7 Ne4 31. Ne3 Bh3 32. Rg1 g5 33. Bg4 Bxg4 34. Qxg4 Qxg4 35. Rxg4 Nd6 36. Bf2 Nb5 37. Rb7 Re4 38. f5 Rxg4 39. Nxg4 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,5 para as brancas); a alternativa Nf1 daria vantagem de 3,9 ao adversário. [%cal Ge3g4]} Rc8 40. Rd7 Rc2 41. Rxd5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nf3",
+    "a3"
+   ],
+   "8": [
+    "Bd2",
+    "a3"
+   ],
+   "10": [
+    "Bc4",
+    "Bd3",
+    "Bd2"
+   ],
+   "12": [
+    "Bc4",
+    "Nc4"
+   ],
+   "14": [
+    "Qe2",
+    "Nxd7"
+   ],
+   "16": [
+    "a4",
+    "Qe2"
+   ],
+   "18": [
+    "Qe1",
+    "a4",
+    "Qe2"
+   ],
+   "20": [
+    "Bxf5",
+    "Be3"
+   ],
+   "22": [
+    "Qe2",
+    "h3",
+    "a4"
+   ],
+   "24": [
+    "Bf3",
+    "h3"
+   ],
+   "26": [
+    "h3",
+    "Qc1",
+    "Bd3"
+   ],
+   "28": [
+    "Bd3",
+    "Qc1",
+    "a4"
+   ],
+   "30": [
+    "Bxd5"
+   ],
+   "32": [
+    "h3",
+    "c3",
+    "g4"
+   ],
+   "34": [
+    "a4",
+    "Re1",
+    "h3"
+   ],
+   "36": [
+    "Nxd7",
+    "g4"
+   ],
+   "38": [
+    "a4",
+    "h3"
+   ],
+   "40": [
+    "c4",
+    "Qd2"
+   ],
+   "42": [
+    "h3",
+    "Re1"
+   ],
+   "44": [
+    "c5",
+    "Nb4"
+   ],
+   "46": [
+    "a6",
+    "Kg1",
+    "h3"
+   ],
+   "48": [
+    "Re1",
+    "Nc5",
+    "Kg1"
+   ],
+   "50": [
+    "Ne5",
+    "Nc5"
+   ],
+   "54": [
+    "Re1"
+   ],
+   "60": [
+    "Rxa7"
+   ],
+   "62": [
+    "Bg4"
+   ],
+   "64": [
+    "Be1",
+    "fxg5"
+   ],
+   "68": [
+    "Nxg4"
+   ],
+   "70": [
+    "Bxg5",
+    "Nf1"
+   ],
+   "74": [
+    "Kg2",
+    "Nf5",
+    "h4"
+   ],
+   "78": [
+    "h4",
+    "Kg2",
+    "Ne3"
+   ],
+   "80": [
+    "Rd8+",
+    "Kg2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kasparov-anand-1995-14",
+   "moveNo": 29,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Bxg4",
+    "Nxg4",
+    "Bxf6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 0,5 ao adversário); a alternativa Bxg4 daria vantagem de 2,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-anand-1995-14",
+   "moveNo": 39,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Nf1",
+    "Nxg4",
+    "Nd1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,5 para as brancas); a alternativa Nf1 daria vantagem de 3,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-anand-1995-14",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "h3",
+    "Ne5",
+    "Nf2"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Kasparov jogou Ne5."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

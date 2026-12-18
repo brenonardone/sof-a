@@ -1,0 +1,3948 @@
+[
+ {
+  "id": "alekhine-capablanca-1927",
+  "white": "Alexander Alekhine",
+  "black": "José Raúl Capablanca",
+  "year": 1927,
+  "event": "World Championship 13th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "alekhine",
+   "capablanca"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "gambito-da-dama-recusado",
+   "family": "Gambito da Dama Recusado",
+   "name": "Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack",
+   "eco": "D64"
+  },
+  "why": "Alekhine vence com técnica posicional, o estilo de Capablanca."
+ },
+ {
+  "id": "alekhine-euwe-1935-27",
+  "white": "Alexander Alekhine",
+  "black": "Max Euwe",
+  "year": 1935,
+  "event": "World Championship 16th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "alekhine"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "vienense",
+   "family": "Abertura Vienense",
+   "name": "Vienna Game: Stanley Variation, Alekhine Variation",
+   "eco": "C27"
+  },
+  "why": "Vitória de Alexander Alekhine com as brancas em 41 lances."
+ },
+ {
+  "id": "alekhine-nimzowitsch-1930",
+  "white": "Alexander Alekhine",
+  "black": "Aaron Nimzowitsch",
+  "year": 1930,
+  "event": "San Remo",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [
+   "alekhine"
+  ],
+  "plies": 63,
+  "opening": {
+   "id": "francesa",
+   "family": "Defesa Francesa",
+   "name": "French Defense: Winawer Variation, Bogoljubow Variation",
+   "eco": "C17"
+  },
+  "why": "Alekhine forma uma bateria de torres e dama na coluna c e as pretas ficam paralisadas."
+ },
+ {
+  "id": "anand-carlsen-2013-6",
+  "white": "Viswanathan Anand",
+  "black": "Magnus Carlsen",
+  "year": 2013,
+  "event": "WCh 2013",
+  "result": "0-1",
+  "theme": "final",
+  "era": "atual",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "anand",
+   "carlsen"
+  ],
+  "plies": 134,
+  "opening": {
+   "id": "defesa-berlim",
+   "family": "Defesa Berlim",
+   "name": "Ruy Lopez: Berlin Defense, Anti-Berlin Variation",
+   "eco": "C65"
+  },
+  "why": "Carlsen vence outro final de torres, aproveitando um erro de Anand perto do fim."
+ },
+ {
+  "id": "anand-carlsen-2013-9",
+  "white": "Viswanathan Anand",
+  "black": "Magnus Carlsen",
+  "year": 2013,
+  "event": "WCh 2013",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "anand",
+   "carlsen"
+  ],
+  "plies": 56,
+  "opening": {
+   "id": "nimzo-india",
+   "family": "Defesa Nimzo-Índia",
+   "name": "Nimzo-Indian Defense: Sämisch Variation",
+   "eco": "E25"
+  },
+  "why": "Vitória de Magnus Carlsen com as pretas em 28 lances."
+ },
+ {
+  "id": "anand-topalov-2010",
+  "white": "Viswanathan Anand",
+  "black": "Veselin Topalov",
+  "year": 2010,
+  "event": "WCh",
+  "result": "1-0",
+  "theme": "final",
+  "era": "atual",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "anand"
+  ],
+  "plies": 85,
+  "opening": {
+   "id": "catala",
+   "family": "Abertura Catalã",
+   "name": "Catalan Opening: Open Defense",
+   "eco": "E04"
+  },
+  "why": "Anand vence com as brancas uma Catalã e empata o match."
+ },
+ {
+  "id": "anderssen-dufresne-1852",
+  "white": "Adolf Anderssen",
+  "black": "Jean Dufresne",
+  "year": 1852,
+  "event": "Berlin 'Evergreen'",
+  "result": "1-0",
+  "theme": "combinacao",
+  "era": "romantica",
+  "level": "iniciante",
+  "group": "famosa",
+  "masters": [],
+  "plies": 47,
+  "opening": {
+   "id": "gambito-evans",
+   "family": "Gambito Evans",
+   "name": "Italian Game: Evans Gambit, Dufresne Defense",
+   "eco": "C52"
+  },
+  "why": "Um Gambito Evans que termina numa das combinações mais bonitas do século XIX."
+ },
+ {
+  "id": "anderssen-kieseritzky-1851",
+  "white": "Adolf Anderssen",
+  "black": "Lionel Kieseritzky",
+  "year": 1851,
+  "event": "London 'Immortal game'",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "romantica",
+  "level": "iniciante",
+  "group": "famosa",
+  "masters": [],
+  "plies": 45,
+  "opening": {
+   "name": "King's Gambit Accepted: Bishop's Gambit, Bryan Countergambit",
+   "eco": "C33"
+  },
+  "why": "Anderssen entrega um bispo, as duas torres e a dama para dar mate com as peças menores."
+ },
+ {
+  "id": "aronian-anand-2013",
+  "white": "Levon Aronian",
+  "black": "Viswanathan Anand",
+  "year": 2013,
+  "event": "75th Tata Steel GpA",
+  "result": "0-1",
+  "theme": "sacrificio",
+  "era": "atual",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "anand"
+  ],
+  "plies": 46,
+  "opening": {
+   "id": "semi-eslava",
+   "family": "Defesa Semi-Eslava",
+   "name": "Semi-Slav Defense: Chigorin Defense",
+   "eco": "D46"
+  },
+  "why": "Anand sacrifica peças e torre numa Semi-Eslava e vence em 23 lances."
+ },
+ {
+  "id": "averbakh-kotov-1953",
+  "white": "Yuri L. Averbakh",
+  "black": "Alexander Kotov",
+  "year": 1953,
+  "event": "Candidats Tournament",
+  "result": "0-1",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 102,
+  "opening": {
+   "id": "velha-india",
+   "family": "Defesa Índia Antiga",
+   "name": "Old Indian Defense: Normal Variation",
+   "eco": "A55"
+  },
+  "why": "Kotov sacrifica a dama em h3 e dá mate com torres e cavalo."
+ },
+ {
+  "id": "bogoljubow-alekhine-1922",
+  "white": "Efim Bogoljubow",
+  "black": "Alexander Alekhine",
+  "year": 1922,
+  "event": "Hastings",
+  "result": "0-1",
+  "theme": "combinacao",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "alekhine"
+  ],
+  "plies": 106,
+  "opening": {
+   "id": "holandesa",
+   "family": "Defesa Holandesa",
+   "name": "Dutch Defense: Nimzo-Dutch Variation",
+   "eco": "A90"
+  },
+  "why": "Alekhine sacrifica material e promove um peão numa combinação muito longa."
+ },
+ {
+  "id": "bogoljubow-alekhine-1929-22",
+  "white": "Efim Bogoljubow",
+  "black": "Alexander Alekhine",
+  "year": 1929,
+  "event": "World Championship 14th",
+  "result": "0-1",
+  "theme": "final",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "alekhine"
+  ],
+  "plies": 78,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Morphy Defense, Modern Steinitz Defense, Fianchetto Variation",
+   "eco": "C76"
+  },
+  "why": "Vitória de Alexander Alekhine com as pretas em 39 lances."
+ },
+ {
+  "id": "bogoljubow-alekhine-1934-25",
+  "white": "Efim Bogoljubow",
+  "black": "Alexander Alekhine",
+  "year": 1934,
+  "event": "World Championship 15th",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "alekhine"
+  ],
+  "plies": 88,
+  "opening": {
+   "name": "Slav Defense: Modern Line",
+   "eco": "D11"
+  },
+  "why": "Vitória de Alexander Alekhine com as pretas em 44 lances."
+ },
+ {
+  "id": "botvinnik-bronstein-1951-23",
+  "white": "Mikhail Botvinnik",
+  "black": "David I. Bronstein",
+  "year": 1951,
+  "event": "World Championship 19th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "botvinnik"
+  ],
+  "plies": 113,
+  "opening": {
+   "name": "King's Indian Defense: Fianchetto Variation, Immediate Fianchetto",
+   "eco": "E60"
+  },
+  "why": "Vitória de Mikhail Botvinnik com as brancas em 57 lances."
+ },
+ {
+  "id": "botvinnik-capablanca-1938",
+  "white": "Mikhail Botvinnik",
+  "black": "José Raúl Capablanca",
+  "year": 1938,
+  "event": "AVRO",
+  "result": "1-0",
+  "theme": "combinacao",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "botvinnik",
+   "capablanca"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "nimzo-india",
+   "family": "Defesa Nimzo-Índia",
+   "name": "Nimzo-Indian Defense: Rubinstein System",
+   "eco": "E40"
+  },
+  "why": "O sacrifício 30.Ba3 desvia a dama preta e permite a combinação Nh5+ com o peão de e7."
+ },
+ {
+  "id": "botvinnik-portisch-1968",
+  "white": "Mikhail Botvinnik",
+  "black": "Lajos Portisch",
+  "year": 1968,
+  "event": "Monte Carlo",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [
+   "botvinnik"
+  ],
+  "plies": 51,
+  "opening": {
+   "name": "English Opening: King's English Variation, Two Knights Variation, Reversed Dragon",
+   "eco": "A22"
+  },
+  "why": "Botvinnik sacrifica as duas torres e entra com a dama no rei preto."
+ },
+ {
+  "id": "botvinnik-smyslov-1954",
+  "white": "Mikhail Botvinnik",
+  "black": "Vasily Smyslov",
+  "year": 1954,
+  "event": "World Championship 20th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "botvinnik",
+   "smyslov"
+  ],
+  "plies": 59,
+  "opening": {
+   "id": "nimzo-india",
+   "family": "Defesa Nimzo-Índia",
+   "name": "Nimzo-Indian Defense: St. Petersburg Variation, Fischer Variation",
+   "eco": "E45"
+  },
+  "why": "Botvinnik vence com um ataque bem preparado."
+ },
+ {
+  "id": "botvinnik-smyslov-1958-22",
+  "white": "Mikhail Botvinnik",
+  "black": "Vasily Smyslov",
+  "year": 1958,
+  "event": "World Championship 22th",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "botvinnik",
+   "smyslov"
+  ],
+  "plies": 76,
+  "opening": {
+   "id": "holandesa",
+   "family": "Defesa Holandesa",
+   "name": "Dutch Defense: Stonewall Variation",
+   "eco": "A95"
+  },
+  "why": "Vitória de Vasily Smyslov com as pretas em 38 lances."
+ },
+ {
+  "id": "botvinnik-tal-1960-6",
+  "white": "Mikhail Botvinnik",
+  "black": "Mikhail Tal",
+  "year": 1960,
+  "event": "World Championship 23th",
+  "result": "0-1",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "botvinnik",
+   "tal"
+  ],
+  "plies": 92,
+  "opening": {
+   "id": "india-do-rei",
+   "family": "Defesa Índia do Rei",
+   "name": "King's Indian Defense: Fianchetto Variation, Classical Main Line",
+   "eco": "E69"
+  },
+  "why": "O sacrifício de cavalo 21...Nf4 é um dos lances mais discutidos da história do xadrez."
+ },
+ {
+  "id": "botvinnik-tal-1961-21",
+  "white": "Mikhail Botvinnik",
+  "black": "Mikhail Tal",
+  "year": 1961,
+  "event": "World Championship 24th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "botvinnik",
+   "tal"
+  ],
+  "plies": 65,
+  "opening": {
+   "id": "india-do-rei",
+   "family": "Defesa Índia do Rei",
+   "name": "King's Indian Defense: Sämisch Variation",
+   "eco": "E80"
+  },
+  "why": "Vitória de Mikhail Botvinnik com as brancas em 33 lances."
+ },
+ {
+  "id": "bronstein-ljubojevic-1973",
+  "white": "David I. Bronstein",
+  "black": "Ljubomir Ljubojevic",
+  "year": 1973,
+  "event": "Petropolis Interzonal",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 81,
+  "opening": {
+   "id": "alekhine",
+   "family": "Defesa Alekhine",
+   "name": "Alekhine Defense: Four Pawns Attack",
+   "eco": "B03"
+  },
+  "why": "Bronstein vence com uma combinação conhecida contra a Alekhine."
+ },
+ {
+  "id": "byrne-fischer-1956",
+  "white": "Donald Byrne",
+  "black": "Bobby Fischer",
+  "year": 1956,
+  "event": "New York Rosenwald",
+  "result": "0-1",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "iniciante",
+  "group": "famosa",
+  "masters": [
+   "fischer"
+  ],
+  "plies": 82,
+  "opening": {
+   "name": "English Opening: Anglo-Indian Defense, King's Indian Formation",
+   "eco": "A15"
+  },
+  "why": "Fischer entrega a dama (17...Be6) e recebe em troca uma avalanche de peças que dão mate."
+ },
+ {
+  "id": "capablanca-alekhine-1927",
+  "white": "José Raúl Capablanca",
+  "black": "Alexander Alekhine",
+  "year": 1927,
+  "event": "World Championship 13th",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "alekhine",
+   "capablanca"
+  ],
+  "plies": 86,
+  "opening": {
+   "id": "francesa",
+   "family": "Defesa Francesa",
+   "name": "French Defense: Winawer Variation, Delayed Exchange Variation",
+   "eco": "C15"
+  },
+  "why": "Alekhine vence a primeira partida do match, com as pretas."
+ },
+ {
+  "id": "capablanca-alekhine-1927-21",
+  "white": "José Raúl Capablanca",
+  "black": "Alexander Alekhine",
+  "year": 1927,
+  "event": "World Championship 13th",
+  "result": "0-1",
+  "theme": "sacrificio",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "alekhine",
+   "capablanca"
+  ],
+  "plies": 64,
+  "opening": {
+   "id": "gambito-da-dama-recusado",
+   "family": "Gambito da Dama Recusado",
+   "name": "Queen's Gambit Declined: Orthodox Defense, Henneberger Variation",
+   "eco": "D63"
+  },
+  "why": "Vitória de Alexander Alekhine com as pretas em 32 lances."
+ },
+ {
+  "id": "capablanca-marshall-1918",
+  "white": "José Raúl Capablanca",
+  "black": "Frank James Marshall",
+  "year": 1918,
+  "event": "New York",
+  "result": "1-0",
+  "theme": "defesa",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "capablanca"
+  ],
+  "plies": 71,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Marshall Attack, Original Marshall Attack",
+   "eco": "C89"
+  },
+  "why": "Capablanca aceita o gambito, sofre um ataque forte e se defende com precisão até vencer."
+ },
+ {
+  "id": "capablanca-tartakower-1924",
+  "white": "José Raúl Capablanca",
+  "black": "Saviely Tartakower",
+  "year": 1924,
+  "event": "New York",
+  "result": "1-0",
+  "theme": "final",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "capablanca"
+  ],
+  "plies": 103,
+  "opening": {
+   "name": "Horwitz Defense",
+   "eco": "A40"
+  },
+  "why": "Um final de torres famoso: Capablanca entrega peões para ativar o rei."
+ },
+ {
+  "id": "carlsen-anand-2013-5",
+  "white": "Magnus Carlsen",
+  "black": "Viswanathan Anand",
+  "year": 2013,
+  "event": "WCh 2013",
+  "result": "1-0",
+  "theme": "final",
+  "era": "atual",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "anand",
+   "carlsen"
+  ],
+  "plies": 115,
+  "opening": {
+   "name": "Semi-Slav Defense: Marshall Gambit, Forgotten Variation",
+   "eco": "D31"
+  },
+  "why": "Foi a primeira vitória de Carlsen no match: ele ganha um final de torres aparentemente igual."
+ },
+ {
+  "id": "carlsen-anand-2014-11",
+  "white": "Magnus Carlsen",
+  "black": "Viswanathan Anand",
+  "year": 2014,
+  "event": "WCh 2014",
+  "result": "1-0",
+  "theme": "final",
+  "era": "atual",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "anand",
+   "carlsen"
+  ],
+  "plies": 89,
+  "opening": {
+   "id": "defesa-berlim",
+   "family": "Defesa Berlim",
+   "name": "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense",
+   "eco": "C67"
+  },
+  "why": "Vitória de Magnus Carlsen com as brancas em 45 lances."
+ },
+ {
+  "id": "carlsen-ernst-2004",
+  "white": "Magnus Carlsen",
+  "black": "Sipke Ernst",
+  "year": 2004,
+  "event": "GMC",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "moderna",
+  "level": "iniciante",
+  "group": "famosa",
+  "masters": [
+   "carlsen"
+  ],
+  "plies": 57,
+  "opening": {
+   "id": "caro-kann",
+   "family": "Defesa Caro-Kann",
+   "name": "Caro-Kann Defense: Classical Variation, Spassky Variation",
+   "eco": "B19"
+  },
+  "why": "Carlsen sacrifica cavalo, bispo e torre contra a Caro-Kann e dá mate."
+ },
+ {
+  "id": "carlsen-karjakin-2016-10",
+  "white": "Magnus Carlsen",
+  "black": "Sergey Karjakin",
+  "year": 2016,
+  "event": "WCh 2016",
+  "result": "1-0",
+  "theme": "final",
+  "era": "atual",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "carlsen"
+  ],
+  "plies": 149,
+  "opening": {
+   "id": "defesa-berlim",
+   "family": "Defesa Berlim",
+   "name": "Ruy Lopez: Berlin Defense, Anti-Berlin Variation",
+   "eco": "C65"
+  },
+  "why": "Carlsen empata o match com esta vitória, depois de perder a oitava partida."
+ },
+ {
+  "id": "carlsen-karjakin-2016-8",
+  "white": "Magnus Carlsen",
+  "black": "Sergey Karjakin",
+  "year": 2016,
+  "event": "WCh 2016",
+  "result": "0-1",
+  "theme": "final",
+  "era": "atual",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "carlsen"
+  ],
+  "plies": 104,
+  "opening": {
+   "id": "colle",
+   "family": "Sistema Colle",
+   "name": "Rubinstein Opening",
+   "eco": "D05"
+  },
+  "why": "Vitória de Sergey Karjakin com as pretas em 52 lances."
+ },
+ {
+  "id": "caruana-carlsen-2014",
+  "white": "Fabiano Caruana",
+  "black": "Magnus Carlsen",
+  "year": 2014,
+  "event": "Vugar Gashimov Mem 2014",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "carlsen",
+   "caruana"
+  ],
+  "plies": 105,
+  "opening": {
+   "id": "defesa-berlim",
+   "family": "Defesa Berlim",
+   "name": "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense",
+   "eco": "C67"
+  },
+  "why": "Caruana vence Carlsen, então campeão mundial."
+ },
+ {
+  "id": "caruana-gukesh-2022-8",
+  "white": "Fabiano Caruana",
+  "black": "Gukesh Dommaraju",
+  "year": 2022,
+  "event": "44th Olympiad 2022",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "jovens",
+  "masters": [
+   "caruana",
+   "gukesh"
+  ],
+  "plies": 90,
+  "opening": {
+   "id": "siciliana-rossolimo",
+   "family": "Siciliana Rossolimo (3.Bb5)",
+   "name": "Sicilian Defense: Nyezhmetdinov-Rossolimo Attack, Fianchetto Variation",
+   "eco": "B31"
+  },
+  "why": "Vitória de Gukesh Dommaraju com as pretas em 45 lances."
+ },
+ {
+  "id": "chiburdanidze-ljubojevic-1987",
+  "white": "Maia Chiburdanidze",
+  "black": "Ljubomir Ljubojevic",
+  "year": 1987,
+  "event": "Bilbao",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mulheres",
+  "masters": [],
+  "plies": 83,
+  "opening": {
+   "id": "anti-siciliana",
+   "family": "Anti-Sicilianas (com as brancas)",
+   "name": "Sicilian Defense: Moscow Variation, Haag Gambit",
+   "eco": "B52"
+  },
+  "why": "Vitória de Maia Chiburdanidze com as brancas em 42 lances."
+ },
+ {
+  "id": "chigorin-steinitz-1889",
+  "white": "Mikhail Chigorin",
+  "black": "Wilhelm Steinitz",
+  "year": 1889,
+  "event": "World Championship 2nd",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "steinitz"
+  ],
+  "plies": 115,
+  "opening": {
+   "id": "gambito-evans",
+   "family": "Gambito Evans",
+   "name": "Italian Game: Evans Gambit, Slow Variation",
+   "eco": "C52"
+  },
+  "why": "Chigorin vence com ataque, o estilo pelo qual era famoso."
+ },
+ {
+  "id": "chigorin-steinitz-1892-23",
+  "white": "Mikhail Chigorin",
+  "black": "Wilhelm Steinitz",
+  "year": 1892,
+  "event": "World Championship 4th",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "steinitz"
+  ],
+  "plies": 64,
+  "opening": {
+   "name": "King's Gambit Accepted: Schallopp Defense",
+   "eco": "C34"
+  },
+  "why": "Vitória de Wilhelm Steinitz com as pretas em 32 lances."
+ },
+ {
+  "id": "deepblue-kasparov-1996-1",
+  "white": "Deep Blue (computador)",
+  "black": "Garry Kasparov",
+  "year": 1996,
+  "event": "Philadelphia m",
+  "result": "1-0",
+  "theme": "maquina",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "kasparov"
+  ],
+  "plies": 73,
+  "opening": {
+   "id": "siciliana-alapin",
+   "family": "Siciliana Alapin (2.c3)",
+   "name": "Sicilian Defense: Alapin Variation, Barmen Defense, Modern Line",
+   "eco": "B22"
+  },
+  "why": "Foi a primeira vitória de um computador sobre um campeão mundial numa partida com ritmo de torneio. Kasparov venceu o match."
+ },
+ {
+  "id": "deepblue-kasparov-1997-2",
+  "white": "Deep Blue (computador)",
+  "black": "Garry Kasparov",
+  "year": 1997,
+  "event": "New York man vs machine",
+  "result": "1-0",
+  "theme": "maquina",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "kasparov"
+  ],
+  "plies": 90,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Closed, Smyslov Defense",
+   "eco": "C93"
+  },
+  "why": "O Deep Blue joga de forma posicional e Kasparov abandona numa posição que, depois, se viu que poderia ser empatada."
+ },
+ {
+  "id": "deepblue-kasparov-1997-6",
+  "white": "Deep Blue (computador)",
+  "black": "Garry Kasparov",
+  "year": 1997,
+  "event": "New York man vs machine",
+  "result": "1-0",
+  "theme": "maquina",
+  "era": "moderna",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [
+   "kasparov"
+  ],
+  "plies": 37,
+  "opening": {
+   "id": "caro-kann",
+   "family": "Defesa Caro-Kann",
+   "name": "Caro-Kann Defense: Karpov Variation, Modern Variation",
+   "eco": "B17"
+  },
+  "why": "Kasparov erra na abertura de uma Caro-Kann e o Deep Blue sacrifica o cavalo em e6 para atacar o rei."
+ },
+ {
+  "id": "ding-liren-aronian-2013-1",
+  "white": "Ding Liren",
+  "black": "Levon Aronian",
+  "year": 2013,
+  "event": "Alekhine Mem",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "jovens",
+  "masters": [
+   "ding-liren"
+  ],
+  "plies": 91,
+  "opening": {
+   "id": "eslava",
+   "family": "Defesa Eslava",
+   "name": "Semi-Slav Defense: Accelerated Meran Variation",
+   "eco": "D45"
+  },
+  "why": "Vitória de Ding Liren com as brancas em 46 lances."
+ },
+ {
+  "id": "erigaisi-dominguez-perez-2022-11",
+  "white": "Arjun Erigaisi",
+  "black": "L. Dominguez Perez",
+  "year": 2022,
+  "event": "44th Olympiad 2022",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "jovens",
+  "masters": [],
+  "plies": 97,
+  "opening": {
+   "id": "nimzo-india",
+   "family": "Defesa Nimzo-Índia",
+   "name": "Nimzo-Indian Defense: Kmoch Variation",
+   "eco": "E20"
+  },
+  "why": "Vitória de Arjun Erigaisi com as brancas em 49 lances."
+ },
+ {
+  "id": "euwe-alekhine-1935-26",
+  "white": "Max Euwe",
+  "black": "Alexander Alekhine",
+  "year": 1935,
+  "event": "World Championship 16th",
+  "result": "1-0",
+  "theme": "combinacao",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "alekhine"
+  ],
+  "plies": 93,
+  "opening": {
+   "name": "Dutch Defense: Nimzo-Dutch Variation, Alekhine Variation",
+   "eco": "A90"
+  },
+  "why": "É chamada de \"Pérola de Zandvoort\": Euwe vence uma partida tática contra o campeão."
+ },
+ {
+  "id": "euwe-alekhine-1937-25",
+  "white": "Max Euwe",
+  "black": "Alexander Alekhine",
+  "year": 1937,
+  "event": "World Championship 17th",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "alekhine"
+  ],
+  "plies": 86,
+  "opening": {
+   "id": "nimzo-india",
+   "family": "Defesa Nimzo-Índia",
+   "name": "Nimzo-Indian Defense: Reshevsky Variation",
+   "eco": "E46"
+  },
+  "why": "Vitória de Alexander Alekhine com as pretas em 43 lances."
+ },
+ {
+  "id": "fier-wang-yue-2011-1",
+  "white": "Alexandr Fier",
+  "black": "Wang Yue",
+  "year": 2011,
+  "event": "FIDE World Cup 2011",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "brasileiros",
+  "masters": [
+   "alexandr-fier"
+  ],
+  "plies": 93,
+  "opening": {
+   "id": "eslava",
+   "family": "Defesa Eslava",
+   "name": "Slav Defense: Czech Variation, Wiesbaden Variation",
+   "eco": "D17"
+  },
+  "why": "Vitória de Alexandr Fier com as brancas em 47 lances."
+ },
+ {
+  "id": "firouzja-giri-2020-5",
+  "white": "Alireza Firouzja",
+  "black": "A. Giri",
+  "year": 2020,
+  "event": "82nd Tata Steel GpA",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "jovens",
+  "masters": [],
+  "plies": 101,
+  "opening": {
+   "name": "Queen's Gambit Declined: Charousek Variation",
+   "eco": "D31"
+  },
+  "why": "Vitória de Alireza Firouzja com as brancas em 51 lances."
+ },
+ {
+  "id": "fischer-benko-1963",
+  "white": "Bobby Fischer",
+  "black": "Pal C. Benko",
+  "year": 1963,
+  "event": "USA-ch",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "posguerra",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [
+   "fischer"
+  ],
+  "plies": 41,
+  "opening": {
+   "id": "ataque-austriaco",
+   "family": "Pirc: Ataque Austríaco (com as brancas)",
+   "name": "Pirc Defense: Austrian Attack, Weiss Variation",
+   "eco": "B09"
+  },
+  "why": "O lance 19.Rf6!! de Fischer cria ameaças impossíveis de parar no roque preto."
+ },
+ {
+  "id": "fischer-myagmarsuren-1967",
+  "white": "Bobby Fischer",
+  "black": "Lhamsuren Myagmarsuren",
+  "year": 1967,
+  "event": "Sousse Interzonal+",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "posguerra",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [
+   "fischer"
+  ],
+  "plies": 61,
+  "opening": {
+   "id": "ataque-indio-do-rei",
+   "family": "Ataque Índio do Rei",
+   "name": "French Defense: King's Indian Attack",
+   "eco": "C00"
+  },
+  "why": "Fischer usa o Ataque Índio do Rei e vence com um ataque direto no roque."
+ },
+ {
+  "id": "fischer-petrosian-1971-7",
+  "white": "Bobby Fischer",
+  "black": "Tigran Petrosian",
+  "year": 1971,
+  "event": "Candidats final",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "fischer",
+   "petrosian"
+  ],
+  "plies": 67,
+  "opening": {
+   "id": "siciliana-kan",
+   "family": "Siciliana Kan (Paulsen)",
+   "name": "Sicilian Defense: Kan Variation, Modern Variation",
+   "eco": "B42"
+  },
+  "why": "Fischer troca o seu bom bispo por um cavalo e vence o final com o cavalo melhor que o bispo."
+ },
+ {
+  "id": "fischer-spassky-1972-6",
+  "white": "Bobby Fischer",
+  "black": "Boris Spassky",
+  "year": 1972,
+  "event": "World Championship 28th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "fischer",
+   "spassky"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "gambito-da-dama-recusado",
+   "family": "Gambito da Dama Recusado",
+   "name": "Queen's Gambit Declined: Tartakower Defense",
+   "eco": "D59"
+  },
+  "why": "Fischer abriu com 1.c4, algo raro para ele, e venceu de forma tão limpa que, segundo os relatos, Spassky aplaudiu."
+ },
+ {
+  "id": "flores-mecking-2011-4",
+  "white": "D. Flores",
+  "black": "Henrique Mecking (Mequinho)",
+  "year": 2011,
+  "event": "I Antonio Rocha Mem",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "brasileiros",
+  "masters": [
+   "mequinho"
+  ],
+  "plies": 84,
+  "opening": {
+   "name": "English Opening: Anglo-Indian Defense, Queen's Knight Variation",
+   "eco": "A16"
+  },
+  "why": "Vitória de Henrique Mecking (Mequinho) com as pretas em 42 lances."
+ },
+ {
+  "id": "gaprindashvili-dzindzichashvili-1979-3",
+  "white": "Nona Gaprindashvili",
+  "black": "Roman Dzindzichashvili",
+  "year": 1979,
+  "event": "Hoogovens",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mulheres",
+  "masters": [
+   "gaprindashvili"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "siciliana-moscou",
+   "family": "Siciliana Moscou (3.Bb5+)",
+   "name": "Sicilian Defense: Moscow Variation, Moscow Gambit",
+   "eco": "B51"
+  },
+  "why": "Vitória de Nona Gaprindashvili com as brancas em 41 lances."
+ },
+ {
+  "id": "gaprindashvili-uhlmann-1977-3",
+  "white": "Nona Gaprindashvili",
+  "black": "Wolfgang Uhlmann",
+  "year": 1977,
+  "event": "DSV-Turnier+",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mulheres",
+  "masters": [
+   "gaprindashvili"
+  ],
+  "plies": 101,
+  "opening": {
+   "id": "francesa",
+   "family": "Defesa Francesa",
+   "name": "French Defense: Winawer Variation, Positional Variation",
+   "eco": "C19"
+  },
+  "why": "Vitória de Nona Gaprindashvili com as brancas em 51 lances."
+ },
+ {
+  "id": "gelfand-anand-2012-7",
+  "white": "B. Gelfand",
+  "black": "Viswanathan Anand",
+  "year": 2012,
+  "event": "WCh 2012",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "anand"
+  ],
+  "plies": 75,
+  "opening": {
+   "id": "semi-eslava",
+   "family": "Defesa Semi-Eslava",
+   "name": "Semi-Slav Defense: Accelerated Meran Variation",
+   "eco": "D45"
+  },
+  "why": "Vitória de B. Gelfand com as brancas em 38 lances."
+ },
+ {
+  "id": "geller-euwe-1953",
+  "white": "Efim P. Geller",
+  "black": "Max Euwe",
+  "year": 1953,
+  "event": "Candidats Tournament",
+  "result": "0-1",
+  "theme": "combinacao",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 52,
+  "opening": {
+   "id": "nimzo-india",
+   "family": "Defesa Nimzo-Índia",
+   "name": "Nimzo-Indian Defense: Sämisch Variation, O'Kelly Variation",
+   "eco": "E26"
+  },
+  "why": "Euwe deixa as brancas atacarem na ala do rei e vence com um contra-ataque calculado."
+ },
+ {
+  "id": "giri-abdusattorov-2021-3",
+  "white": "A. Giri",
+  "black": "Nodirbek Abdusattorov",
+  "year": 2021,
+  "event": "FIDE World Cup 2021",
+  "result": "0-1",
+  "theme": "final",
+  "era": "atual",
+  "level": "avancado",
+  "group": "jovens",
+  "masters": [],
+  "plies": 82,
+  "opening": {
+   "name": "French Defense: Tarrasch Variation, Open System, Main Line",
+   "eco": "C09"
+  },
+  "why": "Vitória de Nodirbek Abdusattorov com as pretas em 41 lances."
+ },
+ {
+  "id": "gunsberg-steinitz-1890-18",
+  "white": "Isidor Gunsberg",
+  "black": "Wilhelm Steinitz",
+  "year": 1890,
+  "event": "World Championship 3rd",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "steinitz"
+  ],
+  "plies": 108,
+  "opening": {
+   "id": "gambito-evans",
+   "family": "Gambito Evans",
+   "name": "Italian Game: Evans Gambit, Slow Variation",
+   "eco": "C52"
+  },
+  "why": "Vitória de Wilhelm Steinitz com as pretas em 54 lances."
+ },
+ {
+  "id": "hou-yifan-caruana-2017-1",
+  "white": "Hou Yifan",
+  "black": "Fabiano Caruana",
+  "year": 2017,
+  "event": "4th GRENKE Chess Classic",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "intermediario",
+  "group": "mulheres",
+  "masters": [
+   "caruana",
+   "hou-yifan"
+  ],
+  "plies": 79,
+  "opening": {
+   "id": "defesa-berlim",
+   "family": "Defesa Berlim",
+   "name": "Ruy Lopez: Berlin Defense, Rio Gambit Accepted",
+   "eco": "C67"
+  },
+  "why": "Vitória de Hou Yifan com as brancas em 40 lances."
+ },
+ {
+  "id": "hou-yifan-giri-2014-1",
+  "white": "Hou Yifan",
+  "black": "A. Giri",
+  "year": 2014,
+  "event": "Hans Suri Mem 2014",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "intermediario",
+  "group": "mulheres",
+  "masters": [
+   "hou-yifan"
+  ],
+  "plies": 55,
+  "opening": {
+   "id": "siciliana-moscou",
+   "family": "Siciliana Moscou (3.Bb5+)",
+   "name": "Sicilian Defense: Moscow Variation",
+   "eco": "B51"
+  },
+  "why": "Vitória de Hou Yifan com as brancas em 28 lances."
+ },
+ {
+  "id": "hou-yifan-navara-2017-5",
+  "white": "Hou Yifan",
+  "black": "D. Navara",
+  "year": 2017,
+  "event": "50th Biel GM 2017",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "intermediario",
+  "group": "mulheres",
+  "masters": [
+   "hou-yifan"
+  ],
+  "plies": 79,
+  "opening": {
+   "id": "siciliana-najdorf",
+   "family": "Siciliana Najdorf",
+   "name": "Sicilian Defense: Najdorf Variation, English Attack, Anti-English",
+   "eco": "B90"
+  },
+  "why": "Vitória de Hou Yifan com as brancas em 40 lances."
+ },
+ {
+  "id": "ivanchuk-jussupow-1991",
+  "white": "Vassily Ivanchuk",
+  "black": "Artur Yusupov",
+  "year": 1991,
+  "event": "Candidats qf3",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 55,
+  "opening": {
+   "name": "English Opening: King's English Variation, Reversed Sicilian",
+   "eco": "A21"
+  },
+  "why": "Uma partida de ataques mútuos com sacrifícios dos dois lados."
+ },
+ {
+  "id": "janowsky-lasker-1909-10",
+  "white": "Dawid Markelowicz Janowsky",
+  "black": "Emanuel Lasker",
+  "year": 1909,
+  "event": "World Championship 9th",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "lasker"
+  ],
+  "plies": 58,
+  "opening": {
+   "id": "anti-siciliana",
+   "family": "Anti-Sicilianas (com as brancas)",
+   "name": "Sicilian Defense: Accelerated Dragon, Modern Variation",
+   "eco": "B34"
+  },
+  "why": "Vitória de Emanuel Lasker com as pretas em 29 lances."
+ },
+ {
+  "id": "ju-wenjun-rapport-2015-3",
+  "white": "Ju Wenjun",
+  "black": "R. Rapport",
+  "year": 2015,
+  "event": "Gibraltar Masters 2015",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "intermediario",
+  "group": "mulheres",
+  "masters": [],
+  "plies": 79,
+  "opening": {
+   "id": "chigorin",
+   "family": "Defesa Chigorin",
+   "name": "Queen's Gambit Declined: Chigorin Defense, Main Line",
+   "eco": "D07"
+  },
+  "why": "Vitória de Ju Wenjun com as brancas em 40 lances."
+ },
+ {
+  "id": "ju-wenjun-short-2016-4",
+  "white": "Ju Wenjun",
+  "black": "Nigel D Short",
+  "year": 2016,
+  "event": "123rd ch-NZL Open 2016",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "atual",
+  "level": "intermediario",
+  "group": "mulheres",
+  "masters": [],
+  "plies": 59,
+  "opening": {
+   "id": "owen",
+   "family": "Defesa Owen (1...b6)",
+   "name": "English Defense",
+   "eco": "A40"
+  },
+  "why": "Vitória de Ju Wenjun com as brancas em 30 lances."
+ },
+ {
+  "id": "kamsky-karpov-1996-16",
+  "white": "Gata Kamsky",
+  "black": "Anatoly Karpov",
+  "year": 1996,
+  "event": "FIDE-Wch",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "karpov"
+  ],
+  "plies": 97,
+  "opening": {
+   "id": "india-da-dama",
+   "family": "Defesa Índia da Dama",
+   "name": "Queen's Indian Defense: Fianchetto Variation, Check Variation, Intermezzo Line",
+   "eco": "E15"
+  },
+  "why": "Vitória de Gata Kamsky com as brancas em 49 lances."
+ },
+ {
+  "id": "karpov-kasparov-1984-27",
+  "white": "Anatoly Karpov",
+  "black": "Garry Kasparov",
+  "year": 1984,
+  "event": "World Championship 31th-KK1",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "karpov",
+   "kasparov"
+  ],
+  "plies": 117,
+  "opening": {
+   "id": "gambito-da-dama-recusado",
+   "family": "Gambito da Dama Recusado",
+   "name": "Queen's Gambit Declined",
+   "eco": "D53"
+  },
+  "why": "Karpov vence e chega a 5 vitórias contra 0, antes da recuperação de Kasparov."
+ },
+ {
+  "id": "karpov-kasparov-1984-47",
+  "white": "Anatoly Karpov",
+  "black": "Garry Kasparov",
+  "year": 1984,
+  "event": "World Championship 31th-KK1",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "karpov",
+   "kasparov"
+  ],
+  "plies": 64,
+  "opening": {
+   "id": "semi-eslava",
+   "family": "Defesa Semi-Eslava",
+   "name": "Queen's Gambit Declined: Cambridge Springs Defense, Yugoslav Variation",
+   "eco": "D52"
+  },
+  "why": "Vitória de Garry Kasparov com as pretas em 32 lances."
+ },
+ {
+  "id": "karpov-kasparov-1985-16",
+  "white": "Anatoly Karpov",
+  "black": "Garry Kasparov",
+  "year": 1985,
+  "event": "World Championship 32th-KK2",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "karpov",
+   "kasparov"
+  ],
+  "plies": 80,
+  "opening": {
+   "id": "siciliana-taimanov",
+   "family": "Siciliana Taimanov",
+   "name": "Sicilian Defense: Taimanov Variation, Gary Gambit",
+   "eco": "B44"
+  },
+  "why": "O cavalo preto em d3 paralisa o jogo das brancas: um \"polvo\" no meio do campo adversário."
+ },
+ {
+  "id": "karpov-kasparov-1985-22",
+  "white": "Anatoly Karpov",
+  "black": "Garry Kasparov",
+  "year": 1985,
+  "event": "World Championship 32th-KK2",
+  "result": "1-0",
+  "theme": "final",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "karpov",
+   "kasparov"
+  ],
+  "plies": 83,
+  "opening": {
+   "name": "Queen's Gambit Declined: Charousek Variation",
+   "eco": "D31"
+  },
+  "why": "Vitória de Anatoly Karpov com as brancas em 42 lances."
+ },
+ {
+  "id": "karpov-kasparov-1985-24",
+  "white": "Anatoly Karpov",
+  "black": "Garry Kasparov",
+  "year": 1985,
+  "event": "World Championship 32th-KK2",
+  "result": "0-1",
+  "theme": "ataque",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "karpov",
+   "kasparov"
+  ],
+  "plies": 84,
+  "opening": {
+   "id": "siciliana-scheveningen",
+   "family": "Siciliana Scheveningen",
+   "name": "Sicilian Defense: Scheveningen Variation, Classical Variation",
+   "eco": "B84"
+  },
+  "why": "Karpov precisava vencer para manter o título; Kasparov defendeu e venceu na Siciliana Scheveningen."
+ },
+ {
+  "id": "karpov-kasparov-1987-23",
+  "white": "Anatoly Karpov",
+  "black": "Garry Kasparov",
+  "year": 1987,
+  "event": "World Championship 34th-KK4",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "karpov",
+   "kasparov"
+  ],
+  "plies": 114,
+  "opening": {
+   "name": "English Opening: Symmetrical Variation, Three Knights Variation",
+   "eco": "A34"
+  },
+  "why": "Vitória de Anatoly Karpov com as brancas em 57 lances."
+ },
+ {
+  "id": "karpov-kasparov-1990-23",
+  "white": "Anatoly Karpov",
+  "black": "Garry Kasparov",
+  "year": 1990,
+  "event": "World Championship 35th-KK5",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "karpov",
+   "kasparov"
+  ],
+  "plies": 57,
+  "opening": {
+   "id": "india-do-rei",
+   "family": "Defesa Índia do Rei",
+   "name": "King's Indian Defense: Sämisch Variation, Closed Variation",
+   "eco": "E87"
+  },
+  "why": "Vitória de Anatoly Karpov com as brancas em 29 lances."
+ },
+ {
+  "id": "karpov-kortschnoj-1978-32",
+  "white": "Anatoly Karpov",
+  "black": "Viktor Korchnoi",
+  "year": 1978,
+  "event": "World Championship 29th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "karpov"
+  ],
+  "plies": 82,
+  "opening": {
+   "id": "pirc",
+   "family": "Defesa Pirc",
+   "name": "Pirc Defense: Classical Variation, Quiet System",
+   "eco": "B08"
+  },
+  "why": "Vitória de Anatoly Karpov com as brancas em 41 lances."
+ },
+ {
+  "id": "karpov-kortschnoj-1981-18",
+  "white": "Anatoly Karpov",
+  "black": "Viktor Korchnoi",
+  "year": 1981,
+  "event": "World Championship 30th",
+  "result": "1-0",
+  "theme": "final",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "karpov"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Open, Bernstein Variation",
+   "eco": "C80"
+  },
+  "why": "Vitória de Anatoly Karpov com as brancas em 41 lances."
+ },
+ {
+  "id": "karpov-spassky-1974",
+  "white": "Anatoly Karpov",
+  "black": "Boris Spassky",
+  "year": 1974,
+  "event": "Candidats sf1",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "karpov",
+   "spassky"
+  ],
+  "plies": 126,
+  "opening": {
+   "id": "siciliana-scheveningen",
+   "family": "Siciliana Scheveningen",
+   "name": "Sicilian Defense: Scheveningen Variation, Modern Variation",
+   "eco": "B83"
+  },
+  "why": "Spassky vence esta partida, mas Karpov ganha o match."
+ },
+ {
+  "id": "karpov-timman-1993-20",
+  "white": "Anatoly Karpov",
+  "black": "Jan H. Timman",
+  "year": 1993,
+  "event": "FIDE-Wch",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "moderna",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "karpov"
+  ],
+  "plies": 80,
+  "opening": {
+   "name": "English Opening: Symmetrical Variation, Anti-Benoni Variation, Spielmann Defense",
+   "eco": "A33"
+  },
+  "why": "Vitória de Jan H. Timman com as pretas em 40 lances."
+ },
+ {
+  "id": "karpov-unzicker-1974",
+  "white": "Anatoly Karpov",
+  "black": "Wolfgang Unzicker",
+  "year": 1974,
+  "event": "Nice olm fin-A",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "karpov"
+  ],
+  "plies": 87,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Closed, Chigorin Defense",
+   "eco": "C98"
+  },
+  "why": "Karpov estrangula a posição das pretas numa Ruy López fechada: controle de espaço até não sobrar jogada útil."
+ },
+ {
+  "id": "kasparov-anand-1995-10",
+  "white": "Garry Kasparov",
+  "black": "Viswanathan Anand",
+  "year": 1995,
+  "event": "PCA-World Championship",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "anand",
+   "kasparov"
+  ],
+  "plies": 75,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Open, Karpov Gambit",
+   "eco": "C80"
+  },
+  "why": "Kasparov usa uma novidade preparada na Ruy López Aberta e sacrifica uma torre para atacar."
+ },
+ {
+  "id": "kasparov-anand-1995-14",
+  "white": "Garry Kasparov",
+  "black": "Viswanathan Anand",
+  "year": 1995,
+  "event": "PCA-World Championship",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "anand",
+   "kasparov"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "escandinava",
+   "family": "Defesa Escandinava",
+   "name": "Scandinavian Defense: Main Line, Mieses Variation",
+   "eco": "B01"
+  },
+  "why": "Vitória de Garry Kasparov com as brancas em 41 lances."
+ },
+ {
+  "id": "kasparov-deepblue-1997-1",
+  "white": "Garry Kasparov",
+  "black": "Deep Blue (computador)",
+  "year": 1997,
+  "event": "New York man vs machine",
+  "result": "1-0",
+  "theme": "maquina",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "kasparov"
+  ],
+  "plies": 89,
+  "opening": {
+   "name": "King's Indian Attack: Keres Variation",
+   "eco": "A07"
+  },
+  "why": "Kasparov vence com jogo posicional, evitando as posições táticas em que a máquina era mais forte."
+ },
+ {
+  "id": "kasparov-karpov-1986-22",
+  "white": "Garry Kasparov",
+  "black": "Anatoly Karpov",
+  "year": 1986,
+  "event": "World Championship 33th-KK3",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "karpov",
+   "kasparov"
+  ],
+  "plies": 91,
+  "opening": {
+   "id": "gambito-da-dama-recusado",
+   "family": "Gambito da Dama Recusado",
+   "name": "Queen's Gambit Declined: Anti-Tartakower Variation, Petrosian Variation",
+   "eco": "D55"
+  },
+  "why": "Vitória de Garry Kasparov com as brancas em 46 lances."
+ },
+ {
+  "id": "kasparov-karpov-1990-20",
+  "white": "Garry Kasparov",
+  "black": "Anatoly Karpov",
+  "year": 1990,
+  "event": "World Championship 35th-KK5",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "karpov",
+   "kasparov"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Closed, Flohr System",
+   "eco": "C92"
+  },
+  "why": "Kasparov vence com ataque direto numa Ruy López."
+ },
+ {
+  "id": "kasparov-kramnik-1994",
+  "white": "Vladimir Kramnik",
+  "black": "Garry Kasparov",
+  "year": 1994,
+  "event": "Linares",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "kasparov",
+   "kramnik"
+  ],
+  "plies": 79,
+  "opening": {
+   "id": "india-do-rei",
+   "family": "Defesa Índia do Rei",
+   "name": "King's Indian Defense: Petrosian Variation, Keres Defense",
+   "eco": "E93"
+  },
+  "why": "Kramnik vence Kasparov numa partida tática."
+ },
+ {
+  "id": "kasparov-portisch-1983",
+  "white": "Garry Kasparov",
+  "black": "Lajos Portisch",
+  "year": 1983,
+  "event": "Niksic",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "kasparov"
+  ],
+  "plies": 69,
+  "opening": {
+   "id": "india-da-dama",
+   "family": "Defesa Índia da Dama",
+   "name": "Queen's Indian Defense: Kasparov-Petrosian Variation, Petrosian Attack",
+   "eco": "E12"
+  },
+  "why": "Kasparov ataca o rei preto e vence Portisch."
+ },
+ {
+  "id": "kasparov-shirov-1994",
+  "white": "Garry Kasparov",
+  "black": "Alexei Shirov",
+  "year": 1994,
+  "event": "Horgen CS",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "kasparov"
+  ],
+  "plies": 75,
+  "opening": {
+   "id": "siciliana-sveshnikov",
+   "family": "Siciliana Sveshnikov",
+   "name": "Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation, Chelyabinsk Variation",
+   "eco": "B33"
+  },
+  "why": "Kasparov vence Shirov com ataque, numa Siciliana."
+ },
+ {
+  "id": "kasparov-topalov-1999",
+  "white": "Garry Kasparov",
+  "black": "Veselin Topalov",
+  "year": 1999,
+  "event": "Hoogovens",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "kasparov"
+  ],
+  "plies": 87,
+  "opening": {
+   "id": "pirc",
+   "family": "Defesa Pirc",
+   "name": "Pirc Defense",
+   "eco": "B07"
+  },
+  "why": "Kasparov sacrifica a torre (24.Rxd4) e caça o rei preto até a primeira fileira das brancas."
+ },
+ {
+  "id": "keres-spassky-1965",
+  "white": "Paul Keres",
+  "black": "Boris Spassky",
+  "year": 1965,
+  "event": "Candidats qf3",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "spassky"
+  ],
+  "plies": 77,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Closed, Smyslov Defense",
+   "eco": "C93"
+  },
+  "why": "Spassky vence Keres, um dos maiores jogadores que nunca foram campeões mundiais."
+ },
+ {
+  "id": "korobov-praggnanandhaa-2019-6",
+  "white": "A. Korobov",
+  "black": "Viswanathan Anand",
+  "year": 2019,
+  "event": "Xtracon Chess Open 2019",
+  "result": "0-1",
+  "theme": "final",
+  "era": "atual",
+  "level": "avancado",
+  "group": "jovens",
+  "masters": [
+   "anand"
+  ],
+  "plies": 102,
+  "opening": {
+   "id": "nimzo-india",
+   "family": "Defesa Nimzo-Índia",
+   "name": "Nimzo-Indian Defense: Normal Variation, Gligoric System, Exchange Variation",
+   "eco": "E54"
+  },
+  "why": "Vitória de Viswanathan Anand com as pretas em 51 lances."
+ },
+ {
+  "id": "kosteniuk-sokolov-2005-4",
+  "white": "A. Kosteniuk",
+  "black": "I. Sokolov",
+  "year": 2005,
+  "event": "Ordix Open",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "mulheres",
+  "masters": [],
+  "plies": 95,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Closed, Breyer Defense",
+   "eco": "C95"
+  },
+  "why": "Vitória de A. Kosteniuk com as brancas em 48 lances."
+ },
+ {
+  "id": "kramnik-anand-2008-10",
+  "white": "Vladimir Kramnik",
+  "black": "Viswanathan Anand",
+  "year": 2008,
+  "event": "WCh",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "moderna",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "anand",
+   "kramnik"
+  ],
+  "plies": 57,
+  "opening": {
+   "id": "nimzo-india",
+   "family": "Defesa Nimzo-Índia",
+   "name": "Nimzo-Indian Defense: Romanishin Variation, English Hybrid",
+   "eco": "E20"
+  },
+  "why": "Vitória de Vladimir Kramnik com as brancas em 29 lances."
+ },
+ {
+  "id": "kramnik-anand-2008-3",
+  "white": "Vladimir Kramnik",
+  "black": "Viswanathan Anand",
+  "year": 2008,
+  "event": "WCh",
+  "result": "0-1",
+  "theme": "ataque",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "anand",
+   "kramnik"
+  ],
+  "plies": 82,
+  "opening": {
+   "id": "semi-eslava",
+   "family": "Defesa Semi-Eslava",
+   "name": "Semi-Slav Defense: Meran Variation, Blumenfeld Variation",
+   "eco": "D49"
+  },
+  "why": "Anand vence com as pretas numa Semi-Eslava preparada."
+ },
+ {
+  "id": "kramnik-anand-2008-5",
+  "white": "Vladimir Kramnik",
+  "black": "Viswanathan Anand",
+  "year": 2008,
+  "event": "WCh",
+  "result": "0-1",
+  "theme": "ataque",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "anand",
+   "kramnik"
+  ],
+  "plies": 70,
+  "opening": {
+   "id": "semi-eslava",
+   "family": "Defesa Semi-Eslava",
+   "name": "Semi-Slav Defense: Meran Variation, Blumenfeld Variation",
+   "eco": "D49"
+  },
+  "why": "Anand vence de novo com as pretas na Semi-Eslava."
+ },
+ {
+  "id": "kramnik-kasparov-2000-2",
+  "white": "Vladimir Kramnik",
+  "black": "Garry Kasparov",
+  "year": 2000,
+  "event": "Braingames WCC",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "kasparov",
+   "kramnik"
+  ],
+  "plies": 79,
+  "opening": {
+   "id": "grunfeld",
+   "family": "Defesa Grünfeld",
+   "name": "Grünfeld Defense: Exchange Variation, Modern Exchange Variation",
+   "eco": "D85"
+  },
+  "why": "Kramnik vence Kasparov e abre caminho para o título. No mesmo match, a Defesa Berlim de Kramnik neutralizou Kasparov."
+ },
+ {
+  "id": "kramnik-leko-2004-14",
+  "white": "Vladimir Kramnik",
+  "black": "P. Leko",
+  "year": 2004,
+  "event": "WCh",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "kramnik"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "caro-kann",
+   "family": "Defesa Caro-Kann",
+   "name": "Caro-Kann Defense: Advance Variation, Tal Variation",
+   "eco": "B12"
+  },
+  "why": "Vitória de Vladimir Kramnik com as brancas em 41 lances."
+ },
+ {
+  "id": "kramnik-topalov-2006-10",
+  "white": "Vladimir Kramnik",
+  "black": "Veselin Topalov",
+  "year": 2006,
+  "event": "WCh",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "kramnik"
+  ],
+  "plies": 85,
+  "opening": {
+   "id": "catala",
+   "family": "Abertura Catalã",
+   "name": "Bogo-Indian Defense: Retreat Variation",
+   "eco": "E11"
+  },
+  "why": "Vitória de Vladimir Kramnik com as brancas em 43 lances."
+ },
+ {
+  "id": "larsen-spassky-1970",
+  "white": "Bent Larsen",
+  "black": "Boris Spassky",
+  "year": 1970,
+  "event": "Belgrade URS-World",
+  "result": "0-1",
+  "theme": "ataque",
+  "era": "posguerra",
+  "level": "iniciante",
+  "group": "famosa",
+  "masters": [
+   "spassky"
+  ],
+  "plies": 34,
+  "opening": {
+   "name": "Nimzo-Larsen Attack: Modern Variation",
+   "eco": "A01"
+  },
+  "why": "Spassky vence em 17 lances com o sacrifício 14...Rh1!!."
+ },
+ {
+  "id": "lasker-bauer-1889",
+  "white": "Emanuel Lasker",
+  "black": "Johann Bauer",
+  "year": 1889,
+  "event": "Amsterdam",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "classica",
+  "level": "iniciante",
+  "group": "famosa",
+  "masters": [
+   "lasker"
+  ],
+  "plies": 75,
+  "opening": {
+   "name": "Bird Opening: Dutch Variation",
+   "eco": "A03"
+  },
+  "why": "É o exemplo mais conhecido do sacrifício duplo de bispos (15.Bxh7+ e 17.Bxg7)."
+ },
+ {
+  "id": "lasker-capablanca-1914",
+  "white": "Emanuel Lasker",
+  "black": "José Raúl Capablanca",
+  "year": 1914,
+  "event": "St Petersburg f",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "capablanca",
+   "lasker"
+  ],
+  "plies": 83,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Exchange Variation, Alekhine Variation",
+   "eco": "C68"
+  },
+  "why": "Lasker escolhe a Variante das Trocas da Ruy López, que parecia empatada, e vence com plano claro."
+ },
+ {
+  "id": "lasker-capablanca-1921-14",
+  "white": "Emanuel Lasker",
+  "black": "José Raúl Capablanca",
+  "year": 1921,
+  "event": "World Championship 12th",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "capablanca",
+   "lasker"
+  ],
+  "plies": 112,
+  "opening": {
+   "id": "defesa-berlim",
+   "family": "Defesa Berlim",
+   "name": "Ruy Lopez: Berlin Defense, Closed Showalter Variation",
+   "eco": "C66"
+  },
+  "why": "Vitória de José Raúl Capablanca com as pretas em 56 lances."
+ },
+ {
+  "id": "lasker-janowsky-1910-11",
+  "white": "Emanuel Lasker",
+  "black": "Dawid Markelowicz Janowsky",
+  "year": 1910,
+  "event": "World Championship 11th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "lasker"
+  ],
+  "plies": 59,
+  "opening": {
+   "id": "gambito-do-rei",
+   "family": "Gambito do Rei",
+   "name": "King's Gambit Declined: Classical Variation",
+   "eco": "C30"
+  },
+  "why": "Vitória de Emanuel Lasker com as brancas em 30 lances."
+ },
+ {
+  "id": "lasker-lawrence-1904",
+  "white": "Emanuel Lasker",
+  "black": "Thomas Francis Lawrence",
+  "year": 1904,
+  "event": "Cambridge Springs",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [
+   "lasker"
+  ],
+  "plies": 107,
+  "opening": {
+   "id": "tarrasch",
+   "family": "Defesa Tarrasch",
+   "name": "Tarrasch Defense: Two Knights Variation",
+   "eco": "D32"
+  },
+  "why": "Lasker conduz um final longo com técnica."
+ },
+ {
+  "id": "lasker-steinitz-1894-19",
+  "white": "Emanuel Lasker",
+  "black": "Wilhelm Steinitz",
+  "year": 1894,
+  "event": "World Championship 5th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "lasker",
+   "steinitz"
+  ],
+  "plies": 103,
+  "opening": {
+   "id": "gambito-da-dama-recusado",
+   "family": "Gambito da Dama Recusado",
+   "name": "Queen's Gambit Declined: Three Knights Variation",
+   "eco": "D37"
+  },
+  "why": "Vitória de Emanuel Lasker com as brancas em 52 lances."
+ },
+ {
+  "id": "lautier-leitao-2000-1",
+  "white": "J. Lautier",
+  "black": "Rafael Leitão",
+  "year": 2000,
+  "event": "FIDE WCh KO",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "brasileiros",
+  "masters": [
+   "rafael-leitao"
+  ],
+  "plies": 88,
+  "opening": {
+   "id": "nimzo-india",
+   "family": "Defesa Nimzo-Índia",
+   "name": "Nimzo-Indian Defense: St. Petersburg Variation, Fischer Variation",
+   "eco": "E45"
+  },
+  "why": "Vitória de Rafael Leitão com as pretas em 44 lances."
+ },
+ {
+  "id": "leitao-inarkiev-2013-1",
+  "white": "Rafael Leitão",
+  "black": "E. Inarkiev",
+  "year": 2013,
+  "event": "FIDE World Cup 2013",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "brasileiros",
+  "masters": [
+   "rafael-leitao"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "eslava",
+   "family": "Defesa Eslava",
+   "name": "Slav Defense: Quiet Variation",
+   "eco": "D11"
+  },
+  "why": "Vitória de Rafael Leitão com as brancas em 41 lances."
+ },
+ {
+  "id": "leko-kasimdzhanov-2005-14",
+  "white": "P. Leko",
+  "black": "R. Kasimdzhanov",
+  "year": 2005,
+  "event": "WCh-FIDE",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [],
+  "plies": 95,
+  "opening": {
+   "id": "siciliana",
+   "family": "Defesa Siciliana",
+   "name": "Sicilian Defense: Kan Variation, Polugaevsky Variation",
+   "eco": "B42"
+  },
+  "why": "Vitória de P. Leko com as brancas em 48 lances."
+ },
+ {
+  "id": "levitsky-marshall-1912",
+  "white": "Stepan M. Levitsky",
+  "black": "Frank James Marshall",
+  "year": 1912,
+  "event": "DSB-18.Kongress",
+  "result": "0-1",
+  "theme": "combinacao",
+  "era": "classica",
+  "level": "iniciante",
+  "group": "famosa",
+  "masters": [],
+  "plies": 46,
+  "opening": {
+   "name": "French Defense: Marshall Gambit",
+   "eco": "C10"
+  },
+  "why": "O lance final 23...Qg3!! deixa a dama ser tomada de três formas, e todas perdem."
+ },
+ {
+  "id": "mamedyarov-ding-liren-2018-12",
+  "white": "S. Mamedyarov",
+  "black": "Ding Liren",
+  "year": 2018,
+  "event": "FIDE Candidates 2018",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "jovens",
+  "masters": [
+   "ding-liren"
+  ],
+  "plies": 86,
+  "opening": {
+   "id": "semi-tarrasch",
+   "family": "Defesa Semi-Tarrasch",
+   "name": "Queen's Gambit Declined: Semi-Tarrasch Defense, Exchange Variation",
+   "eco": "D41"
+  },
+  "why": "Vitória de Ding Liren com as pretas em 43 lances."
+ },
+ {
+  "id": "marshall-capablanca-1909",
+  "white": "Frank James Marshall",
+  "black": "José Raúl Capablanca",
+  "year": 1909,
+  "event": "USA m",
+  "result": "0-1",
+  "theme": "final",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [
+   "capablanca"
+  ],
+  "plies": 104,
+  "opening": {
+   "id": "gambito-da-dama-recusado",
+   "family": "Gambito da Dama Recusado",
+   "name": "Queen's Gambit Declined: Lasker Defense",
+   "eco": "D53"
+  },
+  "why": "Capablanca mostra a técnica de simplificação que marcou sua carreira."
+ },
+ {
+  "id": "marshall-lasker-1907-15",
+  "white": "Frank James Marshall",
+  "black": "Emanuel Lasker",
+  "year": 1907,
+  "event": "World Championship 7th",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "lasker"
+  ],
+  "plies": 74,
+  "opening": {
+   "id": "gambito-da-dama-recusado",
+   "family": "Gambito da Dama Recusado",
+   "name": "Queen's Gambit Declined: Lasker Defense",
+   "eco": "D53"
+  },
+  "why": "Vitória de Emanuel Lasker com as pretas em 37 lances."
+ },
+ {
+  "id": "mcdonnell-bourdonnais-1834",
+  "white": "Alexander McDonnell",
+  "black": "Louis-Charles de La Bourdonnais",
+  "year": 1834,
+  "event": "London m4",
+  "result": "0-1",
+  "theme": "ataque",
+  "era": "romantica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 74,
+  "opening": {
+   "id": "siciliana-sveshnikov",
+   "family": "Siciliana Sveshnikov",
+   "name": "Sicilian Defense: Löwenthal Variation",
+   "eco": "B32"
+  },
+  "why": "A massa de peões centrais das pretas avança até a sétima fileira e paralisa as peças brancas."
+ },
+ {
+  "id": "mecking-kortschnoj-1974-12",
+  "white": "Henrique Mecking (Mequinho)",
+  "black": "Viktor Korchnoi",
+  "year": 1974,
+  "event": "Candidats qf4",
+  "result": "1-0",
+  "theme": "final",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "brasileiros",
+  "masters": [
+   "mequinho"
+  ],
+  "plies": 82,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Exchange Variation, Bronstein Variation",
+   "eco": "C69"
+  },
+  "why": "Vitória de Henrique Mecking (Mequinho) com as brancas em 41 lances."
+ },
+ {
+  "id": "mecking-mareco-2011-13",
+  "white": "Henrique Mecking (Mequinho)",
+  "black": "S. Mareco",
+  "year": 2011,
+  "event": "I Antonio Rocha Mem",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "intermediario",
+  "group": "brasileiros",
+  "masters": [
+   "mequinho"
+  ],
+  "plies": 61,
+  "opening": {
+   "id": "nimzo-india",
+   "family": "Defesa Nimzo-Índia",
+   "name": "Nimzo-Indian Defense: Normal Variation, Gligoric System, Exchange Variation",
+   "eco": "E54"
+  },
+  "why": "Vitória de Henrique Mecking (Mequinho) com as brancas em 31 lances."
+ },
+ {
+  "id": "mecking-sasikiran-2009-7",
+  "white": "Henrique Mecking (Mequinho)",
+  "black": "K. Sasikiran",
+  "year": 2009,
+  "event": "Corus B",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "moderna",
+  "level": "intermediario",
+  "group": "brasileiros",
+  "masters": [
+   "mequinho"
+  ],
+  "plies": 75,
+  "opening": {
+   "id": "semi-eslava",
+   "family": "Defesa Semi-Eslava",
+   "name": "Semi-Slav Defense: Accelerated Meran Variation",
+   "eco": "D45"
+  },
+  "why": "Vitória de Henrique Mecking (Mequinho) com as brancas em 38 lances."
+ },
+ {
+  "id": "mecking-tan-1973",
+  "white": "Henrique Mecking (Mequinho)",
+  "black": "Tan Lian Ann",
+  "year": 1973,
+  "event": "Petropolis Interzonal",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "posguerra",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [
+   "mequinho"
+  ],
+  "plies": 65,
+  "opening": {
+   "id": "inglesa-quatro-cavalos",
+   "family": "Inglesa: Quatro Cavalos (com as pretas)",
+   "name": "English Opening: King's English Variation, Four Knights Variation, Fianchetto Line",
+   "eco": "A29"
+  },
+  "why": "Uma vitória de Mequinho no torneio que o levou aos Candidatos."
+ },
+ {
+  "id": "menchik-vilardebo-picurena-1929-2",
+  "white": "Vera Menchik",
+  "black": "Jose Vilardebo Picurena",
+  "year": 1929,
+  "event": "Barcelona",
+  "result": "1-0",
+  "theme": "final",
+  "era": "classica",
+  "level": "avancado",
+  "group": "mulheres",
+  "masters": [
+   "vera-menchik"
+  ],
+  "plies": 97,
+  "opening": {
+   "id": "ragozin",
+   "family": "Defesa Ragozin",
+   "name": "Queen's Gambit Declined: Traditional Variation",
+   "eco": "D30"
+  },
+  "why": "Vitória de Vera Menchik com as brancas em 49 lances."
+ },
+ {
+  "id": "morphy-anderssen-1858",
+  "white": "Paul Morphy",
+  "black": "Adolf Anderssen",
+  "year": 1858,
+  "event": "Paris m1",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "romantica",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [
+   "morphy"
+  ],
+  "plies": 39,
+  "opening": {
+   "id": "defesa-berlim",
+   "family": "Defesa Berlim",
+   "name": "Ruy Lopez: Berlin Defense",
+   "eco": "C65"
+  },
+  "why": "Morphy vence o melhor jogador europeu da época com desenvolvimento rápido e ataque."
+ },
+ {
+  "id": "morphy-opera-1858",
+  "white": "Paul Morphy",
+  "black": "Duque de Brunswick e conde Isouard",
+  "year": 1858,
+  "event": "Paris it",
+  "result": "1-0",
+  "theme": "miniatura",
+  "era": "romantica",
+  "level": "iniciante",
+  "group": "famosa",
+  "masters": [
+   "morphy"
+  ],
+  "plies": 33,
+  "opening": {
+   "name": "Philidor Defense",
+   "eco": "C41"
+  },
+  "why": "É o exemplo clássico de desenvolvimento rápido punindo um adversário que perde tempo."
+ },
+ {
+  "id": "nakamura-anand-2015-1",
+  "white": "Hikaru Nakamura",
+  "black": "Viswanathan Anand",
+  "year": 2015,
+  "event": "3rd Sinquefield Cup 2015",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "jovens",
+  "masters": [
+   "anand",
+   "nakamura"
+  ],
+  "plies": 85,
+  "opening": {
+   "id": "catala",
+   "family": "Abertura Catalã",
+   "name": "Catalan Opening: Open Defense, Classical Line",
+   "eco": "E05"
+  },
+  "why": "Vitória de Hikaru Nakamura com as brancas em 43 lances."
+ },
+ {
+  "id": "navara-fier-2015-8",
+  "white": "D. Navara",
+  "black": "Alexandr Fier",
+  "year": 2015,
+  "event": "Reykjavik Open 2015",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "brasileiros",
+  "masters": [
+   "alexandr-fier"
+  ],
+  "plies": 88,
+  "opening": {
+   "id": "siciliana-taimanov",
+   "family": "Siciliana Taimanov",
+   "name": "Sicilian Defense: Taimanov Variation, Bastrikov Variation",
+   "eco": "B47"
+  },
+  "why": "Vitória de Alexandr Fier com as pretas em 44 lances."
+ },
+ {
+  "id": "nepomniachtchi-carlsen-2021-11",
+  "white": "I. Nepomniachtchi",
+  "black": "Magnus Carlsen",
+  "year": 2021,
+  "event": "WCh 2021",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "carlsen"
+  ],
+  "plies": 98,
+  "opening": {
+   "id": "italiana",
+   "family": "Abertura Italiana",
+   "name": "Italian Game: Classical Variation, Giuoco Pianissimo",
+   "eco": "C54"
+  },
+  "why": "Vitória de Magnus Carlsen com as pretas em 49 lances."
+ },
+ {
+  "id": "nimzowitsch-tarrasch-1914",
+  "white": "Aaron Nimzowitsch",
+  "black": "Siegbert Tarrasch",
+  "year": 1914,
+  "event": "St Petersburg prel",
+  "result": "0-1",
+  "theme": "combinacao",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 64,
+  "opening": {
+   "name": "Queen's Gambit Declined: Tarrasch Defense, Pseudo-Tarrasch",
+   "eco": "D30"
+  },
+  "why": "Tarrasch sacrifica os dois bispos contra o roque branco, um dos exemplos clássicos do tema."
+ },
+ {
+  "id": "paulsen-morphy-1857",
+  "white": "Louis Paulsen",
+  "black": "Paul Morphy",
+  "year": 1857,
+  "event": "USA-01.Congress",
+  "result": "0-1",
+  "theme": "sacrificio",
+  "era": "romantica",
+  "level": "iniciante",
+  "group": "famosa",
+  "masters": [
+   "morphy"
+  ],
+  "plies": 56,
+  "opening": {
+   "id": "quatro-cavalos",
+   "family": "Abertura dos Quatro Cavalos",
+   "name": "Four Knights Game: Spanish Variation, Classical Variation",
+   "eco": "C48"
+  },
+  "why": "Morphy entrega a dama em 17...Qxf3 para abrir o rei branco e vence com bispos e torres."
+ },
+ {
+  "id": "petrosian-botvinnik-1963-15",
+  "white": "Tigran Petrosian",
+  "black": "Mikhail Botvinnik",
+  "year": 1963,
+  "event": "World Championship 25th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "botvinnik",
+   "petrosian"
+  ],
+  "plies": 115,
+  "opening": {
+   "id": "grunfeld",
+   "family": "Defesa Grünfeld",
+   "name": "Grünfeld Defense: Russian Variation, Accelerated Variation",
+   "eco": "D81"
+  },
+  "why": "Vitória de Tigran Petrosian com as brancas em 58 lances."
+ },
+ {
+  "id": "petrosian-pachman-1961",
+  "white": "Tigran Petrosian",
+  "black": "Ludek Pachman",
+  "year": 1961,
+  "event": "Bled",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "iniciante",
+  "group": "famosa",
+  "masters": [
+   "petrosian"
+  ],
+  "plies": 41,
+  "opening": {
+   "name": "Zukertort Opening: Sicilian Invitation",
+   "eco": "A04"
+  },
+  "why": "Petrosian, conhecido como jogador posicional, sacrifica a dama em f6 e dá mate."
+ },
+ {
+  "id": "petrosian-spassky-1966-10",
+  "white": "Tigran Petrosian",
+  "black": "Boris Spassky",
+  "year": 1966,
+  "event": "World Championship 26th",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "petrosian",
+   "spassky"
+  ],
+  "plies": 59,
+  "opening": {
+   "name": "King's Indian Defense: Fianchetto Variation, Panno Variation, Blockade Line",
+   "eco": "E63"
+  },
+  "why": "Petrosian, conhecido pela profilaxia, vence com sacrifícios de qualidade e de dama."
+ },
+ {
+  "id": "pillsbury-lasker-1896",
+  "white": "Harry Nelson Pillsbury",
+  "black": "Emanuel Lasker",
+  "year": 1895,
+  "event": "St Petersburg9596",
+  "result": "0-1",
+  "theme": "ataque",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "lasker"
+  ],
+  "plies": 64,
+  "opening": {
+   "id": "semi-tarrasch",
+   "family": "Defesa Semi-Tarrasch",
+   "name": "Queen's Gambit Declined: Pseudo-Tarrasch Variation, Primitive Pillsbury Variation",
+   "eco": "D50"
+  },
+  "why": "Lasker entrega material e expõe o rei branco num ataque direto."
+ },
+ {
+  "id": "pillsbury-tarrasch-1895",
+  "white": "Harry Nelson Pillsbury",
+  "black": "Siegbert Tarrasch",
+  "year": 1895,
+  "event": "Hastings",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 103,
+  "opening": {
+   "id": "gambito-da-dama-recusado",
+   "family": "Gambito da Dama Recusado",
+   "name": "Queen's Gambit Declined: Orthodox Defense, Pillsbury Variation",
+   "eco": "D63"
+  },
+  "why": "Pillsbury ataca na ala do rei enquanto Tarrasch avança na ala da dama."
+ },
+ {
+  "id": "polgar-anand-1999",
+  "white": "Judit Polgár",
+  "black": "Viswanathan Anand",
+  "year": 1999,
+  "event": "Dos Hermanas",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "anand",
+   "judit-polgar"
+  ],
+  "plies": 67,
+  "opening": {
+   "id": "siciliana-scheveningen",
+   "family": "Siciliana Scheveningen",
+   "name": "Sicilian Defense: Scheveningen Variation, Delayed Keres Attack, Perenyi Gambit",
+   "eco": "B90"
+  },
+  "why": "Judit Polgár vence Anand com um ataque."
+ },
+ {
+  "id": "polgar-karjakin-2011-3",
+  "white": "Judit Polgár",
+  "black": "Sergey Karjakin",
+  "year": 2011,
+  "event": "FIDE World Cup 2011",
+  "result": "1-0",
+  "theme": "final",
+  "era": "atual",
+  "level": "avancado",
+  "group": "mulheres",
+  "masters": [
+   "judit-polgar"
+  ],
+  "plies": 97,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense",
+   "eco": "C67"
+  },
+  "why": "Vitória de Judit Polgár com as brancas em 49 lances."
+ },
+ {
+  "id": "polgar-kasparov-2002",
+  "white": "Judit Polgár",
+  "black": "Garry Kasparov",
+  "year": 2002,
+  "event": "RUS vs. ROW",
+  "result": "1-0",
+  "theme": "final",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "judit-polgar",
+   "kasparov"
+  ],
+  "plies": 84,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense",
+   "eco": "C67"
+  },
+  "why": "Judit Polgár vence Kasparov com as brancas, no final da Defesa Berlim, a mesma linha que Kasparov enfrentou contra Kramnik em 2000."
+ },
+ {
+  "id": "polgar-shirov-1994",
+  "white": "Judit Polgár",
+  "black": "Alexei Shirov",
+  "year": 1994,
+  "event": "Buenos Aires Sicilian",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "judit-polgar"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "siciliana-sveshnikov",
+   "family": "Siciliana Sveshnikov",
+   "name": "Sicilian Defense: Kalashnikov Variation",
+   "eco": "B32"
+  },
+  "why": "Judit Polgár vence Shirov, um dos jogadores mais agressivos da época."
+ },
+ {
+  "id": "polugaevsky-nezhmetdinov-1958",
+  "white": "Lev Polugaevsky",
+  "black": "Rashid Nezhmetdinov",
+  "year": 1958,
+  "event": "Sochi",
+  "result": "0-1",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 66,
+  "opening": {
+   "id": "velha-india",
+   "family": "Defesa Índia Antiga",
+   "name": "Old Indian Defense: Ukrainian Variation",
+   "eco": "A54"
+  },
+  "why": "Nezhmetdinov sacrifica a dama e caça o rei branco pelo tabuleiro inteiro."
+ },
+ {
+  "id": "polugaevsky-tal-1969",
+  "white": "Lev Polugaevsky",
+  "black": "Mikhail Tal",
+  "year": 1969,
+  "event": "URS-ch37",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "tal"
+  ],
+  "plies": 73,
+  "opening": {
+   "id": "semi-tarrasch",
+   "family": "Defesa Semi-Tarrasch",
+   "name": "Queen's Gambit Declined: Semi-Tarrasch Defense, Exchange Variation",
+   "eco": "D41"
+  },
+  "why": "Polugaevsky vence Tal numa partida aguda."
+ },
+ {
+  "id": "portisch-chiburdanidze-1988",
+  "white": "Lajos Portisch",
+  "black": "Maia Chiburdanidze",
+  "year": 1988,
+  "event": "Linares",
+  "result": "0-1",
+  "theme": "final",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mulheres",
+  "masters": [],
+  "plies": 108,
+  "opening": {
+   "id": "india-do-rei",
+   "family": "Defesa Índia do Rei",
+   "name": "Neo-Grünfeld Defense: Classical Variation, Original Defense",
+   "eco": "D78"
+  },
+  "why": "Vitória de Maia Chiburdanidze com as pretas em 54 lances."
+ },
+ {
+  "id": "portisch-karpov-1977",
+  "white": "Lajos Portisch",
+  "black": "Anatoly Karpov",
+  "year": 1977,
+  "event": "EU-chT",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "karpov"
+  ],
+  "plies": 46,
+  "opening": {
+   "name": "Zukertort Opening",
+   "eco": "A05"
+  },
+  "why": "Karpov vence com as pretas, num jogo de controle posicional."
+ },
+ {
+  "id": "praggnanandhaa-topalov-2020-6",
+  "white": "Viswanathan Anand",
+  "black": "Veselin Topalov",
+  "year": 2020,
+  "event": "Gibraltar Masters 2020",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "intermediario",
+  "group": "jovens",
+  "masters": [
+   "anand"
+  ],
+  "plies": 65,
+  "opening": {
+   "id": "francesa",
+   "family": "Defesa Francesa",
+   "name": "French Defense: Steinitz Variation",
+   "eco": "C11"
+  },
+  "why": "Vitória de Viswanathan Anand com as brancas em 33 lances."
+ },
+ {
+  "id": "rbyrne-fischer-1963",
+  "white": "Robert E. Byrne",
+  "black": "Bobby Fischer",
+  "year": 1963,
+  "event": "USA-ch",
+  "result": "0-1",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "fischer"
+  ],
+  "plies": 42,
+  "opening": {
+   "name": "King's Indian Defense: Fianchetto Variation, Immediate Fianchetto",
+   "eco": "E60"
+  },
+  "why": "Fischer sacrifica o cavalo em f2 e as brancas abandonam quando muitos comentaristas ainda achavam que elas estavam melhor."
+ },
+ {
+  "id": "reshevsky-euwe-1948-25",
+  "white": "Samuel Herman Reshevsky",
+  "black": "Max Euwe",
+  "year": 1948,
+  "event": "World Championship 18th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [],
+  "plies": 71,
+  "opening": {
+   "id": "semi-tarrasch",
+   "family": "Defesa Semi-Tarrasch",
+   "name": "Tarrasch Defense: Symmetrical Variation",
+   "eco": "D32"
+  },
+  "why": "Vitória de Samuel Herman Reshevsky com as brancas em 36 lances."
+ },
+ {
+  "id": "reti-alekhine-1925",
+  "white": "Richard Reti",
+  "black": "Alexander Alekhine",
+  "year": 1925,
+  "event": "Baden-Baden",
+  "result": "0-1",
+  "theme": "combinacao",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "alekhine"
+  ],
+  "plies": 84,
+  "opening": {
+   "name": "Hungarian Opening: Reversed Alekhine",
+   "eco": "A00"
+  },
+  "why": "Alekhine calcula uma combinação longa, com a torre em e3 e os cavalos, que termina com ganho de material."
+ },
+ {
+  "id": "reti-bogoljubow-1924",
+  "white": "Richard Reti",
+  "black": "Efim Bogoljubow",
+  "year": 1924,
+  "event": "New York",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 49,
+  "opening": {
+   "id": "reti",
+   "family": "Abertura Réti",
+   "name": "English Opening: Agincourt Defense, Bogoljubow Defense",
+   "eco": "A13"
+  },
+  "why": "Réti mostra o seu sistema hipermoderno: controlar o centro de longe com os bispos."
+ },
+ {
+  "id": "rey-ardid-menchik-1929-12",
+  "white": "Ramon Rey Ardid",
+  "black": "Vera Menchik",
+  "year": 1929,
+  "event": "Barcelona",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "mulheres",
+  "masters": [
+   "vera-menchik"
+  ],
+  "plies": 68,
+  "opening": {
+   "id": "ragozin",
+   "family": "Defesa Ragozin",
+   "name": "Queen's Gambit Declined: Traditional Variation",
+   "eco": "D30"
+  },
+  "why": "Vitória de Vera Menchik com as pretas em 34 lances."
+ },
+ {
+  "id": "rotlewi-rubinstein-1907",
+  "white": "Georg A. Rotlewi",
+  "black": "Akiba Rubinstein",
+  "year": 1907,
+  "event": "Lodz1",
+  "result": "0-1",
+  "theme": "combinacao",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [],
+  "plies": 50,
+  "opening": {
+   "id": "semi-tarrasch",
+   "family": "Defesa Semi-Tarrasch",
+   "name": "Tarrasch Defense: Symmetrical Variation",
+   "eco": "D32"
+  },
+  "why": "Rubinstein entrega a dama (22...Rxc3) e as torres para dar mate com os bispos."
+ },
+ {
+  "id": "rubinstein-lasker-1909",
+  "white": "Akiba Rubinstein",
+  "black": "Emanuel Lasker",
+  "year": 1909,
+  "event": "St Petersburg",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "lasker"
+  ],
+  "plies": 79,
+  "opening": {
+   "id": "ragozin",
+   "family": "Defesa Ragozin",
+   "name": "Queen's Gambit Declined: Traditional Variation",
+   "eco": "D30"
+  },
+  "why": "Rubinstein vence o campeão mundial com jogo posicional."
+ },
+ {
+  "id": "saemisch-nimzowitsch-1923",
+  "white": "Fritz Saemisch",
+  "black": "Aaron Nimzowitsch",
+  "year": 1923,
+  "event": "Copenhagen",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 50,
+  "opening": {
+   "id": "india-da-dama",
+   "family": "Defesa Índia da Dama",
+   "name": "Queen's Indian Defense: Classical Variation, Traditional Variation, Nimzowitsch Line",
+   "eco": "E18"
+  },
+  "why": "As brancas abandonam com muitas peças no tabuleiro porque qualquer lance piora a posição."
+ },
+ {
+  "id": "schlechter-lasker-1910-5",
+  "white": "Carl Schlechter",
+  "black": "Emanuel Lasker",
+  "year": 1910,
+  "event": "World Championship 10th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "lasker"
+  ],
+  "plies": 116,
+  "opening": {
+   "id": "defesa-berlim",
+   "family": "Defesa Berlim",
+   "name": "Ruy Lopez: Berlin Defense, Closed Bernstein Variation",
+   "eco": "C66"
+  },
+  "why": "Vitória de Carl Schlechter com as brancas em 58 lances."
+ },
+ {
+  "id": "shirov-gukesh-2022-5",
+  "white": "Alexei Shirov",
+  "black": "Gukesh Dommaraju",
+  "year": 2022,
+  "event": "44th Olympiad 2022",
+  "result": "0-1",
+  "theme": "final",
+  "era": "atual",
+  "level": "avancado",
+  "group": "jovens",
+  "masters": [
+   "gukesh"
+  ],
+  "plies": 88,
+  "opening": {
+   "name": "Sicilian Defense: Closed, Anti-Sveshnikov Variation",
+   "eco": "B30"
+  },
+  "why": "Vitória de Gukesh Dommaraju com as pretas em 44 lances."
+ },
+ {
+  "id": "short-kasparov-1993-16",
+  "white": "Nigel D. Short",
+  "black": "Garry Kasparov",
+  "year": 1993,
+  "event": "PCA-World Championship",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "moderna",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "kasparov"
+  ],
+  "plies": 75,
+  "opening": {
+   "id": "siciliana-najdorf",
+   "family": "Siciliana Najdorf",
+   "name": "Sicilian Defense: Sozin Attack, Flank Variation",
+   "eco": "B87"
+  },
+  "why": "Vitória de Nigel D. Short com as brancas em 38 lances."
+ },
+ {
+  "id": "short-timman-1991",
+  "white": "Nigel D. Short",
+  "black": "Jan H. Timman",
+  "year": 1991,
+  "event": "Tilburg",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "moderna",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [],
+  "plies": 67,
+  "opening": {
+   "id": "alekhine",
+   "family": "Defesa Alekhine",
+   "name": "Alekhine Defense: Modern Variation, Alburt Variation",
+   "eco": "B04"
+  },
+  "why": "Short leva o rei branco de g1 até h6 (Kh2, Kg3, Kf4, Kg5 e Kh6) para dar mate."
+ },
+ {
+  "id": "smyslov-botvinnik-1954-23",
+  "white": "Vasily Smyslov",
+  "black": "Mikhail Botvinnik",
+  "year": 1954,
+  "event": "World Championship 20th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "botvinnik",
+   "smyslov"
+  ],
+  "plies": 55,
+  "opening": {
+   "name": "French Defense: King's Indian Attack",
+   "eco": "C00"
+  },
+  "why": "Vitória de Vasily Smyslov com as brancas em 28 lances."
+ },
+ {
+  "id": "smyslov-botvinnik-1957",
+  "white": "Vasily Smyslov",
+  "black": "Mikhail Botvinnik",
+  "year": 1957,
+  "event": "World Championship 21th",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "botvinnik",
+   "smyslov"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "siciliana-sveshnikov",
+   "family": "Siciliana Sveshnikov",
+   "name": "Sicilian Defense: Richter-Rauzer Variation, Neo-Modern Variation, Early Deviations",
+   "eco": "B66"
+  },
+  "why": "Botvinnik vence esta partida, mas Smyslov ganha o match e se torna campeão."
+ },
+ {
+  "id": "smyslov-botvinnik-1957-20",
+  "white": "Vasily Smyslov",
+  "black": "Mikhail Botvinnik",
+  "year": 1957,
+  "event": "World Championship 21th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "botvinnik",
+   "smyslov"
+  ],
+  "plies": 83,
+  "opening": {
+   "id": "francesa",
+   "family": "Defesa Francesa",
+   "name": "French Defense: Winawer Variation, Classical Variation",
+   "eco": "C18"
+  },
+  "why": "Vitória de Vasily Smyslov com as brancas em 42 lances."
+ },
+ {
+  "id": "spassky-bronstein-1960",
+  "white": "Boris Spassky",
+  "black": "David I. Bronstein",
+  "year": 1960,
+  "event": "URS-ch27",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [
+   "spassky"
+  ],
+  "plies": 45,
+  "opening": {
+   "id": "falkbeer",
+   "family": "Contra-Gambito Falkbeer",
+   "name": "King's Gambit Accepted: Modern Defense",
+   "eco": "C36"
+  },
+  "why": "Um Gambito do Rei que lembra o século XIX: Spassky deixa as pretas promoverem e dá mate."
+ },
+ {
+  "id": "spassky-fischer-1972-21",
+  "white": "Boris Spassky",
+  "black": "Bobby Fischer",
+  "year": 1972,
+  "event": "World Championship 28th",
+  "result": "0-1",
+  "theme": "final",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "fischer",
+   "spassky"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "siciliana-taimanov",
+   "family": "Siciliana Taimanov",
+   "name": "Sicilian Defense: Taimanov Variation",
+   "eco": "B46"
+  },
+  "why": "Vitória de Bobby Fischer com as pretas em 41 lances."
+ },
+ {
+  "id": "spassky-fischer-1972-3",
+  "white": "Boris Spassky",
+  "black": "Bobby Fischer",
+  "year": 1972,
+  "event": "World Championship 28th",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "fischer",
+   "spassky"
+  ],
+  "plies": 82,
+  "opening": {
+   "id": "benoni",
+   "family": "Defesa Benoni Moderna",
+   "name": "Benoni Defense: Classical Variation, Czerniak Defense, Tal Line",
+   "eco": "A77"
+  },
+  "why": "Fischer aceita peões dobrados com 11...Nh5 para ganhar atividade e vence."
+ },
+ {
+  "id": "spassky-petrosian-1966-23",
+  "white": "Boris Spassky",
+  "black": "Tigran Petrosian",
+  "year": 1966,
+  "event": "World Championship 26th",
+  "result": "1-0",
+  "theme": "final",
+  "era": "posguerra",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "petrosian",
+   "spassky"
+  ],
+  "plies": 62,
+  "opening": {
+   "id": "francesa",
+   "family": "Defesa Francesa",
+   "name": "French Defense: Classical Variation",
+   "eco": "C13"
+  },
+  "why": "Vitória de Boris Spassky com as brancas em 31 lances."
+ },
+ {
+  "id": "spassky-petrosian-1969",
+  "white": "Boris Spassky",
+  "black": "Tigran Petrosian",
+  "year": 1969,
+  "event": "World Championship 27th",
+  "result": "0-1",
+  "theme": "ataque",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "petrosian",
+   "spassky"
+  ],
+  "plies": 112,
+  "opening": {
+   "id": "siciliana-kan",
+   "family": "Siciliana Kan (Paulsen)",
+   "name": "Sicilian Defense: Kan Variation, Modern Variation",
+   "eco": "B42"
+  },
+  "why": "Petrosian vence a primeira partida, mas Spassky conquista o título."
+ },
+ {
+  "id": "spassky-petrosian-1969-21",
+  "white": "Boris Spassky",
+  "black": "Tigran Petrosian",
+  "year": 1969,
+  "event": "World Championship 27th",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "petrosian",
+   "spassky"
+  ],
+  "plies": 105,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Closed, Karpov Variation",
+   "eco": "C92"
+  },
+  "why": "Vitória de Boris Spassky com as brancas em 53 lances."
+ },
+ {
+  "id": "staunton-saintamant-1843",
+  "white": "Howard Staunton",
+  "black": "Pierre de Saint-Amant",
+  "year": 1843,
+  "event": "Paris m",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "romantica",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [],
+  "plies": 63,
+  "opening": {
+   "name": "Benoni Defense: Old Benoni, Mujannah Formation",
+   "eco": "A43"
+  },
+  "why": "O match tornou Staunton o jogador mais forte do mundo naquele momento, segundo os historiadores."
+ },
+ {
+  "id": "stein-portisch-1962",
+  "white": "Leonid Stein",
+  "black": "Lajos Portisch",
+  "year": 1962,
+  "event": "Stockholm Interzonal",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 41,
+  "opening": {
+   "id": "siciliana-kan",
+   "family": "Siciliana Kan (Paulsen)",
+   "name": "Sicilian Defense: Kan Variation, Modern Variation",
+   "eco": "B42"
+  },
+  "why": "Stein sacrifica o cavalo em g7 e o ataque decide em poucos lances."
+ },
+ {
+  "id": "steinitz-bardeleben-1895",
+  "white": "Wilhelm Steinitz",
+  "black": "Curt von Bardeleben",
+  "year": 1895,
+  "event": "Hastings",
+  "result": "1-0",
+  "theme": "combinacao",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "famosa",
+  "masters": [
+   "steinitz"
+  ],
+  "plies": 49,
+  "opening": {
+   "id": "italiana",
+   "family": "Abertura Italiana",
+   "name": "Italian Game: Giuoco Piano, Greco's Attack",
+   "eco": "C54"
+  },
+  "why": "Steinitz usa a torre em xeques sucessivos (22.Rxe7+) e as pretas não podem tomá-la sem levar mate."
+ },
+ {
+  "id": "steinitz-chigorin-1889-16",
+  "white": "Wilhelm Steinitz",
+  "black": "Mikhail Chigorin",
+  "year": 1889,
+  "event": "World Championship 2nd",
+  "result": "1-0",
+  "theme": "final",
+  "era": "classica",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "steinitz"
+  ],
+  "plies": 103,
+  "opening": {
+   "name": "Zukertort Opening: Dutch Variation",
+   "eco": "A04"
+  },
+  "why": "Vitória de Wilhelm Steinitz com as brancas em 52 lances."
+ },
+ {
+  "id": "steinitz-lasker-1896-17",
+  "white": "Wilhelm Steinitz",
+  "black": "Emanuel Lasker",
+  "year": 1896,
+  "event": "World Championship 6th",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "lasker",
+   "steinitz"
+  ],
+  "plies": 118,
+  "opening": {
+   "id": "gambito-da-dama-recusado",
+   "family": "Gambito da Dama Recusado",
+   "name": "Queen's Gambit Declined: Orthodox Defense, Rauzer Variation",
+   "eco": "D60"
+  },
+  "why": "Vitória de Emanuel Lasker com as pretas em 59 lances."
+ },
+ {
+  "id": "svidler-grischuk-2007-14",
+  "white": "P. Svidler",
+  "black": "A. Grischuk",
+  "year": 2007,
+  "event": "WCh",
+  "result": "1-0",
+  "theme": "final",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [],
+  "plies": 83,
+  "opening": {
+   "id": "siciliana-najdorf",
+   "family": "Siciliana Najdorf",
+   "name": "Sicilian Defense: Najdorf Variation, English Attack, Anti-English",
+   "eco": "B90"
+  },
+  "why": "Vitória de P. Svidler com as brancas em 42 lances."
+ },
+ {
+  "id": "tal-botvinnik-1960-19",
+  "white": "Mikhail Tal",
+  "black": "Mikhail Botvinnik",
+  "year": 1960,
+  "event": "World Championship 23th",
+  "result": "1-0",
+  "theme": "posicional",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "botvinnik",
+   "tal"
+  ],
+  "plies": 82,
+  "opening": {
+   "name": "Dutch Defense: Leningrad Variation",
+   "eco": "A87"
+  },
+  "why": "Vitória de Mikhail Tal com as brancas em 41 lances."
+ },
+ {
+  "id": "tal-hecht-1962",
+  "white": "Mikhail Tal",
+  "black": "Hans Joachim Hecht",
+  "year": 1962,
+  "event": "Varna olm",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "tal"
+  ],
+  "plies": 97,
+  "opening": {
+   "id": "india-da-dama",
+   "family": "Defesa Índia da Dama",
+   "name": "Queen's Indian Defense: Kasparov Variation",
+   "eco": "E12"
+  },
+  "why": "Tal ataca o rei preto, que fica preso no centro."
+ },
+ {
+  "id": "tal-larsen-1965",
+  "white": "Mikhail Tal",
+  "black": "Bent Larsen",
+  "year": 1965,
+  "event": "Candidats sf1",
+  "result": "1-0",
+  "theme": "sacrificio",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "tal"
+  ],
+  "plies": 73,
+  "opening": {
+   "id": "siciliana-taimanov",
+   "family": "Siciliana Taimanov",
+   "name": "Sicilian Defense: Scheveningen Variation, Tal Variation",
+   "eco": "B82"
+  },
+  "why": "O sacrifício 16.Nd5 é o exemplo clássico do estilo de Tal: material em troca de iniciativa duradoura."
+ },
+ {
+  "id": "tal-smyslov-1959",
+  "white": "Mikhail Tal",
+  "black": "Vasily Smyslov",
+  "year": 1959,
+  "event": "Candidats Tournament",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "posguerra",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "smyslov",
+   "tal"
+  ],
+  "plies": 81,
+  "opening": {
+   "id": "siciliana-scheveningen",
+   "family": "Siciliana Scheveningen",
+   "name": "Sicilian Defense: Najdorf Variation, Scheveningen Variation",
+   "eco": "B84"
+  },
+  "why": "Tal ataca o rei de Smyslov numa Caro-Kann com sacrifícios."
+ },
+ {
+  "id": "tarrasch-lasker-1908-16",
+  "white": "Siegbert Tarrasch",
+  "black": "Emanuel Lasker",
+  "year": 1908,
+  "event": "World Championship 8th",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "lasker"
+  ],
+  "plies": 52,
+  "opening": {
+   "id": "quatro-cavalos",
+   "family": "Abertura dos Quatro Cavalos",
+   "name": "Four Knights Game: Spanish Variation, Symmetrical Variation, Tarrasch Variation",
+   "eco": "C49"
+  },
+  "why": "Vitória de Emanuel Lasker com as pretas em 26 lances."
+ },
+ {
+  "id": "topalov-anand-2010",
+  "white": "Veselin Topalov",
+  "black": "Viswanathan Anand",
+  "year": 2010,
+  "event": "WCh",
+  "result": "1-0",
+  "theme": "ataque",
+  "era": "atual",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [
+   "anand"
+  ],
+  "plies": 59,
+  "opening": {
+   "id": "grunfeld",
+   "family": "Defesa Grünfeld",
+   "name": "Grünfeld Defense: Exchange Variation, Classical Variation",
+   "eco": "D86"
+  },
+  "why": "Topalov vence com um ataque preparado contra a Grünfeld."
+ },
+ {
+  "id": "topalov-anand-2010-12",
+  "white": "Veselin Topalov",
+  "black": "Viswanathan Anand",
+  "year": 2010,
+  "event": "WCh",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "avancado",
+  "group": "mundial",
+  "masters": [
+   "anand"
+  ],
+  "plies": 112,
+  "opening": {
+   "id": "gambito-da-dama-recusado",
+   "family": "Gambito da Dama Recusado",
+   "name": "Queen's Gambit Declined: Lasker Defense",
+   "eco": "D56"
+  },
+  "why": "Vitória de Viswanathan Anand com as pretas em 56 lances."
+ },
+ {
+  "id": "topalov-shirov-1998",
+  "white": "Veselin Topalov",
+  "black": "Alexei Shirov",
+  "year": 1998,
+  "event": "Linares",
+  "result": "0-1",
+  "theme": "final",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 106,
+  "opening": {
+   "id": "grunfeld",
+   "family": "Defesa Grünfeld",
+   "name": "Grünfeld Defense: Exchange Variation",
+   "eco": "D85"
+  },
+  "why": "O lance 47...Bh3!! sacrifica o bispo para abrir caminho ao rei preto num final de bispos de cores opostas."
+ },
+ {
+  "id": "vescovi-harikrishna-2005-2",
+  "white": "G. Vescovi",
+  "black": "P. Harikrishna",
+  "year": 2005,
+  "event": "WCC",
+  "result": "1-0",
+  "theme": "final",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "brasileiros",
+  "masters": [],
+  "plies": 88,
+  "opening": {
+   "id": "ruy-lopez",
+   "family": "Ruy López (Espanhola)",
+   "name": "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense",
+   "eco": "C67"
+  },
+  "why": "Vitória de G. Vescovi com as brancas em 44 lances."
+ },
+ {
+  "id": "vescovi-volokitin-2005-4",
+  "white": "G. Vescovi",
+  "black": "And Volokitin",
+  "year": 2005,
+  "event": "It",
+  "result": "1-0",
+  "theme": "final",
+  "era": "moderna",
+  "level": "avancado",
+  "group": "brasileiros",
+  "masters": [],
+  "plies": 87,
+  "opening": {
+   "id": "ataque-indio-do-rei",
+   "family": "Ataque Índio do Rei",
+   "name": "Sicilian Defense: French Variation",
+   "eco": "B40"
+  },
+  "why": "Vitória de G. Vescovi com as brancas em 44 lances."
+ },
+ {
+  "id": "vitiugov-abdusattorov-2021-6",
+  "white": "N. Vitiugov",
+  "black": "Nodirbek Abdusattorov",
+  "year": 2021,
+  "event": "Tolstoy Mem 2021",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "atual",
+  "level": "intermediario",
+  "group": "jovens",
+  "masters": [],
+  "plies": 62,
+  "opening": {
+   "id": "siciliana-dragao",
+   "family": "Siciliana Dragão",
+   "name": "Sicilian Defense: Dragon Variation, Fianchetto Variation",
+   "eco": "B70"
+  },
+  "why": "Vitória de Nodirbek Abdusattorov com as pretas em 31 lances."
+ },
+ {
+  "id": "zukertort-blackburne-1883",
+  "white": "Johannes Hermann Zukertort",
+  "black": "Joseph Henry Blackburne",
+  "year": 1883,
+  "event": "London",
+  "result": "1-0",
+  "theme": "combinacao",
+  "era": "romantica",
+  "level": "avancado",
+  "group": "famosa",
+  "masters": [],
+  "plies": 65,
+  "opening": {
+   "name": "English Opening: Agincourt Defense",
+   "eco": "A13"
+  },
+  "why": "Zukertort sacrifica a dama numa combinação longa que termina com um ataque direto ao rei."
+ },
+ {
+  "id": "zukertort-steinitz-1886-19",
+  "white": "Johannes Hermann Zukertort",
+  "black": "Wilhelm Steinitz",
+  "year": 1886,
+  "event": "World Championship 1st",
+  "result": "0-1",
+  "theme": "posicional",
+  "era": "classica",
+  "level": "intermediario",
+  "group": "mundial",
+  "masters": [
+   "steinitz"
+  ],
+  "plies": 58,
+  "opening": {
+   "id": "gambito-da-dama-recusado",
+   "family": "Gambito da Dama Recusado",
+   "name": "Queen's Gambit Declined",
+   "eco": "D53"
+  },
+  "why": "Vitória de Wilhelm Steinitz com as pretas em 29 lances."
+ }
+]

@@ -1,0 +1,223 @@
+{
+ "id": "tal-hecht-1962",
+ "white": "Mikhail Tal",
+ "black": "Hans Joachim Hecht",
+ "year": 1962,
+ "event": "Varna olm",
+ "site": "Varna",
+ "round": "9",
+ "result": "1-0",
+ "why": "Tal ataca o rei preto, que fica preso no centro.",
+ "context": "Partida da Olimpíada de Varna, 1962.",
+ "lessons": [
+  "O rei no centro é alvo, mesmo com material a menos."
+ ],
+ "theme": "sacrificio",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "E12",
+  "name": "Queen's Indian Defense: Kasparov Variation",
+  "id": "india-da-dama",
+  "family": "Defesa Índia da Dama",
+  "line": "4.Nc3 Bb4",
+  "depth": 9
+ },
+ "masters": [
+  "tal"
+ ],
+ "plies": 97,
+ "key": [
+  14,
+  29,
+  42,
+  46
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Nc3 Bb4 5. Bg5 Bb7 6. e3 h6 7. Bh4 Bxc3+ 8. bxc3 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Nd2 daria vantagem de 5,3 ao adversário. [%cal Gb2c3]} d6 9. Nd2 e5 10. f3 Qe7 11. e4 Nbd7 12. Bd3 Nf8 13. c5 dxc5 14. dxe5 Qxe5 15. Qa4+ c6 {Erro: a avaliação do motor vai de -1,1 para +0,7. Melhor era N8d7. [%cal Rc7c6,Gf8d7]} 16. O-O Ng6 17. Nc4 Qe6 18. e5 b5 19. exf6 bxa4 20. fxg7 Rg8 21. Bf5 Nxh4 22. Bxe6 {Lance forte — captura a dama. É o melhor segundo o motor (igualdade); a alternativa Na5 daria vantagem de 5,7 ao adversário. [%cal Gf5e6]} Ba6 23. Nd6+ Ke7 24. Bc4 {Lance forte. É o melhor segundo o motor (igualdade); a alternativa Nxf7 daria vantagem de 2,8 ao adversário. [%cal Ge6c4]} Rxg7 25. g3 Kxd6 26. Bxa6 Nf5 27. Rab1 f6 28. Rfd1+ Ke7 29. Re1+ Kd6 30. Kf2 c4 31. g4 Ne7 32. Rb7 Rag8 33. Bxc4 Nd5 34. Bxd5 cxd5 35. Rb4 Rc8 36. Rxa4 Rxc3 37. Ra6+ Kc5 38. Rxf6 h5 39. h3 hxg4 40. hxg4 Rh7 41. g5 Rh5 42. Rf5 Rc2+ 43. Kg3 Kc4 44. Ree5 d4 45. g6 Rh1 46. Rc5+ Kd3 47. Rxc2 Kxc2 48. Kf4 Rg1 49. Rg5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "a3",
+    "g3",
+    "Bf4"
+   ],
+   "8": [
+    "e3",
+    "Bd2",
+    "Qb3"
+   ],
+   "10": [
+    "Rc1",
+    "Bh4"
+   ],
+   "12": [
+    "Bxf6",
+    "Bf4"
+   ],
+   "16": [
+    "c5",
+    "Bd3"
+   ],
+   "18": [
+    "c5",
+    "a4"
+   ],
+   "20": [
+    "Qa4+",
+    "Be2"
+   ],
+   "22": [
+    "Qc2",
+    "Qb3"
+   ],
+   "24": [
+    "Bf2",
+    "Nf1",
+    "Qa4+"
+   ],
+   "26": [
+    "Qa4+",
+    "d5",
+    "O-O"
+   ],
+   "28": [
+    "Bb5+",
+    "Qc2"
+   ],
+   "30": [
+    "Qc2"
+   ],
+   "36": [
+    "Qb3",
+    "Qc2"
+   ],
+   "40": [
+    "Bxg6"
+   ],
+   "48": [
+    "Rf2"
+   ],
+   "50": [
+    "Rad1+"
+   ],
+   "52": [
+    "Rfe1",
+    "Rfb1"
+   ],
+   "54": [
+    "Kf2"
+   ],
+   "56": [
+    "Bb7",
+    "Kf2"
+   ],
+   "58": [
+    "Red1+",
+    "Re2",
+    "Rb2"
+   ],
+   "60": [
+    "Rb4",
+    "Re4",
+    "Bxc4"
+   ],
+   "62": [
+    "Rbd1+",
+    "Red1+",
+    "h3"
+   ],
+   "64": [
+    "Reb1",
+    "Rd1+"
+   ],
+   "66": [
+    "Rxg7",
+    "Reb1"
+   ],
+   "68": [
+    "Rxg7",
+    "Reb1",
+    "Rb5"
+   ],
+   "70": [
+    "Re3",
+    "Rf4"
+   ],
+   "72": [
+    "Rf4",
+    "h4"
+   ],
+   "74": [
+    "Rd1",
+    "Ra5+"
+   ],
+   "76": [
+    "Rg1",
+    "Rf4"
+   ],
+   "80": [
+    "Kg3"
+   ],
+   "84": [
+    "Ke3"
+   ],
+   "90": [
+    "Rg5",
+    "Kf4"
+   ],
+   "92": [
+    "Kf4"
+   ],
+   "94": [
+    "Kf2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "tal-hecht-1962",
+   "moveNo": 8,
+   "color": "w",
+   "q": "Qual lance Tal jogou aqui?",
+   "options": [
+    "Nd2",
+    "Ke2",
+    "bxc3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Nd2 daria vantagem de 5,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "tal-hecht-1962",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Tal jogou aqui?",
+   "options": [
+    "Na5",
+    "Rfe1",
+    "Bxe6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (igualdade); a alternativa Na5 daria vantagem de 5,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "tal-hecht-1962",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Tal jogou aqui?",
+   "options": [
+    "Bc4",
+    "Nxf7",
+    "Bxf7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (igualdade); a alternativa Nxf7 daria vantagem de 2,8 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

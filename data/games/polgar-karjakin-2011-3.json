@@ -1,0 +1,229 @@
+{
+ "id": "polgar-karjakin-2011-3",
+ "white": "Judit Polgár",
+ "black": "Sergey Karjakin",
+ "year": 2011,
+ "event": "FIDE World Cup 2011",
+ "site": "Khanty-Mansiysk RUS",
+ "round": "3.1",
+ "result": "1-0",
+ "why": "Vitória de Judit Polgár com as brancas em 49 lances.",
+ "context": "Partida do evento FIDE World Cup 2011, rodada 3.1, em Khanty-Mansiysk RUS, 2011.",
+ "lessons": [
+  "Em 48. Nxa8+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "atual",
+ "level": "avancado",
+ "group": "mulheres",
+ "opening": {
+  "eco": "C67",
+  "name": "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Defesa Berlinense",
+  "depth": 18
+ },
+ "masters": [
+  "judit-polgar"
+ ],
+ "plies": 97,
+ "key": [
+  86,
+  90,
+  94
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 9. Nc3 Ke8 10. h3 h5 11. Rd1 Be7 12. Ne4 Bd7 13. b3 h4 14. Bg5 Rd8 15. c4 b6 16. Rd2 Bc8 17. Rxd8+ Kxd8 18. Rd1+ Ke8 19. Bf4 c5 20. e6 Bxe6 21. Bxc7 f6 22. Bb8 a6 23. Ba7 Bd8 24. Nc3 Kf7 25. Na4 b5 26. Nxc5 Bc8 27. cxb5 axb5 28. a4 bxa4 29. bxa4 Re8 30. Rb1 g5 31. Bb6 Be7 32. a5 Bxc5 33. Bxc5 Re6 34. Rb6 Ng7 35. Be3 Nf5 36. Rb8 Re8 37. Ra8 Bb7 38. Ra7 Re7 39. Bc5 Rd7 40. a6 Bc6 41. Rxd7+ Bxd7 42. Nd2 Ke6 43. Nc4 Bc6 44. Nb6 {Lance forte. É o melhor segundo o motor (vantagem de 3,8 para as brancas); a alternativa Nd2 daria só vantagem de 2,2. [%cal Gc4b6]} Nd6 45. Bxd6 Kxd6 46. a7 {Lance forte. É o melhor segundo o motor (vantagem de 3,8 para as brancas); a alternativa f3 daria só vantagem de 1,8. [%cal Ga6a7]} Kc7 47. a8=Q Bxa8 48. Nxa8+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,1 para as brancas); a alternativa Nc4 daria igualdade. [%cal Gb6a8]} Kb7 49. f4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nc3",
+    "d3"
+   ],
+   "8": [
+    "Re1",
+    "Qe1"
+   ],
+   "10": [
+    "Ba4",
+    "Bg5"
+   ],
+   "12": [
+    "Nxe5",
+    "Bg5"
+   ],
+   "14": [
+    "Qe2",
+    "Nc3"
+   ],
+   "16": [
+    "b3",
+    "h3"
+   ],
+   "18": [
+    "Rd1",
+    "a4"
+   ],
+   "20": [
+    "Ne2",
+    "a4",
+    "Bg5"
+   ],
+   "22": [
+    "Bg5",
+    "Ne2"
+   ],
+   "24": [
+    "Neg5",
+    "Bf4",
+    "Nfg5"
+   ],
+   "26": [
+    "Bf4",
+    "c4",
+    "a4"
+   ],
+   "28": [
+    "a4",
+    "Rd2"
+   ],
+   "30": [
+    "Bf4",
+    "a4",
+    "c5"
+   ],
+   "32": [
+    "Rad1",
+    "Bf4"
+   ],
+   "34": [
+    "a4",
+    "Nc3"
+   ],
+   "36": [
+    "Bc1",
+    "Nc3"
+   ],
+   "38": [
+    "Nc3",
+    "Kf1"
+   ],
+   "40": [
+    "Kf1"
+   ],
+   "44": [
+    "Bc7",
+    "a4"
+   ],
+   "46": [
+    "a4",
+    "Rd2"
+   ],
+   "48": [
+    "Nd5",
+    "Nd2"
+   ],
+   "50": [
+    "cxb5"
+   ],
+   "52": [
+    "Nd4",
+    "Nd2"
+   ],
+   "54": [
+    "Ne4",
+    "Kf1"
+   ],
+   "56": [
+    "Nxa4",
+    "Ra1"
+   ],
+   "58": [
+    "Nd2",
+    "Nb3"
+   ],
+   "60": [
+    "Nb7",
+    "Nd2"
+   ],
+   "62": [
+    "Rc1",
+    "Re1"
+   ],
+   "66": [
+    "Nd2",
+    "Ba3"
+   ],
+   "68": [
+    "Nd2",
+    "Bb4",
+    "Kh1"
+   ],
+   "70": [
+    "Bc5",
+    "Bc1"
+   ],
+   "72": [
+    "Bc5",
+    "Bd2"
+   ],
+   "82": [
+    "a7",
+    "Bb6"
+   ],
+   "88": [
+    "a7"
+   ],
+   "92": [
+    "a8=R"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "polgar-karjakin-2011-3",
+   "moveNo": 44,
+   "color": "w",
+   "q": "Qual lance Polgár jogou aqui?",
+   "options": [
+    "Nd2",
+    "Na3",
+    "Nb6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,8 para as brancas); a alternativa Nd2 daria só vantagem de 2,2."
+  },
+  {
+   "type": "position",
+   "game": "polgar-karjakin-2011-3",
+   "moveNo": 46,
+   "color": "w",
+   "q": "Qual lance Polgár jogou aqui?",
+   "options": [
+    "f3",
+    "a7",
+    "Nc8+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,8 para as brancas); a alternativa f3 daria só vantagem de 1,8."
+  },
+  {
+   "type": "position",
+   "game": "polgar-karjakin-2011-3",
+   "moveNo": 48,
+   "color": "w",
+   "q": "Qual lance Polgár jogou aqui?",
+   "options": [
+    "Nxa8+",
+    "Nc4",
+    "Na4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,1 para as brancas); a alternativa Nc4 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

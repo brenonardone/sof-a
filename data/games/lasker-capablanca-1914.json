@@ -1,0 +1,218 @@
+{
+ "id": "lasker-capablanca-1914",
+ "white": "Emanuel Lasker",
+ "black": "José Raúl Capablanca",
+ "year": 1914,
+ "event": "St Petersburg f",
+ "site": "St Petersburg",
+ "round": null,
+ "result": "1-0",
+ "why": "Lasker escolhe a Variante das Trocas da Ruy López, que parecia empatada, e vence com plano claro.",
+ "context": "Partida da final do torneio de São Petersburgo de 1914, decisiva para a vitória de Lasker no torneio.",
+ "lessons": [
+  "Uma posição simples também pode ser jogada para ganhar.",
+  "Um cavalo forte em e6 corta a posição adversária."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "C68",
+  "name": "Ruy Lopez: Exchange Variation, Alekhine Variation",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Variante das Trocas",
+  "depth": 8
+ },
+ "masters": [
+  "capablanca",
+  "lasker"
+ ],
+ "plies": 83,
+ "key": [
+  12,
+  50,
+  74
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. d4 exd4 6. Qxd4 Qxd4 7. Nxd4 {Lance forte — captura a dama. É o melhor segundo o motor (igualdade); a alternativa Nc3 daria vantagem de 6,9 ao adversário. [%cal Gf3d4]} Bd6 8. Nc3 Ne7 9. O-O O-O 10. f4 Re8 11. Nb3 f6 12. f5 b6 13. Bf4 Bb7 14. Bxd6 cxd6 15. Nd4 Rad8 16. Ne6 Rd7 17. Rad1 Nc8 18. Rf2 b5 19. Rfd2 Rde7 20. b4 Kf7 21. a3 Ba8 22. Kf2 Ra7 23. g4 h6 24. Rd3 a5 25. h4 axb4 26. axb4 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,7 para as brancas); a alternativa Nb1 daria vantagem de 1,1 ao adversário. [%cal Ga3b4]} Rae7 27. Kf3 Rg8 28. Kf4 g6 29. Rg3 g5+ 30. Kf3 Nb6 31. hxg5 hxg5 32. Rh3 Rd7 33. Kg3 Ke8 34. Rdh1 Bb7 35. e5 dxe5 36. Ne4 Nd5 37. N6c5 Bc8 38. Nxd7 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 5,2 para as brancas); a alternativa Rh6 daria só vantagem de 3,9. [%cal Gc5d7]} Bxd7 39. Rh7 Rf8 40. Ra1 Kd8 41. Ra8+ Bc8 42. Nc5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Ba4",
+    "Bc4"
+   ],
+   "8": [
+    "Nc3",
+    "O-O",
+    "h3"
+   ],
+   "10": [
+    "O-O",
+    "Bf4"
+   ],
+   "14": [
+    "Be3",
+    "Nd2",
+    "f3"
+   ],
+   "16": [
+    "a4",
+    "Bg5",
+    "Be3"
+   ],
+   "18": [
+    "Rd1",
+    "a4",
+    "Be3"
+   ],
+   "20": [
+    "Be3",
+    "a4",
+    "e5"
+   ],
+   "22": [
+    "a4",
+    "a3"
+   ],
+   "24": [
+    "g3",
+    "Rf3"
+   ],
+   "26": [
+    "Rad1"
+   ],
+   "28": [
+    "Rad1",
+    "Rfd1"
+   ],
+   "30": [
+    "Rad1"
+   ],
+   "32": [
+    "Na4",
+    "Rfd1"
+   ],
+   "34": [
+    "b3",
+    "g4"
+   ],
+   "36": [
+    "b3",
+    "Rf3"
+   ],
+   "38": [
+    "a3",
+    "g4"
+   ],
+   "40": [
+    "h4",
+    "Rd3",
+    "g4"
+   ],
+   "42": [
+    "a4",
+    "g4"
+   ],
+   "44": [
+    "h4",
+    "Rd3"
+   ],
+   "46": [
+    "h4",
+    "Kg3"
+   ],
+   "48": [
+    "h3",
+    "Rg3"
+   ],
+   "52": [
+    "g5",
+    "Rg1",
+    "Ne2"
+   ],
+   "54": [
+    "Ne2",
+    "g5"
+   ],
+   "56": [
+    "g5",
+    "Rh1",
+    "Ra1"
+   ],
+   "58": [
+    "hxg5"
+   ],
+   "64": [
+    "Kf2"
+   ],
+   "66": [
+    "Ra1",
+    "Rh6"
+   ],
+   "68": [
+    "Rh8"
+   ],
+   "70": [
+    "Rh8"
+   ],
+   "72": [
+    "Rh7",
+    "Rh8"
+   ],
+   "78": [
+    "Nd6+",
+    "c3"
+   ],
+   "80": [
+    "Nc5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "lasker-capablanca-1914",
+   "moveNo": 7,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Nc3",
+    "Nxd4",
+    "O-O"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (igualdade); a alternativa Nc3 daria vantagem de 6,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "lasker-capablanca-1914",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "axb4",
+    "Nb1",
+    "e5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,7 para as brancas); a alternativa Nb1 daria vantagem de 1,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "lasker-capablanca-1914",
+   "moveNo": 38,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Nxd7",
+    "Rh6",
+    "Rh8"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 5,2 para as brancas); a alternativa Rh6 daria só vantagem de 3,9."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

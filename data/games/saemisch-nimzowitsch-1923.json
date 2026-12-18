@@ -1,0 +1,168 @@
+{
+ "id": "saemisch-nimzowitsch-1923",
+ "white": "Fritz Saemisch",
+ "black": "Aaron Nimzowitsch",
+ "year": 1923,
+ "event": "Copenhagen",
+ "site": "Copenhagen",
+ "round": null,
+ "result": "0-1",
+ "why": "As brancas abandonam com muitas peças no tabuleiro porque qualquer lance piora a posição.",
+ "context": "Partida jogada em Copenhague em 1923. É chamada de \"Imortal do zugzwang\".",
+ "lessons": [
+  "Zugzwang não é só coisa de final: no meio-jogo também pode faltar lance bom.",
+  "Prender as peças do adversário vale mais que ganhar material."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "E18",
+  "name": "Queen's Indian Defense: Classical Variation, Traditional Variation, Nimzowitsch Line",
+  "id": "india-da-dama",
+  "family": "Defesa Índia da Dama",
+  "line": "4.g3 Bb7",
+  "depth": 13
+ },
+ "masters": [],
+ "plies": 50,
+ "key": [
+  25,
+  39,
+  49
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. Nc3 O-O 7. O-O d5 8. Ne5 c6 9. cxd5 cxd5 10. Bf4 a6 11. Rc1 b5 12. Qb3 Nc6 13. Nxc6 Bxc6 {Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Qe8 daria vantagem de 5,8 ao adversário. [%cal Gb7c6]} 14. h3 Qd7 15. Kh2 Nh5 16. Bd2 f5 17. Qd1 b4 18. Nb1 Bb5 19. Rg1 Bd6 20. e4 fxe4 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa Nxg3 daria só vantagem de 0,5. [%cal Gf5e4]} 21. Qxh5 Rxf2 22. Qg5 Raf8 23. Kh1 R8f5 24. Qe3 Bd3 25. Rce1 h6 {Lance de espera: as brancas estão em zugzwang. Qualquer lance de peça perde material ou permite um ataque decisivo. [%csl Rg1,Re1]} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Bb4+",
+    "Ba6"
+   ],
+   "9": [
+    "Bb4+",
+    "c6",
+    "d5"
+   ],
+   "11": [
+    "Ne4",
+    "Bb4"
+   ],
+   "13": [
+    "Ne4",
+    "Bb4"
+   ],
+   "15": [
+    "Nbd7",
+    "Na6",
+    "Qc8"
+   ],
+   "17": [
+    "Nxd5"
+   ],
+   "19": [
+    "Nfd7",
+    "Nc6",
+    "Nh5"
+   ],
+   "21": [
+    "Nh5",
+    "Nbd7"
+   ],
+   "23": [
+    "Qb6",
+    "Nbd7",
+    "Nfd7"
+   ],
+   "27": [
+    "Rc8",
+    "Nh5"
+   ],
+   "29": [
+    "b4",
+    "Rfc8"
+   ],
+   "31": [
+    "b4",
+    "Nf6",
+    "Qb7"
+   ],
+   "33": [
+    "Qe8"
+   ],
+   "35": [
+    "Ba4",
+    "Qe8"
+   ],
+   "37": [
+    "f4",
+    "a5"
+   ],
+   "41": [
+    "Rf5"
+   ],
+   "43": [
+    "h6",
+    "Be7"
+   ],
+   "45": [
+    "h6",
+    "Qf7",
+    "a5"
+   ],
+   "47": [
+    "Re2",
+    "a5"
+   ],
+   "49": [
+    "a5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "saemisch-nimzowitsch-1923",
+   "moveNo": 13,
+   "color": "b",
+   "q": "Qual lance Nimzowitsch jogou aqui?",
+   "options": [
+    "Bxc6",
+    "Qe8",
+    "Qd7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Qe8 daria vantagem de 5,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "saemisch-nimzowitsch-1923",
+   "moveNo": 20,
+   "color": "b",
+   "q": "Qual lance Nimzowitsch jogou aqui?",
+   "options": [
+    "Nxg3",
+    "g6",
+    "fxe4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa Nxg3 daria só vantagem de 0,5."
+  },
+  {
+   "type": "position",
+   "game": "saemisch-nimzowitsch-1923",
+   "moveNo": 25,
+   "color": "b",
+   "q": "Qual lance Nimzowitsch jogou aqui?",
+   "options": [
+    "h6",
+    "a5",
+    "Qf7"
+   ],
+   "answer": 0,
+   "explain": "Lance de espera: as brancas estão em zugzwang. Qualquer lance de peça perde material ou permite um ataque decisivo."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

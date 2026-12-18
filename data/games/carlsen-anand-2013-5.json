@@ -1,0 +1,266 @@
+{
+ "id": "carlsen-anand-2013-5",
+ "white": "Magnus Carlsen",
+ "black": "Viswanathan Anand",
+ "year": 2013,
+ "event": "WCh 2013",
+ "site": "Chennai IND",
+ "round": "5",
+ "result": "1-0",
+ "why": "Foi a primeira vitória de Carlsen no match: ele ganha um final de torres aparentemente igual.",
+ "context": "Quinta partida do match pelo título mundial de 2013, em Chennai, Índia.",
+ "lessons": [
+  "Pressionar em posições iguais força o adversário a acertar sempre.",
+  "Finais de torres pedem torres ativas."
+ ],
+ "theme": "final",
+ "era": "atual",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "D31",
+  "name": "Semi-Slav Defense: Marshall Gambit, Forgotten Variation"
+ },
+ "masters": [
+  "anand",
+  "carlsen"
+ ],
+ "plies": 115,
+ "key": [
+  101,
+  104,
+  106,
+  108
+ ],
+ "pgn": "1. c4 e6 2. d4 d5 3. Nc3 c6 4. e4 dxe4 5. Nxe4 Bb4+ 6. Nc3 c5 7. a3 Ba5 8. Nf3 Nf6 9. Be3 Nc6 10. Qd3 cxd4 11. Nxd4 Ng4 12. O-O-O Nxe3 13. fxe3 Bc7 14. Nxc6 bxc6 15. Qxd8+ Bxd8 16. Be2 Ke7 17. Bf3 Bd7 18. Ne4 Bb6 19. c5 f5 20. cxb6 fxe4 21. b7 Rab8 22. Bxe4 Rxb7 23. Rhf1 Rb5 24. Rf4 g5 25. Rf3 h5 26. Rdf1 Be8 27. Bc2 Rc5 28. Rf6 h4 29. e4 a5 30. Kd2 Rb5 31. b3 Bh5 32. Kc3 Rc5+ 33. Kb2 Rd8 34. R1f2 Rd4 35. Rh6 Bd1 36. Bb1 Rb5 37. Kc3 c5 38. Rb2 e5 39. Rg6 a4 40. Rxg5 Rxb3+ 41. Rxb3 Bxb3 42. Rxe5+ Kd6 43. Rh5 Rd1 44. e5+ Kd5 45. Bh7 Rc1+ 46. Kb2 Rg1 47. Bg8+ Kc6 48. Rh6+ Kd7 49. Bxb3 axb3 50. Kxb3 Rxg2 51. Rxh4 Ke6 {Erro: a avaliação do motor vai de +0,5 para +2,3. Melhor era Re2. [%cal Rd7e6,Gg2e2]} 52. a4 Kxe5 53. a5 {Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Kc4 daria só vantagem de 1,3. [%cal Ga4a5]} Kd6 54. Rh7 {Lance forte. É o melhor segundo o motor (vantagem de 3,9 para as brancas); a alternativa a6 daria só vantagem de 1,4. [%cal Gh4h7]} Kd5 55. a6 {Lance forte. É o melhor segundo o motor (vantagem de 3,2 para as brancas); a alternativa Rh6 daria só vantagem de 0,9. [%cal Ga5a6]} c4+ 56. Kc3 Ra2 57. a7 Kc5 58. h4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "e3",
+    "Nf3"
+   ],
+   "8": [
+    "Be3"
+   ],
+   "10": [
+    "Bd2",
+    "Ke2"
+   ],
+   "12": [
+    "Nf3",
+    "Be3"
+   ],
+   "14": [
+    "Be3",
+    "Ne2"
+   ],
+   "16": [
+    "Be2",
+    "Qd3"
+   ],
+   "18": [
+    "Rc1",
+    "Be2"
+   ],
+   "22": [
+    "Rd1",
+    "b4"
+   ],
+   "26": [
+    "Qe4",
+    "c5",
+    "Ncb5"
+   ],
+   "28": [
+    "c5",
+    "g3"
+   ],
+   "30": [
+    "Kc2",
+    "g3"
+   ],
+   "32": [
+    "c5",
+    "Rd3"
+   ],
+   "34": [
+    "b4",
+    "Rd3"
+   ],
+   "36": [
+    "Rd3",
+    "Rhe1"
+   ],
+   "38": [
+    "Be2"
+   ],
+   "40": [
+    "Bxe4",
+    "Be2"
+   ],
+   "44": [
+    "Rd2",
+    "Rd3"
+   ],
+   "46": [
+    "Rd3",
+    "Rd2",
+    "Rd4"
+   ],
+   "48": [
+    "Rf2",
+    "Rg4"
+   ],
+   "50": [
+    "Rd4",
+    "Bc2",
+    "Bg6"
+   ],
+   "52": [
+    "Bd3",
+    "h3"
+   ],
+   "54": [
+    "b4",
+    "Kd2",
+    "R1f2"
+   ],
+   "56": [
+    "b3",
+    "Kd2"
+   ],
+   "58": [
+    "b3",
+    "R6f3"
+   ],
+   "60": [
+    "Kc1",
+    "Kc3"
+   ],
+   "62": [
+    "Bd3",
+    "R1f2"
+   ],
+   "64": [
+    "Kd2"
+   ],
+   "66": [
+    "R6f2",
+    "b4"
+   ],
+   "68": [
+    "g3",
+    "a4"
+   ],
+   "70": [
+    "Bxd1",
+    "Rg6"
+   ],
+   "74": [
+    "Rh7+"
+   ],
+   "76": [
+    "a4",
+    "Rh7+"
+   ],
+   "78": [
+    "bxa4"
+   ],
+   "82": [
+    "Bd3",
+    "h3"
+   ],
+   "84": [
+    "Rg5",
+    "Re8"
+   ],
+   "86": [
+    "Rh6+",
+    "Kb2"
+   ],
+   "88": [
+    "Bg6",
+    "Bf5"
+   ],
+   "90": [
+    "Kd2",
+    "Kd3"
+   ],
+   "92": [
+    "e6+"
+   ],
+   "94": [
+    "Bxb3"
+   ],
+   "96": [
+    "Rh7+",
+    "Rd6+"
+   ],
+   "98": [
+    "Rxh4",
+    "Rh7+"
+   ],
+   "100": [
+    "e6+",
+    "Rh7+"
+   ],
+   "110": [
+    "Kb4",
+    "Ka3"
+   ],
+   "112": [
+    "Rd7+"
+   ],
+   "114": [
+    "Rb7",
+    "h3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "carlsen-anand-2013-5",
+   "moveNo": 53,
+   "color": "w",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "Kc4",
+    "Rh6",
+    "a5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Kc4 daria só vantagem de 1,3."
+  },
+  {
+   "type": "position",
+   "game": "carlsen-anand-2013-5",
+   "moveNo": 54,
+   "color": "w",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "a6",
+    "Rh7",
+    "Kc4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,9 para as brancas); a alternativa a6 daria só vantagem de 1,4."
+  },
+  {
+   "type": "position",
+   "game": "carlsen-anand-2013-5",
+   "moveNo": 55,
+   "color": "w",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "a6",
+    "Rh6",
+    "Rh4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,2 para as brancas); a alternativa Rh6 daria só vantagem de 0,9."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

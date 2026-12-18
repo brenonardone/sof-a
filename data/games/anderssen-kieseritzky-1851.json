@@ -1,0 +1,133 @@
+{
+ "id": "anderssen-kieseritzky-1851",
+ "white": "Adolf Anderssen",
+ "black": "Lionel Kieseritzky",
+ "year": 1851,
+ "event": "London 'Immortal game'",
+ "site": "London",
+ "round": null,
+ "result": "1-0",
+ "why": "Anderssen entrega um bispo, as duas torres e a dama para dar mate com as peças menores.",
+ "context": "Partida amistosa jogada em Londres em 1851, durante o primeiro grande torneio internacional. Ficou conhecida como a \"Imortal\".",
+ "lessons": [
+  "Desenvolvimento rápido e peças ativas podem valer mais que material.",
+  "Contra um rei preso no centro, cada tempo conta mais que um peão."
+ ],
+ "theme": "sacrificio",
+ "era": "romantica",
+ "level": "iniciante",
+ "group": "famosa",
+ "opening": {
+  "eco": "C33",
+  "name": "King's Gambit Accepted: Bishop's Gambit, Bryan Countergambit"
+ },
+ "masters": [],
+ "plies": 45,
+ "key": [
+  24,
+  26,
+  34,
+  35,
+  36,
+  39,
+  42,
+  44
+ ],
+ "pgn": "1. e4 e5 2. f4 exf4 3. Bc4 Qh4+ 4. Kf1 b5 5. Bxb5 Nf6 6. Nf3 Qh6 7. d3 Nh5 8. Nh4 Qg5 9. Nf5 c6 10. g4 Nf6 11. Rg1 cxb5 12. h4 Qg6 13. h5 {Lance forte. É o melhor segundo o motor (vantagem de 1,6 para as brancas); a alternativa Bxf4 daria vantagem de 0,3 ao adversário. [%cal Gh4h5]} Qg5 14. Qf3 {Lance forte. É o melhor segundo o motor (vantagem de 1,6 para as brancas); a alternativa Nd2 daria vantagem de 0,6 ao adversário. [%cal Gd1f3]} Ng8 15. Bxf4 Qf6 16. Nc3 Bc5 17. Nd5 Qxb2 18. Bd6 {O lance que deixa as duas torres para as pretas: o bispo corta a fuga do rei por e7 e prepara o ataque. [%cal Gd6f8]} Bxg1 {Erro: a avaliação do motor vai de -2,9 para +2,2. Melhor era Qxa1+ (xeque, que tira a escolha do adversário). [%cal Rc5g1,Gb2a1]} 19. e5 {Fecha a diagonal da dama preta e ameaça Nxg7+. As torres não importam: o rei preto está sem defensores.} Qxa1+ 20. Ke2 Na6 {Erro: a avaliação do motor vai de 0,0 para mate para as brancas. Melhor era Ba6. [%cal Rb8a6,Gc8a6]} 21. Nxg7+ Kd8 22. Qf6+ {O sacrifício final da dama abre a casa e7 para o bispo.} Nxf6 23. Be7# {Mate com três peças menores contra um exército inteiro. [%csl Rd8]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Ke2"
+   ],
+   "8": [
+    "Nf3",
+    "Bb3"
+   ],
+   "10": [
+    "Qe2"
+   ],
+   "12": [
+    "Nc3",
+    "d4",
+    "e5"
+   ],
+   "14": [
+    "Rg1",
+    "Ke1",
+    "Nc3"
+   ],
+   "18": [
+    "Ba4",
+    "Nc3"
+   ],
+   "28": [
+    "Nc3",
+    "e5"
+   ],
+   "32": [
+    "d4",
+    "Re1",
+    "Nxb5"
+   ],
+   "34": [
+    "Re1",
+    "d4",
+    "Rd1"
+   ],
+   "36": [
+    "Re1",
+    "Qd1",
+    "Rd1"
+   ],
+   "42": [
+    "Qxf7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "anderssen-kieseritzky-1851",
+   "moveNo": 13,
+   "color": "w",
+   "q": "Qual lance Anderssen jogou aqui?",
+   "options": [
+    "Bxf4",
+    "h5",
+    "Nc3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,6 para as brancas); a alternativa Bxf4 daria vantagem de 0,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "anderssen-kieseritzky-1851",
+   "moveNo": 14,
+   "color": "w",
+   "q": "Qual lance Anderssen jogou aqui?",
+   "options": [
+    "Nd2",
+    "Qf3",
+    "e5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,6 para as brancas); a alternativa Nd2 daria vantagem de 0,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "anderssen-kieseritzky-1851",
+   "moveNo": 18,
+   "color": "w",
+   "q": "Qual lance Anderssen jogou aqui?",
+   "options": [
+    "Bd6",
+    "Re1",
+    "d4"
+   ],
+   "answer": 0,
+   "explain": "O lance que deixa as duas torres para as pretas: o bispo corta a fuga do rei por e7 e prepara o ataque."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

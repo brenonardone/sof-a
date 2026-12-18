@@ -1,0 +1,263 @@
+{
+ "id": "lasker-capablanca-1921-14",
+ "white": "Emanuel Lasker",
+ "black": "José Raúl Capablanca",
+ "year": 1921,
+ "event": "World Championship 12th",
+ "site": "Havana",
+ "round": "14",
+ "result": "0-1",
+ "why": "Vitória de José Raúl Capablanca com as pretas em 56 lances.",
+ "context": "Partida do Campeonato Mundial de 1921 (World Championship 12th, partida 14), em Havana.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 29. Kh2, a avaliação foi de 0,0 para -1,9. Confira as ameaças antes de cada lance.",
+  "Em 13... Qxe7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "C66",
+  "name": "Ruy Lopez: Berlin Defense, Closed Showalter Variation",
+  "id": "defesa-berlim",
+  "family": "Defesa Berlim",
+  "line": "Final da Berlim",
+  "depth": 7
+ },
+ "masters": [
+  "capablanca",
+  "lasker"
+ ],
+ "plies": 112,
+ "key": [
+  25,
+  56,
+  61,
+  85
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O d6 5. d4 Bd7 6. Nc3 Be7 7. Bxc6 Bxc6 8. Qd3 exd4 9. Nxd4 Bd7 10. Bg5 O-O 11. Rae1 h6 12. Bh4 Nh7 13. Bxe7 Qxe7 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,5 ao adversário); a alternativa Bb5 daria vantagem de 6,2 ao adversário. [%cal Gd8e7]} 14. Nd5 Qd8 15. c4 Re8 16. f4 c6 17. Nc3 Qb6 18. b3 Rad8 19. Kh1 Nf6 20. h3 Bc8 21. Rd1 Re7 22. Rfe1 Rde8 23. Re2 Qa5 24. Rf1 Qh5 25. Kg1 a6 26. Rff2 Qg6 27. Rf3 Qh5 28. f5 Qh4 29. Kh2 {Erro: a avaliação do motor vai de 0,0 para -1,9. Melhor era Ree3. [%cal Rg1h2,Ge2e3]} Ng4+ 30. Kh1 Ne5 31. Qd2 Nxf3 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa b5 daria só vantagem de 0,5. [%cal Ge5f3]} 32. Nxf3 Qf6 33. a4 g6 34. fxg6 fxg6 35. Re3 Bf5 36. Qd3 g5 37. Nd2 Bg6 38. b4 Qe6 39. b5 axb5 40. axb5 Ra8 41. Qb1 Qe5 42. Qe1 Kh7 43. bxc6 bxc6 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Ra3 daria só vantagem de 1,6. [%cal Gb7c6]} 44. Qg3 Qxg3 45. Rxg3 Ra3 46. Kh2 Rb7 47. c5 dxc5 48. Nc4 Ra1 49. Ne5 Rc1 50. h4 Re7 51. Nxc6 Re6 52. Nd8 gxh4 53. Rd3 Rf6 54. Rd7+ Kh8 55. Nd5 Rff1 56. Kh3 Bxe4 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nxe4",
+    "Bc5",
+    "Be7"
+   ],
+   "9": [
+    "exd4",
+    "a6"
+   ],
+   "11": [
+    "exd4",
+    "Nxd4"
+   ],
+   "15": [
+    "Nd7",
+    "Ng4"
+   ],
+   "17": [
+    "O-O",
+    "Nd7"
+   ],
+   "19": [
+    "h6",
+    "c6"
+   ],
+   "21": [
+    "Re8",
+    "c6"
+   ],
+   "23": [
+    "c6",
+    "Re8",
+    "a6"
+   ],
+   "29": [
+    "a6",
+    "Nf6"
+   ],
+   "31": [
+    "a6",
+    "Nf6"
+   ],
+   "33": [
+    "Nf6",
+    "Qc7"
+   ],
+   "35": [
+    "Nf6",
+    "Re7",
+    "a6"
+   ],
+   "37": [
+    "a6",
+    "Qc7"
+   ],
+   "39": [
+    "Qa5",
+    "a6",
+    "Qc5"
+   ],
+   "41": [
+    "Qa5",
+    "a6"
+   ],
+   "43": [
+    "Qa5",
+    "a6"
+   ],
+   "45": [
+    "a6",
+    "Qc5"
+   ],
+   "47": [
+    "a6",
+    "Qc5"
+   ],
+   "49": [
+    "Qc5",
+    "Bd7"
+   ],
+   "51": [
+    "Qc5",
+    "Qa5"
+   ],
+   "53": [
+    "h5",
+    "Bd7"
+   ],
+   "55": [
+    "c5",
+    "Qg5"
+   ],
+   "57": [
+    "c5"
+   ],
+   "63": [
+    "Qg3"
+   ],
+   "65": [
+    "b5",
+    "b6"
+   ],
+   "69": [
+    "g5"
+   ],
+   "71": [
+    "a5",
+    "Bc8"
+   ],
+   "73": [
+    "Bh7",
+    "Bc8"
+   ],
+   "75": [
+    "Rf7",
+    "Bh5",
+    "a5"
+   ],
+   "77": [
+    "Rf8",
+    "Kg7"
+   ],
+   "79": [
+    "Qf6",
+    "Bh5"
+   ],
+   "81": [
+    "Rf7",
+    "Qf6"
+   ],
+   "83": [
+    "Bh5",
+    "Qf4",
+    "Qc5"
+   ],
+   "87": [
+    "Bf7",
+    "Rd8"
+   ],
+   "89": [
+    "Rb7",
+    "Kg7"
+   ],
+   "91": [
+    "Rf7",
+    "Kg7"
+   ],
+   "95": [
+    "Raa7",
+    "Ra8"
+   ],
+   "97": [
+    "Ra6",
+    "Be8"
+   ],
+   "99": [
+    "gxh4",
+    "Kg7"
+   ],
+   "103": [
+    "Rd6",
+    "Re8"
+   ],
+   "105": [
+    "Ra6"
+   ],
+   "107": [
+    "Kg8"
+   ],
+   "111": [
+    "Rc4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "lasker-capablanca-1921-14",
+   "moveNo": 13,
+   "color": "b",
+   "q": "Qual lance Capablanca jogou aqui?",
+   "options": [
+    "Bb5",
+    "Qxe7",
+    "Nf6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,5 ao adversário); a alternativa Bb5 daria vantagem de 6,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "lasker-capablanca-1921-14",
+   "moveNo": 31,
+   "color": "b",
+   "q": "Qual lance Capablanca jogou aqui?",
+   "options": [
+    "b5",
+    "Qf6",
+    "Nxf3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa b5 daria só vantagem de 0,5."
+  },
+  {
+   "type": "position",
+   "game": "lasker-capablanca-1921-14",
+   "moveNo": 43,
+   "color": "b",
+   "q": "Qual lance Capablanca jogou aqui?",
+   "options": [
+    "bxc6",
+    "Ra3",
+    "Rf7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Ra3 daria só vantagem de 1,6."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

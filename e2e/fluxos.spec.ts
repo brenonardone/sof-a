@@ -46,6 +46,31 @@ test.describe('fluxos principais', () => {
     await expect(page.locator('.board-surface').first()).toHaveAttribute('data-fen', /./);
   });
 
+  test('partidas: filtrar, estudar e jogar o "Adivinhe o lance"', async ({ page }) => {
+    await page.goto('#/partidas');
+    await page.getByLabel('Mestre').selectOption('morphy');
+    await page.getByRole('link', { name: /Estudar: Paul Morphy x Duque/ }).click();
+    await expect(page.getByRole('heading', { level: 1, name: /Morphy/ })).toBeVisible();
+    await expect(page.getByText('Momentos-chave')).toBeVisible();
+    await page.getByRole('button', { name: /16\. Db8\+/ }).click();
+    await expect(page.locator('.comment').first()).toContainText('Sacrifício de dama');
+    await page.getByRole('link', { name: 'Adivinhe o lance' }).click();
+    await expect(page.locator('.score')).toContainText('Lance 1 de');
+    const input = page.getByLabel('Digite seu lance').first();
+    await input.fill('Bc4');
+    await input.press('Enter');
+    await expect(page.locator('.feedback').first()).toBeVisible();
+    await expect(page.locator('.score')).toContainText(/\d+ pontos/);
+  });
+
+  test('finais essenciais: lista e página do final', async ({ page }) => {
+    await page.goto('#/finais');
+    await page.getByRole('link', { name: 'Jogar: Posição de Lucena (construir a ponte)' }).click();
+    await expect(page.getByRole('heading', { level: 1, name: /Lucena/ })).toBeVisible();
+    await expect(page.getByText('Regra de ouro:')).toBeVisible();
+    await expect(page.locator('.board-surface').first()).toHaveAttribute('data-fen', /1K1k4/);
+  });
+
   test('sequência diária: resolver o primeiro e avançar', async ({ page }) => {
     await page.goto('#/taticas/diaria');
     await expect(page.getByText(/Puzzle 1 de 10/)).toBeVisible();

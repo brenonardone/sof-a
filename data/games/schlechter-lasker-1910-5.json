@@ -1,0 +1,280 @@
+{
+ "id": "schlechter-lasker-1910-5",
+ "white": "Carl Schlechter",
+ "black": "Emanuel Lasker",
+ "year": 1910,
+ "event": "World Championship 10th",
+ "site": "GER/AUT",
+ "round": "5",
+ "result": "1-0",
+ "why": "Vitória de Carl Schlechter com as brancas em 58 lances.",
+ "context": "Partida do Campeonato Mundial de 1910 (World Championship 10th, partida 5), em GER/AUT.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 55... Rb8, a avaliação foi de +0,5 para +3,5. Confira as ameaças antes de cada lance.",
+  "Em 56. Ra7+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "C66",
+  "name": "Ruy Lopez: Berlin Defense, Closed Bernstein Variation",
+  "id": "defesa-berlim",
+  "family": "Defesa Berlim",
+  "line": "Final da Berlim",
+  "depth": 7
+ },
+ "masters": [
+  "lasker"
+ ],
+ "plies": 116,
+ "key": [
+  109,
+  110,
+  112,
+  114
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O d6 5. d4 Bd7 6. Nc3 Be7 7. Bg5 O-O 8. dxe5 Nxe5 9. Bxd7 Nfxd7 10. Bxe7 Nxf3+ 11. Qxf3 Qxe7 12. Nd5 Qd8 13. Rad1 Re8 14. Rfe1 Nb6 15. Qc3 Nxd5 16. Rxd5 Re6 17. Rd3 Qe7 18. Rg3 Rg6 19. Ree3 Re8 20. h3 Kf8 21. Rxg6 hxg6 22. Qb4 c6 23. Qa3 a6 24. Qb3 Rd8 25. c4 Rd7 26. Qd1 Qe5 27. Qg4 Ke8 28. Qe2 Kd8 29. Qd2 Kc7 30. a3 Re7 31. b4 b5 32. cxb5 axb5 33. g3 g5 34. Kg2 Re8 35. Qd1 f6 36. Qb3 Qe6 37. Qd1 Rh8 38. g4 Qc4 39. a4 Qxb4 40. axb5 Qxb5 41. Rb3 Qa6 42. Qd4 Re8 43. Rb1 Re5 44. Qb4 Qb5 45. Qe1 Qd3 46. Rb4 c5 47. Ra4 c4 48. Qa1 Qxe4+ 49. Kh2 Rb5 50. Qa2 Qe5+ 51. Kg1 Qe1+ 52. Kh2 d5 53. Ra8 Qb4 54. Kg2 Qc5 55. Qa6 Rb8 {Erro: a avaliação do motor vai de +0,5 para +3,5. Melhor era c3. [%cal Rb5b8,Gc4c3]} 56. Ra7+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Rxb8 daria vantagem de 4,0 ao adversário. [%cal Ga8a7]} Kd8 57. Rxg7 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 4,5 para as brancas); a alternativa Rf7 daria só vantagem de 1,0. [%cal Ga7g7]} Qb6 58. Qa3 {Lance forte. É o melhor segundo o motor (vantagem de 4,7 para as brancas); a alternativa Qa1 daria igualdade. [%cal Ga6a3]} Kc8 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nc3",
+    "d3"
+   ],
+   "8": [
+    "Re1",
+    "c3"
+   ],
+   "10": [
+    "d5",
+    "c3"
+   ],
+   "12": [
+    "d5",
+    "Bxc6",
+    "dxe5"
+   ],
+   "14": [
+    "Bxc6",
+    "d5"
+   ],
+   "16": [
+    "Nxe5",
+    "a4"
+   ],
+   "18": [
+    "Be3",
+    "Nxe5"
+   ],
+   "20": [
+    "Kh1"
+   ],
+   "22": [
+    "Rad1",
+    "Rfd1"
+   ],
+   "24": [
+    "Qc3",
+    "Rfe1"
+   ],
+   "26": [
+    "Rd4",
+    "a4"
+   ],
+   "28": [
+    "Ne3",
+    "Nc3",
+    "Qg4"
+   ],
+   "30": [
+    "exd5"
+   ],
+   "32": [
+    "f3",
+    "e5",
+    "Re3"
+   ],
+   "34": [
+    "Rde3",
+    "f3",
+    "h3"
+   ],
+   "36": [
+    "Rge3",
+    "Rxg6"
+   ],
+   "38": [
+    "Rxg6",
+    "Qb4"
+   ],
+   "40": [
+    "Qa5",
+    "b3"
+   ],
+   "42": [
+    "Qa5",
+    "Qd4",
+    "b3"
+   ],
+   "44": [
+    "h4",
+    "c4"
+   ],
+   "46": [
+    "Rd3",
+    "Qb4",
+    "g3"
+   ],
+   "48": [
+    "Qc3",
+    "g3",
+    "Qb4"
+   ],
+   "50": [
+    "Qc3",
+    "g3"
+   ],
+   "52": [
+    "a4",
+    "b3",
+    "Qd2"
+   ],
+   "54": [
+    "Re2",
+    "Rb3"
+   ],
+   "56": [
+    "h4",
+    "b3",
+    "g3"
+   ],
+   "58": [
+    "a4",
+    "b3",
+    "g3"
+   ],
+   "60": [
+    "a4",
+    "g3"
+   ],
+   "62": [
+    "Qd3",
+    "Qa2"
+   ],
+   "64": [
+    "Qd1",
+    "Re1"
+   ],
+   "66": [
+    "Qd1",
+    "Qe2",
+    "Kh2"
+   ],
+   "68": [
+    "Qc2",
+    "Qd3"
+   ],
+   "70": [
+    "a4",
+    "h4",
+    "Kg1"
+   ],
+   "72": [
+    "Qb2",
+    "Qxe6"
+   ],
+   "76": [
+    "Qd2",
+    "f3"
+   ],
+   "80": [
+    "Qa1",
+    "Qc2"
+   ],
+   "82": [
+    "e5",
+    "Rb4",
+    "Rb2"
+   ],
+   "84": [
+    "Rb2",
+    "Rd3",
+    "h4"
+   ],
+   "86": [
+    "Qc3",
+    "Kh2",
+    "Kg1"
+   ],
+   "88": [
+    "f3",
+    "Qxb5"
+   ],
+   "90": [
+    "f3",
+    "Kg1"
+   ],
+   "94": [
+    "Kh2",
+    "Qb4"
+   ],
+   "96": [
+    "Kg3"
+   ],
+   "102": [
+    "Kg2"
+   ],
+   "104": [
+    "Ra7+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "schlechter-lasker-1910-5",
+   "moveNo": 56,
+   "color": "w",
+   "q": "Qual lance Schlechter jogou aqui?",
+   "options": [
+    "Rxb8",
+    "h4",
+    "Ra7+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Rxb8 daria vantagem de 4,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "schlechter-lasker-1910-5",
+   "moveNo": 57,
+   "color": "w",
+   "q": "Qual lance Schlechter jogou aqui?",
+   "options": [
+    "Rf7",
+    "Qa4",
+    "Rxg7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 4,5 para as brancas); a alternativa Rf7 daria só vantagem de 1,0."
+  },
+  {
+   "type": "position",
+   "game": "schlechter-lasker-1910-5",
+   "moveNo": 58,
+   "color": "w",
+   "q": "Qual lance Schlechter jogou aqui?",
+   "options": [
+    "Qa1",
+    "Qa2",
+    "Qa3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,7 para as brancas); a alternativa Qa1 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

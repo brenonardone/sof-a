@@ -1,0 +1,178 @@
+{
+ "id": "vescovi-volokitin-2005-4",
+ "white": "G. Vescovi",
+ "black": "And Volokitin",
+ "year": 2005,
+ "event": "It",
+ "site": "Bermuda BER",
+ "round": "4",
+ "result": "1-0",
+ "why": "Vitória de G. Vescovi com as brancas em 44 lances.",
+ "context": "Partida do evento It, rodada 4, em Bermuda BER, 2005.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 29... Rxa7, a avaliação foi de +1,7 para +3,3. Confira as ameaças antes de cada lance.",
+  "Em 30. Bxa7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "brasileiros",
+ "opening": {
+  "eco": "B40",
+  "name": "Sicilian Defense: French Variation",
+  "id": "ataque-indio-do-rei",
+  "family": "Ataque Índio do Rei",
+  "line": "Contra a Siciliana",
+  "depth": 7
+ },
+ "masters": [],
+ "plies": 87,
+ "key": [
+  26,
+  44,
+  57,
+  58
+ ],
+ "pgn": "1. e4 c5 2. Nf3 e6 3. d3 Nc6 4. g3 Nge7 5. c3 g6 6. Bg2 Bg7 7. O-O O-O 8. d4 cxd4 9. cxd4 d5 10. e5 f6 11. Re1 Nf5 12. Nc3 Kh8 13. g4 Nh4 14. Nxh4 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,5 para as brancas); a alternativa Re3 daria vantagem de 1,8 ao adversário. [%cal Gf3h4]} fxe5 15. Nxg6+ hxg6 16. dxe5 Nxe5 17. Be3 Qf6 18. Bc5 Rf7 19. Re3 Qxf2+ 20. Kh1 Kg8 21. Nxd5 exd5 22. Qxd5 Bd7 23. Rxe5 {Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o cavalo. É o melhor segundo o motor (vantagem de 1,3 para as brancas); a alternativa Rae1 daria vantagem de 0,7 ao adversário. [%cal Ge3e5]} Qxb2 24. Rf1 Qxg2+ 25. Kxg2 Bc6 26. Qxc6 bxc6 27. Rxf7 Bxe5 28. Re7 Bf4 29. Rxa7 Rxa7 {Erro: a avaliação do motor vai de +1,7 para +3,3. Melhor era Rd8. [%cal Ra8a7,Ga8d8]} 30. Bxa7 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa a3 daria vantagem de 5,2 ao adversário. [%cal Gc5a7]} Kf7 31. Bb6 Ke6 32. a4 Kd7 33. a5 Kc8 34. a6 Bd6 35. h3 Kb8 36. Kf3 Kc8 37. Be3 Kb8 38. Bf4 Bxf4 39. Kxf4 Ka7 40. h4 c5 41. h5 gxh5 42. gxh5 c4 43. h6 c3 44. Ke3 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Qe2",
+    "a4"
+   ],
+   "8": [
+    "Bg2",
+    "Na3"
+   ],
+   "10": [
+    "Be3",
+    "h4",
+    "d4"
+   ],
+   "12": [
+    "h4",
+    "Na3"
+   ],
+   "14": [
+    "Be3",
+    "Re1"
+   ],
+   "16": [
+    "Nxd4"
+   ],
+   "18": [
+    "exd5"
+   ],
+   "20": [
+    "exf6",
+    "Nc3"
+   ],
+   "22": [
+    "g4",
+    "Na3"
+   ],
+   "24": [
+    "h4",
+    "h3",
+    "b3"
+   ],
+   "28": [
+    "Nf3",
+    "g5"
+   ],
+   "32": [
+    "Re3",
+    "h3"
+   ],
+   "34": [
+    "Qe2",
+    "Nb5"
+   ],
+   "36": [
+    "Nb5",
+    "Qe2",
+    "h3"
+   ],
+   "48": [
+    "Qxg2"
+   ],
+   "52": [
+    "Re6"
+   ],
+   "54": [
+    "Rxa7"
+   ],
+   "56": [
+    "h4"
+   ],
+   "68": [
+    "h4"
+   ],
+   "70": [
+    "Kf2"
+   ],
+   "72": [
+    "h4",
+    "Ke4"
+   ],
+   "78": [
+    "Ke5"
+   ],
+   "80": [
+    "Ke3",
+    "Ke5"
+   ],
+   "84": [
+    "Ke4",
+    "Ke3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "vescovi-volokitin-2005-4",
+   "moveNo": 14,
+   "color": "w",
+   "q": "Qual lance Vescovi jogou aqui?",
+   "options": [
+    "Nxh4",
+    "Re3",
+    "g5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,5 para as brancas); a alternativa Re3 daria vantagem de 1,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "vescovi-volokitin-2005-4",
+   "moveNo": 23,
+   "color": "w",
+   "q": "Qual lance Vescovi jogou aqui?",
+   "options": [
+    "Rxe5",
+    "Rae1",
+    "Rf1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o cavalo. É o melhor segundo o motor (vantagem de 1,3 para as brancas); a alternativa Rae1 daria vantagem de 0,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "vescovi-volokitin-2005-4",
+   "moveNo": 30,
+   "color": "w",
+   "q": "Qual lance Vescovi jogou aqui?",
+   "options": [
+    "a3",
+    "Bxa7",
+    "Kf3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa a3 daria vantagem de 5,2 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -118,3 +118,45 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
   funcionem sem internet. O carregamento inicial não mudou (continua no orçamento de 32 kB gzip).
 - **Puzzles de abertura** vêm do campo `OpeningTags` do Lichess, ligado ao campo `catalog` de cada
   abertura. 18 aberturas ficaram sem puzzles porque a base não marca partidas com o nome delas.
+
+## Conteúdo — Fase 3 (partidas e finais)
+
+- **Fonte dos lances**: o PgnMentor, pelo espelho público [rozim/ChessData](https://github.com/rozim/ChessData).
+  Nenhum lance foi digitado de memória: as partidas famosas foram localizadas pelo cabeçalho (jogadores, ano,
+  evento, rodada) e os lances vêm do arquivo. Lances de partidas são fatos; as partidas antigas são de domínio
+  público; as recentes (até 2022) foram incluídas só com os lances e o cabeçalho, com comentários próprios.
+- **175 partidas** (meta: 150): 91 escolhidas à mão, 50 dos matches e torneios pelo título mundial (uma vitória
+  por evento, de 50 a 120 meios-lances, a mais tardia), 13 de jogadoras, 10 de brasileiros e 11 da nova geração
+  (vitórias em ritmo clássico contra os adversários de maior rating no arquivo). Eventos rápidos, blitz e online
+  foram excluídos por nome do evento.
+- **Só partidas decisivas**: o "Adivinhe o lance" joga pelo vencedor.
+- **Ding x Nepomniachtchi 2023** e **Gukesh x Ding 2024** não estão na base (ela vai até 2022): ficaram de fora.
+  Giovanni Vescovi, Rafael Leitão e Alexandr Fier entraram; Supi e Mekhitarian não tiveram vitória clássica que
+  passasse nos filtros, e Ju Wenjun entrou pela coleção de jogadoras. Vera Menchik entrou com partidas contra
+  adversários de menor projeção (são as vitórias dela no arquivo, de Barcelona 1929).
+- **Comentários**: escritos à mão (58) nos lances-chave de 24 partidas famosas (cada lance citado é conferido contra o
+  PGN pelo gerador). Nas demais, comentários automáticos nos momentos críticos, a partir do Stockfish
+  (profundidade 13, 3 linhas): erros que mudam a avaliação em 1,5 peão ou mais (com o melhor lance e setas) e
+  lances únicos do vencedor (o melhor por 1,2 peão ou mais), com uma explicação curta do tipo de lance
+  (xeque, captura, sacrifício, ataque duplo, promoção). Não é comentário de mestre: é a leitura do motor.
+- **Contexto e lições**: escritos à mão para as 91 famosas, só com fatos amplamente conhecidos; tudo vai para
+  `docs/fontes.md` como "a conferir". Nas automáticas, o contexto usa só o cabeçalho do PGN, e as lições vêm
+  do erro decisivo e do lance único da partida.
+- **Tema** das automáticas: pela fase em que a partida se decidiu (pouco material = final), pelo lance decisivo
+  (sacrifício, xeque) ou "posicional". **Nível**: até 80 meios-lances, intermediário; acima, avançado.
+- **Abertura**: pela posição (não pela ordem dos lances), a mais profunda que aparece numa linha do repertório
+  (pelo menos 6 meios-lances), para ligar a partida à família do app; o nome ECO vem do catálogo do Lichess.
+- **Época** "pós-guerra (1946–1990)" em vez de "escola soviética", porque inclui Fischer, Larsen e outros.
+- **Carregamento**: `data/games/index.json` (resumo) vai junto com a tela; cada partida é um arquivo carregado
+  sob demanda. Tudo entra no precache do PWA para funcionar offline (+1,2 MB).
+- **Progresso**: `games.favorites`, `games.progress` (vista, acertos no quiz, melhor % no "Adivinhe o lance") e
+  `endgames` (finais concluídos). Campos novos com valor padrão: o progresso salvo antes continua válido sem
+  migração (a versão do formato segue 3).
+- **Finais essenciais**: 9 posições (mate com dama, mate com torre, oposição, regra do quadrado, Lucena, Philidor,
+  torre contra peão, bispos de cores opostas, dama contra peão na sétima). Cada posição foi conferida com o
+  Stockfish (as de vitória estão ganhas, as de defesa empatadas). O adversário é o Stockfish do app, baixado na
+  primeira vez. Também virou uma trilha de 10 dias, com tipos de tarefa novos (`endgame` e `game`).
+- **Navegação**: "Partidas" aparece no menu do topo (computador). No celular, a barra de baixo continua com 5
+  itens; a entrada fica na tela Mestres (cartões "Partidas comentadas" e "Finais essenciais").
+- O aviso "ResizeObserver loop" do navegador deixou de disparar o aviso de erro inesperado (é benigno); o
+  tabuleiro agora redesenha no quadro seguinte.

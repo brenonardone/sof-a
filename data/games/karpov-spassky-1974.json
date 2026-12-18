@@ -1,0 +1,278 @@
+{
+ "id": "karpov-spassky-1974",
+ "white": "Anatoly Karpov",
+ "black": "Boris Spassky",
+ "year": 1974,
+ "event": "Candidats sf1",
+ "site": "Leningrad",
+ "round": "1",
+ "result": "0-1",
+ "why": "Spassky vence esta partida, mas Karpov ganha o match.",
+ "context": "Primeira partida da semifinal dos Candidatos de 1974, em Leningrado, match que Karpov venceu.",
+ "lessons": [
+  "Um match se decide no conjunto das partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B83",
+  "name": "Sicilian Defense: Scheveningen Variation, Modern Variation",
+  "id": "siciliana-scheveningen",
+  "family": "Siciliana Scheveningen",
+  "line": "Clássica 6.Be2",
+  "depth": 17
+ },
+ "masters": [
+  "karpov",
+  "spassky"
+ ],
+ "plies": 126,
+ "key": [
+  91,
+  95,
+  109
+ ],
+ "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e6 6. Be2 Be7 7. O-O O-O 8. f4 Nc6 9. Be3 e5 10. Nb3 a5 11. a4 Nb4 12. Bf3 Be6 13. Kh1 Qc7 14. Rf2 Rfd8 15. Rd2 Bc4 16. Nb5 Bxb5 17. axb5 a4 18. Nc1 d5 19. fxe5 Nxe4 20. c3 Nxd2 21. Bxd2 Qxe5 22. cxb4 Qxb2 23. Nd3 Qd4 24. Ra3 Qb6 25. Qe2 Re8 26. Bxd5 Bxb4 27. Bxf7+ Kxf7 28. Qf3+ Kg8 29. Bxb4 Qxb5 30. h3 Rad8 31. Bd2 Qd5 32. Qf2 b5 33. Ba5 Rd7 34. Nf4 Rf7 35. Rf3 Qc4 36. Bd2 b4 37. Qb6 b3 38. Kh2 Qc2 39. Bc3 Qe4 40. Qd6 h6 41. Bb2 Qc2 42. Qd5 Qf5 43. Qc6 Qd7 44. Qg6 Ree7 45. Qa6 Qb7 46. Qxa4 Re4 {Lance forte. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa Kh7 daria igualdade. [%cal Ge7e4]} 47. Qxb3 Rb4 48. Qe6 Rxb2 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 2,5 para as pretas); a alternativa Rb6 daria igualdade. [%cal Gb4b2]} 49. Rg3 Rb6 50. Qe8+ Kh7 51. Qe3 Rd6 52. Qc5 Qc7 53. Qb4 Qd7 54. Nh5 Rg6 55. Rxg6 Kxg6 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 3,0 para as pretas); a alternativa Qf5 daria igualdade. [%cal Gh7g6]} 56. Ng3 Qd3 57. h4 Kh7 58. h5 Rd7 59. Qc5 Rd4 60. Qe7 Rg4 61. Qe5 Rh4+ 62. Kg1 Qd1+ 63. Kf2 Qd4+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nc6",
+    "e5"
+   ],
+   "9": [
+    "Nc6",
+    "a6",
+    "g6"
+   ],
+   "11": [
+    "Nc6",
+    "a6"
+   ],
+   "13": [
+    "Nc6",
+    "a6"
+   ],
+   "15": [
+    "e5",
+    "a6"
+   ],
+   "17": [
+    "a6",
+    "Bd7"
+   ],
+   "19": [
+    "exf4",
+    "Re8"
+   ],
+   "21": [
+    "exf4",
+    "h6"
+   ],
+   "23": [
+    "Re8",
+    "Qc7"
+   ],
+   "25": [
+    "Rc8",
+    "Bc4",
+    "Re8"
+   ],
+   "27": [
+    "d5",
+    "Bc4",
+    "Rfe8"
+   ],
+   "29": [
+    "Rd7",
+    "b6"
+   ],
+   "41": [
+    "a3"
+   ],
+   "43": [
+    "Bd6",
+    "Qd4"
+   ],
+   "45": [
+    "Qf6",
+    "Qb3"
+   ],
+   "47": [
+    "Bf6",
+    "Qc4"
+   ],
+   "49": [
+    "Bf8",
+    "Bd6"
+   ],
+   "53": [
+    "Kh8"
+   ],
+   "55": [
+    "Qf6"
+   ],
+   "57": [
+    "Rad8"
+   ],
+   "59": [
+    "Red8",
+    "h6"
+   ],
+   "61": [
+    "Rd4"
+   ],
+   "63": [
+    "Qd4",
+    "Re4"
+   ],
+   "65": [
+    "Rc8",
+    "Ra8"
+   ],
+   "67": [
+    "Qc4",
+    "Qe4"
+   ],
+   "69": [
+    "Qe4",
+    "Qd1+"
+   ],
+   "73": [
+    "a3"
+   ],
+   "75": [
+    "Qc7",
+    "h6",
+    "Rf6"
+   ],
+   "79": [
+    "h5",
+    "Qe7",
+    "Rf5"
+   ],
+   "81": [
+    "h5",
+    "Qf5"
+   ],
+   "83": [
+    "Qc7",
+    "Qe4"
+   ],
+   "85": [
+    "Qe4"
+   ],
+   "87": [
+    "Qf5",
+    "Re1"
+   ],
+   "89": [
+    "Kh7",
+    "Rf5"
+   ],
+   "93": [
+    "Qxb3"
+   ],
+   "97": [
+    "Kh7",
+    "Qd7"
+   ],
+   "101": [
+    "Rbf6",
+    "Rf5"
+   ],
+   "103": [
+    "Qc6",
+    "Qd7"
+   ],
+   "105": [
+    "Qc6",
+    "g6"
+   ],
+   "107": [
+    "g6",
+    "Re6"
+   ],
+   "111": [
+    "Kh7",
+    "Qb7"
+   ],
+   "113": [
+    "Rd7",
+    "Rf6"
+   ],
+   "115": [
+    "Kg8",
+    "Qd7"
+   ],
+   "117": [
+    "Rd5",
+    "Rf7"
+   ],
+   "119": [
+    "Rf4",
+    "Ra4",
+    "Qc4"
+   ],
+   "121": [
+    "Rb4",
+    "Qc4"
+   ],
+   "123": [
+    "Qc2",
+    "Qb1+"
+   ],
+   "125": [
+    "Qc2+",
+    "Qd7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "karpov-spassky-1974",
+   "moveNo": 46,
+   "color": "b",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Re4",
+    "Kh7",
+    "Qe4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa Kh7 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "karpov-spassky-1974",
+   "moveNo": 48,
+   "color": "b",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Rxb2",
+    "Rb6",
+    "Qd7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 2,5 para as pretas); a alternativa Rb6 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "karpov-spassky-1974",
+   "moveNo": 55,
+   "color": "b",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Qf5",
+    "Qc7+",
+    "Kxg6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 3,0 para as pretas); a alternativa Qf5 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

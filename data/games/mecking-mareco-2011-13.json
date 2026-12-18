@@ -1,0 +1,189 @@
+{
+ "id": "mecking-mareco-2011-13",
+ "white": "Henrique Mecking (Mequinho)",
+ "black": "S. Mareco",
+ "year": 2011,
+ "event": "I Antonio Rocha Mem",
+ "site": "Campinas BRA",
+ "round": "13.1",
+ "result": "1-0",
+ "why": "Vitória de Henrique Mecking (Mequinho) com as brancas em 31 lances.",
+ "context": "Partida do evento I Antonio Rocha Mem, rodada 13.1, em Campinas BRA, 2011.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 26... Rg8, a avaliação foi de +1,4 para +3,0. Confira as ameaças antes de cada lance.",
+  "Em 29. Rxd1, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "brasileiros",
+ "opening": {
+  "eco": "E54",
+  "name": "Nimzo-Indian Defense: Normal Variation, Gligoric System, Exchange Variation",
+  "id": "nimzo-india",
+  "family": "Defesa Nimzo-Índia",
+  "line": "Rubinstein (4.e3)",
+  "depth": 13
+ },
+ "masters": [
+  "mequinho"
+ ],
+ "plies": 61,
+ "key": [
+  51,
+  56,
+  58
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O cxd4 8. exd4 dxc4 9. Bxc4 b6 10. Qb3 Bxc3 11. bxc3 Bb7 12. Ba3 Re8 13. Bb5 Bc6 14. Be2 Nbd7 15. c4 Qc7 16. Rfe1 Rad8 17. Bb2 Nf8 18. Ne5 Ba8 19. Bf1 Ng6 20. f3 Nh4 21. Bd3 Nd7 22. Nxd7 Rxd7 23. Qc2 Kh8 24. Qf2 Qd8 25. d5 b5 26. Bc2 Rg8 {Erro: a avaliação do motor vai de +1,4 para +3,0. Melhor era bxc4 (captura o peão). [%cal Re8g8,Gb5c4]} 27. dxe6 fxe6 28. Rad1 Rxd1 29. Rxd1 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,6 para as brancas); a alternativa Bxd1 daria só vantagem de 0,9. [%cal Ge1d1]} Qg5 30. Qg3 {Lance forte. É o melhor segundo o motor (vantagem de 2,9 para as brancas); a alternativa Kh1 daria só vantagem de 1,3. [%cal Gf2g3]} Qe7 31. Rd7 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bg5",
+    "Nf3"
+   ],
+   "8": [
+    "Bd2",
+    "Nf3"
+   ],
+   "10": [
+    "Ne2",
+    "a3"
+   ],
+   "12": [
+    "h3",
+    "cxd5"
+   ],
+   "14": [
+    "Nxd4"
+   ],
+   "16": [
+    "Be2"
+   ],
+   "18": [
+    "Bg5",
+    "Qe2",
+    "Ne5"
+   ],
+   "20": [
+    "Qxc3"
+   ],
+   "22": [
+    "Ne5",
+    "Be2"
+   ],
+   "24": [
+    "Ne5",
+    "Be2"
+   ],
+   "26": [
+    "Ne5",
+    "c4"
+   ],
+   "28": [
+    "Rfc1",
+    "Rfe1"
+   ],
+   "30": [
+    "Rfd1",
+    "Rfc1"
+   ],
+   "32": [
+    "Bf1",
+    "Rad1",
+    "h3"
+   ],
+   "34": [
+    "h3",
+    "Bf1"
+   ],
+   "36": [
+    "Bd3",
+    "a4"
+   ],
+   "38": [
+    "Nxg6",
+    "Rad1"
+   ],
+   "40": [
+    "a4",
+    "Qc2",
+    "Qe3"
+   ],
+   "42": [
+    "Qc2",
+    "Kh1"
+   ],
+   "44": [
+    "d5",
+    "Re3"
+   ],
+   "46": [
+    "Re3",
+    "Rad1"
+   ],
+   "48": [
+    "Rad1",
+    "Bc2",
+    "a4"
+   ],
+   "50": [
+    "a4",
+    "Bc3",
+    "Rad1"
+   ],
+   "52": [
+    "Rad1"
+   ],
+   "54": [
+    "Red1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "mecking-mareco-2011-13",
+   "moveNo": 29,
+   "color": "w",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Bxd1",
+    "Bxg7+",
+    "Rxd1"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,6 para as brancas); a alternativa Bxd1 daria só vantagem de 0,9."
+  },
+  {
+   "type": "position",
+   "game": "mecking-mareco-2011-13",
+   "moveNo": 30,
+   "color": "w",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Kh1",
+    "Qg3",
+    "Kf1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,9 para as brancas); a alternativa Kh1 daria só vantagem de 1,3."
+  },
+  {
+   "type": "position",
+   "game": "mecking-mareco-2011-13",
+   "moveNo": 31,
+   "color": "w",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "cxb5",
+    "Kh1",
+    "Rd7"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Mecking jogou Rd7."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

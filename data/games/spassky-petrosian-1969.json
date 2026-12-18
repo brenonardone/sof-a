@@ -1,0 +1,242 @@
+{
+ "id": "spassky-petrosian-1969",
+ "white": "Boris Spassky",
+ "black": "Tigran Petrosian",
+ "year": 1969,
+ "event": "World Championship 27th",
+ "site": "Moscow",
+ "round": "1",
+ "result": "0-1",
+ "why": "Petrosian vence a primeira partida, mas Spassky conquista o título.",
+ "context": "Primeira partida do match pelo título mundial de 1969, em Moscou, que Spassky venceu.",
+ "lessons": [
+  "Perder a primeira partida não decide o match."
+ ],
+ "theme": "ataque",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B42",
+  "name": "Sicilian Defense: Kan Variation, Modern Variation",
+  "id": "siciliana-kan",
+  "family": "Siciliana Kan (Paulsen)",
+  "line": "5.Bd3",
+  "depth": 9
+ },
+ "masters": [
+  "petrosian",
+  "spassky"
+ ],
+ "plies": 112,
+ "key": [
+  59,
+  102,
+  105,
+  111
+ ],
+ "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 5. Bd3 Nc6 6. Nxc6 bxc6 7. O-O d5 8. Nd2 Nf6 9. Qe2 Be7 10. b3 O-O 11. Bb2 a5 12. f4 g6 13. Rad1 Nd7 14. c4 a4 15. f5 exf5 16. exf5 Bf6 17. Bxf6 Nxf6 18. Qf2 axb3 19. axb3 Ra2 20. fxg6 fxg6 21. h3 Qe7 22. Qd4 c5 23. Qf4 Bb7 24. Rde1 Qg7 25. Qe3 d4 26. Qe6+ Qf7 27. Qe2 Re8 28. Qf2 Rxe1 29. Qxe1 Qe8 30. Qxe8+ Nxe8 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 0,5 para as pretas); a alternativa Kg7 daria vantagem de 13,3 ao adversário. [%cal Gf6e8]} 31. Be4 Rxd2 32. Bxb7 Nd6 33. Bd5+ Kg7 34. b4 cxb4 35. c5 Nf5 36. c6 Rc2 37. g4 Nd6 38. Rf4 d3 39. Rd4 d2 40. Bb3 Rxc6 41. Rxd2 Ne4 42. Rd7+ Kf6 43. Rxh7 Rc1+ 44. Kg2 Nc5 45. Bf7 b3 46. g5+ Kxg5 47. h4+ Kf6 48. h5 Rc2+ 49. Kf3 b2 50. Ba2 gxh5 51. Rxh5 Rc1 52. Rh6+ {Erro: a avaliação do motor vai de -0,1 para -3,3. Melhor era Ke3. [%cal Rh5h6,Gf3e3]} Ke5 53. Rb6 Na4 {Lance forte. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Rc2 daria igualdade. [%cal Gc5a4]} 54. Re6+ Kd4 55. Re4+ Kc5 56. Rxa4 Ra1 {Lance forte. É o melhor segundo o motor (vantagem de 3,0 para as pretas); a alternativa Kb6 daria igualdade. [%cal Gc1a1]} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nf6",
+    "Nc6"
+   ],
+   "9": [
+    "Nf6",
+    "Bc5"
+   ],
+   "11": [
+    "dxc6",
+    "Qb6"
+   ],
+   "13": [
+    "Qc7",
+    "Ne7"
+   ],
+   "15": [
+    "Qc7",
+    "Bb7"
+   ],
+   "17": [
+    "a5",
+    "Qc7"
+   ],
+   "19": [
+    "a5",
+    "Bb7"
+   ],
+   "21": [
+    "Nd7",
+    "Re8"
+   ],
+   "23": [
+    "a4",
+    "Qb6+",
+    "Ba6"
+   ],
+   "25": [
+    "a4",
+    "e5"
+   ],
+   "27": [
+    "Bf6",
+    "Qb6+"
+   ],
+   "29": [
+    "axb3",
+    "a3"
+   ],
+   "31": [
+    "Bc5+",
+    "a3"
+   ],
+   "33": [
+    "Qb6+",
+    "Qxf6"
+   ],
+   "35": [
+    "Ng4",
+    "Qe7"
+   ],
+   "37": [
+    "Ng4",
+    "Qd6",
+    "Nh5"
+   ],
+   "41": [
+    "Nh5",
+    "Qd6"
+   ],
+   "43": [
+    "Qa7"
+   ],
+   "45": [
+    "d4",
+    "Nd7"
+   ],
+   "47": [
+    "Nh5",
+    "Ne4"
+   ],
+   "53": [
+    "Qc7",
+    "Rb2"
+   ],
+   "55": [
+    "Qf8",
+    "Rf8"
+   ],
+   "61": [
+    "Kg7",
+    "Nd6"
+   ],
+   "63": [
+    "Rb2",
+    "Kg7"
+   ],
+   "65": [
+    "Kh8"
+   ],
+   "69": [
+    "Ne8",
+    "Nb5"
+   ],
+   "71": [
+    "d3",
+    "Rb2"
+   ],
+   "73": [
+    "Ne3"
+   ],
+   "77": [
+    "Rc3"
+   ],
+   "79": [
+    "Rc1+",
+    "d1=Q+"
+   ],
+   "81": [
+    "Rc1+",
+    "Rc3"
+   ],
+   "83": [
+    "Kh6",
+    "Kh8"
+   ],
+   "85": [
+    "Nd2",
+    "Nc5",
+    "Rc3"
+   ],
+   "87": [
+    "Rc3",
+    "Nd2"
+   ],
+   "89": [
+    "Rc2+"
+   ],
+   "99": [
+    "Rc3+",
+    "Rc1"
+   ],
+   "101": [
+    "Rc3+",
+    "Na4",
+    "Rc4"
+   ],
+   "103": [
+    "Ke7"
+   ],
+   "107": [
+    "Kf5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "spassky-petrosian-1969",
+   "moveNo": 53,
+   "color": "b",
+   "q": "Qual lance Petrosian jogou aqui?",
+   "options": [
+    "Rc2",
+    "Na4",
+    "Rc3+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Rc2 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "spassky-petrosian-1969",
+   "moveNo": 56,
+   "color": "b",
+   "q": "Qual lance Petrosian jogou aqui?",
+   "options": [
+    "Ra1",
+    "Kb6",
+    "Kd6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,0 para as pretas); a alternativa Kb6 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "spassky-petrosian-1969",
+   "moveNo": 20,
+   "color": "b",
+   "q": "Qual lance Petrosian jogou aqui?",
+   "options": [
+    "fxg6",
+    "Bg4",
+    "dxc4"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Petrosian jogou fxg6."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,199 @@
+{
+ "id": "polgar-shirov-1994",
+ "white": "Judit Polgár",
+ "black": "Alexei Shirov",
+ "year": 1994,
+ "event": "Buenos Aires Sicilian",
+ "site": "Buenos Aires",
+ "round": "1",
+ "result": "1-0",
+ "why": "Judit Polgár vence Shirov, um dos jogadores mais agressivos da época.",
+ "context": "Partida do torneio temático de Siciliana em Buenos Aires, 1994.",
+ "lessons": [
+  "Na Siciliana, o ataque com peças vence o ataque com peões quando chega antes."
+ ],
+ "theme": "ataque",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B32",
+  "name": "Sicilian Defense: Kalashnikov Variation",
+  "id": "siciliana-sveshnikov",
+  "family": "Siciliana Sveshnikov",
+  "line": "Sistema Kalashnikov (4...e5)",
+  "depth": 12
+ },
+ "masters": [
+  "judit-polgar"
+ ],
+ "plies": 81,
+ "key": [
+  60,
+  80
+ ],
+ "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 e5 5. Nb5 d6 6. c4 Be7 7. N1c3 a6 8. Na3 h6 9. Nc2 Be6 10. Be2 Bg5 11. O-O Nge7 12. b3 Bxc1 13. Rxc1 O-O 14. Qd2 Qd7 15. Nd5 Rad8 16. b4 Ng6 17. a4 Nce7 18. a5 f5 19. exf5 Nxf5 20. Bf3 Nfh4 21. Be4 Nf4 22. Nce3 Bxd5 23. Bxd5+ Kh8 24. Be4 Ne6 25. Qd5 Nd4 26. Rce1 Rf7 27. f4 exf4 28. Qxd4 fxe3 29. Rxf7 Qxf7 30. Rxe3 Rf8 31. Re1 {Lance forte. É o melhor segundo o motor (vantagem de 1,6 para as brancas); a alternativa Rf3 daria vantagem de 1,9 ao adversário. [%cal Ge3e1]} Qf4 32. Qe3 Qf6 33. Bxb7 Qb2 34. b5 axb5 35. cxb5 Qxb5 36. a6 d5 37. Rc1 Qa4 38. Qc5 Rd8 39. a7 Nxg2 40. a8=Q Rxa8 41. Bxa8 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 4,5 para as brancas); a alternativa Bxd5 daria igualdade. [%cal Gb7a8]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "c3"
+   ],
+   "8": [
+    "Nb3",
+    "Nxc6"
+   ],
+   "10": [
+    "N1c3",
+    "Be2"
+   ],
+   "12": [
+    "N5c3",
+    "Be2"
+   ],
+   "16": [
+    "Be2",
+    "Be3"
+   ],
+   "18": [
+    "b3",
+    "Bd3"
+   ],
+   "20": [
+    "Qd3",
+    "h3"
+   ],
+   "22": [
+    "Qd3",
+    "Re1"
+   ],
+   "24": [
+    "Qxc1"
+   ],
+   "26": [
+    "Qd3",
+    "Re1"
+   ],
+   "28": [
+    "Rfd1",
+    "b4"
+   ],
+   "30": [
+    "Nb6",
+    "f4"
+   ],
+   "32": [
+    "Rfd1",
+    "h3"
+   ],
+   "34": [
+    "Nce3",
+    "Rfd1"
+   ],
+   "36": [
+    "f3",
+    "Nb6"
+   ],
+   "38": [
+    "Bh5",
+    "Nb6"
+   ],
+   "40": [
+    "Bd1"
+   ],
+   "42": [
+    "Nb6",
+    "Rce1"
+   ],
+   "44": [
+    "cxd5",
+    "Nxd5"
+   ],
+   "46": [
+    "f3",
+    "Rfd1"
+   ],
+   "48": [
+    "Kh1",
+    "Qd3"
+   ],
+   "50": [
+    "Kh1",
+    "Ra1"
+   ],
+   "52": [
+    "f3",
+    "Kh1"
+   ],
+   "54": [
+    "g3",
+    "h3"
+   ],
+   "58": [
+    "Qxe3"
+   ],
+   "64": [
+    "h3"
+   ],
+   "66": [
+    "Rf1"
+   ],
+   "68": [
+    "c5",
+    "Qe2"
+   ],
+   "72": [
+    "h3",
+    "Qe2"
+   ],
+   "78": [
+    "a8=R"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "polgar-shirov-1994",
+   "moveNo": 31,
+   "color": "w",
+   "q": "Qual lance Polgár jogou aqui?",
+   "options": [
+    "Rf3",
+    "Re1",
+    "Bf3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,6 para as brancas); a alternativa Rf3 daria vantagem de 1,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "polgar-shirov-1994",
+   "moveNo": 41,
+   "color": "w",
+   "q": "Qual lance Polgár jogou aqui?",
+   "options": [
+    "Bxd5",
+    "Kxg2",
+    "Bxa8"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 4,5 para as brancas); a alternativa Bxd5 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "polgar-shirov-1994",
+   "moveNo": 32,
+   "color": "w",
+   "q": "Qual lance Polgár jogou aqui?",
+   "options": [
+    "b5",
+    "Qe3",
+    "Qd1"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Polgár jogou Qe3."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

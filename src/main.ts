@@ -11,11 +11,13 @@ import { toast } from './ui/toast';
 import { setupPwa } from './pwa';
 import { installGlobalKeys, openShortcuts } from './ui/shortcuts';
 
-const NAV: [string, string, string, IconName][] = [
+/** [href, chave, rótulo, ícone, só no topo (desktop)?] */
+const NAV: [string, string, string, IconName, boolean?][] = [
   ['#/', 'home', t('nav.home'), 'home'],
   ['#/aberturas', 'openings', t('nav.openings'), 'openings'],
   ['#/taticas', 'tactics', t('nav.tactics'), 'tactics'],
   ['#/mestres', 'masters', t('nav.masters'), 'masters'],
+  ['#/partidas', 'games', t('nav.games'), 'games', true],
   ['#/progresso', 'progress', t('nav.progress'), 'progress'],
 ];
 
@@ -37,7 +39,7 @@ function shell(): void {
         h(
           'nav',
           { class: 'top-nav', 'aria-label': t('nav.label') },
-          h('ul', {}, ...NAV.map(([href, key, label]) => h('li', {}, h('a', { href, 'data-nav': key }, label)))),
+          h('ul', {}, ...NAV.map(([href, key, label, , wide]) => h('li', { class: wide ? 'nav-wide' : null }, h('a', { href, 'data-nav': key }, label)))),
         ),
         h(
           'div',
@@ -53,7 +55,7 @@ function shell(): void {
     h(
       'nav',
       { class: 'bottom-nav', 'aria-label': t('nav.label') },
-      h('ul', {}, ...NAV.map(([href, key, label, ic]) => h('li', {}, h('a', { href, 'data-nav': key }, icon(ic, 22), h('span', {}, label))))),
+      h('ul', {}, ...NAV.filter((n) => !n[4]).map(([href, key, label, ic]) => h('li', {}, h('a', { href, 'data-nav': key }, icon(ic, 22), h('span', {}, label))))),
     ),
   );
 }
@@ -66,12 +68,15 @@ const v = {
   settings: () => import('./views/settings'),
   trails: () => import('./views/trails'),
   masters: () => import('./views/masters'),
+  games: () => import('./views/games'),
+  endgames: () => import('./views/endgames'),
 };
 
 route(/^\/$/, 'home', async () => (await v.home()).homeView);
 route(/^\/aberturas$/, 'openings', async () => (await v.openings()).openingsListView);
 route(/^\/aberturas\/revisar$/, 'openings', async () => (await v.openings()).openingsReviewView);
 route(/^\/aberturas\/importar$/, 'openings', async () => (await v.openings()).importPgnView);
+route(/^\/aberturas\/([\w-]+)$/, 'openings', async () => (await v.openings()).learnView);
 route(/^\/aberturas\/([\w-]+)\/aprender$/, 'openings', async () => (await v.openings()).learnView);
 route(/^\/aberturas\/([\w-]+)\/treinar$/, 'openings', async () => (await v.openings()).trainView);
 route(/^\/taticas$/, 'tactics', async () => (await v.tactics()).tacticsListView);
@@ -89,6 +94,11 @@ route(/^\/mestres$/, 'masters', async () => (await v.masters()).mastersListView)
 route(/^\/mestres\/([\w-]+)$/, 'masters', async () => (await v.masters()).masterView);
 route(/^\/mestres\/([\w-]+)\/partida\/([\w-]+)$/, 'masters', async () => (await v.masters()).gameView);
 route(/^\/estilo$/, 'masters', async () => (await v.masters()).styleQuizView);
+route(/^\/partidas$/, 'games', async () => (await v.games()).gamesListView);
+route(/^\/partidas\/([\w-]+)$/, 'games', async () => (await v.games()).gameStudyView);
+route(/^\/partidas\/([\w-]+)\/adivinhe$/, 'games', async () => (await v.games()).guessView);
+route(/^\/finais$/, 'games', async () => (await v.endgames()).endgamesListView);
+route(/^\/finais\/([\w-]+)$/, 'games', async () => (await v.endgames()).endgameView);
 route(/^\/ajustes$/, 'settings', async () => (await v.settings()).settingsView);
 
 setErrorScreen(errorScreen);
@@ -101,7 +111,11 @@ function onUnexpected(err: unknown): void {
   lastErrorAt = now;
   toast(t('error.unexpected'), { id: 'unexpected' });
 }
-window.addEventListener('error', (e) => onUnexpected(e.error ?? e.message));
+window.addEventListener('error', (e) => {
+  // Aviso benigno do navegador (o layout se ajusta no quadro seguinte): não é erro do app.
+  if (!e.error && /ResizeObserver loop/.test(e.message)) return;
+  onUnexpected(e.error ?? e.message);
+});
 window.addEventListener('unhandledrejection', (e) => onUnexpected(e.reason));
 store.onProblem((p) => {
   if (p === 'save-failed') toast(t('store.saveFailed'), { ms: 0, id: 'save-failed' });

@@ -1,0 +1,151 @@
+{
+ "id": "stein-portisch-1962",
+ "white": "Leonid Stein",
+ "black": "Lajos Portisch",
+ "year": 1962,
+ "event": "Stockholm Interzonal",
+ "site": "Stockholm",
+ "round": "12",
+ "result": "1-0",
+ "why": "Stein sacrifica o cavalo em g7 e o ataque decide em poucos lances.",
+ "context": "Partida do Interzonal de Estocolmo, 1962.",
+ "lessons": [
+  "Cavalo em f5 contra o roque prepara sacrifícios em g7.",
+  "Bispo em f6 com dama perto é sinal de mate."
+ ],
+ "theme": "ataque",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B42",
+  "name": "Sicilian Defense: Kan Variation, Modern Variation",
+  "id": "siciliana-kan",
+  "family": "Siciliana Kan (Paulsen)",
+  "line": "5.Bd3",
+  "depth": 9
+ },
+ "masters": [],
+ "plies": 41,
+ "key": [
+  18,
+  35,
+  36,
+  38,
+  40
+ ],
+ "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 5. Bd3 Nf6 6. O-O Qc7 7. Nd2 Nc6 8. Nxc6 bxc6 9. f4 Bc5+ 10. Kh1 {Lance forte. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Rf2 daria vantagem de 2,6 ao adversário. [%cal Gg1h1]} d6 11. Nf3 e5 12. fxe5 dxe5 13. Nh4 O-O 14. Nf5 Be6 15. Qe2 a5 16. Bc4 Kh8 17. Bg5 Nd7 18. Rad1 Nb6 {Erro: a avaliação do motor vai de +1,1 para +4,2. Melhor era Bxf5 (captura o cavalo). [%cal Rd7b6,Ge6f5]} 19. Nxg7 {O sacrifício do cavalo destrói a cobertura do rei. [%cal Gf5g7]} Bxc4 20. Bf6 {Lance forte. É o melhor segundo o motor (vantagem de 6,0 para as brancas); a alternativa Qh5 daria vantagem de 2,4 ao adversário. [%cal Gg5f6]} Be7 21. Qf3 {As pretas abandonaram: a dama vai para g3 ou h3 com ameaça de mate.} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "a3",
+    "Qxd4"
+   ],
+   "8": [
+    "c4",
+    "Qf3"
+   ],
+   "10": [
+    "Qe2",
+    "Nc3"
+   ],
+   "12": [
+    "Qe2",
+    "Re1",
+    "h3"
+   ],
+   "14": [
+    "N2f3",
+    "c3"
+   ],
+   "16": [
+    "Re1",
+    "Qe2",
+    "h3"
+   ],
+   "20": [
+    "e5",
+    "Qe1",
+    "Qe2"
+   ],
+   "22": [
+    "Qe1",
+    "a4"
+   ],
+   "24": [
+    "Qe1",
+    "a4"
+   ],
+   "26": [
+    "Rxf6",
+    "Qe1"
+   ],
+   "28": [
+    "Bd2",
+    "a4"
+   ],
+   "30": [
+    "Bd2",
+    "a3"
+   ],
+   "32": [
+    "b3",
+    "Rb1"
+   ],
+   "34": [
+    "Rf3",
+    "b3",
+    "Bd2"
+   ],
+   "40": [
+    "Qf2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "stein-portisch-1962",
+   "moveNo": 19,
+   "color": "w",
+   "q": "Qual lance Stein jogou aqui?",
+   "options": [
+    "Bxe6",
+    "Nxg7",
+    "Bb3"
+   ],
+   "answer": 1,
+   "explain": "O sacrifício do cavalo destrói a cobertura do rei."
+  },
+  {
+   "type": "position",
+   "game": "stein-portisch-1962",
+   "moveNo": 20,
+   "color": "w",
+   "q": "Qual lance Stein jogou aqui?",
+   "options": [
+    "Qh5",
+    "Qd2",
+    "Bf6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 6,0 para as brancas); a alternativa Qh5 daria vantagem de 2,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "stein-portisch-1962",
+   "moveNo": 21,
+   "color": "w",
+   "q": "Qual lance Stein jogou aqui?",
+   "options": [
+    "Qf2",
+    "Qf3",
+    "Ne8+"
+   ],
+   "answer": 1,
+   "explain": "As pretas abandonaram: a dama vai para g3 ou h3 com ameaça de mate."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

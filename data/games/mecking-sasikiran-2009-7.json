@@ -1,0 +1,209 @@
+{
+ "id": "mecking-sasikiran-2009-7",
+ "white": "Henrique Mecking (Mequinho)",
+ "black": "K. Sasikiran",
+ "year": 2009,
+ "event": "Corus B",
+ "site": "Wijk aan Zee NED",
+ "round": "7",
+ "result": "1-0",
+ "why": "Vitória de Henrique Mecking (Mequinho) com as brancas em 38 lances.",
+ "context": "Partida do evento Corus B, rodada 7, em Wijk aan Zee NED, 2009.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 31... Rg6, a avaliação foi de +0,2 para +4,6. Confira as ameaças antes de cada lance.",
+  "Em 35. Qf5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "intermediario",
+ "group": "brasileiros",
+ "opening": {
+  "eco": "D45",
+  "name": "Semi-Slav Defense: Accelerated Meran Variation",
+  "id": "semi-eslava",
+  "family": "Defesa Semi-Eslava",
+  "line": "Meran",
+  "depth": 9
+ },
+ "masters": [
+  "mequinho"
+ ],
+ "plies": 75,
+ "key": [
+  61,
+  64,
+  68
+ ],
+ "pgn": "1. d4 d5 2. c4 c6 3. e3 Nf6 4. Nc3 e6 5. Nf3 a6 6. Qc2 c5 7. cxd5 exd5 8. Be2 Nc6 9. O-O Be6 10. dxc5 Bxc5 11. Rd1 Qe7 12. a3 O-O 13. b4 Bd6 14. Bb2 Rac8 15. Rac1 Rfd8 16. Qb1 a5 17. bxa5 Bxa3 18. a6 Bxb2 19. Qxb2 bxa6 20. Bxa6 Rb8 21. Qe2 Nb4 22. h3 Ne4 23. Nd4 Rd6 24. Bd3 Bd7 25. Bb5 Bxb5 26. Ndxb5 Rf6 27. Nxe4 dxe4 28. Rc7 Qe5 29. Qc4 h5 30. Nc3 Nd3 31. Nxe4 Rg6 {Erro: a avaliação do motor vai de +0,2 para +4,6. Melhor era Re6. [%cal Rf6g6,Gf6e6]} 32. Qxf7+ Kh7 33. Re7 {Lance forte. É o melhor segundo o motor (vantagem de 5,0 para as brancas); a alternativa Rc4 daria só vantagem de 3,8. [%cal Gc7e7]} Qb5 34. h4 Ne5 35. Qf5 {Lance forte. É o melhor segundo o motor (vantagem de 5,5 para as brancas); a alternativa Qf4 daria só vantagem de 3,5. [%cal Gf7f5]} Qe2 36. Ng5+ Kh8 37. Rf1 Qb2 38. Qxe5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Qc2",
+    "Be2"
+   ],
+   "8": [
+    "Bd3",
+    "Qc2"
+   ],
+   "10": [
+    "c5",
+    "Ne5",
+    "b3"
+   ],
+   "12": [
+    "dxc5",
+    "Bd2"
+   ],
+   "14": [
+    "g3",
+    "dxc5"
+   ],
+   "16": [
+    "dxc5",
+    "a3"
+   ],
+   "18": [
+    "Rd1",
+    "Na4"
+   ],
+   "20": [
+    "e4",
+    "a3"
+   ],
+   "22": [
+    "Nd4",
+    "b3"
+   ],
+   "24": [
+    "h3",
+    "b3"
+   ],
+   "26": [
+    "h3",
+    "Na4"
+   ],
+   "28": [
+    "h3",
+    "Qb1"
+   ],
+   "30": [
+    "h3",
+    "Qd3"
+   ],
+   "32": [
+    "Ng5",
+    "Nb5"
+   ],
+   "34": [
+    "Bxa3",
+    "Nd4"
+   ],
+   "38": [
+    "h3",
+    "Qa1"
+   ],
+   "40": [
+    "Qd2",
+    "Bb5"
+   ],
+   "42": [
+    "Nd4",
+    "Qf1"
+   ],
+   "44": [
+    "Bd3",
+    "Nxe4"
+   ],
+   "46": [
+    "Bb5",
+    "Nxe4"
+   ],
+   "48": [
+    "Bxe4",
+    "Qb2"
+   ],
+   "50": [
+    "Ncxb5"
+   ],
+   "52": [
+    "Rf1",
+    "f3"
+   ],
+   "54": [
+    "Nc3",
+    "Qg4"
+   ],
+   "58": [
+    "Nd6",
+    "Rc5"
+   ],
+   "60": [
+    "Rf1",
+    "Rd2"
+   ],
+   "62": [
+    "f4"
+   ],
+   "66": [
+    "Nf6+",
+    "f4"
+   ],
+   "72": [
+    "Rc1",
+    "Ra1"
+   ],
+   "74": [
+    "Rc7",
+    "g3",
+    "Rxe5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "mecking-sasikiran-2009-7",
+   "moveNo": 33,
+   "color": "w",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Rc4",
+    "Re7",
+    "Qe7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 5,0 para as brancas); a alternativa Rc4 daria só vantagem de 3,8."
+  },
+  {
+   "type": "position",
+   "game": "mecking-sasikiran-2009-7",
+   "moveNo": 35,
+   "color": "w",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Qf4",
+    "Qf5",
+    "Rxe5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 5,5 para as brancas); a alternativa Qf4 daria só vantagem de 3,5."
+  },
+  {
+   "type": "position",
+   "game": "mecking-sasikiran-2009-7",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Nxe4",
+    "Rf1",
+    "f3"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Mecking jogou Nxe4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -72,12 +72,20 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
 - **Descubra seu estilo**: 10 perguntas que sugerem o mestre mais parecido com você,
   aberturas e uma trilha de estudo.
 
+### Partidas comentadas e finais
+- **175 partidas**: Imortal, Sempre-Viva, Ópera, Partida do Século, Kasparov x Topalov, Deep Blue,
+  matches pelo título mundial, jogadoras, brasileiros e a nova geração.
+- Contexto, abertura (com link), momentos-chave com setas, comentários nos lances críticos, lições e mini-quiz.
+- **Adivinhe o lance**: jogue pelo vencedor e ganhe pontos por lance.
+- Filtros por mestre, abertura, tema, época e nível; favoritas e progresso por partida.
+- **Finais essenciais**: Lucena, Philidor, oposição, regra do quadrado e outros, jogando contra o motor.
+
 ### Estudo guiado e progresso
 - **Primeiro acesso** com três perguntas (nível, objetivo e minutos por dia).
 - **Início** com o **próximo passo recomendado** (revisões, erros, sequência diária ou ponto fraco)
   e o motivo, *Continuar de onde parei*, **meta do dia** e **meta da semana**.
 - **Conquistas** simples ligadas a hábitos de estudo (sem pontos nem ranking).
-- **Trilhas**: *Iniciante 30 dias* e *Repertório de 1.e4*, com meta diária de 5, 10 ou 20 minutos.
+- **Trilhas**: *Iniciante 30 dias*, *Repertório de 1.e4* e *Finais essenciais*, com meta diária de 5, 10 ou 20 minutos.
 - Painel com sequência, acertos, rating, minutos da semana, **heatmap** de dias estudados,
   evolução semanal e acertos por tema e por abertura (SVG puro, sem biblioteca).
 - **Pontos fracos**: os 3 temas ou aberturas com mais erros, com *Treinar agora*.
@@ -164,6 +172,8 @@ data/openings/   aberturas (JSON com variantes em PGN comentado)
 data/eco/        catálogo de nomes e códigos ECO (lichess-org/chess-openings)
 data/puzzles/    puzzles por tema/nível, aberturas.json e index.json
 data/masters/    mestres e partidas famosas (gerados de scripts/masters-src)
+data/games/      partidas comentadas (geradas de scripts/games-src)
+data/endgames.json  finais essenciais
 data/*.json      glossário, mini-aulas, trilhas e quiz de estilo
 scripts/         geração e validação de puzzles, aberturas e mestres
 src/core/        lógica pura e testada (SM-2, lances, aberturas, rating, estatísticas…)
@@ -221,7 +231,7 @@ Crie `data/openings/<id>.json` (o `id` igual ao nome do arquivo):
   todos os lances com o chess.js e falha se houver lance ilegal ou variante repetida.
 
 Formato completo em [docs/formato-aberturas.md](docs/formato-aberturas.md).
-Para mestres e partidas, veja [docs/formato-mestres.md](docs/formato-mestres.md).
+Para mestres, veja [docs/formato-mestres.md](docs/formato-mestres.md); para partidas comentadas e finais, [docs/formato-partidas.md](docs/formato-partidas.md).
 
 ## Roadmap
 
@@ -229,7 +239,7 @@ O que vem por aí (a ordem pode mudar):
 
 - [x] **Mais aberturas**: 92 famílias e 455 variantes, com estruturas de peões e planos para os dois lados.
 - [x] **Mais puzzles**: 15.113 puzzles em 44 temas, separados em 4 faixas de rating.
-- [ ] **Partidas comentadas**: seção própria, modo *Adivinhe o lance* e trilha *Finais essenciais*.
+- [x] **Partidas comentadas**: 175 partidas, modo *Adivinhe o lance* e trilha *Finais essenciais*.
 - [ ] **Mais mestres**: mais de 60, com campeões e campeãs mundiais e brasileiros com fonte verificável.
 - [ ] **Busca global** e ligações entre aberturas, partidas, mestres e temas.
 - [ ] Testes com leitores de tela reais (NVDA, VoiceOver, TalkBack) e ajustes a partir deles.

@@ -1,0 +1,255 @@
+{
+ "id": "petrosian-botvinnik-1963-15",
+ "white": "Tigran Petrosian",
+ "black": "Mikhail Botvinnik",
+ "year": 1963,
+ "event": "World Championship 25th",
+ "site": "Moscow",
+ "round": "15",
+ "result": "1-0",
+ "why": "Vitória de Tigran Petrosian com as brancas em 58 lances.",
+ "context": "Partida do Campeonato Mundial de 1963 (World Championship 25th, partida 15), em Moscow.",
+ "lessons": [
+  "Em 15. gxf3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "D81",
+  "name": "Grünfeld Defense: Russian Variation, Accelerated Variation",
+  "id": "grunfeld",
+  "family": "Defesa Grünfeld",
+  "line": "Trocas",
+  "depth": 6
+ },
+ "masters": [
+  "botvinnik",
+  "petrosian"
+ ],
+ "plies": 115,
+ "key": [
+  28
+ ],
+ "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Qb3 dxc4 5. Qxc4 Bg7 6. e4 O-O 7. Be2 Nc6 8. Nf3 Nd7 9. Be3 Nb6 10. Qc5 Bg4 11. d5 Nd7 12. Qa3 Bxf3 13. Bxf3 Nd4 14. O-O-O Nxf3 15. gxf3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,4 para as brancas); a alternativa d6 daria vantagem de 2,8 ao adversário. [%cal Gg2f3]} Nb6 16. Qb3 Qd7 17. h4 h5 18. f4 e6 19. dxe6 Qxe6 20. Qxe6 fxe6 21. Rhg1 Kh7 22. Nb5 Rf7 23. Nd4 Re8 24. Nf3 Bh6 25. Ng5+ Bxg5 26. Rxg5 Nc4 27. Rdg1 Rg8 28. Kc2 b6 29. b3 Nd6 30. f3 Rd7 31. R5g2 Rdd8 32. a4 Nf7 33. Bc1 e5 34. Be3 exf4 35. Bxf4 Rd7 36. Rd2 Rxd2+ 37. Kxd2 Rd8+ 38. Ke2 c5 39. a5 Rd7 40. axb6 axb6 41. Ra1 Kg7 42. Ra6 Rb7 43. Ra8 Kf6 44. Rc8 Ne5 45. Ke3 Nd7 46. Rc6+ Kf7 47. e5 Nf8 48. Rf6+ Kg7 49. Ke4 b5 50. Rc6 Kf7 51. Rxc5 Ne6 52. Rd5 Ke7 53. Be3 Rb8 54. Rd6 b4 55. Ra6 Rb5 56. Ra7+ Ke8 57. f4 Kf8 58. f5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nf3",
+    "cxd5"
+   ],
+   "8": [
+    "Qb5+",
+    "Qa4+"
+   ],
+   "10": [
+    "Nf3",
+    "Bf4"
+   ],
+   "12": [
+    "Nf3",
+    "Bf4"
+   ],
+   "16": [
+    "d5",
+    "e5"
+   ],
+   "18": [
+    "Qd3"
+   ],
+   "20": [
+    "O-O-O",
+    "e5"
+   ],
+   "22": [
+    "Qc4"
+   ],
+   "24": [
+    "dxc6",
+    "gxf3"
+   ],
+   "26": [
+    "Bxd4",
+    "Bd1"
+   ],
+   "30": [
+    "Kb1",
+    "Bc5"
+   ],
+   "32": [
+    "a4",
+    "h3"
+   ],
+   "34": [
+    "Kb1",
+    "Rhg1",
+    "a4"
+   ],
+   "36": [
+    "Kb1",
+    "Rhg1"
+   ],
+   "38": [
+    "f5"
+   ],
+   "40": [
+    "Rh2",
+    "e5"
+   ],
+   "42": [
+    "e5",
+    "Ne2"
+   ],
+   "44": [
+    "Kb1",
+    "b3"
+   ],
+   "52": [
+    "f5",
+    "b3",
+    "Kc2"
+   ],
+   "54": [
+    "Rd1",
+    "b3"
+   ],
+   "56": [
+    "Rd1",
+    "b4"
+   ],
+   "58": [
+    "Re5"
+   ],
+   "60": [
+    "Re5",
+    "Rd1",
+    "Bc1"
+   ],
+   "62": [
+    "Rd2",
+    "Rd1"
+   ],
+   "64": [
+    "b4",
+    "Rd2",
+    "Rc1"
+   ],
+   "66": [
+    "b4",
+    "Kc3"
+   ],
+   "70": [
+    "Kc3",
+    "Rd1"
+   ],
+   "72": [
+    "Bxd2"
+   ],
+   "74": [
+    "Ke3",
+    "Kc3"
+   ],
+   "76": [
+    "Rb1",
+    "Rc1",
+    "Ra1"
+   ],
+   "78": [
+    "Ra1",
+    "Ke3"
+   ],
+   "80": [
+    "Ke3",
+    "Rb1"
+   ],
+   "82": [
+    "Ra8"
+   ],
+   "86": [
+    "Rg8",
+    "Rf8"
+   ],
+   "90": [
+    "Bd6"
+   ],
+   "94": [
+    "Ke4"
+   ],
+   "98": [
+    "Ra6",
+    "Rd6"
+   ],
+   "102": [
+    "Rc6"
+   ],
+   "104": [
+    "Bh6",
+    "Bg5+"
+   ],
+   "106": [
+    "b4",
+    "Bc5+"
+   ],
+   "108": [
+    "f4",
+    "Kd5"
+   ],
+   "110": [
+    "f4",
+    "Rd6"
+   ],
+   "112": [
+    "Ra8+",
+    "Ra6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "petrosian-botvinnik-1963-15",
+   "moveNo": 15,
+   "color": "w",
+   "q": "Qual lance Petrosian jogou aqui?",
+   "options": [
+    "d6",
+    "Qb3",
+    "gxf3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,4 para as brancas); a alternativa d6 daria vantagem de 2,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "petrosian-botvinnik-1963-15",
+   "moveNo": 45,
+   "color": "w",
+   "q": "Qual lance Petrosian jogou aqui?",
+   "options": [
+    "Bxe5+",
+    "Ke3",
+    "Bg5+"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Petrosian jogou Ke3."
+  },
+  {
+   "type": "position",
+   "game": "petrosian-botvinnik-1963-15",
+   "moveNo": 49,
+   "color": "w",
+   "q": "Qual lance Petrosian jogou aqui?",
+   "options": [
+    "Ke4",
+    "Rc6",
+    "Rd6"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Petrosian jogou Ke4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

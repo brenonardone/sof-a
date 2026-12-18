@@ -1,0 +1,211 @@
+{
+ "id": "firouzja-giri-2020-5",
+ "white": "Alireza Firouzja",
+ "black": "A. Giri",
+ "year": 2020,
+ "event": "82nd Tata Steel GpA",
+ "site": "Wijk aan Zee NED",
+ "round": "5.5",
+ "result": "1-0",
+ "why": "Vitória de Alireza Firouzja com as brancas em 51 lances.",
+ "context": "Partida do evento 82nd Tata Steel GpA, rodada 5.5, em Wijk aan Zee NED, 2020.",
+ "lessons": [
+  "Em 28. Nxc5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "avancado",
+ "group": "jovens",
+ "opening": {
+  "eco": "D31",
+  "name": "Queen's Gambit Declined: Charousek Variation"
+ },
+ "masters": [],
+ "plies": 101,
+ "key": [
+  54,
+  58,
+  66
+ ],
+ "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Be7 4. cxd5 exd5 5. Bf4 c6 6. Qc2 Nf6 7. e3 Nh5 8. Be5 Nd7 9. Be2 Nxe5 10. dxe5 g6 11. Bxh5 gxh5 12. Nge2 f6 13. exf6 Bxf6 14. Rd1 O-O 15. O-O Kh8 16. e4 d4 17. Nf4 Be5 18. Nd3 Bg7 19. Ne2 h4 20. h3 Qe7 21. e5 Rd8 22. f4 Bf5 23. Kh2 Qe6 24. Ng1 Bh6 25. Nf3 Qe7 26. Kh1 Bxf4 27. Qc5 Qxc5 28. Nxc5 {Lance forte — captura a dama. É o melhor segundo o motor (igualdade); a alternativa Nxf4 daria vantagem de 5,0 ao adversário. [%cal Gd3c5]} Bc2 29. Rxd4 Rxd4 30. Nxd4 {Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa Ne6 daria vantagem de 4,7 ao adversário. [%cal Gf3d4]} Be3 31. Nce6 Bg6 32. Rf3 Bh6 33. Nf5 Bxf5 34. Rxf5 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Nc5 daria vantagem de 5,0 ao adversário. [%cal Gf3f5]} Be3 35. Rf3 Re8 36. Rxe3 Rxe6 37. Kg1 Kg7 38. Kf2 Kg6 39. Re4 Re7 40. Kf3 Kf5 41. Rxh4 Kxe5 42. Re4+ Kf6 43. Rxe7 Kxe7 44. Kf4 Kf6 45. g4 a5 46. a4 h6 47. h4 Ke6 48. g5 hxg5+ 49. Kxg5 Kf7 50. Kf5 b5 51. Ke5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bf4",
+    "Nf3"
+   ],
+   "8": [
+    "Nf3",
+    "a3"
+   ],
+   "10": [
+    "e3",
+    "Nf3"
+   ],
+   "12": [
+    "h3",
+    "Nf3"
+   ],
+   "14": [
+    "Bd3",
+    "g3"
+   ],
+   "16": [
+    "Nf3",
+    "O-O-O"
+   ],
+   "20": [
+    "Rd1",
+    "Nf3"
+   ],
+   "22": [
+    "Nf3",
+    "O-O-O"
+   ],
+   "24": [
+    "e4",
+    "e6"
+   ],
+   "26": [
+    "O-O",
+    "h3"
+   ],
+   "28": [
+    "e4",
+    "h3"
+   ],
+   "30": [
+    "h3",
+    "Nf4",
+    "Qd2"
+   ],
+   "32": [
+    "h3",
+    "Kh1"
+   ],
+   "38": [
+    "f4",
+    "f3"
+   ],
+   "40": [
+    "f3"
+   ],
+   "42": [
+    "Rfe1",
+    "Nef4"
+   ],
+   "44": [
+    "Qc4",
+    "Rf2"
+   ],
+   "46": [
+    "Qb3",
+    "Qd2"
+   ],
+   "48": [
+    "Qf2",
+    "Kh1"
+   ],
+   "50": [
+    "Qc4",
+    "Qc5"
+   ],
+   "52": [
+    "e6",
+    "Nfe1"
+   ],
+   "60": [
+    "Nde6",
+    "Ncb3"
+   ],
+   "62": [
+    "Nf5",
+    "Rf6"
+   ],
+   "64": [
+    "Rb3",
+    "Rf6"
+   ],
+   "68": [
+    "g4",
+    "b3",
+    "Ng5"
+   ],
+   "70": [
+    "g4"
+   ],
+   "72": [
+    "Re4",
+    "b3"
+   ],
+   "74": [
+    "Re4",
+    "a4"
+   ],
+   "76": [
+    "Kf3",
+    "Ra3"
+   ],
+   "86": [
+    "Ke4",
+    "g4",
+    "a4"
+   ],
+   "88": [
+    "a4",
+    "b3",
+    "Ke4"
+   ],
+   "94": [
+    "Ke4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "firouzja-giri-2020-5",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Firouzja jogou aqui?",
+   "options": [
+    "Nxf4",
+    "Nfe1",
+    "Nxc5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (igualdade); a alternativa Nxf4 daria vantagem de 5,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "firouzja-giri-2020-5",
+   "moveNo": 30,
+   "color": "w",
+   "q": "Qual lance Firouzja jogou aqui?",
+   "options": [
+    "Nxd4",
+    "Ne6",
+    "Ne1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa Ne6 daria vantagem de 4,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "firouzja-giri-2020-5",
+   "moveNo": 34,
+   "color": "w",
+   "q": "Qual lance Firouzja jogou aqui?",
+   "options": [
+    "Nc5",
+    "Rxf5",
+    "Nc7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Nc5 daria vantagem de 5,0 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

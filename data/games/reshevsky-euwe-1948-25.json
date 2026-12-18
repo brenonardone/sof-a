@@ -1,0 +1,187 @@
+{
+ "id": "reshevsky-euwe-1948-25",
+ "white": "Samuel Herman Reshevsky",
+ "black": "Max Euwe",
+ "year": 1948,
+ "event": "World Championship 18th",
+ "site": "NLD/URS",
+ "round": "25",
+ "result": "1-0",
+ "why": "Vitória de Samuel Herman Reshevsky com as brancas em 36 lances.",
+ "context": "Partida do Campeonato Mundial de 1948 (World Championship 18th, partida 25), em NLD/URS.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 28... Qh4, a avaliação foi de +0,3 para +2,8. Confira as ameaças antes de cada lance.",
+  "Em 27. Qxe4, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "D32",
+  "name": "Tarrasch Defense: Symmetrical Variation",
+  "id": "semi-tarrasch",
+  "family": "Defesa Semi-Tarrasch",
+  "line": "5.e3",
+  "depth": 10
+ },
+ "masters": [],
+ "plies": 71,
+ "key": [
+  48,
+  52,
+  55
+ ],
+ "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. e3 c5 5. Nf3 Nc6 6. dxc5 Bxc5 7. a3 a5 8. Be2 O-O 9. O-O dxc4 10. Qc2 e5 11. Bxc4 Bg4 12. Ng5 Bh5 13. Bd3 h6 14. Nge4 Nxe4 15. Bxe4 Ba7 16. Bd2 Bg4 17. h3 Be6 18. Nb5 Bb6 19. Rfd1 Qg5 20. Nd6 Bxh3 21. Qb3 Ba7 22. Qxb7 Ne7 23. Bf3 f5 24. Kf1 e4 25. gxh3 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,9 para as brancas); a alternativa Nxe4 daria vantagem de 1,3 ao adversário. [%cal Gg2h3]} Rab8 26. Nxe4 fxe4 27. Qxe4 {Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Qxa7 daria vantagem de 2,5 ao adversário. [%cal Gb7e4]} Rf7 28. Bg4 Qh4 {Erro: a avaliação do motor vai de +0,3 para +2,8. Melhor era Nf5. [%cal Rg5h4,Ge7f5]} 29. f4 Kh8 30. Be1 Qf6 31. Bc3 Qa6+ 32. Be2 Qc8 33. Bg4 Qa6+ 34. Kg2 Nf5 35. Bxf5 Rxf5 36. Rd7 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bg5",
+    "cxd5",
+    "Nf3"
+   ],
+   "8": [
+    "cxd5",
+    "a3"
+   ],
+   "10": [
+    "cxd5",
+    "a3"
+   ],
+   "12": [
+    "cxd5",
+    "Be2"
+   ],
+   "14": [
+    "Qb3",
+    "Bd3"
+   ],
+   "16": [
+    "Qc2",
+    "h3"
+   ],
+   "18": [
+    "Bxc4",
+    "Qxd8"
+   ],
+   "20": [
+    "Nd2",
+    "Ng5"
+   ],
+   "22": [
+    "b3",
+    "Nd2"
+   ],
+   "24": [
+    "Nce4",
+    "Nge4"
+   ],
+   "26": [
+    "Nh7",
+    "Nf3"
+   ],
+   "28": [
+    "Nxe4"
+   ],
+   "30": [
+    "b4",
+    "h3",
+    "Rb1"
+   ],
+   "32": [
+    "Be1",
+    "Nb5"
+   ],
+   "34": [
+    "Rad1",
+    "Rfd1"
+   ],
+   "36": [
+    "Rad1"
+   ],
+   "38": [
+    "Nc3"
+   ],
+   "40": [
+    "Nxb7",
+    "Bf3"
+   ],
+   "46": [
+    "Qb3+",
+    "Qd7"
+   ],
+   "50": [
+    "Qxa7"
+   ],
+   "54": [
+    "Be2",
+    "Bc3",
+    "Be1"
+   ],
+   "56": [
+    "Be1"
+   ],
+   "58": [
+    "Rac1",
+    "Bxa5"
+   ],
+   "60": [
+    "Rd7"
+   ],
+   "62": [
+    "Kg2",
+    "Rd3"
+   ],
+   "68": [
+    "Rd3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "reshevsky-euwe-1948-25",
+   "moveNo": 25,
+   "color": "w",
+   "q": "Qual lance Reshevsky jogou aqui?",
+   "options": [
+    "gxh3",
+    "Nxe4",
+    "Qb3+"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,9 para as brancas); a alternativa Nxe4 daria vantagem de 1,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "reshevsky-euwe-1948-25",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Reshevsky jogou aqui?",
+   "options": [
+    "Qxa7",
+    "Qxe4",
+    "h4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Qxa7 daria vantagem de 2,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "reshevsky-euwe-1948-25",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Reshevsky jogou aqui?",
+   "options": [
+    "Qxb7",
+    "Nxb7",
+    "Bd5"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Reshevsky jogou Qxb7."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

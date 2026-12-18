@@ -1,0 +1,203 @@
+{
+ "id": "kasparov-shirov-1994",
+ "white": "Garry Kasparov",
+ "black": "Alexei Shirov",
+ "year": 1994,
+ "event": "Horgen CS",
+ "site": "Horgen",
+ "round": "9",
+ "result": "1-0",
+ "why": "Kasparov vence Shirov com ataque, numa Siciliana.",
+ "context": "Partida do torneio de Horgen, 1994.",
+ "lessons": [
+  "Na Siciliana, o sacrifício em d5 ou e6 é um tema recorrente."
+ ],
+ "theme": "sacrificio",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B33",
+  "name": "Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation, Chelyabinsk Variation",
+  "id": "siciliana-sveshnikov",
+  "family": "Siciliana Sveshnikov",
+  "line": "9.Nd5",
+  "depth": 23
+ },
+ "masters": [
+  "kasparov"
+ ],
+ "plies": 75,
+ "key": [
+  42,
+  66
+ ],
+ "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 6. Ndb5 d6 7. Bf4 e5 8. Bg5 a6 9. Na3 b5 10. Nd5 Be7 11. Bxf6 Bxf6 12. c3 Bb7 13. Nc2 Nb8 14. a4 bxa4 15. Rxa4 Nd7 16. Rb4 Nc5 17. Rxb7 Nxb7 18. b4 Bg5 19. Na3 O-O 20. Nc4 a5 21. Bd3 axb4 22. cxb4 {Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Nxb4 daria vantagem de 1,5 ao adversário. [%cal Gc3b4]} Qb8 23. h4 Bh6 24. Ncb6 Ra2 25. O-O Rd2 26. Qf3 Qa7 27. Nd7 Nd8 28. Nxf8 Kxf8 29. b5 Qa3 30. Qf5 Ke8 31. Bc4 Rc2 32. Qxh7 Rxc4 33. Qg8+ Kd7 34. Nb6+ {Lance forte — xeque, que tira a escolha do adversário, ataque duplo. É o melhor segundo o motor (vantagem de 2,8 para as brancas); a alternativa Qf8 daria só vantagem de 1,4. [%cal Gd5b6]} Ke7 35. Nxc4 Qc5 36. Ra1 Qd4 37. Ra3 Bc1 38. Ne3 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "a3",
+    "Be2"
+   ],
+   "8": [
+    "Bd3",
+    "Nd2"
+   ],
+   "10": [
+    "Bf4",
+    "a3"
+   ],
+   "12": [
+    "Nd4",
+    "h3"
+   ],
+   "14": [
+    "Be3"
+   ],
+   "16": [
+    "Bxf6"
+   ],
+   "18": [
+    "Bxf6",
+    "Nab1"
+   ],
+   "20": [
+    "Nxe7",
+    "Be3"
+   ],
+   "22": [
+    "c4",
+    "Be2"
+   ],
+   "24": [
+    "g3",
+    "Bd3"
+   ],
+   "26": [
+    "Nce3",
+    "c4",
+    "g3"
+   ],
+   "28": [
+    "Nce3",
+    "Bc4"
+   ],
+   "30": [
+    "Bc4",
+    "Ra3",
+    "Ra2"
+   ],
+   "32": [
+    "h4",
+    "Bc4",
+    "Nce3"
+   ],
+   "34": [
+    "Ncb4",
+    "Nce3"
+   ],
+   "36": [
+    "g3",
+    "h4"
+   ],
+   "38": [
+    "h4",
+    "Bd3"
+   ],
+   "40": [
+    "h4",
+    "Ncb6"
+   ],
+   "44": [
+    "Ncb6",
+    "O-O"
+   ],
+   "48": [
+    "Qb1"
+   ],
+   "50": [
+    "Qb1",
+    "Qb3"
+   ],
+   "52": [
+    "Bb5"
+   ],
+   "54": [
+    "Bb5"
+   ],
+   "56": [
+    "Bc4",
+    "Rb1"
+   ],
+   "60": [
+    "Nc7+"
+   ],
+   "62": [
+    "Nc7+"
+   ],
+   "64": [
+    "Qh8+"
+   ],
+   "68": [
+    "Nd5+"
+   ],
+   "70": [
+    "Nb2"
+   ],
+   "72": [
+    "Ra8",
+    "Nb2"
+   ],
+   "74": [
+    "Nxd6",
+    "Ra2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kasparov-shirov-1994",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "cxb4",
+    "Nxb4",
+    "h4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Nxb4 daria vantagem de 1,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-shirov-1994",
+   "moveNo": 34,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Qf8",
+    "g3",
+    "Nb6+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário, ataque duplo. É o melhor segundo o motor (vantagem de 2,8 para as brancas); a alternativa Qf8 daria só vantagem de 1,4."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-shirov-1994",
+   "moveNo": 30,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Rd1",
+    "Qf5",
+    "Be2"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Kasparov jogou Qf5."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

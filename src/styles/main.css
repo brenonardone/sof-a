@@ -1826,3 +1826,10 @@ h2 {
     margin-inline: calc(-1 * var(--s-3));
   }
 }
+
+/* Itens extras do menu do topo só aparecem quando há espaço (no celular e no tablet, a entrada fica em Mestres). */
+@media (max-width: 1023px) {
+  .top-nav li.nav-wide {
+    display: none;
+  }
+}

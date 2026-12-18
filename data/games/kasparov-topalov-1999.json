@@ -1,0 +1,205 @@
+{
+ "id": "kasparov-topalov-1999",
+ "white": "Garry Kasparov",
+ "black": "Veselin Topalov",
+ "year": 1999,
+ "event": "Hoogovens",
+ "site": "Wijk aan Zee",
+ "round": "4",
+ "result": "1-0",
+ "why": "Kasparov sacrifica a torre (24.Rxd4) e caça o rei preto até a primeira fileira das brancas.",
+ "context": "Partida do torneio de Wijk aan Zee (Hoogovens), 1999.",
+ "lessons": [
+  "Um rei sem defensores pode ser caçado mesmo no meio do tabuleiro.",
+  "Ataques longos se fazem com xeques e ameaças sucessivas."
+ ],
+ "theme": "sacrificio",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B07",
+  "name": "Pirc Defense",
+  "id": "pirc",
+  "family": "Defesa Pirc",
+  "line": "Ataque 150 (Be3 e Qd2)",
+  "depth": 7
+ },
+ "masters": [
+  "kasparov"
+ ],
+ "plies": 87,
+ "key": [
+  16,
+  46,
+  48,
+  52,
+  64,
+  74
+ ],
+ "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Be3 Bg7 5. Qd2 c6 6. f3 b5 7. Nge2 Nbd7 8. Bh6 Bxh6 9. Qxh6 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,3 para as brancas); a alternativa Qd1 daria vantagem de 6,5 ao adversário. [%cal Gd2h6]} Bb7 10. a3 e5 11. O-O-O Qe7 12. Kb1 a6 13. Nc1 O-O-O 14. Nb3 exd4 15. Rxd4 c5 16. Rd1 Nb6 17. g3 Kb8 18. Na5 Ba8 19. Bh3 d5 20. Qf4+ Ka7 21. Rhe1 d4 22. Nd5 Nbxd5 23. exd5 Qd6 24. Rxd4 {O sacrifício de torre que inicia a caça ao rei. [%cal Gd1d4]} cxd4 25. Re7+ {A segunda torre entra com xeque e o rei preto é empurrado para a frente.} Kb6 26. Qxd4+ Kxa5 27. b4+ {O rei já está em a4: as brancas o cercam com peões e dama.} Ka4 28. Qc3 Qxd5 29. Ra7 Bb7 30. Rxb7 Qc4 31. Qxf6 Kxa3 32. Qxa6+ Kxb4 33. c3+ {O rei preto continua a fuga e chega até a primeira fileira das brancas.} Kxc3 34. Qa1+ Kd2 35. Qb2+ Kd1 36. Bf1 Rd2 37. Rd7 Rxd7 38. Bxc4 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 2,2 para as brancas); a alternativa Be2+ daria vantagem de 4,8 ao adversário. [%cal Gf1c4]} bxc4 39. Qxh8 Rd3 40. Qa8 c3 41. Qa4+ Ke1 42. f4 f5 43. Kc1 Rd2 44. Qa7 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bg5",
+    "Nf3"
+   ],
+   "8": [
+    "Nf3",
+    "h3"
+   ],
+   "10": [
+    "Bh6",
+    "Nf3",
+    "a3"
+   ],
+   "12": [
+    "Bd3",
+    "Bh6",
+    "g4"
+   ],
+   "14": [
+    "g4",
+    "Ng3"
+   ],
+   "18": [
+    "h4",
+    "g4"
+   ],
+   "20": [
+    "dxe5",
+    "h4"
+   ],
+   "22": [
+    "dxe5",
+    "d5"
+   ],
+   "24": [
+    "dxe5",
+    "g4",
+    "h4"
+   ],
+   "26": [
+    "Qe3",
+    "dxe5",
+    "Qd2"
+   ],
+   "28": [
+    "Nxd4"
+   ],
+   "30": [
+    "Rd2"
+   ],
+   "32": [
+    "Qh4",
+    "g4",
+    "Qe3"
+   ],
+   "34": [
+    "Qf4",
+    "Qe3",
+    "Bg2"
+   ],
+   "36": [
+    "Qf4",
+    "Bd3",
+    "Nb3"
+   ],
+   "38": [
+    "Rhe1",
+    "Nxd5"
+   ],
+   "42": [
+    "Na2",
+    "Ne2"
+   ],
+   "44": [
+    "Nc6+"
+   ],
+   "46": [
+    "Nc6+"
+   ],
+   "48": [
+    "Qxd4+"
+   ],
+   "54": [
+    "Qe3"
+   ],
+   "56": [
+    "Qc7"
+   ],
+   "58": [
+    "Qc7"
+   ],
+   "64": [
+    "Bd7"
+   ],
+   "76": [
+    "Qc2+",
+    "Qc1+"
+   ],
+   "78": [
+    "Qc8",
+    "Qf6",
+    "Qa1"
+   ],
+   "80": [
+    "Qc6"
+   ],
+   "82": [
+    "Qe4+",
+    "Qf4",
+    "Kc2"
+   ],
+   "84": [
+    "g4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kasparov-topalov-1999",
+   "moveNo": 9,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Qd1",
+    "Qxh6",
+    "Qd3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,3 para as brancas); a alternativa Qd1 daria vantagem de 6,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-topalov-1999",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Nc6+",
+    "Rxd4",
+    "Qxd6"
+   ],
+   "answer": 1,
+   "explain": "O sacrifício de torre que inicia a caça ao rei."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-topalov-1999",
+   "moveNo": 25,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Qxd4+",
+    "Re7+",
+    "c4"
+   ],
+   "answer": 1,
+   "explain": "A segunda torre entra com xeque e o rei preto é empurrado para a frente."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

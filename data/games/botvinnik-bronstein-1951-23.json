@@ -1,0 +1,278 @@
+{
+ "id": "botvinnik-bronstein-1951-23",
+ "white": "Mikhail Botvinnik",
+ "black": "David I. Bronstein",
+ "year": 1951,
+ "event": "World Championship 19th",
+ "site": "Moscow",
+ "round": "23",
+ "result": "1-0",
+ "why": "Vitória de Mikhail Botvinnik com as brancas em 57 lances.",
+ "context": "Partida do Campeonato Mundial de 1951 (World Championship 19th, partida 23), em Moscow.",
+ "lessons": [
+  "Em 8. Bxh3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "E60",
+  "name": "King's Indian Defense: Fianchetto Variation, Immediate Fianchetto"
+ },
+ "masters": [
+  "botvinnik"
+ ],
+ "plies": 113,
+ "key": [
+  14,
+  66,
+  70
+ ],
+ "pgn": "1. d4 Nf6 2. c4 g6 3. g3 c6 4. Bg2 d5 5. cxd5 cxd5 6. Nc3 Bg7 7. Nh3 Bxh3 8. Bxh3 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Qa4+ daria vantagem de 5,2 ao adversário. [%cal Gg2h3]} Nc6 9. Bg2 e6 10. e3 O-O 11. Bd2 Rc8 12. O-O Nd7 13. Ne2 Qb6 14. Bc3 Rfd8 15. Nf4 Nf6 16. Qb3 Ne4 17. Qxb6 axb6 18. Be1 Na5 19. Nd3 Bf8 20. f3 Nd6 21. Bf2 Bh6 22. Rac1 Nac4 23. Rfe1 Na5 24. Kf1 Bg7 25. g4 Nc6 26. b3 Nb5 27. Ke2 Bf8 28. a4 Nc7 29. Bg3 Na6 30. Bf1 f6 31. Red1 Na5 32. Rxc8 Rxc8 33. Rc1 Rxc1 34. Nxc1 {Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa b4 daria vantagem de 4,8 ao adversário. [%cal Gd3c1]} Ba3 35. Kd1 Bxc1 36. Kxc1 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa b4 daria vantagem de 2,8 ao adversário. [%cal Gd1c1]} Nxb3+ 37. Kc2 Na5 38. Kc3 Kf7 39. e4 f5 40. gxf5 gxf5 41. Bd3 Kg6 42. Bd6 Nc6 43. Bb1 Kf6 44. Bg3 fxe4 45. fxe4 h6 46. Bf4 h5 47. exd5 exd5 48. h4 Nab8 49. Bg5+ Kf7 50. Bf5 Na7 51. Bf4 Nbc6 52. Bd3 Nc8 53. Be2 Kg6 54. Bd3+ Kf6 55. Be2 Kg6 56. Bf3 N6e7 57. Bg5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nc3",
+    "Nf3"
+   ],
+   "8": [
+    "Nf3",
+    "Nd2"
+   ],
+   "10": [
+    "Nf3",
+    "Bf4"
+   ],
+   "12": [
+    "Nf3",
+    "Qb3",
+    "Bf4"
+   ],
+   "16": [
+    "e3",
+    "O-O"
+   ],
+   "18": [
+    "Rb1",
+    "O-O"
+   ],
+   "20": [
+    "O-O",
+    "Qe2"
+   ],
+   "22": [
+    "Qe2",
+    "Rc1"
+   ],
+   "24": [
+    "Na4",
+    "Rc1",
+    "Qb3"
+   ],
+   "26": [
+    "Rb1",
+    "b4",
+    "Qb1"
+   ],
+   "28": [
+    "Qa4",
+    "h4"
+   ],
+   "30": [
+    "Qa4",
+    "h4",
+    "Rc1"
+   ],
+   "32": [
+    "Rfc1",
+    "h4"
+   ],
+   "34": [
+    "Rfc1",
+    "Ne2",
+    "Rac1"
+   ],
+   "36": [
+    "Bxe4",
+    "Bxa5",
+    "h3"
+   ],
+   "38": [
+    "g4",
+    "Bxa5",
+    "Ne5"
+   ],
+   "40": [
+    "Rf2",
+    "g4"
+   ],
+   "42": [
+    "g4",
+    "Rfc1"
+   ],
+   "44": [
+    "f4"
+   ],
+   "46": [
+    "Rxc8",
+    "b3",
+    "g4"
+   ],
+   "48": [
+    "Rxc8",
+    "Red1"
+   ],
+   "50": [
+    "f4",
+    "Ke2",
+    "Red1"
+   ],
+   "52": [
+    "Re2",
+    "Bh4",
+    "f4"
+   ],
+   "54": [
+    "Kf1",
+    "Bh4"
+   ],
+   "56": [
+    "Red1",
+    "Bh4",
+    "f4"
+   ],
+   "58": [
+    "Bh4",
+    "Red1",
+    "Kf2"
+   ],
+   "60": [
+    "h4",
+    "Kd1"
+   ],
+   "62": [
+    "Be1",
+    "g5"
+   ],
+   "64": [
+    "Rb1",
+    "f4"
+   ],
+   "68": [
+    "Kd2",
+    "Na2"
+   ],
+   "72": [
+    "Kb2",
+    "Kd1"
+   ],
+   "74": [
+    "e4",
+    "h4"
+   ],
+   "76": [
+    "Bd3",
+    "h4"
+   ],
+   "78": [
+    "exf5",
+    "exd5"
+   ],
+   "82": [
+    "Bb1",
+    "exf5+",
+    "exd5"
+   ],
+   "84": [
+    "Bg3",
+    "Bc2"
+   ],
+   "86": [
+    "Bc2",
+    "Bd3"
+   ],
+   "90": [
+    "Bh4+",
+    "exd5"
+   ],
+   "92": [
+    "h4",
+    "Bg3",
+    "h3"
+   ],
+   "94": [
+    "Bg3",
+    "Bd3",
+    "h3"
+   ],
+   "96": [
+    "Bc2",
+    "Bd3"
+   ],
+   "98": [
+    "Bc2",
+    "Bd3"
+   ],
+   "106": [
+    "Bf3",
+    "Bc7",
+    "Bh2"
+   ],
+   "108": [
+    "Bc2"
+   ],
+   "112": [
+    "Bc7",
+    "Bb8"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "botvinnik-bronstein-1951-23",
+   "moveNo": 8,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Qa4+",
+    "Bxh3",
+    "O-O"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Qa4+ daria vantagem de 5,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "botvinnik-bronstein-1951-23",
+   "moveNo": 34,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "b4",
+    "g5",
+    "Nxc1"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa b4 daria vantagem de 4,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "botvinnik-bronstein-1951-23",
+   "moveNo": 36,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Kxc1",
+    "b4",
+    "Bxa6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa b4 daria vantagem de 2,8 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

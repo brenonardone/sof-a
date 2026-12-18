@@ -1,0 +1,170 @@
+{
+ "id": "chigorin-steinitz-1892-23",
+ "white": "Mikhail Chigorin",
+ "black": "Wilhelm Steinitz",
+ "year": 1892,
+ "event": "World Championship 4th",
+ "site": "Havana",
+ "round": "23",
+ "result": "0-1",
+ "why": "Vitória de Wilhelm Steinitz com as pretas em 32 lances.",
+ "context": "Partida do Campeonato Mundial de 1892 (World Championship 4th, partida 23), em Havana.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 32. Bb4, a avaliação foi de +3,0 para mate para as pretas. Confira as ameaças antes de cada lance.",
+  "Em 18... Bxc7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "C34",
+  "name": "King's Gambit Accepted: Schallopp Defense"
+ },
+ "masters": [
+  "steinitz"
+ ],
+ "plies": 64,
+ "key": [
+  35,
+  41,
+  51,
+  62
+ ],
+ "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 Nf6 4. e5 Nh5 5. Be2 g6 6. d4 Bg7 7. O-O d6 8. Nc3 O-O 9. Ne1 dxe5 10. Bxh5 gxh5 11. dxe5 Qxd1 12. Nxd1 Nc6 13. Bxf4 Bf5 14. Ne3 Be4 15. Nf3 Rfe8 16. Ng5 Bg6 17. Nd5 Bxe5 18. Nxc7 Bxc7 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,4 para as pretas); a alternativa Bxb2 daria vantagem de 1,5 ao adversário. [%cal Ge5c7]} 19. Bxc7 Rac8 20. Bg3 Nd4 21. c3 Ne2+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,6 para as pretas); a alternativa Nf5 daria igualdade. [%cal Gd4e2]} 22. Kf2 h4 23. Bd6 Nd4 24. cxd4 Rc2+ 25. Kg1 Ree2 26. Rae1 Rxg2+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,4 ao adversário); a alternativa Rxb2 daria vantagem de 3,7 ao adversário. [%cal Ge2g2]} 27. Kh1 Kg7 28. Re8 f5 29. Ne6+ Kf6 30. Re7 Rge2 31. d5 Rcd2 32. Bb4 {Erro: a avaliação do motor vai de +3,0 para mate para as pretas. Melhor era Rxb7 (captura o peão). [%cal Rd6b4,Ge7b7]} Rxh2+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Ng4",
+    "Ne4"
+   ],
+   "9": [
+    "d6",
+    "Nc6"
+   ],
+   "11": [
+    "d6",
+    "Nc6"
+   ],
+   "13": [
+    "O-O",
+    "Na6"
+   ],
+   "15": [
+    "Nc6",
+    "a6"
+   ],
+   "17": [
+    "Nc6",
+    "c5"
+   ],
+   "19": [
+    "exd4"
+   ],
+   "23": [
+    "Bxe5",
+    "Nd7"
+   ],
+   "25": [
+    "Nxe5",
+    "Bd7",
+    "Rd8"
+   ],
+   "27": [
+    "Bg6",
+    "Be6"
+   ],
+   "29": [
+    "Rae8",
+    "f6"
+   ],
+   "33": [
+    "Rac8",
+    "Rad8"
+   ],
+   "37": [
+    "Nb4",
+    "Re2"
+   ],
+   "43": [
+    "Nxg3",
+    "Rc5",
+    "a5"
+   ],
+   "45": [
+    "Rcd8",
+    "Bc2",
+    "f6"
+   ],
+   "47": [
+    "Rc6",
+    "h6"
+   ],
+   "53": [
+    "Rce2",
+    "Rge2"
+   ],
+   "55": [
+    "Bd3",
+    "Bh5",
+    "Rge2"
+   ],
+   "59": [
+    "Rxh2+",
+    "Rcf2"
+   ],
+   "61": [
+    "Rxb2",
+    "h3",
+    "Bf7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "chigorin-steinitz-1892-23",
+   "moveNo": 18,
+   "color": "b",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "Bxb2",
+    "Nd4",
+    "Bxc7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,4 para as pretas); a alternativa Bxb2 daria vantagem de 1,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "chigorin-steinitz-1892-23",
+   "moveNo": 21,
+   "color": "b",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "Ne2+",
+    "Nf5",
+    "Nc2"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,6 para as pretas); a alternativa Nf5 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "chigorin-steinitz-1892-23",
+   "moveNo": 26,
+   "color": "b",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "Rxb2",
+    "Bd3",
+    "Rxg2+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,4 ao adversário); a alternativa Rxb2 daria vantagem de 3,7 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,149 @@
+{
+ "id": "levitsky-marshall-1912",
+ "white": "Stepan M. Levitsky",
+ "black": "Frank James Marshall",
+ "year": 1912,
+ "event": "DSB-18.Kongress",
+ "site": "Breslau",
+ "round": "6",
+ "result": "0-1",
+ "why": "O lance final 23...Qg3!! deixa a dama ser tomada de três formas, e todas perdem.",
+ "context": "Partida do torneio de Breslau de 1912.",
+ "lessons": [
+  "Um lance pode ameaçar duas coisas ao mesmo tempo: mate e captura da dama.",
+  "Procure lances \"impossíveis\": às vezes a dama pode ir para a casa atacada."
+ ],
+ "theme": "combinacao",
+ "era": "classica",
+ "level": "iniciante",
+ "group": "famosa",
+ "opening": {
+  "eco": "C10",
+  "name": "French Defense: Marshall Gambit"
+ },
+ "masters": [],
+ "plies": 46,
+ "key": [
+  21,
+  38,
+  39,
+  45
+ ],
+ "pgn": "1. e4 e6 2. d4 d5 3. Nc3 c5 4. Nf3 Nc6 5. exd5 exd5 6. Be2 Nf6 7. O-O Be7 8. Bg5 O-O 9. dxc5 Be6 10. Nd4 Bxc5 11. Nxe6 fxe6 {Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Bxf2+ daria vantagem de 3,7 ao adversário. [%cal Gf7e6]} 12. Bg4 Qd6 13. Bh3 Rae8 14. Qd2 Bb4 15. Bxf6 Rxf6 16. Rad1 Qc5 17. Qe2 Bxc3 18. bxc3 Qxc3 19. Rxd5 Nd4 20. Qh5 {Erro: a avaliação do motor vai de +0,1 para -3,2. Melhor era Qe4. [%cal Re2h5,Ge2e4]} Ref8 {Lance forte. É o melhor segundo o motor (vantagem de 3,2 para as pretas); a alternativa g6 daria igualdade. [%cal Ge8f8]} 21. Re5 Rh6 22. Qg5 Rxh3 23. Rc5 Qg3 {O lance das \"moedas de ouro\": hxg3 permite Ne2#, fxg3 permite Ne2+ e Qxg3 permite Ne2+ com ganho. [%cal Gc3g3]} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nf6",
+    "cxd4",
+    "c4"
+   ],
+   "11": [
+    "c4",
+    "cxd4"
+   ],
+   "13": [
+    "Be6",
+    "h6"
+   ],
+   "15": [
+    "cxd4",
+    "c4"
+   ],
+   "17": [
+    "Bxc5",
+    "Re8"
+   ],
+   "19": [
+    "Nxd4"
+   ],
+   "23": [
+    "Qe8",
+    "Qd7"
+   ],
+   "25": [
+    "h6",
+    "Rad8"
+   ],
+   "27": [
+    "a6",
+    "h6"
+   ],
+   "29": [
+    "gxf6"
+   ],
+   "31": [
+    "Qf8",
+    "Qe5"
+   ],
+   "33": [
+    "Nd4",
+    "Re7"
+   ],
+   "35": [
+    "Na5",
+    "Re7",
+    "g6"
+   ],
+   "37": [
+    "e5",
+    "Qb2"
+   ],
+   "41": [
+    "Rxf2"
+   ],
+   "43": [
+    "Rg6"
+   ],
+   "45": [
+    "Qb4",
+    "Qa3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "levitsky-marshall-1912",
+   "moveNo": 11,
+   "color": "b",
+   "q": "Qual lance Marshall jogou aqui?",
+   "options": [
+    "fxe6",
+    "Bxf2+",
+    "Qa5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Bxf2+ daria vantagem de 3,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "levitsky-marshall-1912",
+   "moveNo": 20,
+   "color": "b",
+   "q": "Qual lance Marshall jogou aqui?",
+   "options": [
+    "g6",
+    "Ref8",
+    "exd5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,2 para as pretas); a alternativa g6 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "levitsky-marshall-1912",
+   "moveNo": 23,
+   "color": "b",
+   "q": "Qual lance Marshall jogou aqui?",
+   "options": [
+    "Qb4",
+    "Qa3",
+    "Qg3"
+   ],
+   "answer": 2,
+   "explain": "O lance das \"moedas de ouro\": hxg3 permite Ne2#, fxg3 permite Ne2+ e Qxg3 permite Ne2+ com ganho."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

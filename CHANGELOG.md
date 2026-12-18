@@ -4,6 +4,19 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### Conteúdo: partidas e finais (fase 3)
+- **Seção Partidas**: 175 partidas comentadas (Imortal, Sempre-Viva, Ópera, Partida do Século,
+  Kasparov x Topalov, Deep Blue, matches pelo título mundial de 1886 a 2021, jogadoras, brasileiros e a nova
+  geração). Cada uma com contexto, por que é famosa, abertura (com link para o repertório), mestres, momentos-chave
+  com setas, comentários nos lances críticos, lições e mini-quiz de 3 posições.
+- **Adivinhe o lance**: você joga pelo vencedor; 3 pontos pelo lance da partida, 1 por outro lance bom segundo o motor.
+- Filtros por mestre, abertura, tema, época, nível e coleção, busca, favoritas e progresso por partida.
+- **Finais essenciais**: 9 posições para jogar contra o Stockfish (mates básicos, oposição, regra do quadrado,
+  Lucena, Philidor, torre contra peão, bispos de cores opostas, dama contra peão na sétima) e uma trilha de 10 dias.
+- "Partidas" no menu do topo; no celular, pela tela Mestres.
+- Gerador em `scripts/games-src` (lances do PgnMentor, análise do Stockfish) e testes que jogam todas as partidas.
+- Correção: o aviso benigno "ResizeObserver loop" do navegador não mostra mais "erro inesperado".
+
 ### Conteúdo: puzzles (fase 2)
 - **15.113 puzzles em 44 temas** (antes 4.800 em 18). Temas novos: mate em 4 ou mais, sufocado, árabe,
   Boden, dois bispos, cauda de andorinha, gancho, interferência, desobstrução, raio X, lance

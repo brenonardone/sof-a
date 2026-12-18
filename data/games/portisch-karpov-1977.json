@@ -1,0 +1,144 @@
+{
+ "id": "portisch-karpov-1977",
+ "white": "Lajos Portisch",
+ "black": "Anatoly Karpov",
+ "year": 1977,
+ "event": "EU-chT",
+ "site": "Moscow",
+ "round": "4",
+ "result": "0-1",
+ "why": "Karpov vence com as pretas, num jogo de controle posicional.",
+ "context": "Partida do Campeonato Europeu por Equipes, em Moscou, 1977.",
+ "lessons": [
+  "Controle de casas centrais é a base do jogo de Karpov."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "A05",
+  "name": "Zukertort Opening"
+ },
+ "masters": [
+  "karpov"
+ ],
+ "plies": 46,
+ "key": [
+  35,
+  39,
+  41
+ ],
+ "pgn": "1. Nf3 Nf6 2. g3 b6 3. Bg2 Bb7 4. O-O e6 5. d3 d5 6. Nbd2 Nbd7 7. Re1 Bc5 8. c4 O-O 9. cxd5 exd5 10. Nb3 Bb4 11. Bd2 a5 12. Nbd4 Re8 13. Rc1 c5 14. Nf5 Nf8 15. d4 Ne4 16. dxc5 Nxd2 17. Nxd2 Qg5 18. Nd6 Bxd2 {Lance forte — captura o cavalo, ataque duplo. É o melhor segundo o motor (vantagem de 1,2 para as pretas); a alternativa Qxd2 daria igualdade. [%cal Gb4d2]} 19. Nxb7 Bxe1 20. Qxe1 Rxe2 {Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o peão. É o melhor segundo o motor (vantagem de 2,6 para as pretas); a alternativa bxc5 daria só vantagem de 1,0. [%cal Ge8e2]} 21. Qxe2 Qxc1+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,0 para as pretas); a alternativa Rb8 daria vantagem de 4,3 ao adversário. [%cal Gg5c1]} 22. Qf1 Qd2 23. cxb6 Rc8 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "c5",
+    "g6",
+    "d5"
+   ],
+   "9": [
+    "c5",
+    "Be7",
+    "d6"
+   ],
+   "11": [
+    "c5",
+    "Be7",
+    "a5"
+   ],
+   "13": [
+    "Be7",
+    "a5"
+   ],
+   "15": [
+    "a5",
+    "h6"
+   ],
+   "17": [
+    "Bxd5",
+    "Nxd5"
+   ],
+   "19": [
+    "Be7",
+    "Bd6"
+   ],
+   "21": [
+    "Bxd2",
+    "Be7"
+   ],
+   "23": [
+    "c5",
+    "Bxd2"
+   ],
+   "25": [
+    "Bxd2",
+    "Nb8"
+   ],
+   "27": [
+    "Bxd2",
+    "Ne5"
+   ],
+   "29": [
+    "Ne6",
+    "Rc8"
+   ],
+   "31": [
+    "Bxc5",
+    "bxc5"
+   ],
+   "43": [
+    "Qxf1+"
+   ],
+   "45": [
+    "Qxb2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "portisch-karpov-1977",
+   "moveNo": 18,
+   "color": "b",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "Qxd2",
+    "Bxd2",
+    "Re7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo, ataque duplo. É o melhor segundo o motor (vantagem de 1,2 para as pretas); a alternativa Qxd2 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "portisch-karpov-1977",
+   "moveNo": 20,
+   "color": "b",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "Rxe2",
+    "bxc5",
+    "Re7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o peão. É o melhor segundo o motor (vantagem de 2,6 para as pretas); a alternativa bxc5 daria só vantagem de 1,0."
+  },
+  {
+   "type": "position",
+   "game": "portisch-karpov-1977",
+   "moveNo": 21,
+   "color": "b",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "Qxc1+",
+    "Rb8",
+    "Ne6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,0 para as pretas); a alternativa Rb8 daria vantagem de 4,3 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

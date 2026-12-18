@@ -1,0 +1,183 @@
+{
+ "id": "botvinnik-capablanca-1938",
+ "white": "Mikhail Botvinnik",
+ "black": "José Raúl Capablanca",
+ "year": 1938,
+ "event": "AVRO",
+ "site": "Amsterdam",
+ "round": null,
+ "result": "1-0",
+ "why": "O sacrifício 30.Ba3 desvia a dama preta e permite a combinação Nh5+ com o peão de e7.",
+ "context": "Partida do torneio AVRO, nos Países Baixos, em 1938, que reuniu os oito melhores jogadores do mundo.",
+ "lessons": [
+  "Um peão passado avançado apoiado pela dama obriga a defesa a ficar presa.",
+  "Desviar a peça que defende é um tema clássico de combinação."
+ ],
+ "theme": "combinacao",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "E40",
+  "name": "Nimzo-Indian Defense: Rubinstein System",
+  "id": "nimzo-india",
+  "family": "Defesa Nimzo-Índia",
+  "line": "Rubinstein (4.e3)",
+  "depth": 7
+ },
+ "masters": [
+  "botvinnik",
+  "capablanca"
+ ],
+ "plies": 81,
+ "key": [
+  58,
+  60,
+  64,
+  68
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 d5 5. a3 Bxc3+ 6. bxc3 c5 7. cxd5 exd5 8. Bd3 O-O 9. Ne2 b6 10. O-O Ba6 11. Bxa6 Nxa6 12. Bb2 Qd7 13. a4 Rfe8 14. Qd3 c4 15. Qc2 Nb8 16. Rae1 Nc6 17. Ng3 Na5 18. f3 Nb3 19. e4 Qxa4 20. e5 Nd7 21. Qf2 g6 22. f4 f5 23. exf6 Nxf6 24. f5 Rxe1 25. Rxe1 Re8 26. Re6 Rxe6 27. fxe6 Kg7 28. Qf4 Qe8 29. Qe5 Qe7 30. Ba3 {Sacrifício de desvio: a dama preta abandona a defesa da casa decisiva. [%cal Gb2a3]} Qxa3 31. Nh5+ {Mais um sacrifício: abre o caminho da dama até f6 e o peão e7 chega perto da promoção.} gxh5 32. Qg5+ Kf8 33. Qxf6+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,4 para as brancas); a alternativa Qh4 daria vantagem de 7,1 ao adversário. [%cal Gg5f6]} Kg8 34. e7 Qc1+ 35. Kf2 {Lance forte. É o melhor segundo o motor (vantagem de 5,1 para as brancas); a alternativa Qf1 daria vantagem de 5,3 ao adversário. [%cal Gg1f2]} Qc2+ 36. Kg3 Qd3+ 37. Kh4 Qe4+ 38. Kxh5 Qe2+ 39. Kh4 Qe4+ 40. g4 Qe1+ 41. Kh5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nf3",
+    "g3"
+   ],
+   "8": [
+    "Bd2",
+    "Qa4+",
+    "Nf3"
+   ],
+   "12": [
+    "Bd3",
+    "a4"
+   ],
+   "14": [
+    "Bb5+",
+    "a4"
+   ],
+   "16": [
+    "f3",
+    "a4"
+   ],
+   "18": [
+    "c4",
+    "dxc5"
+   ],
+   "20": [
+    "dxc5",
+    "f3",
+    "Bc2"
+   ],
+   "22": [
+    "Qd3",
+    "Ng3",
+    "f3"
+   ],
+   "24": [
+    "Nf4",
+    "f3"
+   ],
+   "26": [
+    "c4",
+    "Re1",
+    "Nf4"
+   ],
+   "28": [
+    "Qd2",
+    "Qb1"
+   ],
+   "30": [
+    "Ng3",
+    "Rfe1"
+   ],
+   "32": [
+    "Bc1",
+    "Nf4"
+   ],
+   "38": [
+    "Qf2",
+    "Re2"
+   ],
+   "40": [
+    "Re3",
+    "f4"
+   ],
+   "42": [
+    "h4",
+    "Nh1"
+   ],
+   "44": [
+    "Nh1",
+    "Nxf5"
+   ],
+   "56": [
+    "Qc7+",
+    "Qd6"
+   ],
+   "66": [
+    "Qg5+",
+    "Qd8+",
+    "Qf7+"
+   ],
+   "70": [
+    "Kg1"
+   ],
+   "76": [
+    "Kh6"
+   ],
+   "78": [
+    "Kh5"
+   ],
+   "80": [
+    "Kh3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "botvinnik-capablanca-1938",
+   "moveNo": 30,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "h4",
+    "Ba3",
+    "h3"
+   ],
+   "answer": 1,
+   "explain": "Sacrifício de desvio: a dama preta abandona a defesa da casa decisiva."
+  },
+  {
+   "type": "position",
+   "game": "botvinnik-capablanca-1938",
+   "moveNo": 31,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Nh5+",
+    "Qc7+",
+    "Nf1"
+   ],
+   "answer": 0,
+   "explain": "Mais um sacrifício: abre o caminho da dama até f6 e o peão e7 chega perto da promoção."
+  },
+  {
+   "type": "position",
+   "game": "botvinnik-capablanca-1938",
+   "moveNo": 33,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Qh4",
+    "Qxf6+",
+    "Qh6+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,4 para as brancas); a alternativa Qh4 daria vantagem de 7,1 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

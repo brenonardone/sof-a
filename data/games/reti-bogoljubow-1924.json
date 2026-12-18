@@ -1,0 +1,152 @@
+{
+ "id": "reti-bogoljubow-1924",
+ "white": "Richard Reti",
+ "black": "Efim Bogoljubow",
+ "year": 1924,
+ "event": "New York",
+ "site": "New York",
+ "round": null,
+ "result": "1-0",
+ "why": "Réti mostra o seu sistema hipermoderno: controlar o centro de longe com os bispos.",
+ "context": "Partida do torneio de Nova York de 1924.",
+ "lessons": [
+  "Não é preciso ocupar o centro com peões: dá para controlá-lo com peças.",
+  "Bispos em fianqueto atuam nas diagonais longas."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "A13",
+  "name": "English Opening: Agincourt Defense, Bogoljubow Defense",
+  "id": "reti",
+  "family": "Abertura Réti",
+  "line": "Principal (2.c4 e6)",
+  "depth": 7
+ },
+ "masters": [],
+ "plies": 49,
+ "key": [
+  39,
+  40,
+  42,
+  44
+ ],
+ "pgn": "1. Nf3 d5 2. c4 e6 3. g3 Nf6 4. Bg2 Bd6 5. O-O O-O 6. b3 Re8 7. Bb2 Nbd7 8. d4 c6 9. Nbd2 Ne4 10. Nxe4 dxe4 11. Ne5 f5 12. f3 exf3 13. Bxf3 Qc7 14. Nxd7 Bxd7 15. e4 e5 16. c5 Bf8 17. Qc2 exd4 18. exf5 Rad8 19. Bh5 Re5 20. Bxd4 Rxf5 {Erro: a avaliação do motor vai de +0,8 para +3,7. Melhor era Rd5. [%cal Re5f5,Ge5d5]} 21. Rxf5 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 3,7 para as brancas); a alternativa Qc4+ daria só vantagem de 0,6. [%cal Gf1f5]} Bxf5 22. Qxf5 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa Qc4+ daria igualdade. [%cal Gc2f5]} Rxd4 23. Rf1 {Lance forte. É o melhor segundo o motor (vantagem de 4,7 para as brancas); a alternativa Qe6+ daria igualdade. [%cal Ga1f1]} Rd8 24. Bf7+ Kh8 25. Be8 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d4",
+    "d3"
+   ],
+   "8": [
+    "d4",
+    "Nc3"
+   ],
+   "10": [
+    "d4",
+    "Qc2"
+   ],
+   "12": [
+    "d4",
+    "Nc3"
+   ],
+   "14": [
+    "Nc3",
+    "Qc2"
+   ],
+   "16": [
+    "Qc2",
+    "Ne5"
+   ],
+   "18": [
+    "a4",
+    "Qc2"
+   ],
+   "20": [
+    "Nd2",
+    "Ne1"
+   ],
+   "22": [
+    "Qd2",
+    "Qc2",
+    "Kh1"
+   ],
+   "24": [
+    "Nxf3",
+    "Rxf3"
+   ],
+   "26": [
+    "Nd3"
+   ],
+   "28": [
+    "c5",
+    "Qc2"
+   ],
+   "30": [
+    "Bg2",
+    "exf5"
+   ],
+   "32": [
+    "dxe5",
+    "exf5"
+   ],
+   "36": [
+    "Rad1",
+    "b4",
+    "Bxd4"
+   ],
+   "38": [
+    "b4",
+    "Qc4+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "reti-bogoljubow-1924",
+   "moveNo": 21,
+   "color": "w",
+   "q": "Qual lance Reti jogou aqui?",
+   "options": [
+    "Rxf5",
+    "Qc4+",
+    "Bf3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 3,7 para as brancas); a alternativa Qc4+ daria só vantagem de 0,6."
+  },
+  {
+   "type": "position",
+   "game": "reti-bogoljubow-1924",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Reti jogou aqui?",
+   "options": [
+    "Qxf5",
+    "Qc4+",
+    "Qc3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa Qc4+ daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "reti-bogoljubow-1924",
+   "moveNo": 23,
+   "color": "w",
+   "q": "Qual lance Reti jogou aqui?",
+   "options": [
+    "Qe6+",
+    "Rd1",
+    "Rf1"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,7 para as brancas); a alternativa Qe6+ daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

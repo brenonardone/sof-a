@@ -1,0 +1,153 @@
+{
+ "id": "kasparov-portisch-1983",
+ "white": "Garry Kasparov",
+ "black": "Lajos Portisch",
+ "year": 1983,
+ "event": "Niksic",
+ "site": "Niksic",
+ "round": "4",
+ "result": "1-0",
+ "why": "Kasparov ataca o rei preto e vence Portisch.",
+ "context": "Partida do torneio de Nikšić, 1983.",
+ "lessons": [
+  "Bispos na diagonal longa preparam sacrifícios no roque."
+ ],
+ "theme": "sacrificio",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "E12",
+  "name": "Queen's Indian Defense: Kasparov-Petrosian Variation, Petrosian Attack",
+  "id": "india-da-dama",
+  "family": "Defesa Índia da Dama",
+  "line": "Petrosian (4.a3)",
+  "depth": 12
+ },
+ "masters": [
+  "kasparov"
+ ],
+ "plies": 69,
+ "key": [
+  14,
+  38,
+  50,
+  59
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Nc3 Bb7 5. a3 d5 6. cxd5 Nxd5 7. e3 Nxc3 8. bxc3 {Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Qc2 daria vantagem de 3,4 ao adversário. [%cal Gb2c3]} Be7 9. Bb5+ c6 10. Bd3 c5 11. O-O Nc6 12. Bb2 Rc8 13. Qe2 O-O 14. Rad1 Qc7 15. c4 cxd4 16. exd4 Na5 17. d5 exd5 18. cxd5 Bxd5 19. Bxh7+ Kxh7 20. Rxd5 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 2,2 para as brancas); a alternativa Nd4 daria igualdade. [%cal Gd1d5]} Kg8 21. Bxg7 Kxg7 22. Ne5 Rfd8 23. Qg4+ Kf8 24. Qf5 f6 25. Nd7+ Rxd7 26. Rxd7 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Qxd7 daria vantagem de 0,4 ao adversário. [%cal Gd5d7]} Qc5 27. Qh7 Rc7 28. Qh8+ Kf7 29. Rd3 Nc4 30. Rfd1 Ne5 {Erro: a avaliação do motor vai de +2,4 para +6,2. Melhor era Bd6. [%cal Rc4e5,Ge7d6]} 31. Qh7+ Ke6 32. Qg8+ Kf5 33. g4+ Kf4 34. Rd4+ Kf3 35. Qb3+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "a3",
+    "g3",
+    "Bf4"
+   ],
+   "8": [
+    "e3",
+    "Qc2"
+   ],
+   "10": [
+    "Qa4+",
+    "Qc2"
+   ],
+   "12": [
+    "Bd2",
+    "Nxd5"
+   ],
+   "16": [
+    "Bd3",
+    "h3"
+   ],
+   "18": [
+    "Bc4",
+    "Be2"
+   ],
+   "20": [
+    "e4",
+    "Qe2"
+   ],
+   "22": [
+    "Qe2",
+    "e4"
+   ],
+   "24": [
+    "e4",
+    "Re1"
+   ],
+   "26": [
+    "e4",
+    "Rfe1"
+   ],
+   "28": [
+    "e4",
+    "h4",
+    "Rfe1"
+   ],
+   "32": [
+    "Ne5"
+   ],
+   "46": [
+    "Qf4"
+   ],
+   "48": [
+    "Ng6+"
+   ],
+   "54": [
+    "Qh6+"
+   ],
+   "56": [
+    "Qh7+"
+   ],
+   "58": [
+    "Qh7+",
+    "Rg3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kasparov-portisch-1983",
+   "moveNo": 8,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Qc2",
+    "bxc3",
+    "Qb3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Qc2 daria vantagem de 3,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-portisch-1983",
+   "moveNo": 20,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Nd4",
+    "Qd3+",
+    "Rxd5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 2,2 para as brancas); a alternativa Nd4 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-portisch-1983",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Qxd7",
+    "Rb5",
+    "Rxd7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Qxd7 daria vantagem de 0,4 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "deepblue-kasparov-1997-6",
+ "white": "Deep Blue (computador)",
+ "black": "Garry Kasparov",
+ "year": 1997,
+ "event": "New York man vs machine",
+ "site": "New York",
+ "round": "6",
+ "result": "1-0",
+ "why": "Kasparov erra na abertura de uma Caro-Kann e o Deep Blue sacrifica o cavalo em e6 para atacar o rei.",
+ "context": "Sexta e última partida da revanche de 1997. Com esta vitória, o Deep Blue venceu o match, o primeiro de um computador contra um campeão mundial.",
+ "lessons": [
+  "Na abertura, a ordem dos lances importa: um lance trocado pode perder.",
+  "Um sacrifício conhecido da teoria pode decidir em poucos lances."
+ ],
+ "theme": "maquina",
+ "era": "moderna",
+ "level": "intermediario",
+ "group": "famosa",
+ "opening": {
+  "eco": "B17",
+  "name": "Caro-Kann Defense: Karpov Variation, Modern Variation",
+  "id": "caro-kann",
+  "family": "Defesa Caro-Kann",
+  "line": "Karpov (4...Nd7)",
+  "depth": 13
+ },
+ "masters": [
+  "kasparov"
+ ],
+ "plies": 37,
+ "key": [
+  13,
+  14,
+  16,
+  34
+ ],
+ "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Ng5 Ngf6 6. Bd3 e6 7. N1f3 h6 {O erro: este lance permite o sacrifício conhecido em e6.} 8. Nxe6 {O Deep Blue sacrifica o cavalo e o rei preto fica preso no centro. [%cal Gg5e6]} Qe7 9. O-O {Lance forte. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Kd2 daria vantagem de 1,7 ao adversário. [%cal Ge1g1]} fxe6 10. Bg6+ Kd8 11. Bf4 b5 12. a4 Bb7 13. Re1 Nd5 14. Bg3 Kc8 15. axb5 cxb5 16. Qd3 Bc6 17. Bf5 exf5 18. Rxe7 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 2,9 para as brancas); a alternativa c4 daria vantagem de 0,9 ao adversário. [%cal Ge1e7]} Bxe7 19. c4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nge2"
+   ],
+   "8": [
+    "Ng3",
+    "Nf3",
+    "Bc4"
+   ],
+   "10": [
+    "Bc4",
+    "Ne2"
+   ],
+   "12": [
+    "Qe2",
+    "c3"
+   ],
+   "20": [
+    "c4",
+    "Re1"
+   ],
+   "22": [
+    "Bg3",
+    "Re1"
+   ],
+   "24": [
+    "Qe2",
+    "Bg3"
+   ],
+   "28": [
+    "Bh4",
+    "Bd3"
+   ],
+   "30": [
+    "Rc1",
+    "Qe2",
+    "Qc1"
+   ],
+   "32": [
+    "Be4",
+    "c4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "deepblue-kasparov-1997-6",
+   "moveNo": 8,
+   "color": "w",
+   "q": "Qual lance Blue jogou aqui?",
+   "options": [
+    "Ne4",
+    "Nh3",
+    "Nxe6"
+   ],
+   "answer": 2,
+   "explain": "O Deep Blue sacrifica o cavalo e o rei preto fica preso no centro."
+  },
+  {
+   "type": "position",
+   "game": "deepblue-kasparov-1997-6",
+   "moveNo": 9,
+   "color": "w",
+   "q": "Qual lance Blue jogou aqui?",
+   "options": [
+    "O-O",
+    "Kd2",
+    "d5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Kd2 daria vantagem de 1,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "deepblue-kasparov-1997-6",
+   "moveNo": 18,
+   "color": "w",
+   "q": "Qual lance Blue jogou aqui?",
+   "options": [
+    "Rxe7",
+    "c4",
+    "Ra6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 2,9 para as brancas); a alternativa c4 daria vantagem de 0,9 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

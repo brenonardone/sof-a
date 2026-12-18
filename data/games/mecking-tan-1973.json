@@ -1,0 +1,177 @@
+{
+ "id": "mecking-tan-1973",
+ "white": "Henrique Mecking (Mequinho)",
+ "black": "Tan Lian Ann",
+ "year": 1973,
+ "event": "Petropolis Interzonal",
+ "site": "Petropolis",
+ "round": "4",
+ "result": "1-0",
+ "why": "Uma vitória de Mequinho no torneio que o levou aos Candidatos.",
+ "context": "Partida do Interzonal de Petrópolis, no Brasil, em 1973. Henrique Mecking, o Mequinho, venceu esse Interzonal.",
+ "lessons": [
+  "Pressão constante e técnica vencem em torneios longos."
+ ],
+ "theme": "ataque",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "famosa",
+ "opening": {
+  "eco": "A29",
+  "name": "English Opening: King's English Variation, Four Knights Variation, Fianchetto Line",
+  "id": "inglesa-quatro-cavalos",
+  "family": "Inglesa: Quatro Cavalos (com as pretas)",
+  "line": "4.g3 Bb4",
+  "depth": 16
+ },
+ "masters": [
+  "mequinho"
+ ],
+ "plies": 65,
+ "key": [
+  47,
+  50,
+  52,
+  54
+ ],
+ "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 Bb4 5. Bg2 O-O 6. O-O e4 7. Ng5 Bxc3 8. bxc3 Re8 9. d3 exd3 10. exd3 d6 11. Rb1 h6 12. Ne4 Nxe4 13. Bxe4 Ne5 14. f4 Nxc4 15. f5 d5 16. Bg2 Ne3 17. Bxe3 Rxe3 18. f6 g6 19. Qd2 Re6 20. Qxh6 Rxf6 21. Rxf6 Qxf6 22. Bxd5 Bf5 23. Rxb7 Rd8 24. Bc4 Qxc3 {Erro: a avaliação do motor vai de -0,7 para +3,6. Melhor era Bxd3 (captura o peão). [%cal Rf6c3,Gf5d3]} 25. Bxf7+ Kxf7 26. Rxc7+ {Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário, ataque duplo. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Qh7+ daria vantagem de 4,1 ao adversário. [%cal Gb7c7]} Qxc7 27. Qh7+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Qf4 daria vantagem de 6,2 ao adversário. [%cal Gh6h7]} Ke6 28. Qxc7 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 3,7 para as brancas); a alternativa Qh3 daria vantagem de 8,2 ao adversário. [%cal Gh7c7]} Rxd3 29. Qxa7 Rd1+ 30. Kf2 Rd2+ 31. Kf3 Rd3+ 32. Kf4 Kf6 33. Qa6+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "e4",
+    "d3"
+   ],
+   "8": [
+    "Nd5",
+    "Qc2"
+   ],
+   "10": [
+    "Nd5",
+    "Nh4"
+   ],
+   "12": [
+    "Nh4",
+    "Ne1"
+   ],
+   "14": [
+    "dxc3"
+   ],
+   "16": [
+    "f3",
+    "Qc2"
+   ],
+   "20": [
+    "Nf3",
+    "h3"
+   ],
+   "22": [
+    "Nf3",
+    "Nh3"
+   ],
+   "24": [
+    "dxe4"
+   ],
+   "26": [
+    "Bf4",
+    "d4"
+   ],
+   "28": [
+    "Qh5",
+    "Bg2",
+    "Bh1"
+   ],
+   "34": [
+    "Rb4",
+    "Qd2"
+   ],
+   "36": [
+    "Rb4",
+    "Qc1"
+   ],
+   "38": [
+    "Qf4",
+    "Rbe1"
+   ],
+   "40": [
+    "Rfe1",
+    "h4"
+   ],
+   "42": [
+    "Qe3",
+    "Qd2"
+   ],
+   "44": [
+    "Qd2",
+    "Rf1",
+    "Qe3"
+   ],
+   "46": [
+    "Bg2"
+   ],
+   "56": [
+    "Qc4+",
+    "Qf4"
+   ],
+   "58": [
+    "Kg2"
+   ],
+   "60": [
+    "Kg1",
+    "Ke3"
+   ],
+   "62": [
+    "Ke2"
+   ],
+   "64": [
+    "h4",
+    "Qb6+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "mecking-tan-1973",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Rxc7+",
+    "Qh7+",
+    "Qf4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário, ataque duplo. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Qh7+ daria vantagem de 4,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "mecking-tan-1973",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Qf4",
+    "Qh7+",
+    "d4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Qf4 daria vantagem de 6,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "mecking-tan-1973",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Qh3",
+    "d4",
+    "Qxc7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 3,7 para as brancas); a alternativa Qh3 daria vantagem de 8,2 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

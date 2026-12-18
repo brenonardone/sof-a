@@ -1,0 +1,137 @@
+{
+ "id": "spassky-bronstein-1960",
+ "white": "Boris Spassky",
+ "black": "David I. Bronstein",
+ "year": 1960,
+ "event": "URS-ch27",
+ "site": "Leningrad",
+ "round": null,
+ "result": "1-0",
+ "why": "Um Gambito do Rei que lembra o século XIX: Spassky deixa as pretas promoverem e dá mate.",
+ "context": "Partida do 27º Campeonato Soviético, em Leningrado, 1960.",
+ "lessons": [
+  "No ataque, o tempo vale mais que uma dama nova.",
+  "Peças concentradas perto do rei vencem peças distantes."
+ ],
+ "theme": "sacrificio",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "famosa",
+ "opening": {
+  "eco": "C36",
+  "name": "King's Gambit Accepted: Modern Defense",
+  "id": "falkbeer",
+  "family": "Contra-Gambito Falkbeer",
+  "line": "3.exd5 exf4",
+  "depth": 7
+ },
+ "masters": [
+  "spassky"
+ ],
+ "plies": 45,
+ "key": [
+  28,
+  29,
+  30,
+  34
+ ],
+ "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Bd6 5. Nc3 Ne7 6. d4 O-O 7. Bd3 Nd7 8. O-O h6 9. Ne4 Nxd5 10. c4 Ne3 11. Bxe3 fxe3 12. c5 Be7 13. Bc2 Re8 14. Qd3 e2 15. Nd6 {Spassky ignora o peão de e2, que vai promover, e leva as peças ao rei.} Nf8 {Erro: a avaliação do motor vai de -0,6 para +2,1. Melhor era Bxd6 (captura o cavalo). [%cal Rd7f8,Ge7d6]} 16. Nxf7 {O cavalo destrói a cobertura do rei: o peão vira dama em f1 com xeque, mas é tarde.} exf1=Q+ 17. Rxf1 Bf5 18. Qxf5 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 3,2 para as brancas); a alternativa Qc3 daria vantagem de 0,6 ao adversário. [%cal Gd3f5]} Qd7 19. Qf4 Bf6 20. N3e5 Qe7 21. Bb3 Bxe5 22. Nxe5+ Kh7 23. Qe4+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "8": [
+    "d4",
+    "Bc4"
+   ],
+   "10": [
+    "Be2",
+    "Bc4"
+   ],
+   "12": [
+    "Bc4",
+    "Be2"
+   ],
+   "14": [
+    "Bd2",
+    "Ne4"
+   ],
+   "16": [
+    "Ne2",
+    "Qe2"
+   ],
+   "18": [
+    "Nxd6",
+    "Re1"
+   ],
+   "22": [
+    "Qe2",
+    "Bc2"
+   ],
+   "24": [
+    "Qe2",
+    "Nc3"
+   ],
+   "28": [
+    "Rf2",
+    "Qxe2",
+    "Rfe1"
+   ],
+   "36": [
+    "Qd3",
+    "Qh5"
+   ],
+   "38": [
+    "Bb3",
+    "N7e5"
+   ],
+   "40": [
+    "Qg4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "spassky-bronstein-1960",
+   "moveNo": 15,
+   "color": "w",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Rf2",
+    "Qxe2",
+    "Nd6"
+   ],
+   "answer": 2,
+   "explain": "Spassky ignora o peão de e2, que vai promover, e leva as peças ao rei."
+  },
+  {
+   "type": "position",
+   "game": "spassky-bronstein-1960",
+   "moveNo": 16,
+   "color": "w",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Nxe8",
+    "Ne5",
+    "Nxf7"
+   ],
+   "answer": 2,
+   "explain": "O cavalo destrói a cobertura do rei: o peão vira dama em f1 com xeque, mas é tarde."
+  },
+  {
+   "type": "position",
+   "game": "spassky-bronstein-1960",
+   "moveNo": 18,
+   "color": "w",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Qc3",
+    "Qxf5",
+    "Nxh6+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 3,2 para as brancas); a alternativa Qc3 daria vantagem de 0,6 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

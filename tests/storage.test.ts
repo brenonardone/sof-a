@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { CURRENT_VERSION, normalizeState, Store, type KeyValueStore } from '../src/core/storage';
+import { CURRENT_VERSION, defaultState, normalizeState, Store, type KeyValueStore } from '../src/core/storage';
 
 function memory(): KeyValueStore & { data: Map<string, string> } {
   const data = new Map<string, string>();
@@ -197,5 +197,28 @@ describe('validação do progresso (schema)', () => {
     expect(back.favorites).toEqual(['londres']);
     expect(back.activity['2026-12-10'].seconds).toBe(300);
     expect(back.achievements['primeiro-puzzle']).toBe('2026-12-10');
+  });
+});
+
+describe('partidas e finais no progresso', () => {
+  it('guarda favoritas, progresso por partida e finais concluídos, e descarta valores inválidos', () => {
+    const raw = {
+      ...defaultState(),
+      games: { favorites: ['tal-larsen-1965', 3], progress: { a: { seen: true, quiz: 2, guess: 55 }, b: { quiz: 9 } } },
+      endgames: { lucena: '2026-01-02', ruim: 'ontem' },
+    };
+    const { state, dropped } = inspectState(raw);
+    expect(state.games.favorites).toEqual(['tal-larsen-1965']);
+    expect(state.games.progress).toEqual({ a: { seen: true, quiz: 2, guess: 55 } });
+    expect(state.endgames).toEqual({ lucena: '2026-01-02' });
+    expect(dropped).toBe(3);
+  });
+  it('progresso antigo, sem esses campos, ganha os valores padrão', () => {
+    const old = { ...defaultState() } as Record<string, unknown>;
+    delete old.games;
+    delete old.endgames;
+    const s = normalizeState(old);
+    expect(s.games).toEqual({ favorites: [], progress: {} });
+    expect(s.endgames).toEqual({});
   });
 });

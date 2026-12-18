@@ -6,6 +6,8 @@ import { toDateStr } from '../core/dates';
 import { currentDay, pace, percent, taskHref, toggleDay, type Trail, type TrailTask } from '../core/trails';
 import { openingIndex } from '../core/openings';
 import data from '../../data/trails.json';
+import { findEndgame } from '../core/endgames';
+import { gameIndex } from '../core/games';
 import type { View } from '../router';
 
 const TRAILS = (data as { trails: Trail[] }).trails;
@@ -28,10 +30,16 @@ function taskLabel(task: TrailTask, names: Map<string, string>): string {
       return 'Revisar aberturas pendentes';
     case 'adaptive':
       return 'Treino adaptativo';
+    case 'endgame':
+      return `Final: ${findEndgame(task.ref ?? '')?.name ?? task.ref}`;
+    case 'game': {
+      const g = gameIndex().find((x) => x.id === task.ref);
+      return `Partida: ${g ? `${g.white} x ${g.black} (${g.year})` : task.ref}`;
+    }
   }
 }
 
-const TASK_ICON = { lesson: 'glossary', tactics: 'tactics', learn: 'openings', train: 'target', daily: 'flame', review: 'refresh', adaptive: 'zap' } as const;
+const TASK_ICON = { lesson: 'glossary', tactics: 'tactics', learn: 'openings', train: 'target', daily: 'flame', review: 'refresh', adaptive: 'zap', endgame: 'flag', game: 'games' } as const;
 
 function goalBox(): HTMLElement {
   const today = toDateStr();

@@ -47,6 +47,13 @@ export const lastSchema = z.object({
   at: z.string(),
 });
 
+/** Progresso por partida comentada (seção Partidas). */
+export const gameProgressSchema = z.object({
+  seen: z.optional(z.boolean()),
+  quiz: z.optional(z.number().check(z.int(), z.gte(0), z.lte(3))),
+  guess: z.optional(z.number().check(z.int(), z.gte(0), z.lte(100))),
+});
+
 export const trailProgressSchema = z.object({ start: dateStr, done: z.array(nonNegInt) });
 
 export const dailySchema = z.object({

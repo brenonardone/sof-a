@@ -1,0 +1,195 @@
+{
+ "id": "euwe-alekhine-1935-26",
+ "white": "Max Euwe",
+ "black": "Alexander Alekhine",
+ "year": 1935,
+ "event": "World Championship 16th",
+ "site": "NLD",
+ "round": "26",
+ "result": "1-0",
+ "why": "É chamada de \"Pérola de Zandvoort\": Euwe vence uma partida tática contra o campeão.",
+ "context": "Partida 26 do match pelo título mundial de 1935, nos Países Baixos, que Euwe venceu.",
+ "lessons": [
+  "Um sacrifício de peça pode render uma iniciativa duradoura.",
+  "Peões centrais avançados empurram as peças adversárias para trás."
+ ],
+ "theme": "combinacao",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "A90",
+  "name": "Dutch Defense: Nimzo-Dutch Variation, Alekhine Variation"
+ },
+ "masters": [
+  "alekhine"
+ ],
+ "plies": 93,
+ "key": [
+  22,
+  60,
+  72,
+  75
+ ],
+ "pgn": "1. d4 e6 2. c4 f5 3. g3 Bb4+ 4. Bd2 Be7 5. Bg2 Nf6 6. Nc3 O-O 7. Nf3 Ne4 8. O-O b6 9. Qc2 Bb7 10. Ne5 Nxc3 11. Bxc3 Bxg2 12. Kxg2 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,5 para as brancas); a alternativa Rfd1 daria vantagem de 4,6 ao adversário. [%cal Gg1g2]} Qc8 13. d5 d6 14. Nd3 e5 15. Kh1 c6 16. Qb3 Kh8 17. f4 e4 18. Nb4 c5 19. Nc2 Nd7 20. Ne3 Bf6 21. Nxf5 Bxc3 22. Nxd6 Qb8 23. Nxe4 Bf6 24. Nd2 g5 25. e4 gxf4 26. gxf4 Bd4 27. e5 Qe8 28. e6 Rg8 29. Nf3 Qg6 30. Rg1 Bxg1 31. Rxg1 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Ng5 daria vantagem de 3,9 ao adversário. [%cal Ga1g1]} Qf6 32. Ng5 Rg7 33. exd7 Rxd7 34. Qe3 Re7 35. Ne6 Rf8 36. Qe5 Qxe5 37. fxe5 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 0,7 para as brancas); a alternativa Rg8+ daria vantagem de 5,8 ao adversário. [%cal Gf4e5]} Rf5 38. Re1 h6 {Erro: a avaliação do motor vai de +0,7 para +2,8. Melhor era Rxe6 (sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o cavalo). [%cal Rh7h6,Ge7e6]} 39. Nd8 Rf2 40. e6 Rd2 41. Nc6 Re8 42. e7 b5 43. Nd8 Kg7 44. Nb7 Kf6 45. Re6+ Kg5 46. Nd6 Rxe7 47. Ne4+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nd2",
+    "Nc3"
+   ],
+   "8": [
+    "Nh3",
+    "Qc2"
+   ],
+   "10": [
+    "Qc2",
+    "Nh3"
+   ],
+   "12": [
+    "Qc2",
+    "Qb3"
+   ],
+   "14": [
+    "d5",
+    "Qc2"
+   ],
+   "16": [
+    "Nxe4",
+    "d5"
+   ],
+   "18": [
+    "d5",
+    "Rac1",
+    "Rad1"
+   ],
+   "20": [
+    "Qxc3"
+   ],
+   "24": [
+    "b4",
+    "e4",
+    "Nd3"
+   ],
+   "26": [
+    "Nf3"
+   ],
+   "28": [
+    "Rae1",
+    "a4",
+    "f3"
+   ],
+   "30": [
+    "f4",
+    "f3"
+   ],
+   "32": [
+    "a4",
+    "Rac1"
+   ],
+   "34": [
+    "Ne1",
+    "Nf2"
+   ],
+   "38": [
+    "a4",
+    "Rg1"
+   ],
+   "40": [
+    "Rad1",
+    "a4",
+    "Bxf6"
+   ],
+   "46": [
+    "Qd3"
+   ],
+   "54": [
+    "Rae1",
+    "Qh3"
+   ],
+   "56": [
+    "Rae1",
+    "Ne4"
+   ],
+   "58": [
+    "Ng5",
+    "Nh4"
+   ],
+   "62": [
+    "exd7",
+    "Rxg8+"
+   ],
+   "66": [
+    "Ne6",
+    "Rd1"
+   ],
+   "68": [
+    "Qd2",
+    "Qc3"
+   ],
+   "70": [
+    "Qg3",
+    "b3",
+    "Qe2"
+   ],
+   "74": [
+    "Rg5"
+   ],
+   "82": [
+    "Ne5"
+   ],
+   "84": [
+    "Re6"
+   ],
+   "92": [
+    "Rxe7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "euwe-alekhine-1935-26",
+   "moveNo": 12,
+   "color": "w",
+   "q": "Qual lance Euwe jogou aqui?",
+   "options": [
+    "Rfd1",
+    "Kxg2",
+    "Ng6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,5 para as brancas); a alternativa Rfd1 daria vantagem de 4,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "euwe-alekhine-1935-26",
+   "moveNo": 31,
+   "color": "w",
+   "q": "Qual lance Euwe jogou aqui?",
+   "options": [
+    "Rxg1",
+    "Ng5",
+    "Nh4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Ng5 daria vantagem de 3,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "euwe-alekhine-1935-26",
+   "moveNo": 37,
+   "color": "w",
+   "q": "Qual lance Euwe jogou aqui?",
+   "options": [
+    "Rg8+",
+    "fxe5",
+    "Nxf8"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 0,7 para as brancas); a alternativa Rg8+ daria vantagem de 5,8 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

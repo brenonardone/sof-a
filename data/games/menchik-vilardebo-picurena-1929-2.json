@@ -1,0 +1,229 @@
+{
+ "id": "menchik-vilardebo-picurena-1929-2",
+ "white": "Vera Menchik",
+ "black": "Jose Vilardebo Picurena",
+ "year": 1929,
+ "event": "Barcelona",
+ "site": "Barcelona",
+ "round": "2",
+ "result": "1-0",
+ "why": "Vitória de Vera Menchik com as brancas em 49 lances.",
+ "context": "Partida do evento Barcelona, rodada 2, em Barcelona, 1929.",
+ "lessons": [
+  "Em 31. Rxd5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "classica",
+ "level": "avancado",
+ "group": "mulheres",
+ "opening": {
+  "eco": "D30",
+  "name": "Queen's Gambit Declined: Traditional Variation",
+  "id": "ragozin",
+  "family": "Defesa Ragozin",
+  "line": "5.Bg5 h6",
+  "depth": 6
+ },
+ "masters": [
+  "vera-menchik"
+ ],
+ "plies": 97,
+ "key": [
+  22,
+  60,
+  68
+ ],
+ "pgn": "1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Bg5 Nbd7 5. e3 Bb4+ 6. Nbd2 O-O 7. Bd3 dxc4 8. Bxc4 Re8 9. O-O Bxd2 10. Qxd2 Ne4 11. Bxd8 Nxd2 12. Nxd2 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,5 para as brancas); a alternativa Bxc7 daria vantagem de 3,1 ao adversário. [%cal Gf3d2]} Rxd8 13. Rfd1 e5 14. Nf3 exd4 15. Rxd4 Rf8 16. Rad1 Nb6 17. Bb3 Bf5 18. Ne5 Be6 19. Bxe6 fxe6 20. e4 Rae8 21. f3 Re7 22. b3 g5 23. Kf2 Kg7 24. Ke3 h5 25. h3 c5 26. R4d2 Rc8 27. Nd7 Nd5+ 28. exd5 exd5+ 29. Kf2 Rxd7 30. Rxd5 Rxd5 31. Rxd5 {Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa Re1 daria vantagem de 5,7 ao adversário. [%cal Gd1d5]} Kf6 32. h4 gxh4 33. Rxh5 c4 34. Rxh4 c3 35. Rh1 {Lance forte. É o melhor segundo o motor (igualdade); a alternativa Rh6+ daria vantagem de 2,9 ao adversário. [%cal Gh4h1]} Rd8 36. g4 Rd2+ 37. Ke3 Rxa2 38. Rc1 a5 39. Rxc3 b5 40. Rc6+ Kf7 41. Rc5 b4 42. Kf4 Ra3 43. g5 a4 44. bxa4 b3 45. Rb5 Rxa4+ 46. Kf5 Ra3 47. f4 Kg7 48. Rb7+ Kg8 49. Kg6 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "g3",
+    "cxd5"
+   ],
+   "8": [
+    "cxd5",
+    "Nc3"
+   ],
+   "10": [
+    "Nc3",
+    "Nfd2"
+   ],
+   "12": [
+    "c5",
+    "Rc1",
+    "cxd5"
+   ],
+   "14": [
+    "Bxf6"
+   ],
+   "16": [
+    "Rc1",
+    "Bh4"
+   ],
+   "18": [
+    "Nxd2",
+    "Bxf6"
+   ],
+   "20": [
+    "Qa5"
+   ],
+   "24": [
+    "Nf3",
+    "Rad1"
+   ],
+   "26": [
+    "Ne4",
+    "Nb3"
+   ],
+   "28": [
+    "Nxd4"
+   ],
+   "30": [
+    "Rc1",
+    "Ng5"
+   ],
+   "32": [
+    "Be2"
+   ],
+   "34": [
+    "Rc1",
+    "Rf4",
+    "h4"
+   ],
+   "36": [
+    "Nd3"
+   ],
+   "38": [
+    "g3",
+    "h4",
+    "f3"
+   ],
+   "40": [
+    "b3",
+    "h4"
+   ],
+   "42": [
+    "h4",
+    "Rc1"
+   ],
+   "44": [
+    "a4",
+    "R4d3"
+   ],
+   "46": [
+    "Rc1",
+    "a4",
+    "g3"
+   ],
+   "48": [
+    "R4d2",
+    "Rc1",
+    "g3"
+   ],
+   "50": [
+    "Rd6",
+    "Rd8"
+   ],
+   "52": [
+    "h4",
+    "a4",
+    "Rd8"
+   ],
+   "54": [
+    "Kf2"
+   ],
+   "58": [
+    "h4"
+   ],
+   "62": [
+    "g4",
+    "Rd6+"
+   ],
+   "64": [
+    "Ke2",
+    "a4"
+   ],
+   "66": [
+    "bxc4",
+    "Ke2"
+   ],
+   "70": [
+    "Ke3",
+    "g3"
+   ],
+   "78": [
+    "f4",
+    "Rc5"
+   ],
+   "80": [
+    "Rb6",
+    "Ra6"
+   ],
+   "82": [
+    "f4",
+    "Rb5"
+   ],
+   "84": [
+    "Re5",
+    "Rb5"
+   ],
+   "92": [
+    "Rb7+"
+   ],
+   "94": [
+    "Kg4"
+   ],
+   "96": [
+    "Rb8+",
+    "Kg4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "menchik-vilardebo-picurena-1929-2",
+   "moveNo": 12,
+   "color": "w",
+   "q": "Qual lance Menchik jogou aqui?",
+   "options": [
+    "Bxc7",
+    "Nxd2",
+    "Bh4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,5 para as brancas); a alternativa Bxc7 daria vantagem de 3,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "menchik-vilardebo-picurena-1929-2",
+   "moveNo": 31,
+   "color": "w",
+   "q": "Qual lance Menchik jogou aqui?",
+   "options": [
+    "Re1",
+    "Rc1",
+    "Rxd5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa Re1 daria vantagem de 5,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "menchik-vilardebo-picurena-1929-2",
+   "moveNo": 35,
+   "color": "w",
+   "q": "Qual lance Menchik jogou aqui?",
+   "options": [
+    "Rh1",
+    "Rh6+",
+    "Ke3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (igualdade); a alternativa Rh6+ daria vantagem de 2,9 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

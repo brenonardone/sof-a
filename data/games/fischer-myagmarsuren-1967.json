@@ -1,0 +1,189 @@
+{
+ "id": "fischer-myagmarsuren-1967",
+ "white": "Bobby Fischer",
+ "black": "Lhamsuren Myagmarsuren",
+ "year": 1967,
+ "event": "Sousse Interzonal+",
+ "site": "Sousse",
+ "round": "3",
+ "result": "1-0",
+ "why": "Fischer usa o Ataque Índio do Rei e vence com um ataque direto no roque.",
+ "context": "Partida do Interzonal de Sousse, 1967.",
+ "lessons": [
+  "Sistemas fechados com fianqueto levam a ataques de peões contra o rei.",
+  "Quando o centro está fechado, o ataque na ala é o plano natural."
+ ],
+ "theme": "ataque",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "famosa",
+ "opening": {
+  "eco": "C00",
+  "name": "French Defense: King's Indian Attack",
+  "id": "ataque-indio-do-rei",
+  "family": "Ataque Índio do Rei",
+  "line": "Contra a Francesa",
+  "depth": 18
+ },
+ "masters": [
+  "fischer"
+ ],
+ "plies": 61,
+ "key": [
+  43,
+  58
+ ],
+ "pgn": "1. e4 e6 2. d3 d5 3. Nd2 Nf6 4. g3 c5 5. Bg2 Nc6 6. Ngf3 Be7 7. O-O O-O 8. e5 Nd7 9. Re1 b5 10. Nf1 b4 11. h4 a5 12. Bf4 a4 13. a3 bxa3 14. bxa3 Na5 15. Ne3 Ba6 16. Bh3 d4 17. Nf1 Nb6 18. Ng5 Nd5 19. Bd2 Bxg5 20. Bxg5 Qd7 21. Qh5 Rfc8 22. Nd2 Nc3 {Erro: a avaliação do motor vai de +0,6 para +2,3. Melhor era c4. [%cal Rd5c3,Gc5c4]} 23. Bf6 Qe8 24. Ne4 g6 25. Qg5 Nxe4 26. Rxe4 c4 27. h5 cxd3 28. Rh4 Ra7 29. Bg2 dxc2 30. Qh6 {Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Qd2 daria vantagem de 0,4 ao adversário. [%cal Gg5h6]} Qf8 31. Qxh7+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "e5",
+    "Ngf3",
+    "c3"
+   ],
+   "8": [
+    "Ne2",
+    "Ngf3"
+   ],
+   "10": [
+    "Ne2",
+    "f4"
+   ],
+   "12": [
+    "c3",
+    "Qe2"
+   ],
+   "14": [
+    "Re1",
+    "c3",
+    "Qe2"
+   ],
+   "16": [
+    "Qe2"
+   ],
+   "18": [
+    "h4",
+    "Nb1"
+   ],
+   "20": [
+    "a3",
+    "a4"
+   ],
+   "22": [
+    "N1h2",
+    "Ne3",
+    "a4"
+   ],
+   "24": [
+    "c4",
+    "N1h2"
+   ],
+   "26": [
+    "Rxa3"
+   ],
+   "28": [
+    "N1h2",
+    "Ng5"
+   ],
+   "30": [
+    "Ng5",
+    "Rb1",
+    "Rc1"
+   ],
+   "32": [
+    "Ng4",
+    "Nd5"
+   ],
+   "34": [
+    "Bg2",
+    "N1d2"
+   ],
+   "36": [
+    "Qh5",
+    "Bg2"
+   ],
+   "38": [
+    "hxg5"
+   ],
+   "40": [
+    "Bg2",
+    "Nh2",
+    "Nd2"
+   ],
+   "42": [
+    "Nh2",
+    "Bg2"
+   ],
+   "44": [
+    "Ne4",
+    "Nf3"
+   ],
+   "46": [
+    "Bg2"
+   ],
+   "48": [
+    "Qg4",
+    "Qh6"
+   ],
+   "52": [
+    "Rg4",
+    "dxc4"
+   ],
+   "54": [
+    "cxd3",
+    "Rg4",
+    "hxg6"
+   ],
+   "56": [
+    "cxd3",
+    "Qh6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "fischer-myagmarsuren-1967",
+   "moveNo": 30,
+   "color": "w",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Qd2",
+    "Qh6",
+    "Re1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Qd2 daria vantagem de 0,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "fischer-myagmarsuren-1967",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "dxe4",
+    "Qf4",
+    "Rxe4"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Fischer jogou Rxe4."
+  },
+  {
+   "type": "position",
+   "game": "fischer-myagmarsuren-1967",
+   "moveNo": 9,
+   "color": "w",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Qe2",
+    "Nb3",
+    "Re1"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Fischer jogou Re1."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

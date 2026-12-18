@@ -1,0 +1,221 @@
+{
+ "id": "gaprindashvili-dzindzichashvili-1979-3",
+ "white": "Nona Gaprindashvili",
+ "black": "Roman Dzindzichashvili",
+ "year": 1979,
+ "event": "Hoogovens",
+ "site": "Wijk aan Zee",
+ "round": "3",
+ "result": "1-0",
+ "why": "Vitória de Nona Gaprindashvili com as brancas em 41 lances.",
+ "context": "Partida do evento Hoogovens, rodada 3, em Wijk aan Zee, 1979.",
+ "lessons": [
+  "Em 18. Bxe7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mulheres",
+ "opening": {
+  "eco": "B51",
+  "name": "Sicilian Defense: Moscow Variation, Moscow Gambit",
+  "id": "siciliana-moscou",
+  "family": "Siciliana Moscou (3.Bb5+)",
+  "line": "3...Nc6",
+  "depth": 12
+ },
+ "masters": [
+  "gaprindashvili"
+ ],
+ "plies": 81,
+ "key": [
+  34
+ ],
+ "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ Nc6 4. O-O Bd7 5. c3 Nf6 6. Re1 a6 7. Bxc6 Bxc6 8. d4 Bxe4 9. Bg5 d5 10. Nbd2 Bg6 11. dxc5 e6 12. Qa4+ Qd7 13. Qd4 Rc8 14. b4 Be7 15. a4 O-O 16. Nc4 dxc4 17. Qxd7 Nxd7 18. Bxe7 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa c6 daria vantagem de 4,0 ao adversário. [%cal Gg5e7]} Rfe8 19. Bd6 b6 20. Ne5 Nxe5 21. Rxe5 bxc5 22. bxc5 Bc2 23. Re2 Bb3 24. f4 f6 25. Kf2 Kf7 26. Ke3 e5 27. f5 g6 28. Ke4 gxf5+ 29. Kd5 f4 30. c6 Rg8 31. c7 h5 32. Kc6 Ke6 33. Bc5 h4 34. Kb7 h3 35. gxh3 f3 36. Rd2 e4 37. Re1 f5 38. Rd6+ Ke5 39. Rxa6 Bc2 40. Bd4+ Kd5 41. Rf6 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Qe2",
+    "c3"
+   ],
+   "8": [
+    "Re1",
+    "Ba4"
+   ],
+   "10": [
+    "d4",
+    "d3"
+   ],
+   "12": [
+    "Bf1",
+    "Ba4",
+    "Bc4"
+   ],
+   "14": [
+    "e5",
+    "d3",
+    "Qc2"
+   ],
+   "16": [
+    "Nbd2"
+   ],
+   "18": [
+    "dxc5",
+    "c4"
+   ],
+   "20": [
+    "Qb3"
+   ],
+   "22": [
+    "b4",
+    "Be3"
+   ],
+   "24": [
+    "Qh4",
+    "Qa3"
+   ],
+   "26": [
+    "Nb3",
+    "Ne5"
+   ],
+   "28": [
+    "Ne5",
+    "Nb3"
+   ],
+   "30": [
+    "Ne5",
+    "a5",
+    "Re3"
+   ],
+   "32": [
+    "Bxf6"
+   ],
+   "36": [
+    "Bh4",
+    "Bg5"
+   ],
+   "38": [
+    "cxb6",
+    "b5"
+   ],
+   "40": [
+    "Bxe5"
+   ],
+   "42": [
+    "b5",
+    "Bxc5",
+    "Rxc5"
+   ],
+   "44": [
+    "a5",
+    "g4"
+   ],
+   "46": [
+    "a5",
+    "g4"
+   ],
+   "48": [
+    "g4",
+    "a5"
+   ],
+   "50": [
+    "g4",
+    "a5"
+   ],
+   "52": [
+    "fxe5",
+    "Kf2"
+   ],
+   "54": [
+    "g4",
+    "Rf2"
+   ],
+   "58": [
+    "Rf2",
+    "a5"
+   ],
+   "60": [
+    "Rf2",
+    "Rb2"
+   ],
+   "62": [
+    "a5",
+    "Rd2",
+    "g3"
+   ],
+   "66": [
+    "Rd2",
+    "Bb6"
+   ],
+   "68": [
+    "g3",
+    "g4"
+   ],
+   "70": [
+    "Rf2",
+    "Rb2"
+   ],
+   "72": [
+    "Rg1",
+    "Rd6+",
+    "a5"
+   ],
+   "74": [
+    "Rg1",
+    "h4",
+    "a5"
+   ],
+   "80": [
+    "Rg1",
+    "Rc1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "gaprindashvili-dzindzichashvili-1979-3",
+   "moveNo": 18,
+   "color": "w",
+   "q": "Qual lance Gaprindashvili jogou aqui?",
+   "options": [
+    "Bxe7",
+    "c6",
+    "Rad1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa c6 daria vantagem de 4,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "gaprindashvili-dzindzichashvili-1979-3",
+   "moveNo": 40,
+   "color": "w",
+   "q": "Qual lance Gaprindashvili jogou aqui?",
+   "options": [
+    "Rg1",
+    "Bd6+",
+    "Bd4+"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Gaprindashvili jogou Bd4+."
+  },
+  {
+   "type": "position",
+   "game": "gaprindashvili-dzindzichashvili-1979-3",
+   "moveNo": 35,
+   "color": "w",
+   "q": "Qual lance Gaprindashvili jogou aqui?",
+   "options": [
+    "g3",
+    "g4",
+    "gxh3"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Gaprindashvili jogou gxh3."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,147 @@
+{
+ "id": "morphy-anderssen-1858",
+ "white": "Paul Morphy",
+ "black": "Adolf Anderssen",
+ "year": 1858,
+ "event": "Paris m1",
+ "site": "Paris",
+ "round": "3",
+ "result": "1-0",
+ "why": "Morphy vence o melhor jogador europeu da época com desenvolvimento rápido e ataque.",
+ "context": "Partida do match entre Morphy e Anderssen, em Paris, 1858, que Morphy venceu com folga.",
+ "lessons": [
+  "Desenvolvimento rápido cria vantagem real contra qualquer adversário."
+ ],
+ "theme": "ataque",
+ "era": "romantica",
+ "level": "intermediario",
+ "group": "famosa",
+ "opening": {
+  "eco": "C65",
+  "name": "Ruy Lopez: Berlin Defense",
+  "id": "defesa-berlim",
+  "family": "Defesa Berlim",
+  "line": "Final da Berlim",
+  "depth": 6
+ },
+ "masters": [
+  "morphy"
+ ],
+ "plies": 39,
+ "key": [
+  8,
+  16,
+  37,
+  38
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. d4 Nxd4 5. Nxd4 {Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Bc4 daria vantagem de 1,2 ao adversário. [%cal Gf3d4]} exd4 6. e5 c6 7. O-O cxb5 8. Bg5 Be7 9. exf6 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa Na3 daria vantagem de 2,8 ao adversário. [%cal Ge5f6]} Bxf6 10. Bxf6 Qxf6 11. Re1+ Kf8 12. c3 d5 13. cxd4 Be6 14. Nc3 a6 15. Re5 Rd8 16. Qb3 Qe7 17. Rae1 g5 18. Qd1 Qf6 19. R1e3 Rg8 {Erro: a avaliação do motor vai de +0,9 para +5,2. Melhor era Rd6. [%cal Rh8g8,Gd8d6]} 20. Rxe6 {Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o bispo. É o melhor segundo o motor (vantagem de 5,2 para as brancas); a alternativa h3 daria só vantagem de 1,1. [%cal Ge5e6]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "O-O",
+    "Nc3"
+   ],
+   "10": [
+    "O-O",
+    "Qxd4"
+   ],
+   "12": [
+    "Qxd4",
+    "exf6"
+   ],
+   "14": [
+    "exf6"
+   ],
+   "18": [
+    "Re1+",
+    "Qe1+"
+   ],
+   "20": [
+    "Na3",
+    "Qe2+"
+   ],
+   "22": [
+    "Re4",
+    "Qd3",
+    "Nd2"
+   ],
+   "24": [
+    "Qd2",
+    "Qd3"
+   ],
+   "26": [
+    "Qd2",
+    "Re5"
+   ],
+   "28": [
+    "Qd2",
+    "Ne2"
+   ],
+   "30": [
+    "Qd2",
+    "Qd3",
+    "Ne2"
+   ],
+   "32": [
+    "a4",
+    "Ne2"
+   ],
+   "34": [
+    "Ne2",
+    "h4",
+    "a4"
+   ],
+   "36": [
+    "Qd2",
+    "Ne2",
+    "Rf1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "morphy-anderssen-1858",
+   "moveNo": 5,
+   "color": "w",
+   "q": "Qual lance Morphy jogou aqui?",
+   "options": [
+    "Nxd4",
+    "Bc4",
+    "Ba4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Bc4 daria vantagem de 1,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "morphy-anderssen-1858",
+   "moveNo": 9,
+   "color": "w",
+   "q": "Qual lance Morphy jogou aqui?",
+   "options": [
+    "Na3",
+    "Qxd4",
+    "exf6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa Na3 daria vantagem de 2,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "morphy-anderssen-1858",
+   "moveNo": 20,
+   "color": "w",
+   "q": "Qual lance Morphy jogou aqui?",
+   "options": [
+    "h3",
+    "Rxe6",
+    "Ne2"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o bispo. É o melhor segundo o motor (vantagem de 5,2 para as brancas); a alternativa h3 daria só vantagem de 1,1."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

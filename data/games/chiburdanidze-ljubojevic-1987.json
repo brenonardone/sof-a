@@ -1,0 +1,217 @@
+{
+ "id": "chiburdanidze-ljubojevic-1987",
+ "white": "Maia Chiburdanidze",
+ "black": "Ljubomir Ljubojevic",
+ "year": 1987,
+ "event": "Bilbao",
+ "site": "Bilbao",
+ "round": null,
+ "result": "1-0",
+ "why": "Vitória de Maia Chiburdanidze com as brancas em 42 lances.",
+ "context": "Partida do evento Bilbao, em Bilbao, 1987.",
+ "lessons": [
+  "Em 39. Nxb7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mulheres",
+ "opening": {
+  "eco": "B52",
+  "name": "Sicilian Defense: Moscow Variation, Haag Gambit",
+  "id": "anti-siciliana",
+  "family": "Anti-Sicilianas (com as brancas)",
+  "line": "Moscou (3.Bb5+)",
+  "depth": 12
+ },
+ "masters": [],
+ "plies": 83,
+ "key": [
+  56,
+  60,
+  76
+ ],
+ "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Qxd7 5. O-O Nc6 6. c3 Nf6 7. d4 cxd4 8. cxd4 d5 9. e5 Ne4 10. Ne1 f6 11. f3 Ng5 12. Be3 e6 13. Nc3 Be7 14. Qd2 O-O 15. exf6 gxf6 16. Nd3 Nf7 17. Nf4 Nd6 18. Bf2 Rae8 19. Rae1 Bd8 20. Re2 Nf5 21. Na4 Ba5 22. Qd1 Qd6 23. g3 Nh4 24. Qb3 b6 25. a3 Kh8 26. Rc1 Rg8 27. Kf1 Nf5 28. Qd3 Nfxd4 29. Bxd4 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Ng6+ daria vantagem de 0,6 ao adversário. [%cal Gf2d4]} e5 30. Be3 exf4 31. Bxf4 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 2,3 para as brancas); a alternativa Bf2 daria vantagem de 0,7 ao adversário. [%cal Ge3f4]} Ne5 32. Bxe5 fxe5 33. b4 b5 34. Qxb5 Bd8 35. Rd1 d4 36. Nc5 Rgf8 37. Kg2 Qd5 38. Qb7 Qxb7 39. Nxb7 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 2,4 para as brancas); a alternativa Ne4 daria vantagem de 6,0 ao adversário. [%cal Gc5b7]} Bb6 40. Nd6 Re6 41. Nc4 Bc7 42. Rxd4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "c4",
+    "a4"
+   ],
+   "8": [
+    "c4",
+    "d4"
+   ],
+   "10": [
+    "Re1",
+    "h3"
+   ],
+   "12": [
+    "Qe2",
+    "d3"
+   ],
+   "14": [
+    "Qe2"
+   ],
+   "16": [
+    "exd5"
+   ],
+   "18": [
+    "Be3",
+    "Bf4"
+   ],
+   "20": [
+    "Nd3",
+    "Nc3"
+   ],
+   "22": [
+    "Nc3",
+    "Bxg5"
+   ],
+   "24": [
+    "Qd2",
+    "Nd3"
+   ],
+   "26": [
+    "Nd3",
+    "Bf2",
+    "exf6"
+   ],
+   "28": [
+    "h3",
+    "Rd1"
+   ],
+   "30": [
+    "Rc1",
+    "Rd1"
+   ],
+   "32": [
+    "Bf2",
+    "Rae1",
+    "Ne2"
+   ],
+   "34": [
+    "Rae1",
+    "Rad1"
+   ],
+   "36": [
+    "Rfe1",
+    "Rad1"
+   ],
+   "38": [
+    "Kh1",
+    "Qd3"
+   ],
+   "40": [
+    "Kh1",
+    "Qd3",
+    "g4"
+   ],
+   "42": [
+    "Nc3"
+   ],
+   "44": [
+    "Nh5"
+   ],
+   "46": [
+    "Nc5",
+    "Kh1",
+    "Nh5"
+   ],
+   "48": [
+    "Qd3",
+    "Rd1"
+   ],
+   "50": [
+    "Nh5",
+    "Kh1",
+    "Qd3"
+   ],
+   "52": [
+    "Kh1",
+    "Ng2"
+   ],
+   "58": [
+    "Bf2"
+   ],
+   "62": [
+    "Qf5"
+   ],
+   "64": [
+    "Kg2"
+   ],
+   "66": [
+    "Rc5"
+   ],
+   "68": [
+    "Qc6"
+   ],
+   "70": [
+    "Nb2",
+    "Kg2"
+   ],
+   "72": [
+    "Rf2",
+    "Rd3"
+   ],
+   "74": [
+    "Qd3",
+    "Rf1"
+   ],
+   "78": [
+    "a4",
+    "Nc5"
+   ],
+   "82": [
+    "f4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "chiburdanidze-ljubojevic-1987",
+   "moveNo": 29,
+   "color": "w",
+   "q": "Qual lance Chiburdanidze jogou aqui?",
+   "options": [
+    "Bxd4",
+    "Ng6+",
+    "b4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Ng6+ daria vantagem de 0,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "chiburdanidze-ljubojevic-1987",
+   "moveNo": 31,
+   "color": "w",
+   "q": "Qual lance Chiburdanidze jogou aqui?",
+   "options": [
+    "Bf2",
+    "Bxf4",
+    "Bd4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 2,3 para as brancas); a alternativa Bf2 daria vantagem de 0,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "chiburdanidze-ljubojevic-1987",
+   "moveNo": 39,
+   "color": "w",
+   "q": "Qual lance Chiburdanidze jogou aqui?",
+   "options": [
+    "Ne4",
+    "Rd3",
+    "Nxb7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 2,4 para as brancas); a alternativa Ne4 daria vantagem de 6,0 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,161 @@
+{
+ "id": "polugaevsky-tal-1969",
+ "white": "Lev Polugaevsky",
+ "black": "Mikhail Tal",
+ "year": 1969,
+ "event": "URS-ch37",
+ "site": "URS",
+ "round": null,
+ "result": "1-0",
+ "why": "Polugaevsky vence Tal numa partida aguda.",
+ "context": "Partida do 37º Campeonato Soviético, 1969.",
+ "lessons": [
+  "Preparação concreta é decisiva em linhas agudas."
+ ],
+ "theme": "ataque",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "D41",
+  "name": "Queen's Gambit Declined: Semi-Tarrasch Defense, Exchange Variation",
+  "id": "semi-tarrasch",
+  "family": "Defesa Semi-Tarrasch",
+  "line": "5.cxd5 Nxd5 6.e4",
+  "depth": 20
+ },
+ "masters": [
+  "tal"
+ ],
+ "plies": 73,
+ "key": [
+  40,
+  50,
+  67,
+  68
+ ],
+ "pgn": "1. c4 Nf6 2. Nc3 e6 3. Nf3 d5 4. d4 c5 5. cxd5 Nxd5 6. e4 Nxc3 7. bxc3 cxd4 8. cxd4 Bb4+ 9. Bd2 Bxd2+ 10. Qxd2 O-O 11. Bc4 Nc6 12. O-O b6 13. Rad1 Bb7 14. Rfe1 Na5 15. Bd3 Rc8 16. d5 exd5 17. e5 Nc4 18. Qf4 Nb2 19. Bxh7+ Kxh7 20. Ng5+ Kg6 21. h4 {Lance forte. É o melhor segundo o motor (vantagem de 1,3 para as brancas); a alternativa Nf3 daria vantagem de 1,8 ao adversário. [%cal Gh2h4]} Rc4 22. h5+ Kh6 23. Nxf7+ Kh7 24. Qf5+ Kg8 25. e6 Qf6 26. Qxf6 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 1,0 para as brancas); a alternativa Qg6 daria vantagem de 2,1 ao adversário. [%cal Gf5f6]} gxf6 27. Rd2 Rc6 28. Rxb2 Re8 29. Nh6+ Kh7 30. Nf5 Rexe6 31. Rxe6 Rxe6 32. Rc2 Rc6 33. Re2 Bc8 34. Re7+ Kh8 {Erro: a avaliação do motor vai de +2,1 para +4,7. Melhor era Kg8. [%cal Rh7h8,Gh7g8]} 35. Nh4 {Lance forte. É o melhor segundo o motor (vantagem de 4,7 para as brancas); a alternativa Re8+ daria só vantagem de 2,0. [%cal Gf5h4]} f5 36. Ng6+ Kg8 37. Rxa7 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "cxd5",
+    "e3"
+   ],
+   "8": [
+    "e3",
+    "Bg5"
+   ],
+   "10": [
+    "e3",
+    "Bd2"
+   ],
+   "14": [
+    "Qxd4",
+    "Bb5+"
+   ],
+   "20": [
+    "Bd3",
+    "Rc1"
+   ],
+   "22": [
+    "Rc1",
+    "h4"
+   ],
+   "24": [
+    "Rfe1",
+    "d5"
+   ],
+   "26": [
+    "d5",
+    "h4"
+   ],
+   "28": [
+    "Bf1",
+    "Bb5"
+   ],
+   "30": [
+    "Qe2",
+    "Qf4",
+    "h4"
+   ],
+   "42": [
+    "Qg3",
+    "Rd4"
+   ],
+   "44": [
+    "Ne4+"
+   ],
+   "52": [
+    "Nd6"
+   ],
+   "54": [
+    "Nh6+",
+    "e7"
+   ],
+   "56": [
+    "f4",
+    "f3"
+   ],
+   "60": [
+    "Rbe2",
+    "Rbb1"
+   ],
+   "62": [
+    "f3",
+    "f4"
+   ],
+   "64": [
+    "Rd2"
+   ],
+   "70": [
+    "Rxa7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "polugaevsky-tal-1969",
+   "moveNo": 21,
+   "color": "w",
+   "q": "Qual lance Polugaevsky jogou aqui?",
+   "options": [
+    "Nf3",
+    "h4",
+    "Ne4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,3 para as brancas); a alternativa Nf3 daria vantagem de 1,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "polugaevsky-tal-1969",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Polugaevsky jogou aqui?",
+   "options": [
+    "Qg6",
+    "Qxf6",
+    "Qb1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 1,0 para as brancas); a alternativa Qg6 daria vantagem de 2,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "polugaevsky-tal-1969",
+   "moveNo": 35,
+   "color": "w",
+   "q": "Qual lance Polugaevsky jogou aqui?",
+   "options": [
+    "Re8+",
+    "Nd4",
+    "Nh4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,7 para as brancas); a alternativa Re8+ daria só vantagem de 2,0."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

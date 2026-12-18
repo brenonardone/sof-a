@@ -1,0 +1,171 @@
+{
+ "id": "topalov-anand-2010",
+ "white": "Veselin Topalov",
+ "black": "Viswanathan Anand",
+ "year": 2010,
+ "event": "WCh",
+ "site": "Sofia BUL",
+ "round": "1",
+ "result": "1-0",
+ "why": "Topalov vence com um ataque preparado contra a Grünfeld.",
+ "context": "Primeira partida do match pelo título mundial de 2010, em Sófia.",
+ "lessons": [
+  "Preparação agressiva pode surpreender o adversário."
+ ],
+ "theme": "ataque",
+ "era": "atual",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "D86",
+  "name": "Grünfeld Defense: Exchange Variation, Classical Variation",
+  "id": "grunfeld",
+  "family": "Defesa Grünfeld",
+  "line": "Trocas com Bc4",
+  "depth": 19
+ },
+ "masters": [
+  "anand"
+ ],
+ "plies": 59,
+ "key": [
+  10,
+  48,
+  56
+ ],
+ "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,4 para as brancas); a alternativa Qc2 daria vantagem de 1,6 ao adversário. [%cal Gb2c3]} Bg7 7. Bc4 c5 8. Ne2 Nc6 9. Be3 O-O 10. O-O Na5 11. Bd3 b6 12. Qd2 e5 13. Bh6 cxd4 14. Bxg7 Kxg7 15. cxd4 exd4 16. Rac1 Qd6 17. f4 f6 18. f5 Qe5 19. Nf4 g5 20. Nh5+ Kg8 21. h4 h6 22. hxg5 hxg5 23. Rf3 Kf7 24. Nxf6 Kxf6 25. Rh3 {Lance forte. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa Kf2 daria vantagem de 1,5 ao adversário. [%cal Gf3h3]} Rg8 26. Rh6+ Kf7 27. Rh7+ Ke8 28. Rcc7 Kd8 29. Bb5 {Lance forte — sacrifício: o bispo pode ser tomado(a), mas isso custa caro. É o melhor segundo o motor (vantagem de 4,1 para as brancas); a alternativa Qb4 daria só vantagem de 2,1. [%cal Gd3b5]} Qxe4 30. Rxc8+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nf3",
+    "Qb3",
+    "Bf4"
+   ],
+   "8": [
+    "Nf3",
+    "Na4"
+   ],
+   "12": [
+    "Be2",
+    "Nf3",
+    "Be3"
+   ],
+   "14": [
+    "Nf3",
+    "Be3"
+   ],
+   "16": [
+    "d5",
+    "Rb1"
+   ],
+   "18": [
+    "Rc1",
+    "h4"
+   ],
+   "20": [
+    "Bb5",
+    "Bb3"
+   ],
+   "22": [
+    "Rb1",
+    "Rc1",
+    "e5"
+   ],
+   "24": [
+    "dxe5",
+    "Bg5"
+   ],
+   "26": [
+    "cxd4"
+   ],
+   "30": [
+    "f4",
+    "Rad1"
+   ],
+   "32": [
+    "Ng3",
+    "Qg5"
+   ],
+   "34": [
+    "Ng3",
+    "Rfe1"
+   ],
+   "36": [
+    "Qf4",
+    "Bb1",
+    "Rfd1"
+   ],
+   "40": [
+    "Bb5"
+   ],
+   "42": [
+    "Nxf6+"
+   ],
+   "44": [
+    "Nxf6+",
+    "Bb5"
+   ],
+   "50": [
+    "Bb5"
+   ],
+   "52": [
+    "Bb5",
+    "f6"
+   ],
+   "54": [
+    "Bb5+",
+    "f6",
+    "Qb4"
+   ],
+   "58": [
+    "Rce7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "topalov-anand-2010",
+   "moveNo": 6,
+   "color": "w",
+   "q": "Qual lance Topalov jogou aqui?",
+   "options": [
+    "Qc2",
+    "Qf3",
+    "bxc3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,4 para as brancas); a alternativa Qc2 daria vantagem de 1,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "topalov-anand-2010",
+   "moveNo": 25,
+   "color": "w",
+   "q": "Qual lance Topalov jogou aqui?",
+   "options": [
+    "Rh3",
+    "Kf2",
+    "Bb1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa Kf2 daria vantagem de 1,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "topalov-anand-2010",
+   "moveNo": 29,
+   "color": "w",
+   "q": "Qual lance Topalov jogou aqui?",
+   "options": [
+    "Qb4",
+    "Bb5",
+    "Bc4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — sacrifício: o bispo pode ser tomado(a), mas isso custa caro. É o melhor segundo o motor (vantagem de 4,1 para as brancas); a alternativa Qb4 daria só vantagem de 2,1."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

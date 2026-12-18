@@ -1,0 +1,178 @@
+{
+ "id": "polgar-anand-1999",
+ "white": "Judit Polgár",
+ "black": "Viswanathan Anand",
+ "year": 1999,
+ "event": "Dos Hermanas",
+ "site": "Dos Hermanas",
+ "round": "1",
+ "result": "1-0",
+ "why": "Judit Polgár vence Anand com um ataque.",
+ "context": "Partida do torneio de Dos Hermanas, Espanha, 1999.",
+ "lessons": [
+  "Ataques bem preparados vencem jogadores do topo."
+ ],
+ "theme": "ataque",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B90",
+  "name": "Sicilian Defense: Scheveningen Variation, Delayed Keres Attack, Perenyi Gambit",
+  "id": "siciliana-scheveningen",
+  "family": "Siciliana Scheveningen",
+  "line": "6.Be3",
+  "depth": 12
+ },
+ "masters": [
+  "anand",
+  "judit-polgar"
+ ],
+ "plies": 67,
+ "key": [
+  22,
+  26,
+  27,
+  43,
+  45,
+  60
+ ],
+ "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e6 7. g4 e5 8. Nf5 g6 9. g5 gxf5 10. exf5 d5 11. Qf3 d4 12. O-O-O {Lance forte. É o melhor segundo o motor (igualdade); a alternativa Rd1 daria vantagem de 1,7 ao adversário. [%cal Ge1c1]} Nbd7 13. Bd2 dxc3 14. Bxc3 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,3 ao adversário); a alternativa Be1 daria vantagem de 3,4 ao adversário. [%cal Gd2c3]} Bg7 {Erro: a avaliação do motor vai de -1,2 para +0,7. Melhor era Rg8. [%cal Rf8g7,Gh8g8]} 15. Rg1 O-O 16. gxf6 Qxf6 17. Qe3 Kh8 18. f4 Qb6 19. Qg3 Qh6 20. Rd6 f6 21. Bd2 e4 22. Bc4 b5 {Erro: a avaliação do motor vai de -0,1 para +2,0. Melhor era Nb8. [%cal Rb7b5,Gd7b8]} 23. Be6 Ra7 {Erro: a avaliação do motor vai de +1,1 para +3,3. Melhor era Nc5. [%cal Ra8a7,Gd7c5]} 24. Rc6 a5 25. Be3 Rb7 26. Bd5 Rb8 27. Rc7 b4 28. b3 Rb5 29. Bc6 Rxf5 30. Rxc8 Rxc8 31. Bxd7 {Lance forte — captura o cavalo, ataque duplo. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa Qg4 daria vantagem de 2,7 ao adversário. [%cal Gc6d7]} Rcc5 32. Bxf5 Rxf5 33. Rd1 Kg8 34. Qg2 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bc4",
+    "Qxd4"
+   ],
+   "8": [
+    "Bc4",
+    "Qd3"
+   ],
+   "10": [
+    "f3",
+    "Bg5"
+   ],
+   "12": [
+    "Qd2",
+    "f3",
+    "Qf3"
+   ],
+   "16": [
+    "Nh6",
+    "Qe2"
+   ],
+   "20": [
+    "gxf6",
+    "Qe2"
+   ],
+   "24": [
+    "Bc4",
+    "gxf6",
+    "Bxd4"
+   ],
+   "28": [
+    "gxf6",
+    "Bh3"
+   ],
+   "30": [
+    "Bc4",
+    "Kb1"
+   ],
+   "32": [
+    "Qg2",
+    "Qe4"
+   ],
+   "34": [
+    "Kb1"
+   ],
+   "38": [
+    "Kb1"
+   ],
+   "42": [
+    "Re6",
+    "Qg2",
+    "Qe1"
+   ],
+   "44": [
+    "Bd5"
+   ],
+   "48": [
+    "Kb1",
+    "a3"
+   ],
+   "50": [
+    "Kb1",
+    "a3",
+    "h4"
+   ],
+   "52": [
+    "Rd6"
+   ],
+   "54": [
+    "Bc6",
+    "Kb1"
+   ],
+   "56": [
+    "Bxe4",
+    "Be6"
+   ],
+   "58": [
+    "Bxd7"
+   ],
+   "62": [
+    "Be6",
+    "Kb1",
+    "h4"
+   ],
+   "64": [
+    "h4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "polgar-anand-1999",
+   "moveNo": 12,
+   "color": "w",
+   "q": "Qual lance Polgár jogou aqui?",
+   "options": [
+    "O-O-O",
+    "Rd1",
+    "Bxd4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (igualdade); a alternativa Rd1 daria vantagem de 1,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "polgar-anand-1999",
+   "moveNo": 14,
+   "color": "w",
+   "q": "Qual lance Polgár jogou aqui?",
+   "options": [
+    "Bxc3",
+    "Be1",
+    "Qxc3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,3 ao adversário); a alternativa Be1 daria vantagem de 3,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "polgar-anand-1999",
+   "moveNo": 31,
+   "color": "w",
+   "q": "Qual lance Polgár jogou aqui?",
+   "options": [
+    "Qg4",
+    "Bxd7",
+    "Qxg7+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo, ataque duplo. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa Qg4 daria vantagem de 2,7 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

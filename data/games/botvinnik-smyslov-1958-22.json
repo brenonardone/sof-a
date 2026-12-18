@@ -1,0 +1,221 @@
+{
+ "id": "botvinnik-smyslov-1958-22",
+ "white": "Mikhail Botvinnik",
+ "black": "Vasily Smyslov",
+ "year": 1958,
+ "event": "World Championship 22th",
+ "site": "Moscow",
+ "round": "22",
+ "result": "0-1",
+ "why": "Vitória de Vasily Smyslov com as pretas em 38 lances.",
+ "context": "Partida do Campeonato Mundial de 1958 (World Championship 22th, partida 22), em Moscow.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 35. Qf3, a avaliação foi de 0,0 para -2,5. Confira as ameaças antes de cada lance.",
+  "Em 37... hxg2+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "A95",
+  "name": "Dutch Defense: Stonewall Variation",
+  "id": "holandesa",
+  "family": "Defesa Holandesa",
+  "line": "Clássica",
+  "depth": 11
+ },
+ "masters": [
+  "botvinnik",
+  "smyslov"
+ ],
+ "plies": 76,
+ "key": [
+  67,
+  68,
+  69,
+  73
+ ],
+ "pgn": "1. d4 f5 2. g3 Nf6 3. Bg2 e6 4. Nf3 Be7 5. O-O O-O 6. c4 c6 7. Nc3 d5 8. Bg5 Nbd7 9. e3 Qe8 10. Qc2 Kh8 11. Ne2 h6 12. Bxf6 Bxf6 13. cxd5 exd5 14. Nf4 g5 15. Nd3 Rg8 16. Qc3 Be7 17. Nfe5 Nf6 18. f3 Be6 19. Nc5 Bxc5 20. Qxc5 Nd7 21. Nxd7 Qxd7 22. Rae1 Rg7 23. Rf2 b6 24. Qc3 Qd6 25. Rc2 Bd7 26. b4 h5 27. Kh1 h4 28. gxh4 gxh4 29. f4 Rag8 30. Bf3 Be8 31. Qd2 Qh6 32. Qe2 h3 33. Rcc1 Rg2 34. Bxg2 Rxg2 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa hxg2+ daria vantagem de 1,9 ao adversário. [%cal Gg8g2]} 35. Qf3 {Erro: a avaliação do motor vai de 0,0 para -2,5. Melhor era Qf1. [%cal Re2f3,Ge2f1]} Qh4 {Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as pretas); a alternativa Qh5 daria vantagem de 0,3 ao adversário. [%cal Gh6h4]} 36. b5 Bh5 37. Qxg2 hxg2+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,9 para as pretas); a alternativa Qxe1+ daria vantagem de 4,5 ao adversário. [%cal Gh3g2]} 38. Kg1 c5 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Bb4+",
+    "d5"
+   ],
+   "9": [
+    "c6",
+    "d5"
+   ],
+   "11": [
+    "d5",
+    "Ne4"
+   ],
+   "13": [
+    "d6",
+    "Ne4"
+   ],
+   "15": [
+    "Ne4",
+    "h6"
+   ],
+   "17": [
+    "dxc4",
+    "a5",
+    "Ne4"
+   ],
+   "19": [
+    "h6",
+    "dxc4",
+    "Ne4"
+   ],
+   "21": [
+    "dxc4",
+    "Bd8"
+   ],
+   "23": [
+    "Nxf6",
+    "Rxf6"
+   ],
+   "25": [
+    "cxd5"
+   ],
+   "27": [
+    "Bd8",
+    "Nb6"
+   ],
+   "29": [
+    "a5",
+    "Nb6",
+    "Be7"
+   ],
+   "31": [
+    "a5",
+    "h5"
+   ],
+   "33": [
+    "Nxe5",
+    "a5",
+    "Rg7"
+   ],
+   "35": [
+    "h5",
+    "Rg7",
+    "Bd6"
+   ],
+   "37": [
+    "Bc8",
+    "Qc8"
+   ],
+   "39": [
+    "Rg7",
+    "Qf8"
+   ],
+   "41": [
+    "Bxd7"
+   ],
+   "43": [
+    "a6",
+    "Rg6"
+   ],
+   "45": [
+    "Qe7",
+    "h5",
+    "a6"
+   ],
+   "47": [
+    "h5",
+    "Rc8",
+    "Rf7"
+   ],
+   "49": [
+    "Rc8",
+    "Rc7"
+   ],
+   "51": [
+    "f4",
+    "Kg8"
+   ],
+   "53": [
+    "Rf8",
+    "f4"
+   ],
+   "55": [
+    "Rh7",
+    "g4"
+   ],
+   "57": [
+    "Qh6",
+    "a5"
+   ],
+   "59": [
+    "h3",
+    "Qe7"
+   ],
+   "61": [
+    "h3",
+    "Qe7",
+    "a6"
+   ],
+   "63": [
+    "Qe6",
+    "Bf7",
+    "a6"
+   ],
+   "65": [
+    "a5",
+    "Qh4"
+   ],
+   "71": [
+    "Rf2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "botvinnik-smyslov-1958-22",
+   "moveNo": 34,
+   "color": "b",
+   "q": "Qual lance Smyslov jogou aqui?",
+   "options": [
+    "hxg2+",
+    "Rxg2",
+    "Bh5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa hxg2+ daria vantagem de 1,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "botvinnik-smyslov-1958-22",
+   "moveNo": 35,
+   "color": "b",
+   "q": "Qual lance Smyslov jogou aqui?",
+   "options": [
+    "Qh5",
+    "Rd2",
+    "Qh4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as pretas); a alternativa Qh5 daria vantagem de 0,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "botvinnik-smyslov-1958-22",
+   "moveNo": 37,
+   "color": "b",
+   "q": "Qual lance Smyslov jogou aqui?",
+   "options": [
+    "Qxe1+",
+    "Bg4",
+    "hxg2+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,9 para as pretas); a alternativa Qxe1+ daria vantagem de 4,5 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

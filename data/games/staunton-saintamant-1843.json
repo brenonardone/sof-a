@@ -1,0 +1,181 @@
+{
+ "id": "staunton-saintamant-1843",
+ "white": "Howard Staunton",
+ "black": "Pierre de Saint-Amant",
+ "year": 1843,
+ "event": "Paris m",
+ "site": "Paris",
+ "round": "2",
+ "result": "1-0",
+ "why": "O match tornou Staunton o jogador mais forte do mundo naquele momento, segundo os historiadores.",
+ "context": "Partida do match entre Staunton e Saint-Amant, em Paris, 1843, que Staunton venceu.",
+ "lessons": [
+  "Jogo posicional sólido já existia antes de Steinitz."
+ ],
+ "theme": "posicional",
+ "era": "romantica",
+ "level": "intermediario",
+ "group": "famosa",
+ "opening": {
+  "eco": "A43",
+  "name": "Benoni Defense: Old Benoni, Mujannah Formation"
+ },
+ "masters": [],
+ "plies": 63,
+ "key": [
+  17,
+  35
+ ],
+ "pgn": "1. d4 c5 2. d5 f5 3. Nf3 d6 4. Nc3 Nf6 5. Bg5 e5 6. e4 a6 7. exf5 Bxf5 8. Nh4 Bc8 9. Bd3 g6 {Erro: a avaliação do motor vai de +1,1 para +3,0. Melhor era Be7. [%cal Rg7g6,Gf8e7]} 10. O-O Be7 11. f4 c4 12. Bxc4 exf4 13. Rxf4 Nbd7 14. Qd4 Ne5 15. Re1 Nfd7 16. Bxe7 Qxe7 17. Ne4 Rf8 18. Rxf8+ Qxf8 {Erro: a avaliação do motor vai de +2,1 para +3,7. Melhor era Kxf8 (captura a torre). [%cal Re7f8,Ge8f8]} 19. Nxd6+ Kd8 20. Rxe5 Qxd6 21. Re3 Kc7 22. Bb3 a5 23. Nf3 Nf6 24. c4 b6 25. Ne5 a4 26. Bc2 a3 27. Nf7 Qc5 28. Qf4+ Kb7 29. b4 Nh5 30. Nd8+ Ka6 31. bxc5 Nxf4 32. Rxa3# 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "e4",
+    "a4"
+   ],
+   "8": [
+    "e4",
+    "h4",
+    "a4"
+   ],
+   "10": [
+    "dxe6",
+    "Bxf6"
+   ],
+   "12": [
+    "Nd2",
+    "a4"
+   ],
+   "14": [
+    "Bd3",
+    "a4"
+   ],
+   "16": [
+    "a4",
+    "f4"
+   ],
+   "18": [
+    "f4",
+    "Qd2"
+   ],
+   "20": [
+    "Qe1"
+   ],
+   "22": [
+    "Bxg6+",
+    "fxe5"
+   ],
+   "24": [
+    "Qd4",
+    "Qd2"
+   ],
+   "26": [
+    "Nf3",
+    "Qe1"
+   ],
+   "28": [
+    "Nf3",
+    "Raf1"
+   ],
+   "30": [
+    "Nf3",
+    "Ne4"
+   ],
+   "32": [
+    "Ref1"
+   ],
+   "34": [
+    "Nxd6+",
+    "Ref1",
+    "Qd2"
+   ],
+   "36": [
+    "Be2"
+   ],
+   "38": [
+    "Ne4"
+   ],
+   "40": [
+    "Re4",
+    "Re6",
+    "Re1"
+   ],
+   "42": [
+    "Be2",
+    "Nf3",
+    "Rc3"
+   ],
+   "44": [
+    "h3",
+    "Rc3+"
+   ],
+   "46": [
+    "Ne5",
+    "Ng5",
+    "h3"
+   ],
+   "48": [
+    "Ba4",
+    "h3",
+    "Bc2"
+   ],
+   "50": [
+    "Bd1",
+    "Nf7"
+   ],
+   "54": [
+    "Qe5+"
+   ],
+   "56": [
+    "Nd8+",
+    "Nd6+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "staunton-saintamant-1843",
+   "moveNo": 30,
+   "color": "w",
+   "q": "Qual lance Staunton jogou aqui?",
+   "options": [
+    "Nd8+",
+    "bxc5",
+    "Nd6+"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Staunton jogou Nd8+."
+  },
+  {
+   "type": "position",
+   "game": "staunton-saintamant-1843",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Staunton jogou aqui?",
+   "options": [
+    "b3",
+    "bxa3",
+    "Nf7"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Staunton jogou Nf7."
+  },
+  {
+   "type": "position",
+   "game": "staunton-saintamant-1843",
+   "moveNo": 11,
+   "color": "w",
+   "q": "Qual lance Staunton jogou aqui?",
+   "options": [
+    "Qe1",
+    "f4",
+    "Qd2"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Staunton jogou f4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

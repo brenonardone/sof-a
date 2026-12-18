@@ -1,0 +1,245 @@
+{
+ "id": "bogoljubow-alekhine-1922",
+ "white": "Efim Bogoljubow",
+ "black": "Alexander Alekhine",
+ "year": 1922,
+ "event": "Hastings",
+ "site": "Hastings",
+ "round": null,
+ "result": "0-1",
+ "why": "Alekhine sacrifica material e promove um peão numa combinação muito longa.",
+ "context": "Partida do torneio de Hastings de 1922.",
+ "lessons": [
+  "Um peão passado avançado pode decidir uma partida cheia de peças.",
+  "Combinações longas são feitas de lances forçados."
+ ],
+ "theme": "combinacao",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "A90",
+  "name": "Dutch Defense: Nimzo-Dutch Variation",
+  "id": "holandesa",
+  "family": "Defesa Holandesa",
+  "line": "Clássica",
+  "depth": 7
+ },
+ "masters": [
+  "alekhine"
+ ],
+ "plies": 106,
+ "key": [
+  73,
+  80,
+  87,
+  95
+ ],
+ "pgn": "1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Bb4+ 5. Bd2 Bxd2+ 6. Nxd2 Nc6 7. Ngf3 O-O 8. O-O d6 9. Qb3 Kh8 10. Qc3 e5 11. e3 a5 12. b3 Qe8 13. a3 Qh5 14. h4 Ng4 15. Ng5 Bd7 16. f3 Nf6 17. f4 e4 18. Rfd1 h6 19. Nh3 d5 20. Nf1 Ne7 21. a4 Nc6 22. Rd2 Nb4 23. Bh1 Qe8 24. Rg2 dxc4 25. bxc4 Bxa4 26. Nf2 Bd7 27. Nd2 b5 28. Nd1 Nd3 29. Rxa5 b4 30. Rxa8 bxc3 31. Rxe8 c2 32. Rxf8+ Kh7 33. Nf2 c1=Q+ 34. Nf1 Ne1 35. Rh2 Qxc4 36. Rb8 Bb5 37. Rxb5 Qxb5 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Nf3+ daria vantagem de 1,4 ao adversário. [%cal Gc4b5]} 38. g4 Nf3+ 39. Bxf3 exf3 40. gxf5 Qe2 41. d5 {Erro: a avaliação do motor vai de -1,5 para -3,4. Melhor era Nh3. [%cal Rd4d5,Gf2h3]} Kg8 42. h5 Kh7 43. e4 Nxe4 44. Nxe4 Qxe4 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 3,3 para as pretas); a alternativa Qc4 daria vantagem de 1,4 ao adversário. [%cal Ge2e4]} 45. d6 cxd6 46. f6 gxf6 47. Rd2 Qe2 48. Rxe2 fxe2 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 4,4 para as pretas); a alternativa Kg8 daria vantagem de 5,8 ao adversário. [%cal Gf3e2]} 49. Kf2 exf1=Q+ 50. Kxf1 Kg7 51. Kf2 Kf7 52. Ke3 Ke6 53. Ke4 d5+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "d5",
+    "Be7"
+   ],
+   "9": [
+    "a5",
+    "Be7"
+   ],
+   "11": [
+    "O-O",
+    "d6"
+   ],
+   "13": [
+    "d6",
+    "a5"
+   ],
+   "17": [
+    "e5",
+    "a5",
+    "Qd7"
+   ],
+   "21": [
+    "e4",
+    "Qe8"
+   ],
+   "23": [
+    "e4",
+    "Kg8"
+   ],
+   "25": [
+    "e4",
+    "Bd7",
+    "h6"
+   ],
+   "27": [
+    "e4",
+    "Qe8",
+    "Re8"
+   ],
+   "29": [
+    "h6",
+    "a4",
+    "Re8"
+   ],
+   "35": [
+    "Ne7",
+    "a4"
+   ],
+   "37": [
+    "a4",
+    "Qg6",
+    "Ne7"
+   ],
+   "39": [
+    "a4",
+    "b6"
+   ],
+   "41": [
+    "b6",
+    "Qg6"
+   ],
+   "43": [
+    "Qf7",
+    "Qg6"
+   ],
+   "45": [
+    "Rac8",
+    "Rg8",
+    "b6"
+   ],
+   "47": [
+    "c5",
+    "b6"
+   ],
+   "49": [
+    "c5"
+   ],
+   "51": [
+    "b5",
+    "Nc2"
+   ],
+   "53": [
+    "b6",
+    "Qe7"
+   ],
+   "55": [
+    "Be6",
+    "Ng4",
+    "Qe7"
+   ],
+   "57": [
+    "Qh5",
+    "Rxa5"
+   ],
+   "59": [
+    "Qxa8"
+   ],
+   "69": [
+    "Nc2",
+    "Ba4"
+   ],
+   "71": [
+    "Bc6",
+    "Qc1"
+   ],
+   "75": [
+    "Qe2",
+    "Qb1",
+    "Kg8"
+   ],
+   "79": [
+    "Qxf5",
+    "Kg8",
+    "c6"
+   ],
+   "81": [
+    "Nxd5",
+    "Qa6",
+    "Qb5"
+   ],
+   "83": [
+    "Nxd5",
+    "Qb5",
+    "Qc4"
+   ],
+   "85": [
+    "Qe1",
+    "Kg8",
+    "Qb2"
+   ],
+   "89": [
+    "Qd4+"
+   ],
+   "91": [
+    "Qd4+",
+    "Qxf4"
+   ],
+   "93": [
+    "Qxf4",
+    "f5",
+    "Qf5"
+   ],
+   "97": [
+    "exf1=N",
+    "exf1=B"
+   ],
+   "99": [
+    "d5",
+    "Kg8"
+   ],
+   "101": [
+    "d5"
+   ],
+   "103": [
+    "d5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "bogoljubow-alekhine-1922",
+   "moveNo": 37,
+   "color": "b",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "Qxb5",
+    "Nf3+",
+    "Nd7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Nf3+ daria vantagem de 1,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "bogoljubow-alekhine-1922",
+   "moveNo": 44,
+   "color": "b",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "Qc4",
+    "Qd3",
+    "Qxe4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 3,3 para as pretas); a alternativa Qc4 daria vantagem de 1,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "bogoljubow-alekhine-1922",
+   "moveNo": 48,
+   "color": "b",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "Kg8",
+    "fxe2",
+    "Kg7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 4,4 para as pretas); a alternativa Kg8 daria vantagem de 5,8 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,210 @@
+{
+ "id": "reti-alekhine-1925",
+ "white": "Richard Reti",
+ "black": "Alexander Alekhine",
+ "year": 1925,
+ "event": "Baden-Baden",
+ "site": "Baden-Baden",
+ "round": null,
+ "result": "0-1",
+ "why": "Alekhine calcula uma combinação longa, com a torre em e3 e os cavalos, que termina com ganho de material.",
+ "context": "Partida do torneio de Baden-Baden de 1925, vencido por Alekhine.",
+ "lessons": [
+  "Cavalos coordenados criam garfos e ameaças difíceis de ver.",
+  "Pressionar uma peça cravada pode desmontar a defesa."
+ ],
+ "theme": "combinacao",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "A00",
+  "name": "Hungarian Opening: Reversed Alekhine"
+ },
+ "masters": [
+  "alekhine"
+ ],
+ "plies": 84,
+ "key": [
+  52,
+  53,
+  64,
+  67,
+  79
+ ],
+ "pgn": "1. g3 e5 2. Nf3 e4 3. Nd4 d5 4. d3 exd3 5. Qxd3 Nf6 6. Bg2 Bb4+ 7. Bd2 Bxd2+ 8. Nxd2 O-O 9. c4 Na6 10. cxd5 Nb4 11. Qc4 Nbxd5 12. N2b3 c6 13. O-O Re8 14. Rfd1 Bg4 15. Rd2 Qc8 16. Nc5 Bh3 17. Bf3 Bg4 18. Bg2 Bh3 19. Bf3 Bg4 20. Bh1 h5 21. b4 a6 22. Rc1 h4 23. a4 hxg3 24. hxg3 Qc7 25. b5 axb5 26. axb5 Re3 27. Nf3 {Erro: a avaliação do motor vai de +0,5 para -1,4. Melhor era Bf3. [%cal Rd4f3,Gh1f3]} cxb5 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,4 para as pretas); a alternativa Rae8 daria igualdade. [%cal Gc6b5]} 28. Qxb5 Nc3 29. Qxb7 Qxb7 30. Nxb7 Nxe2+ 31. Kh2 Ne4 32. Rc4 Nxf2 33. Bg2 {Erro: a avaliação do motor vai de -1,7 para -3,3. Melhor era Ng5. [%cal Rh1g2,Gf3g5]} Be6 34. Rcc2 Ng4+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,9 para as pretas); a alternativa Ra7 daria só vantagem de 0,7. [%cal Gf2g4]} 35. Kh3 Ne5+ 36. Kh2 Rxf3 37. Rxe2 Ng4+ 38. Kh3 Ne3+ 39. Kh2 Nxc2 40. Bxf3 Nd4 {Lance forte. É o melhor segundo o motor (vantagem de 4,5 para as pretas); a alternativa Ra3 daria só vantagem de 0,4. [%cal Gc2d4]} 41. Rf2 Nxf3+ 42. Rxf3 Bd5 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nf6",
+    "c5"
+   ],
+   "9": [
+    "c5",
+    "Na6"
+   ],
+   "11": [
+    "c5",
+    "Bc5",
+    "Be7"
+   ],
+   "13": [
+    "Bc5",
+    "Be7"
+   ],
+   "15": [
+    "Na6",
+    "c5"
+   ],
+   "17": [
+    "c5",
+    "dxc4"
+   ],
+   "19": [
+    "c6",
+    "Nxd5"
+   ],
+   "21": [
+    "a5"
+   ],
+   "23": [
+    "Re8",
+    "a5"
+   ],
+   "25": [
+    "a5",
+    "Nb6"
+   ],
+   "27": [
+    "h5",
+    "Qb6",
+    "Qe7"
+   ],
+   "29": [
+    "Qe7",
+    "Qc7"
+   ],
+   "31": [
+    "h6",
+    "h5"
+   ],
+   "33": [
+    "Nb6",
+    "Qc7",
+    "h6"
+   ],
+   "35": [
+    "h6",
+    "h5"
+   ],
+   "37": [
+    "Nb6",
+    "Qc7",
+    "h6"
+   ],
+   "39": [
+    "Qc7",
+    "Nb6",
+    "h6"
+   ],
+   "41": [
+    "a5",
+    "Qc7",
+    "Nb6"
+   ],
+   "43": [
+    "Qc7",
+    "Nb6"
+   ],
+   "45": [
+    "Qc7",
+    "Nb6"
+   ],
+   "47": [
+    "Bh5",
+    "Nb6"
+   ],
+   "49": [
+    "Re3",
+    "cxb5"
+   ],
+   "51": [
+    "Rac8",
+    "Rad8"
+   ],
+   "57": [
+    "Nxe2+"
+   ],
+   "65": [
+    "Ne4",
+    "Ra6"
+   ],
+   "69": [
+    "Nf2+",
+    "Nh6+"
+   ],
+   "71": [
+    "Ng4+"
+   ],
+   "75": [
+    "Ne5+",
+    "Rf6"
+   ],
+   "77": [
+    "Ng4+"
+   ],
+   "81": [
+    "Ra2"
+   ],
+   "83": [
+    "Ra2+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "reti-alekhine-1925",
+   "moveNo": 27,
+   "color": "b",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "Rae8",
+    "cxb5",
+    "Rea3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,4 para as pretas); a alternativa Rae8 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "reti-alekhine-1925",
+   "moveNo": 34,
+   "color": "b",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "Ng4+",
+    "Ra7",
+    "Rb8"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,9 para as pretas); a alternativa Ra7 daria só vantagem de 0,7."
+  },
+  {
+   "type": "position",
+   "game": "reti-alekhine-1925",
+   "moveNo": 40,
+   "color": "b",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "Nd4",
+    "Ra3",
+    "Rc8"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,5 para as pretas); a alternativa Ra3 daria só vantagem de 0,4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

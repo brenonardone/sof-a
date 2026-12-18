@@ -1,0 +1,201 @@
+{
+ "id": "hou-yifan-caruana-2017-1",
+ "white": "Hou Yifan",
+ "black": "Fabiano Caruana",
+ "year": 2017,
+ "event": "4th GRENKE Chess Classic",
+ "site": "Karlsruhe GER",
+ "round": "1.2",
+ "result": "1-0",
+ "why": "Vitória de Hou Yifan com as brancas em 40 lances.",
+ "context": "Partida do evento 4th GRENKE Chess Classic, rodada 1.2, em Karlsruhe GER, 2017.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 30... Rd8, a avaliação foi de +0,9 para +2,9. Confira as ameaças antes de cada lance.",
+  "Em 35. Bg3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "mulheres",
+ "opening": {
+  "eco": "C67",
+  "name": "Ruy Lopez: Berlin Defense, Rio Gambit Accepted",
+  "id": "defesa-berlim",
+  "family": "Defesa Berlim",
+  "line": "5.Re1",
+  "depth": 13
+ },
+ "masters": [
+  "caruana",
+  "hou-yifan"
+ ],
+ "plies": 79,
+ "key": [
+  42,
+  59,
+  68,
+  70
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. Re1 Nd6 6. Nxe5 Be7 7. Bf1 O-O 8. d4 Nf5 9. Nf3 d5 10. c3 Bd6 11. Nbd2 Nce7 12. Qc2 c6 13. Bd3 g6 14. Nf1 f6 15. h3 Rf7 16. Bd2 Bd7 17. Re2 c5 18. dxc5 Bxc5 19. Bf4 Rc8 20. Rae1 g5 21. Ng3 Nxg3 22. Bxg3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,5 para as brancas); a alternativa Rxe7 daria vantagem de 1,8 ao adversário. [%cal Gf4g3]} a5 23. Qd2 a4 24. b4 axb3 25. axb3 Ng6 26. h4 gxh4 27. Nxh4 Nxh4 28. Bxh4 Qf8 29. Qf4 Bd6 30. Qd4 Rd8 {Erro: a avaliação do motor vai de +0,9 para +2,9. Melhor era Qg7. [%cal Rc8d8,Gf8g7]} 31. Re3 Bc8 32. b4 Kg7 33. Bb5 Bc7 34. Re8 Qd6 35. Bg3 {Lance forte. É o melhor segundo o motor (vantagem de 4,8 para as brancas); a alternativa Kf1 daria só vantagem de 0,9. [%cal Gh4g3]} Qb6 36. Qd3 {Lance forte. É o melhor segundo o motor (vantagem de 4,3 para as brancas); a alternativa Qh4 daria só vantagem de 1,2. [%cal Gd4d3]} Bd7 37. Bxd7 Rdxd7 38. Qf5 Bxg3 39. Qg4+ Kh6 40. Qh3+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nc3",
+    "d4"
+   ],
+   "8": [
+    "d4",
+    "Qe1"
+   ],
+   "10": [
+    "Bf1",
+    "Ba4"
+   ],
+   "12": [
+    "Ba4",
+    "Bd3"
+   ],
+   "14": [
+    "Nf3",
+    "Ng4"
+   ],
+   "16": [
+    "c3",
+    "d5"
+   ],
+   "18": [
+    "h3",
+    "a4",
+    "a3"
+   ],
+   "20": [
+    "Bd3",
+    "g3"
+   ],
+   "22": [
+    "Bd3",
+    "a4",
+    "b4"
+   ],
+   "24": [
+    "g3",
+    "b4"
+   ],
+   "26": [
+    "h3",
+    "a4"
+   ],
+   "28": [
+    "b3",
+    "c4",
+    "g3"
+   ],
+   "30": [
+    "c4",
+    "b4",
+    "a4"
+   ],
+   "32": [
+    "b4",
+    "a4"
+   ],
+   "36": [
+    "b4",
+    "Rae1",
+    "a3"
+   ],
+   "38": [
+    "a3",
+    "Qd2"
+   ],
+   "40": [
+    "Ne3",
+    "Be3"
+   ],
+   "44": [
+    "a3",
+    "Qb3"
+   ],
+   "46": [
+    "b3",
+    "h4"
+   ],
+   "50": [
+    "b4",
+    "Kh1"
+   ],
+   "56": [
+    "b4",
+    "Bc2"
+   ],
+   "58": [
+    "Qf3",
+    "Qd2"
+   ],
+   "60": [
+    "b4",
+    "Bc2"
+   ],
+   "62": [
+    "Qa4",
+    "Bc2"
+   ],
+   "64": [
+    "Bb1",
+    "Bc2",
+    "Bg3"
+   ],
+   "66": [
+    "Be8",
+    "Bxf6+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "hou-yifan-caruana-2017-1",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Yifan jogou aqui?",
+   "options": [
+    "Bxg3",
+    "Rxe7",
+    "Bxh7+"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,5 para as brancas); a alternativa Rxe7 daria vantagem de 1,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "hou-yifan-caruana-2017-1",
+   "moveNo": 35,
+   "color": "w",
+   "q": "Qual lance Yifan jogou aqui?",
+   "options": [
+    "Kf1",
+    "Bg3",
+    "Rxd8"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,8 para as brancas); a alternativa Kf1 daria só vantagem de 0,9."
+  },
+  {
+   "type": "position",
+   "game": "hou-yifan-caruana-2017-1",
+   "moveNo": 36,
+   "color": "w",
+   "q": "Qual lance Yifan jogou aqui?",
+   "options": [
+    "Qh4",
+    "Qd3",
+    "Qxb6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,3 para as brancas); a alternativa Qh4 daria só vantagem de 1,2."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

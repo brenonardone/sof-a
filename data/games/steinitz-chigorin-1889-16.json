@@ -1,0 +1,259 @@
+{
+ "id": "steinitz-chigorin-1889-16",
+ "white": "Wilhelm Steinitz",
+ "black": "Mikhail Chigorin",
+ "year": 1889,
+ "event": "World Championship 2nd",
+ "site": "Havana",
+ "round": "16",
+ "result": "1-0",
+ "why": "Vitória de Wilhelm Steinitz com as brancas em 52 lances.",
+ "context": "Partida do Campeonato Mundial de 1889 (World Championship 2nd, partida 16), em Havana.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 48... Kc3, a avaliação foi de +2,5 para +4,3. Confira as ameaças antes de cada lance.",
+  "Em 40. Rxe7+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "classica",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "A04",
+  "name": "Zukertort Opening: Dutch Variation"
+ },
+ "masters": [
+  "steinitz"
+ ],
+ "plies": 103,
+ "key": [
+  52,
+  72,
+  78,
+  95
+ ],
+ "pgn": "1. Nf3 f5 2. d4 e6 3. c4 Nf6 4. e3 Be7 5. Nc3 O-O 6. Bd3 d5 7. Bd2 c6 8. c5 Nbd7 9. Ng5 Nb8 10. f3 Qc7 11. Qc2 Nh5 12. Nh3 Bh4+ 13. Nf2 e5 14. dxe5 Qxe5 15. O-O Be7 16. Ne2 b6 17. cxb6 axb6 18. Nd4 c5 19. Nb5 Nc6 20. Bc3 Qb8 21. Rfd1 Ne5 22. Be2 Nf6 23. Nh3 Rd8 24. Bf1 Nf7 25. Nf4 d4 26. Bd2 dxe3 27. Bxe3 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa Be1 daria vantagem de 3,3 ao adversário. [%cal Gd2e3]} Rxd1 28. Rxd1 Qe5 29. Re1 Kf8 30. Bd2 Qb8 31. Qb3 Nd8 32. Qe3 Qb7 33. Bc4 Qd7 34. Bc3 Ra4 35. Bb3 Ra8 36. Nd5 Nxd5 37. Bxd5 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 2,7 para as brancas); a alternativa Bxg7+ daria vantagem de 1,2 ao adversário. [%cal Gb3d5]} Ra4 38. Bxg7+ Kxg7 39. Qxe7+ Qxe7 40. Rxe7+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,3 para as brancas); a alternativa Kf1 daria vantagem de 6,0 ao adversário. [%cal Ge1e7]} Kf6 41. Rxh7 Rb4 42. Nd6 Be6 43. Bxe6 Kxe6 44. Rh6+ Ke5 45. b3 b5 46. f4+ Kd4 47. Nxb5+ Rxb5 48. Rd6+ Kc3 {Erro: a avaliação do motor vai de +2,5 para +4,3. Melhor era Ke3. [%cal Rd4c3,Gd4e3]} 49. Rxd8 Ra5 50. Rd5 Kb4 51. Rd2 Kc3 52. Re2 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "g3",
+    "a3",
+    "Qb3"
+   ],
+   "8": [
+    "g3",
+    "Qc2",
+    "Bd3"
+   ],
+   "10": [
+    "Qc2",
+    "b3"
+   ],
+   "12": [
+    "O-O",
+    "b3",
+    "Qc2"
+   ],
+   "14": [
+    "O-O",
+    "Ne2",
+    "a3"
+   ],
+   "16": [
+    "O-O",
+    "Ne2"
+   ],
+   "18": [
+    "Nf3",
+    "f4"
+   ],
+   "20": [
+    "b4",
+    "O-O"
+   ],
+   "22": [
+    "f4",
+    "h4"
+   ],
+   "24": [
+    "Kf1"
+   ],
+   "26": [
+    "g3",
+    "O-O"
+   ],
+   "28": [
+    "Ne2",
+    "g3"
+   ],
+   "30": [
+    "Rae1",
+    "b4"
+   ],
+   "32": [
+    "g4",
+    "f4",
+    "b4"
+   ],
+   "34": [
+    "a3",
+    "a4",
+    "g4"
+   ],
+   "36": [
+    "f4",
+    "Ne2"
+   ],
+   "38": [
+    "f4",
+    "a4",
+    "Rfe1"
+   ],
+   "40": [
+    "Rfe1",
+    "a3",
+    "Rad1"
+   ],
+   "42": [
+    "Bxe5"
+   ],
+   "44": [
+    "a4",
+    "Kh1"
+   ],
+   "46": [
+    "a4",
+    "Nf4",
+    "Kh1"
+   ],
+   "48": [
+    "a4",
+    "Re1",
+    "Kh1"
+   ],
+   "50": [
+    "Qb3",
+    "Bc4"
+   ],
+   "54": [
+    "Qxd1"
+   ],
+   "56": [
+    "Bd2"
+   ],
+   "58": [
+    "Bc4",
+    "a3",
+    "a4"
+   ],
+   "60": [
+    "Qc4",
+    "Kh1",
+    "a4"
+   ],
+   "62": [
+    "Bc4",
+    "Kh1"
+   ],
+   "64": [
+    "Bc3"
+   ],
+   "66": [
+    "a3",
+    "Qe2"
+   ],
+   "68": [
+    "Qe2"
+   ],
+   "70": [
+    "Qe2",
+    "Bc4",
+    "h4"
+   ],
+   "74": [
+    "Bb3",
+    "a3",
+    "g3"
+   ],
+   "80": [
+    "Re8"
+   ],
+   "82": [
+    "Rh8",
+    "Nc7",
+    "Rh6+"
+   ],
+   "84": [
+    "Ne8+"
+   ],
+   "86": [
+    "Rh8"
+   ],
+   "88": [
+    "h4",
+    "f4+"
+   ],
+   "90": [
+    "h3"
+   ],
+   "92": [
+    "Rf6",
+    "Nxf5+",
+    "Rh5"
+   ],
+   "100": [
+    "h4",
+    "Rxf5"
+   ],
+   "102": [
+    "Rd5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "steinitz-chigorin-1889-16",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "Be1",
+    "Bxe3",
+    "g3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa Be1 daria vantagem de 3,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "steinitz-chigorin-1889-16",
+   "moveNo": 37,
+   "color": "w",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "Bxd5",
+    "Bxg7+",
+    "Qe2"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 2,7 para as brancas); a alternativa Bxg7+ daria vantagem de 1,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "steinitz-chigorin-1889-16",
+   "moveNo": 40,
+   "color": "w",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "Rxe7+",
+    "Kf1",
+    "Rd1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,3 para as brancas); a alternativa Kf1 daria vantagem de 6,0 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,269 @@
+{
+ "id": "lasker-steinitz-1894-19",
+ "white": "Emanuel Lasker",
+ "black": "Wilhelm Steinitz",
+ "year": 1894,
+ "event": "World Championship 5th",
+ "site": "USA/CAN",
+ "round": "19",
+ "result": "1-0",
+ "why": "Vitória de Emanuel Lasker com as brancas em 52 lances.",
+ "context": "Partida do Campeonato Mundial de 1894 (World Championship 5th, partida 19), em USA/CAN.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 27... Ke7, a avaliação foi de +1,7 para +3,8. Confira as ameaças antes de cada lance.",
+  "Em 28. Bf5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "D37",
+  "name": "Queen's Gambit Declined: Three Knights Variation",
+  "id": "gambito-da-dama-recusado",
+  "family": "Gambito da Dama Recusado",
+  "line": "5.Bf4",
+  "depth": 8
+ },
+ "masters": [
+  "lasker",
+  "steinitz"
+ ],
+ "plies": 103,
+ "key": [
+  53,
+  54,
+  80
+ ],
+ "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 Be7 5. e3 O-O 6. Bd3 c5 7. dxc5 dxc4 8. Bxc4 Qxd1+ 9. Kxd1 Nc6 10. a3 Bxc5 11. b4 Rd8+ 12. Ke2 Bf8 13. Bb2 Bd7 14. Rhd1 Rac8 15. Bb3 Ne7 16. Nd4 Ng6 17. Rd2 e5 18. Nf3 Bg4 19. Rxd8 Rxd8 20. h3 Bxf3+ 21. gxf3 Be7 22. Rc1 Kf8 23. Na4 b6 24. Nc3 Bd6 25. Rd1 Ne8 26. Nb5 Rd7 27. Bc2 Ke7 {Erro: a avaliação do motor vai de +1,7 para +3,8. Melhor era a6. [%cal Rf8e7,Ga7a6]} 28. Bf5 {Lance forte. É o melhor segundo o motor (vantagem de 3,8 para as brancas); a alternativa f4 daria só vantagem de 1,9. [%cal Gc2f5]} a6 29. Bxd7 Kxd7 30. Nc3 f5 31. b5 axb5 32. Nxb5 Ke6 33. Bc3 Ne7 34. Nxd6 Nxd6 35. Bb4 Nd5 36. Rc1 Nf7 37. Bd2 Nd6 38. Kd3 Kd7 39. e4 Nf6 40. Be3 fxe4+ 41. fxe4 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 4,1 para as brancas); a alternativa Kd2 daria só vantagem de 2,5. [%cal Gf3e4]} b5 42. f3 Nc4 43. Rc3 Ne8 44. Bc1 Ncd6 45. Rc5 Nc7 46. Rxe5 Ne6 47. Rh5 h6 48. Re5 g5 49. h4 gxh4 50. Rh5 Kc6 51. Rxh6 Nc5+ 52. Kc2 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "cxd5",
+    "Bg5"
+   ],
+   "8": [
+    "Bf4",
+    "Bg5",
+    "a3"
+   ],
+   "10": [
+    "a3",
+    "cxd5",
+    "b3"
+   ],
+   "12": [
+    "cxd5",
+    "O-O",
+    "a3"
+   ],
+   "14": [
+    "Be2",
+    "Bf1"
+   ],
+   "16": [
+    "Nxd1"
+   ],
+   "18": [
+    "Ke2",
+    "Na4"
+   ],
+   "20": [
+    "Ke2",
+    "Ke1"
+   ],
+   "22": [
+    "Ke1",
+    "Bd2"
+   ],
+   "24": [
+    "Rd1",
+    "h4"
+   ],
+   "26": [
+    "Rac1",
+    "Rad1"
+   ],
+   "28": [
+    "Bd3",
+    "Bb5"
+   ],
+   "30": [
+    "Rac1",
+    "Ne5",
+    "Ke1"
+   ],
+   "32": [
+    "Rac1",
+    "Nf3"
+   ],
+   "34": [
+    "Nc2"
+   ],
+   "36": [
+    "Ke1",
+    "h3"
+   ],
+   "38": [
+    "Kf1",
+    "Ke1"
+   ],
+   "42": [
+    "Bc2",
+    "Bc4"
+   ],
+   "44": [
+    "Nb5",
+    "Rg1"
+   ],
+   "46": [
+    "Bc2",
+    "Rc7"
+   ],
+   "48": [
+    "Nb5",
+    "Ba1"
+   ],
+   "50": [
+    "Bc4",
+    "a4"
+   ],
+   "52": [
+    "a4",
+    "Rc1"
+   ],
+   "58": [
+    "Nxd6",
+    "f4"
+   ],
+   "60": [
+    "Nb1",
+    "Kf1"
+   ],
+   "64": [
+    "Rc1",
+    "a4",
+    "Ba1"
+   ],
+   "66": [
+    "Bb2",
+    "a4",
+    "Ba1"
+   ],
+   "68": [
+    "Rc1",
+    "a4"
+   ],
+   "70": [
+    "Rb1",
+    "Rg1"
+   ],
+   "72": [
+    "Bf8",
+    "h4"
+   ],
+   "74": [
+    "h4",
+    "Bb4",
+    "Rc6"
+   ],
+   "76": [
+    "Bb4",
+    "Bc3",
+    "Ke2"
+   ],
+   "78": [
+    "exf5"
+   ],
+   "82": [
+    "Rc5",
+    "f4"
+   ],
+   "84": [
+    "Rb1",
+    "Bd2"
+   ],
+   "86": [
+    "Kc2",
+    "h4"
+   ],
+   "90": [
+    "Bd2"
+   ],
+   "92": [
+    "h4",
+    "Kc3",
+    "Rd5"
+   ],
+   "94": [
+    "Rd5",
+    "Be3",
+    "Ke2"
+   ],
+   "96": [
+    "Be3",
+    "Rd5",
+    "Ke2"
+   ],
+   "98": [
+    "Be3",
+    "Rd5"
+   ],
+   "100": [
+    "Rxh4",
+    "Be3"
+   ],
+   "102": [
+    "Kc3",
+    "Ke2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "lasker-steinitz-1894-19",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "f4",
+    "Bf5",
+    "Bd3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,8 para as brancas); a alternativa f4 daria só vantagem de 1,9."
+  },
+  {
+   "type": "position",
+   "game": "lasker-steinitz-1894-19",
+   "moveNo": 41,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Kd2",
+    "Kc2",
+    "fxe4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 4,1 para as brancas); a alternativa Kd2 daria só vantagem de 2,5."
+  },
+  {
+   "type": "position",
+   "game": "lasker-steinitz-1894-19",
+   "moveNo": 29,
+   "color": "w",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Bxd7",
+    "Nc3",
+    "f4"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Lasker jogou Bxd7."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

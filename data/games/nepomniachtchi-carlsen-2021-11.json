@@ -1,0 +1,215 @@
+{
+ "id": "nepomniachtchi-carlsen-2021-11",
+ "white": "I. Nepomniachtchi",
+ "black": "Magnus Carlsen",
+ "year": 2021,
+ "event": "WCh 2021",
+ "site": "Dubai UAE",
+ "round": "11",
+ "result": "0-1",
+ "why": "Vitória de Magnus Carlsen com as pretas em 49 lances.",
+ "context": "Partida do Campeonato Mundial de 2021 (WCh 2021, partida 11), em Dubai UAE.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 23. g3, a avaliação foi de -0,0 para -2,6. Confira as ameaças antes de cada lance.",
+  "Em 32... Nxe1+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "C54",
+  "name": "Italian Game: Classical Variation, Giuoco Pianissimo",
+  "id": "italiana",
+  "family": "Abertura Italiana",
+  "line": "Giuoco Pianissimo",
+  "depth": 11
+ },
+ "masters": [
+  "carlsen"
+ ],
+ "plies": 98,
+ "key": [
+  44,
+  45,
+  63,
+  89
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. c3 d6 6. O-O a5 7. Re1 Ba7 8. Na3 h6 9. Nc2 O-O 10. Be3 Bxe3 11. Nxe3 Re8 12. a4 Be6 13. Bxe6 Rxe6 14. Qb3 b6 15. Rad1 Ne7 16. h3 Qd7 17. Nh2 Rd8 18. Nhg4 Nxg4 19. hxg4 d5 20. d4 exd4 21. exd5 Re4 22. Qc2 Rf4 23. g3 {Erro: a avaliação do motor vai de -0,0 para -2,6. Melhor era Rxd4 (captura o peão). [%cal Rg2g3,Gd1d4]} dxe3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 2,6 para as pretas); a alternativa Ng6 daria vantagem de 1,5 ao adversário. [%cal Gd4e3]} 24. gxf4 Qxg4+ 25. Kf1 Qh3+ 26. Kg1 Nf5 27. d6 Nh4 28. fxe3 Qg3+ 29. Kf1 Nf3 30. Qf2 Qh3+ 31. Qg2 Qxg2+ 32. Kxg2 Nxe1+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,9 para as pretas); a alternativa Nh4+ daria vantagem de 5,1 ao adversário. [%cal Gf3e1]} 33. Rxe1 Rxd6 34. Kf3 Rd2 35. Rb1 g6 36. b4 axb4 37. Rxb4 Ra2 38. Ke4 h5 39. Kd5 Rc2 40. Rb3 h4 41. Kc6 h3 42. Kxc7 h2 43. Rb1 Rxc3+ 44. Kxb6 Rb3+ 45. Rxb3 h1=Q {Lance forte — promoção. É o melhor segundo o motor (vantagem de 3,6 para as pretas); a alternativa g5 daria vantagem de 2,5 ao adversário. [%cal Gh2h1]} 46. a5 Qe4 47. Ka7 Qe7+ 48. Ka8 Kg7 49. Rb6 Qc5 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Be7",
+    "d5"
+   ],
+   "9": [
+    "O-O",
+    "Bb6"
+   ],
+   "11": [
+    "a6",
+    "O-O",
+    "Bb6"
+   ],
+   "13": [
+    "h6",
+    "O-O"
+   ],
+   "15": [
+    "O-O",
+    "Bg4"
+   ],
+   "17": [
+    "Be6",
+    "a4"
+   ],
+   "19": [
+    "Be6",
+    "Ne7"
+   ],
+   "21": [
+    "a4",
+    "Be6",
+    "Ne7"
+   ],
+   "23": [
+    "Ne7",
+    "Rf8"
+   ],
+   "25": [
+    "fxe6"
+   ],
+   "27": [
+    "Ne7",
+    "Qc8"
+   ],
+   "29": [
+    "Qd7",
+    "Re8"
+   ],
+   "31": [
+    "Ng6",
+    "c5"
+   ],
+   "33": [
+    "d5",
+    "Ng6"
+   ],
+   "35": [
+    "Nh5",
+    "Ng6"
+   ],
+   "37": [
+    "Rb8",
+    "Ng6"
+   ],
+   "39": [
+    "dxe4"
+   ],
+   "51": [
+    "exf2+",
+    "Qg4+"
+   ],
+   "53": [
+    "cxd6",
+    "Qg4+",
+    "Rxd6"
+   ],
+   "55": [
+    "Qg4+",
+    "cxd6"
+   ],
+   "57": [
+    "Qh3+"
+   ],
+   "67": [
+    "g6",
+    "Kf8"
+   ],
+   "69": [
+    "Kf8",
+    "h5"
+   ],
+   "73": [
+    "Rd6",
+    "Rd5"
+   ],
+   "77": [
+    "h4",
+    "Kg7"
+   ],
+   "79": [
+    "Ra2",
+    "Kg7"
+   ],
+   "81": [
+    "f6"
+   ],
+   "83": [
+    "f6"
+   ],
+   "85": [
+    "f6",
+    "Rb2"
+   ],
+   "91": [
+    "Qa8",
+    "Qd5"
+   ],
+   "95": [
+    "Qe6",
+    "Qd6"
+   ],
+   "97": [
+    "Qxe3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "nepomniachtchi-carlsen-2021-11",
+   "moveNo": 23,
+   "color": "b",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "dxe3",
+    "Ng6",
+    "h5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 2,6 para as pretas); a alternativa Ng6 daria vantagem de 1,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "nepomniachtchi-carlsen-2021-11",
+   "moveNo": 32,
+   "color": "b",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "Nh4+",
+    "Nxe1+",
+    "Rxd6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,9 para as pretas); a alternativa Nh4+ daria vantagem de 5,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "nepomniachtchi-carlsen-2021-11",
+   "moveNo": 45,
+   "color": "b",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "g5",
+    "h1=R",
+    "h1=Q"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — promoção. É o melhor segundo o motor (vantagem de 3,6 para as pretas); a alternativa g5 daria vantagem de 2,5 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

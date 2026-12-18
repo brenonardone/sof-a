@@ -1,0 +1,144 @@
+{
+ "id": "hou-yifan-giri-2014-1",
+ "white": "Hou Yifan",
+ "black": "A. Giri",
+ "year": 2014,
+ "event": "Hans Suri Mem 2014",
+ "site": "Biel SUI",
+ "round": "1.3",
+ "result": "1-0",
+ "why": "Vitória de Hou Yifan com as brancas em 28 lances.",
+ "context": "Partida do evento Hans Suri Mem 2014, rodada 1.3, em Biel SUI, 2014.",
+ "lessons": [
+  "Em 22. Nb5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "mulheres",
+ "opening": {
+  "eco": "B51",
+  "name": "Sicilian Defense: Moscow Variation",
+  "id": "siciliana-moscou",
+  "family": "Siciliana Moscou (3.Bb5+)",
+  "line": "3...Nd7",
+  "depth": 7
+ },
+ "masters": [
+  "hou-yifan"
+ ],
+ "plies": 55,
+ "key": [
+  38,
+  40,
+  42
+ ],
+ "pgn": "1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. d4 cxd4 5. Qxd4 a6 6. Be2 Ngf6 7. O-O e5 8. Qe3 d5 9. exd5 Bc5 10. Qd2 O-O 11. c4 e4 12. Nd4 Ne5 13. b4 Ba7 14. Nc3 Bg4 15. c5 a5 16. a3 Nxd5 17. Nxe4 Bb8 18. f3 Nf4 19. Nd6 Bxd6 20. cxd6 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Rd1 daria só vantagem de 0,3. [%cal Gc5d6]} Nxe2+ 21. Qxe2 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 2,6 para as brancas); a alternativa Nxe2 daria só vantagem de 0,4. [%cal Gd2e2]} Qxd6 22. Nb5 {Lance forte. É o melhor segundo o motor (vantagem de 2,7 para as brancas); a alternativa Bb2 daria só vantagem de 0,4. [%cal Gd4b5]} Qf6 23. fxg4 Nf3+ 24. Qxf3 Qxa1 25. Be3 Qf6 26. Qxf6 gxf6 27. Nc7 Rac8 28. Nd5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "c4",
+    "Ba4",
+    "Nc3"
+   ],
+   "8": [
+    "O-O",
+    "Nxd4"
+   ],
+   "10": [
+    "Bxd7+",
+    "Bc4"
+   ],
+   "12": [
+    "c4",
+    "Qe3"
+   ],
+   "14": [
+    "Qa4"
+   ],
+   "18": [
+    "Qg5",
+    "Qb3"
+   ],
+   "20": [
+    "b4",
+    "a4"
+   ],
+   "22": [
+    "Ne1"
+   ],
+   "24": [
+    "Nb3",
+    "h3"
+   ],
+   "30": [
+    "Bxg4"
+   ],
+   "32": [
+    "Bxg4"
+   ],
+   "34": [
+    "Rd1",
+    "Bxg4"
+   ],
+   "36": [
+    "Bb2",
+    "Bb5"
+   ],
+   "44": [
+    "Bb2"
+   ],
+   "48": [
+    "Qf4",
+    "Bf4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "hou-yifan-giri-2014-1",
+   "moveNo": 20,
+   "color": "w",
+   "q": "Qual lance Yifan jogou aqui?",
+   "options": [
+    "Rd1",
+    "cxd6",
+    "Bb5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Rd1 daria só vantagem de 0,3."
+  },
+  {
+   "type": "position",
+   "game": "hou-yifan-giri-2014-1",
+   "moveNo": 21,
+   "color": "w",
+   "q": "Qual lance Yifan jogou aqui?",
+   "options": [
+    "Nxe2",
+    "Kh1",
+    "Qxe2"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 2,6 para as brancas); a alternativa Nxe2 daria só vantagem de 0,4."
+  },
+  {
+   "type": "position",
+   "game": "hou-yifan-giri-2014-1",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Yifan jogou aqui?",
+   "options": [
+    "Bb2",
+    "Rd1",
+    "Nb5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,7 para as brancas); a alternativa Bb2 daria só vantagem de 0,4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

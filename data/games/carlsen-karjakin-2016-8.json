@@ -1,0 +1,258 @@
+{
+ "id": "carlsen-karjakin-2016-8",
+ "white": "Magnus Carlsen",
+ "black": "Sergey Karjakin",
+ "year": 2016,
+ "event": "WCh 2016",
+ "site": "New York USA",
+ "round": "8",
+ "result": "0-1",
+ "why": "Vitória de Sergey Karjakin com as pretas em 52 lances.",
+ "context": "Partida do Campeonato Mundial de 2016 (WCh 2016, partida 8), em New York USA.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 52. h4, a avaliação foi de -1,3 para -3,8. Confira as ameaças antes de cada lance.",
+  "Em 47... Qxe7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "atual",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "D05",
+  "name": "Rubinstein Opening",
+  "id": "colle",
+  "family": "Sistema Colle",
+  "line": "Colle-Zukertort",
+  "depth": 9
+ },
+ "masters": [
+  "carlsen"
+ ],
+ "plies": 104,
+ "key": [
+  69,
+  93,
+  102,
+  103
+ ],
+ "pgn": "1. d4 Nf6 2. Nf3 d5 3. e3 e6 4. Bd3 c5 5. b3 Be7 6. O-O O-O 7. Bb2 b6 8. dxc5 Bxc5 9. Nbd2 Bb7 10. Qe2 Nbd7 11. c4 dxc4 12. Nxc4 Qe7 13. a3 a5 14. Nd4 Rfd8 15. Rfd1 Rac8 16. Rac1 Nf8 17. Qe1 Ng6 18. Bf1 Ng4 19. Nb5 Bc6 20. a4 Bd5 21. Bd4 Bxc4 22. Rxc4 Bxd4 23. Rdxd4 Rxc4 24. bxc4 Nf6 25. Qd2 Rb8 26. g3 Ne5 27. Bg2 h6 28. f4 Ned7 29. Na7 Qa3 30. Nc6 Rf8 31. h3 Nc5 32. Kh2 Nxa4 33. Rd8 g6 34. Qd4 Kg7 35. c5 Rxd8 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,8 para as pretas); a alternativa Qxc5 daria igualdade. [%cal Gf8d8]} 36. Nxd8 Nxc5 37. Qd6 Qd3 38. Nxe6+ fxe6 39. Qe7+ Kg8 40. Qxf6 a4 41. e4 Qd7 42. Qxg6+ Qg7 43. Qe8+ Qf8 44. Qc6 Qd8 45. f5 a3 46. fxe6 Kg7 47. e7 Qxe7 {Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Qb8 daria vantagem de 5,4 ao adversário. [%cal Gd8e7]} 48. Qxb6 Nd3 49. Qa5 Qc5 50. Qa6 Ne5 51. Qe6 h5 52. h4 {Erro: a avaliação do motor vai de -1,3 para -3,8. Melhor era Qa6. [%cal Rh3h4,Ge6a6]} a2 {Lance forte. É o melhor segundo o motor (vantagem de 3,8 para as pretas); a alternativa Qc7 daria só vantagem de 0,4. [%cal Ga3a2]} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Be7",
+    "Bd6"
+   ],
+   "9": [
+    "b6",
+    "Nc6"
+   ],
+   "11": [
+    "b6",
+    "Nc6"
+   ],
+   "13": [
+    "Nc6",
+    "cxd4"
+   ],
+   "15": [
+    "bxc5"
+   ],
+   "17": [
+    "Nbd7",
+    "Qe7"
+   ],
+   "19": [
+    "Qe7",
+    "h6"
+   ],
+   "21": [
+    "Qe7",
+    "Rc8"
+   ],
+   "23": [
+    "Rc8",
+    "Rb8"
+   ],
+   "25": [
+    "Bd6",
+    "Rfd8"
+   ],
+   "27": [
+    "Bxd4",
+    "Rac8"
+   ],
+   "29": [
+    "Nd5",
+    "Nf8"
+   ],
+   "31": [
+    "Bxd4",
+    "Nd5"
+   ],
+   "33": [
+    "Ne4",
+    "Bd5"
+   ],
+   "35": [
+    "Nh4",
+    "h6",
+    "Ne4"
+   ],
+   "37": [
+    "Qg5",
+    "Nf4"
+   ],
+   "39": [
+    "Nf6",
+    "Rxd1",
+    "Nh4"
+   ],
+   "41": [
+    "Bxd4"
+   ],
+   "43": [
+    "Bb4",
+    "h5"
+   ],
+   "45": [
+    "Nf6",
+    "Rxd4"
+   ],
+   "47": [
+    "N6e5",
+    "N4e5"
+   ],
+   "49": [
+    "Rc8",
+    "Rf8"
+   ],
+   "51": [
+    "h6",
+    "h5"
+   ],
+   "53": [
+    "h5",
+    "g6"
+   ],
+   "55": [
+    "Ng6"
+   ],
+   "57": [
+    "Rf8",
+    "Qc5"
+   ],
+   "59": [
+    "Rc8",
+    "Re8"
+   ],
+   "63": [
+    "Qxa4",
+    "g6"
+   ],
+   "65": [
+    "h5",
+    "Qc5"
+   ],
+   "67": [
+    "Rxd8",
+    "Qc3"
+   ],
+   "73": [
+    "Qa4",
+    "Qa2"
+   ],
+   "75": [
+    "Kh7"
+   ],
+   "77": [
+    "Kh8"
+   ],
+   "79": [
+    "g5",
+    "Qf5"
+   ],
+   "81": [
+    "a3",
+    "h5"
+   ],
+   "83": [
+    "Kf8",
+    "Kh8"
+   ],
+   "85": [
+    "Kh7"
+   ],
+   "87": [
+    "a3",
+    "Qb8"
+   ],
+   "89": [
+    "Kh7",
+    "Kg7"
+   ],
+   "91": [
+    "Kh7",
+    "a2"
+   ],
+   "95": [
+    "Nd7",
+    "Nxe4"
+   ],
+   "97": [
+    "h5",
+    "Ne5"
+   ],
+   "99": [
+    "Ne1",
+    "Qc3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "carlsen-karjakin-2016-8",
+   "moveNo": 35,
+   "color": "b",
+   "q": "Qual lance Karjakin jogou aqui?",
+   "options": [
+    "Qxc5",
+    "Rxd8",
+    "Qc3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,8 para as pretas); a alternativa Qxc5 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "carlsen-karjakin-2016-8",
+   "moveNo": 47,
+   "color": "b",
+   "q": "Qual lance Karjakin jogou aqui?",
+   "options": [
+    "Qxe7",
+    "Qb8",
+    "Qg8"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Qb8 daria vantagem de 5,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "carlsen-karjakin-2016-8",
+   "moveNo": 52,
+   "color": "b",
+   "q": "Qual lance Karjakin jogou aqui?",
+   "options": [
+    "Qc7",
+    "Nf7",
+    "a2"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,8 para as pretas); a alternativa Qc7 daria só vantagem de 0,4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

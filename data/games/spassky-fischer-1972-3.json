@@ -1,0 +1,218 @@
+{
+ "id": "spassky-fischer-1972-3",
+ "white": "Boris Spassky",
+ "black": "Bobby Fischer",
+ "year": 1972,
+ "event": "World Championship 28th",
+ "site": "Reykjavik",
+ "round": "3",
+ "result": "0-1",
+ "why": "Fischer aceita peões dobrados com 11...Nh5 para ganhar atividade e vence.",
+ "context": "Terceira partida do match pelo título mundial de 1972, em Reykjavik. Foi a primeira vitória de Fischer sobre Spassky.",
+ "lessons": [
+  "Estrutura de peões ruim pode valer a pena se as peças ganham atividade.",
+  "Lances anti-intuitivos funcionam quando bem calculados."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "A77",
+  "name": "Benoni Defense: Classical Variation, Czerniak Defense, Tal Line",
+  "id": "benoni",
+  "family": "Defesa Benoni Moderna",
+  "line": "Fianqueto",
+  "depth": 12
+ },
+ "masters": [
+  "fischer",
+  "spassky"
+ ],
+ "plies": 82,
+ "key": [
+  23,
+  65,
+  67,
+  80
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 c5 4. d5 exd5 5. cxd5 d6 6. Nc3 g6 7. Nd2 Nbd7 8. e4 Bg7 9. Be2 O-O 10. O-O Re8 11. Qc2 Nh5 12. Bxh5 gxh5 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,9 ao adversário); a alternativa Bxc3 daria vantagem de 3,3 ao adversário. [%cal Gg6h5]} 13. Nc4 Ne5 14. Ne3 Qh4 15. Bd2 Ng4 16. Nxg4 hxg4 17. Bf4 Qf6 18. g3 Bd7 19. a4 b6 20. Rfe1 a6 21. Re2 b5 22. Rae1 Qg6 23. b3 Re7 24. Qd3 Rb8 25. axb5 axb5 26. b4 c4 27. Qd2 Rbe8 28. Re3 h5 29. R3e2 Kh7 30. Re3 Kg8 31. R3e2 Bxc3 32. Qxc3 Rxe4 33. Rxe4 Rxe4 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,2 para as pretas); a alternativa Qxe4 daria vantagem de 4,5 ao adversário. [%cal Ge8e4]} 34. Rxe4 Qxe4 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,8 para as pretas); a alternativa h4 daria vantagem de 4,7 ao adversário. [%cal Gg6e4]} 35. Bh6 Qg6 36. Bc1 Qb1 37. Kf1 Bf5 38. Ke2 Qe4+ 39. Qe3 Qc2+ 40. Qd2 Qb3 41. Qd4 {Erro: a avaliação do motor vai de -1,9 para -3,9. Melhor era Ke1. [%cal Rd2d4,Ge2e1]} Bd3+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "b5",
+    "d6",
+    "a6"
+   ],
+   "9": [
+    "g6",
+    "a6"
+   ],
+   "11": [
+    "a6",
+    "Nbd7"
+   ],
+   "13": [
+    "Bg7",
+    "a6"
+   ],
+   "15": [
+    "a6",
+    "Qe7"
+   ],
+   "17": [
+    "a6",
+    "Rb8"
+   ],
+   "19": [
+    "Ne8",
+    "a6",
+    "Rb8"
+   ],
+   "21": [
+    "Ne5",
+    "a6",
+    "b6"
+   ],
+   "25": [
+    "Nb6"
+   ],
+   "27": [
+    "Ng4",
+    "Bd7",
+    "a6"
+   ],
+   "29": [
+    "Bd7",
+    "b5"
+   ],
+   "31": [
+    "Bxg4",
+    "Qxg4"
+   ],
+   "33": [
+    "Qe7",
+    "Qd8"
+   ],
+   "35": [
+    "a6"
+   ],
+   "37": [
+    "h5",
+    "Qg6"
+   ],
+   "39": [
+    "h6",
+    "Re7"
+   ],
+   "41": [
+    "Qg6",
+    "h5"
+   ],
+   "45": [
+    "Rac8",
+    "h6",
+    "Bd4"
+   ],
+   "47": [
+    "Rae8",
+    "bxa4"
+   ],
+   "49": [
+    "Bxb5"
+   ],
+   "51": [
+    "Bd4",
+    "Rc8"
+   ],
+   "53": [
+    "h6",
+    "Ra8"
+   ],
+   "55": [
+    "Bxc3",
+    "h6"
+   ],
+   "57": [
+    "Bxc3",
+    "Bf6",
+    "Bh8"
+   ],
+   "59": [
+    "Bh8",
+    "Bf6"
+   ],
+   "61": [
+    "Bh8",
+    "Kh7"
+   ],
+   "69": [
+    "Qb1+",
+    "Qe5"
+   ],
+   "71": [
+    "f6"
+   ],
+   "73": [
+    "f6",
+    "Kf8"
+   ],
+   "75": [
+    "f6"
+   ],
+   "77": [
+    "Qb1"
+   ],
+   "79": [
+    "Qe4+",
+    "Qb1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "spassky-fischer-1972-3",
+   "moveNo": 12,
+   "color": "b",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Bxc3",
+    "a6",
+    "gxh5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,9 ao adversário); a alternativa Bxc3 daria vantagem de 3,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "spassky-fischer-1972-3",
+   "moveNo": 33,
+   "color": "b",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Rxe4",
+    "Qxe4",
+    "f6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,2 para as pretas); a alternativa Qxe4 daria vantagem de 4,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "spassky-fischer-1972-3",
+   "moveNo": 34,
+   "color": "b",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Qxe4",
+    "h4",
+    "Qf5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,8 para as pretas); a alternativa h4 daria vantagem de 4,7 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

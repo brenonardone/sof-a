@@ -1,0 +1,161 @@
+{
+ "id": "pillsbury-lasker-1896",
+ "white": "Harry Nelson Pillsbury",
+ "black": "Emanuel Lasker",
+ "year": 1895,
+ "event": "St Petersburg9596",
+ "site": "St Petersburg",
+ "round": "4",
+ "result": "0-1",
+ "why": "Lasker entrega material e expõe o rei branco num ataque direto.",
+ "context": "Partida do torneio de São Petersburgo de 1895/96, com Lasker, Steinitz, Pillsbury e Chigorin.",
+ "lessons": [
+  "A troca de uma torre por uma peça menor vale se abrir o rei adversário.",
+  "Defender bem é ganhar tempo para o contra-ataque."
+ ],
+ "theme": "ataque",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "D50",
+  "name": "Queen's Gambit Declined: Pseudo-Tarrasch Variation, Primitive Pillsbury Variation",
+  "id": "semi-tarrasch",
+  "family": "Defesa Semi-Tarrasch",
+  "line": "5.Bg5",
+  "depth": 10
+ },
+ "masters": [
+  "lasker"
+ ],
+ "plies": 64,
+ "key": [
+  25,
+  39,
+  41,
+  46,
+  54
+ ],
+ "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5 5. Bg5 cxd4 6. Qxd4 Nc6 7. Qh4 Be7 8. O-O-O Qa5 9. e3 Bd7 10. Kb1 h6 11. cxd5 exd5 12. Nd4 O-O 13. Bxf6 Bxf6 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,7 para as pretas); a alternativa gxf6 daria vantagem de 2,8 ao adversário. [%cal Ge7f6]} 14. Qh5 Nxd4 15. exd4 Be6 16. f4 Rac8 17. f5 Rxc3 18. fxe6 Ra3 19. exf7+ Rxf7 20. bxa3 Qb6+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,3 para as pretas); a alternativa Bg5 daria vantagem de 3,1 ao adversário. [%cal Ga5b6]} 21. Bb5 Qxb5+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as pretas); a alternativa Bg5 daria vantagem de 2,0 ao adversário. [%cal Gb6b5]} 22. Ka1 Rc7 23. Rd2 Rc4 24. Rhd1 {Erro: a avaliação do motor vai de 0,0 para -1,9. Melhor era Re1. [%cal Rh1d1,Gh1e1]} Rc3 25. Qf5 Qc4 26. Kb2 Rxa3 27. Qe6+ Kh7 28. Kxa3 {Erro: a avaliação do motor vai de 0,0 para mate para as pretas. Melhor era Qf5+ (xeque, que tira a escolha do adversário). [%cal Rb2a3,Ge6f5]} Qc3+ 29. Ka4 b5+ 30. Kxb5 Qc4+ 31. Ka5 Bd8+ 32. Qb6 Bxb6# 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Bb4",
+    "c6"
+   ],
+   "9": [
+    "dxc4",
+    "Nc6"
+   ],
+   "11": [
+    "Be7"
+   ],
+   "15": [
+    "O-O",
+    "h6"
+   ],
+   "17": [
+    "h6",
+    "a6"
+   ],
+   "19": [
+    "Rc8"
+   ],
+   "23": [
+    "Nxd4",
+    "Rc8"
+   ],
+   "27": [
+    "Be6",
+    "Rfd8"
+   ],
+   "29": [
+    "Rad8",
+    "Bc6"
+   ],
+   "31": [
+    "Rfd8",
+    "Rad8"
+   ],
+   "33": [
+    "Bd7",
+    "g6"
+   ],
+   "43": [
+    "Qc4",
+    "Qc5",
+    "Re7"
+   ],
+   "45": [
+    "Rc2",
+    "Qa5"
+   ],
+   "47": [
+    "Qc6",
+    "Kh8",
+    "a5"
+   ],
+   "49": [
+    "Rc4",
+    "Kh8",
+    "Qc6"
+   ],
+   "53": [
+    "Kh8",
+    "Kf8"
+   ],
+   "57": [
+    "Qc4+"
+   ],
+   "63": [
+    "axb6#"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "pillsbury-lasker-1896",
+   "moveNo": 13,
+   "color": "b",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "gxf6",
+    "Bxf6",
+    "Nxd4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,7 para as pretas); a alternativa gxf6 daria vantagem de 2,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "pillsbury-lasker-1896",
+   "moveNo": 20,
+   "color": "b",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Bg5",
+    "Bd8",
+    "Qb6+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,3 para as pretas); a alternativa Bg5 daria vantagem de 3,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "pillsbury-lasker-1896",
+   "moveNo": 21,
+   "color": "b",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Bg5",
+    "Qxb5+",
+    "a6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as pretas); a alternativa Bg5 daria vantagem de 2,0 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

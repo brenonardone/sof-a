@@ -1,0 +1,191 @@
+{
+ "id": "mecking-kortschnoj-1974-12",
+ "white": "Henrique Mecking (Mequinho)",
+ "black": "Viktor Korchnoi",
+ "year": 1974,
+ "event": "Candidats qf4",
+ "site": "Augusta",
+ "round": "12",
+ "result": "1-0",
+ "why": "Vitória de Henrique Mecking (Mequinho) com as brancas em 41 lances.",
+ "context": "Partida do evento Candidats qf4, rodada 12, em Augusta, 1974.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 37... Rf1, a avaliação foi de +2,4 para +4,2. Confira as ameaças antes de cada lance.",
+  "Em 18. Qxg4+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "brasileiros",
+ "opening": {
+  "eco": "C69",
+  "name": "Ruy Lopez: Exchange Variation, Bronstein Variation",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Variante das Trocas",
+  "depth": 9
+ },
+ "masters": [
+  "mequinho"
+ ],
+ "plies": 82,
+ "key": [
+  34,
+  36,
+  44,
+  73
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Qd6 6. d3 f6 7. Be3 Bg4 8. Nbd2 O-O-O 9. Rb1 Ne7 10. b4 g5 11. a4 Ng6 12. b5 cxb5 13. axb5 axb5 14. Rxb5 Qc6 15. Rb2 Bc5 16. Nb3 Bb4 17. Nfd4 exd4 18. Qxg4+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa Nxd4 daria vantagem de 3,5 ao adversário. [%cal Gd1g4]} Qd7 19. Qxd7+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa Qe2 daria vantagem de 1,0 ao adversário. [%cal Gg4d7]} Rxd7 20. Nxd4 Bc3 21. Ra2 Rxd4 22. Ra3 Rb4 23. Rxc3 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 2,2 para as brancas); a alternativa Bc5 daria vantagem de 0,4 ao adversário. [%cal Ga3c3]} Re8 24. f3 Kd7 25. Ra1 Rb5 26. Kf2 Kd6 27. Raa3 h5 28. Ra4 c6 29. Rca3 g4 30. Ra5 Ree5 31. Rxb5 Rxb5 32. fxg4 hxg4 33. Kg3 Rb1 34. Bd4 Rc1 35. Rc3 b5 36. Bxf6 b4 37. Rb3 Rf1 {Erro: a avaliação do motor vai de +2,4 para +4,2. Melhor era c5. [%cal Rc1f1,Gc6c5]} 38. Bg5 c5 39. c3 bxc3 40. Rxc3 Rd1 41. Be3 c4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Ba4",
+    "Bc4"
+   ],
+   "8": [
+    "d3",
+    "Nc3"
+   ],
+   "10": [
+    "Na3",
+    "Re1",
+    "c3"
+   ],
+   "12": [
+    "d4",
+    "Nbd2"
+   ],
+   "14": [
+    "h3",
+    "a4"
+   ],
+   "16": [
+    "Qe2",
+    "h3"
+   ],
+   "18": [
+    "Re1"
+   ],
+   "26": [
+    "h3"
+   ],
+   "28": [
+    "Qb1",
+    "Ra5"
+   ],
+   "30": [
+    "Nc4",
+    "Qb1",
+    "h3"
+   ],
+   "32": [
+    "h3",
+    "Ra2"
+   ],
+   "38": [
+    "Ra1"
+   ],
+   "46": [
+    "Ra1",
+    "g3",
+    "Bd2"
+   ],
+   "48": [
+    "f4",
+    "g3"
+   ],
+   "50": [
+    "Kf1",
+    "Rca3"
+   ],
+   "52": [
+    "g3",
+    "Rca3",
+    "g4"
+   ],
+   "54": [
+    "g3",
+    "Bd4",
+    "Rcb3"
+   ],
+   "56": [
+    "Raa3",
+    "Bd4"
+   ],
+   "58": [
+    "Ra2",
+    "Ra7"
+   ],
+   "60": [
+    "Ra8",
+    "R5a4"
+   ],
+   "66": [
+    "Kxg4",
+    "Ra2"
+   ],
+   "68": [
+    "c4"
+   ],
+   "70": [
+    "Kxg4"
+   ],
+   "72": [
+    "Bg5",
+    "Rc4",
+    "e5+"
+   ],
+   "80": [
+    "Kxg4",
+    "Bh6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "mecking-kortschnoj-1974-12",
+   "moveNo": 18,
+   "color": "w",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Nxd4",
+    "Qb1",
+    "Qxg4+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa Nxd4 daria vantagem de 3,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "mecking-kortschnoj-1974-12",
+   "moveNo": 19,
+   "color": "w",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Qe2",
+    "Qxd7+",
+    "Qd1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa Qe2 daria vantagem de 1,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "mecking-kortschnoj-1974-12",
+   "moveNo": 23,
+   "color": "w",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Rxc3",
+    "Bc5",
+    "h4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 2,2 para as brancas); a alternativa Bc5 daria vantagem de 0,4 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

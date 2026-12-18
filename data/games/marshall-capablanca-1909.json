@@ -1,0 +1,201 @@
+{
+ "id": "marshall-capablanca-1909",
+ "white": "Frank James Marshall",
+ "black": "José Raúl Capablanca",
+ "year": 1909,
+ "event": "USA m",
+ "site": "New York",
+ "round": "5",
+ "result": "0-1",
+ "why": "Capablanca mostra a técnica de simplificação que marcou sua carreira.",
+ "context": "Partida do match entre Marshall e Capablanca, nos Estados Unidos, em 1909, que Capablanca venceu.",
+ "lessons": [
+  "Trocar peças quando se tem vantagem simplifica a vitória."
+ ],
+ "theme": "final",
+ "era": "classica",
+ "level": "intermediario",
+ "group": "famosa",
+ "opening": {
+  "eco": "D53",
+  "name": "Queen's Gambit Declined: Lasker Defense",
+  "id": "gambito-da-dama-recusado",
+  "family": "Gambito da Dama Recusado",
+  "line": "Ortodoxa (Tartakower)",
+  "depth": 9
+ },
+ "masters": [
+  "capablanca"
+ ],
+ "plies": 104,
+ "key": [
+  53,
+  55,
+  57
+ ],
+ "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 Ne4 6. Bxe7 Qxe7 7. Bd3 Nxc3 8. bxc3 Nd7 9. Nf3 O-O 10. Qc2 h6 11. O-O c5 12. Rfe1 dxc4 13. Bxc4 b6 14. Qe4 Rb8 15. Bd3 Nf6 16. Qf4 Bb7 17. e4 Rfd8 18. Rad1 Rbc8 19. Re3 cxd4 20. cxd4 Rc3 21. Bb1 g5 22. Nxg5 Rxe3 23. Qxe3 Ng4 24. Qg3 Qxg5 25. h4 Qg7 26. Qc7 Rxd4 27. Qb8+ Kh7 {Lance forte. É o melhor segundo o motor (vantagem de 2,8 para as pretas); a alternativa Qf8 daria vantagem de 4,4 ao adversário. [%cal Gg8h7]} 28. e5+ Be4 {Lance forte. É o melhor segundo o motor (vantagem de 2,8 para as pretas); a alternativa Re4 daria vantagem de 5,3 ao adversário. [%cal Gb7e4]} 29. Rxd4 Bxb1 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Bf5 daria vantagem de 4,0 ao adversário. [%cal Ge4b1]} 30. Qxa7 Nxe5 31. Rf4 Be4 32. g3 Nf3+ 33. Kg2 f5 34. Qxb6 Nxh4+ 35. Kh2 Nf3+ 36. Rxf3 Bxf3 37. Qxe6 Be4 38. f3 Bd3 39. Qd5 Qb2+ 40. Kg1 Bb1 41. a4 Qa1 42. Qb7+ Kg6 43. Qb6+ Kh5 44. Kh2 Ba2 45. Qb5 Kg6 46. a5 Qd4 47. Qc6+ Qf6 48. Qe8+ Qf7 49. Qa4 Qe6 50. a6 Qe2+ 51. Kh3 Bd5 52. a7 Bxf3 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "c5",
+    "dxc4"
+   ],
+   "9": [
+    "h6",
+    "O-O",
+    "Nbd7"
+   ],
+   "13": [
+    "Nf6"
+   ],
+   "15": [
+    "dxc4",
+    "c6"
+   ],
+   "17": [
+    "dxc4",
+    "e5"
+   ],
+   "19": [
+    "dxc4",
+    "Nf6"
+   ],
+   "21": [
+    "dxc4",
+    "c6"
+   ],
+   "23": [
+    "Nf6",
+    "Rd8"
+   ],
+   "25": [
+    "Rb8",
+    "Nf6"
+   ],
+   "29": [
+    "f5",
+    "g6"
+   ],
+   "31": [
+    "Rb7",
+    "Ra8"
+   ],
+   "33": [
+    "cxd4",
+    "Rfc8"
+   ],
+   "35": [
+    "cxd4",
+    "b5"
+   ],
+   "37": [
+    "Nh5",
+    "Qc7"
+   ],
+   "39": [
+    "Nh5",
+    "Qc7"
+   ],
+   "49": [
+    "Qg6"
+   ],
+   "51": [
+    "Qf6"
+   ],
+   "61": [
+    "Bg6",
+    "Bf5"
+   ],
+   "63": [
+    "Bd5",
+    "f5"
+   ],
+   "65": [
+    "Nxh4+",
+    "Ne1+",
+    "Ng5+"
+   ],
+   "67": [
+    "Bd5",
+    "Qe5"
+   ],
+   "73": [
+    "Qf8"
+   ],
+   "79": [
+    "Qb1+",
+    "Qc1+",
+    "Qb6+"
+   ],
+   "81": [
+    "Kg6",
+    "Kg7"
+   ],
+   "85": [
+    "Kh7",
+    "Kg5"
+   ],
+   "89": [
+    "Qf6",
+    "Kg5"
+   ],
+   "91": [
+    "Qc3",
+    "Qe1"
+   ],
+   "95": [
+    "Bf7"
+   ],
+   "97": [
+    "Bc4",
+    "Qc4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "marshall-capablanca-1909",
+   "moveNo": 27,
+   "color": "b",
+   "q": "Qual lance Capablanca jogou aqui?",
+   "options": [
+    "Qf8",
+    "Bc8",
+    "Kh7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,8 para as pretas); a alternativa Qf8 daria vantagem de 4,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "marshall-capablanca-1909",
+   "moveNo": 28,
+   "color": "b",
+   "q": "Qual lance Capablanca jogou aqui?",
+   "options": [
+    "Be4",
+    "Re4",
+    "f5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,8 para as pretas); a alternativa Re4 daria vantagem de 5,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "marshall-capablanca-1909",
+   "moveNo": 29,
+   "color": "b",
+   "q": "Qual lance Capablanca jogou aqui?",
+   "options": [
+    "Bf5",
+    "Bxb1",
+    "Nxe5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 3,1 para as pretas); a alternativa Bf5 daria vantagem de 4,0 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

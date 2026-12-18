@@ -1,0 +1,253 @@
+{
+ "id": "korobov-praggnanandhaa-2019-6",
+ "white": "A. Korobov",
+ "black": "Viswanathan Anand",
+ "year": 2019,
+ "event": "Xtracon Chess Open 2019",
+ "site": "Helsingor DEN",
+ "round": "6.3",
+ "result": "0-1",
+ "why": "Vitória de Viswanathan Anand com as pretas em 51 lances.",
+ "context": "Partida do evento Xtracon Chess Open 2019, rodada 6.3, em Helsingor DEN, 2019.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 49. Ke3, a avaliação foi de -1,6 para -4,0. Confira as ameaças antes de cada lance.",
+  "Em 17... Nxf6, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "atual",
+ "level": "avancado",
+ "group": "jovens",
+ "opening": {
+  "eco": "E54",
+  "name": "Nimzo-Indian Defense: Normal Variation, Gligoric System, Exchange Variation",
+  "id": "nimzo-india",
+  "family": "Defesa Nimzo-Índia",
+  "line": "Rubinstein (4.e3)",
+  "depth": 15
+ },
+ "masters": [
+  "anand"
+ ],
+ "plies": 102,
+ "key": [
+  33,
+  53,
+  71,
+  92,
+  96
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O dxc4 8. Bxc4 cxd4 9. exd4 b6 10. Bg5 Bb7 11. Re1 Nbd7 12. Rc1 Rc8 13. Bd3 h6 14. Bh4 Be7 15. Bc2 Nh5 16. Qd3 Ndf6 17. Bxf6 Nxf6 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa g6 daria vantagem de 5,2 ao adversário. [%cal Gh5f6]} 18. Ne5 Qd6 19. a3 Rfd8 20. Rcd1 Qc7 21. Re3 Bd6 22. f4 a6 23. Bb1 b5 24. h3 Ba8 25. f5 Bxe5 26. Rxe5 Qxe5 27. dxe5 Rxd3 {Lance forte — captura a dama. É o melhor segundo o motor (igualdade); a alternativa Rd7 daria vantagem de 4,9 ao adversário. [%cal Gd8d3]} 28. Rxd3 Nd5 29. Kf2 Kf8 30. fxe6 fxe6 31. Rf3+ Ke7 32. Bg6 Nxc3 33. Rf7+ Kd8 34. bxc3 Bd5 35. Rf8+ Kd7 36. Rxc8 Kxc8 {Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa b4 daria vantagem de 4,5 ao adversário. [%cal Gd7c8]} 37. g3 Kc7 38. Ke3 Kb6 39. Kd4 Bg2 40. h4 Bd5 41. g4 Bf3 42. g5 hxg5 43. hxg5 Bd5 44. Bc2 Ba2 45. a4 a5 46. axb5 Kxb5 47. Bg6 {Erro: a avaliação do motor vai de 0,0 para -2,0. Melhor era Bd3+ (xeque, que tira a escolha do adversário). [%cal Rc2g6,Gc2d3]} a4 48. Bd3+ Ka5 49. Ke3 {Erro: a avaliação do motor vai de -1,6 para -4,0. Melhor era Kc5. [%cal Rd4e3,Gd4c5]} a3 50. Kd2 Bb3 51. Kc1 Kb6 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "c5",
+    "b6"
+   ],
+   "9": [
+    "c5",
+    "Re8"
+   ],
+   "11": [
+    "b6",
+    "dxc4"
+   ],
+   "13": [
+    "cxd4",
+    "Nbd7"
+   ],
+   "15": [
+    "a6",
+    "b6"
+   ],
+   "17": [
+    "Nc6",
+    "a6"
+   ],
+   "19": [
+    "h6",
+    "Nbd7"
+   ],
+   "21": [
+    "Nc6",
+    "h6"
+   ],
+   "23": [
+    "a6",
+    "h6"
+   ],
+   "25": [
+    "a6",
+    "Be7"
+   ],
+   "27": [
+    "Nb8",
+    "a6"
+   ],
+   "29": [
+    "b5",
+    "Re8",
+    "a6"
+   ],
+   "31": [
+    "Nhf6"
+   ],
+   "35": [
+    "Qc7",
+    "Re8"
+   ],
+   "37": [
+    "a6",
+    "Rfe8"
+   ],
+   "39": [
+    "Qb8",
+    "a6"
+   ],
+   "41": [
+    "a6",
+    "Ba8"
+   ],
+   "43": [
+    "Kf8",
+    "Qe7"
+   ],
+   "45": [
+    "Bc5",
+    "Kf8"
+   ],
+   "47": [
+    "Bc5",
+    "Qb6",
+    "Kf8"
+   ],
+   "49": [
+    "Bd5",
+    "Qb7",
+    "b4"
+   ],
+   "51": [
+    "Nd7",
+    "Bd5",
+    "exf5"
+   ],
+   "55": [
+    "Ne4",
+    "b4"
+   ],
+   "57": [
+    "b4",
+    "a5"
+   ],
+   "59": [
+    "Nxc3"
+   ],
+   "61": [
+    "Kg8",
+    "Ke8"
+   ],
+   "63": [
+    "Rf8"
+   ],
+   "65": [
+    "Ke8"
+   ],
+   "69": [
+    "Kc7"
+   ],
+   "73": [
+    "Kb7",
+    "Kb8"
+   ],
+   "75": [
+    "Bg2",
+    "Bb3"
+   ],
+   "77": [
+    "Bc4",
+    "Bb3"
+   ],
+   "79": [
+    "Bf1",
+    "Bf3"
+   ],
+   "81": [
+    "Bb3",
+    "Bc4"
+   ],
+   "83": [
+    "Bd5",
+    "Bg2"
+   ],
+   "85": [
+    "a5",
+    "Bg2"
+   ],
+   "87": [
+    "Bc4",
+    "a5"
+   ],
+   "89": [
+    "bxa4",
+    "Ka5"
+   ],
+   "97": [
+    "Bb3",
+    "Kb6"
+   ],
+   "99": [
+    "Kb6",
+    "Ka4"
+   ],
+   "101": [
+    "Ka4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "korobov-praggnanandhaa-2019-6",
+   "moveNo": 17,
+   "color": "b",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "g6",
+    "Nxf6",
+    "Be4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa g6 daria vantagem de 5,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "korobov-praggnanandhaa-2019-6",
+   "moveNo": 27,
+   "color": "b",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Rxd3",
+    "Rd7",
+    "Rd5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (igualdade); a alternativa Rd7 daria vantagem de 4,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "korobov-praggnanandhaa-2019-6",
+   "moveNo": 36,
+   "color": "b",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Kxc8",
+    "b4",
+    "Be4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa b4 daria vantagem de 4,5 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

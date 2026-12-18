@@ -1,0 +1,195 @@
+{
+ "id": "karpov-kasparov-1984-47",
+ "white": "Anatoly Karpov",
+ "black": "Garry Kasparov",
+ "year": 1984,
+ "event": "World Championship 31th-KK1",
+ "site": "Moscow",
+ "round": "47",
+ "result": "0-1",
+ "why": "Vitória de Garry Kasparov com as pretas em 32 lances.",
+ "context": "Partida do Campeonato Mundial de 1984 (World Championship 31th-KK1, partida 47), em Moscow.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 31. Nb1, a avaliação foi de -1,6 para -5,8. Confira as ameaças antes de cada lance.",
+  "Em 32... d2, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "D52",
+  "name": "Queen's Gambit Declined: Cambridge Springs Defense, Yugoslav Variation",
+  "id": "semi-eslava",
+  "family": "Defesa Semi-Eslava",
+  "line": "Moscou (5.Bg5 h6)",
+  "depth": 9
+ },
+ "masters": [
+  "karpov",
+  "kasparov"
+ ],
+ "plies": 64,
+ "key": [
+  59,
+  60,
+  61,
+  63
+ ],
+ "pgn": "1. Nf3 Nf6 2. c4 e6 3. d4 d5 4. Nc3 c6 5. Bg5 Nbd7 6. e3 Qa5 7. cxd5 Nxd5 8. Qd2 N7b6 9. Nxd5 Qxd2+ 10. Nxd2 exd5 11. Bd3 a5 12. a4 Bb4 13. Ke2 Bg4+ 14. f3 Bh5 15. h4 O-O 16. g4 Bg6 17. b3 Bxd3+ 18. Kxd3 Rfe8 19. Rac1 c5 20. Bf4 Rac8 21. dxc5 Nd7 22. c6 bxc6 23. Rhd1 Nc5+ 24. Kc2 f6 25. Nf1 Ne6 26. Bg3 Red8 27. Bf2 c5 28. Nd2 c4 29. bxc4 Nc5 30. e4 d4 {Lance forte. É o melhor segundo o motor (vantagem de 1,8 para as pretas); a alternativa dxc4 daria igualdade. [%cal Gd5d4]} 31. Nb1 {Erro: a avaliação do motor vai de -1,6 para -5,8. Melhor era Ra1. [%cal Rd2b1,Gc1a1]} d3+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,8 para as pretas); a alternativa Nxa4 daria só vantagem de 1,9. [%cal Gd4d3]} 32. Kb2 d2 {Lance forte. É o melhor segundo o motor (vantagem de 5,5 para as pretas); a alternativa Nxa4+ daria só vantagem de 1,6. [%cal Gd3d2]} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "c5",
+    "Be7",
+    "Nbd7"
+   ],
+   "9": [
+    "h6",
+    "Be7"
+   ],
+   "11": [
+    "Be7",
+    "h6"
+   ],
+   "13": [
+    "cxd5",
+    "exd5"
+   ],
+   "15": [
+    "Nxc3",
+    "Bb4",
+    "h6"
+   ],
+   "19": [
+    "cxd5",
+    "Nxd5"
+   ],
+   "21": [
+    "h5",
+    "Bd6"
+   ],
+   "23": [
+    "h5",
+    "Bd6"
+   ],
+   "25": [
+    "h5",
+    "Nd7"
+   ],
+   "27": [
+    "f6",
+    "Be6"
+   ],
+   "29": [
+    "Bg6",
+    "f6"
+   ],
+   "31": [
+    "f6",
+    "Bxd2"
+   ],
+   "33": [
+    "Nd7",
+    "Rfe8"
+   ],
+   "35": [
+    "f5",
+    "f6"
+   ],
+   "37": [
+    "Nd7",
+    "Rac8",
+    "f6"
+   ],
+   "39": [
+    "h6",
+    "Rec8"
+   ],
+   "41": [
+    "Ba3",
+    "Bxc5"
+   ],
+   "43": [
+    "Rxc6"
+   ],
+   "45": [
+    "f6",
+    "h6"
+   ],
+   "47": [
+    "Na6",
+    "Ne6",
+    "Ba3"
+   ],
+   "49": [
+    "Ba3",
+    "Red8",
+    "Kf7"
+   ],
+   "51": [
+    "Ba3",
+    "Nc5"
+   ],
+   "53": [
+    "Ba3",
+    "Kf7"
+   ],
+   "55": [
+    "Ba3",
+    "Kf7"
+   ],
+   "57": [
+    "h5",
+    "Kf7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1984-47",
+   "moveNo": 30,
+   "color": "b",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "dxc4",
+    "d4",
+    "Nxa4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,8 para as pretas); a alternativa dxc4 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1984-47",
+   "moveNo": 31,
+   "color": "b",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Nxa4",
+    "Ne6",
+    "d3+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,8 para as pretas); a alternativa Nxa4 daria só vantagem de 1,9."
+  },
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1984-47",
+   "moveNo": 32,
+   "color": "b",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "d2",
+    "Nxa4+",
+    "h5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 5,5 para as pretas); a alternativa Nxa4+ daria só vantagem de 1,6."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

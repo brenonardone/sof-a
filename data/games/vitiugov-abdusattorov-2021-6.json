@@ -1,0 +1,158 @@
+{
+ "id": "vitiugov-abdusattorov-2021-6",
+ "white": "N. Vitiugov",
+ "black": "Nodirbek Abdusattorov",
+ "year": 2021,
+ "event": "Tolstoy Mem 2021",
+ "site": "Yasnaya Polyana RUS",
+ "round": "6.5",
+ "result": "0-1",
+ "why": "Vitória de Nodirbek Abdusattorov com as pretas em 31 lances.",
+ "context": "Partida do evento Tolstoy Mem 2021, rodada 6.5, em Yasnaya Polyana RUS, 2021.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 26. Kxf2, a avaliação foi de -2,4 para -5,2. Confira as ameaças antes de cada lance.",
+  "Em 26... Bxb2, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "jovens",
+ "opening": {
+  "eco": "B70",
+  "name": "Sicilian Defense: Dragon Variation, Fianchetto Variation",
+  "id": "siciliana-dragao",
+  "family": "Siciliana Dragão",
+  "line": "Fianqueto 6.g3",
+  "depth": 12
+ },
+ "masters": [],
+ "plies": 62,
+ "key": [
+  13,
+  38,
+  47,
+  50,
+  51
+ ],
+ "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 Nc6 7. Nxc6 bxc6 {Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Qb6 daria vantagem de 4,3 ao adversário. [%cal Gb7c6]} 8. Bg2 Qc7 9. b3 Bg7 10. Bb2 Ba6 11. Ne2 O-O 12. O-O d5 13. exd5 cxd5 14. Re1 e5 15. Nc3 d4 16. Na4 Rad8 17. Qd2 Rfe8 18. c3 d3 19. c4 Bb7 20. Rad1 {Erro: a avaliação do motor vai de -0,5 para -2,3. Melhor era Bxb7 (captura o bispo). [%cal Ra1d1,Gg2b7]} Bxg2 21. Kxg2 Qc6+ 22. Kg1 e4 23. h3 e3 24. Rxe3 Ne4 {Lance forte. É o melhor segundo o motor (vantagem de 2,7 para as pretas); a alternativa Rxe3 daria vantagem de 1,4 ao adversário. [%cal Gf6e4]} 25. Qa5 Nxf2 26. Kxf2 {Erro: a avaliação do motor vai de -2,4 para -5,2. Melhor era Rde1. [%cal Rg1f2,Gd1e1]} Bxb2 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 5,2 para as pretas); a alternativa Bh6 daria vantagem de 1,3 ao adversário. [%cal Gg7b2]} 27. Nxb2 Qf6+ 28. Rf3 Re2+ 29. Kg1 Qxf3 30. Qxd8+ Kg7 31. Qd4+ f6 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nc6",
+    "g6"
+   ],
+   "9": [
+    "a6",
+    "Nc6"
+   ],
+   "11": [
+    "Bg7",
+    "a6"
+   ],
+   "15": [
+    "Qa5",
+    "Bb7"
+   ],
+   "17": [
+    "h5",
+    "Rb8"
+   ],
+   "19": [
+    "O-O",
+    "Rb8",
+    "h5"
+   ],
+   "21": [
+    "d5",
+    "Rd8"
+   ],
+   "23": [
+    "Rad8",
+    "Qb6"
+   ],
+   "27": [
+    "Rad8"
+   ],
+   "31": [
+    "Bb7",
+    "Rac8"
+   ],
+   "33": [
+    "Bb7",
+    "h5"
+   ],
+   "35": [
+    "Bb7"
+   ],
+   "37": [
+    "e4",
+    "h5"
+   ],
+   "39": [
+    "e4",
+    "h5"
+   ],
+   "41": [
+    "e4",
+    "Qb7+"
+   ],
+   "43": [
+    "h6"
+   ],
+   "45": [
+    "h6",
+    "Qd7"
+   ],
+   "61": [
+    "Kg8"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "vitiugov-abdusattorov-2021-6",
+   "moveNo": 7,
+   "color": "b",
+   "q": "Qual lance Abdusattorov jogou aqui?",
+   "options": [
+    "Qb6",
+    "bxc6",
+    "Qc7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Qb6 daria vantagem de 4,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "vitiugov-abdusattorov-2021-6",
+   "moveNo": 24,
+   "color": "b",
+   "q": "Qual lance Abdusattorov jogou aqui?",
+   "options": [
+    "Ne4",
+    "Rxe3",
+    "h5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,7 para as pretas); a alternativa Rxe3 daria vantagem de 1,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "vitiugov-abdusattorov-2021-6",
+   "moveNo": 26,
+   "color": "b",
+   "q": "Qual lance Abdusattorov jogou aqui?",
+   "options": [
+    "Bxb2",
+    "Bh6",
+    "Rd6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 5,2 para as pretas); a alternativa Bh6 daria vantagem de 1,3 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

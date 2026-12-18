@@ -1,0 +1,177 @@
+{
+ "id": "zukertort-steinitz-1886-19",
+ "white": "Johannes Hermann Zukertort",
+ "black": "Wilhelm Steinitz",
+ "year": 1886,
+ "event": "World Championship 1st",
+ "site": "USA",
+ "round": "19",
+ "result": "0-1",
+ "why": "Vitória de Wilhelm Steinitz com as pretas em 29 lances.",
+ "context": "Partida do Campeonato Mundial de 1886 (World Championship 1st, partida 19), em USA.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 16. Qc1, a avaliação foi de -1,1 para -2,8. Confira as ameaças antes de cada lance.",
+  "Em 22... e3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "D53",
+  "name": "Queen's Gambit Declined",
+  "id": "gambito-da-dama-recusado",
+  "family": "Gambito da Dama Recusado",
+  "line": "Ortodoxa (Tartakower)",
+  "depth": 8
+ },
+ "masters": [
+  "steinitz"
+ ],
+ "plies": 58,
+ "key": [
+  26,
+  30,
+  35,
+  38,
+  41,
+  43
+ ],
+ "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. Nf3 O-O 6. c5 b6 7. b4 bxc5 8. dxc5 a5 9. a3 d4 10. Bxf6 gxf6 11. Na4 e5 12. b5 Be6 13. g3 c6 14. bxc6 {Erro: a avaliação do motor vai de -0,5 para -2,1. Melhor era b6. [%cal Rb5c6,Gb5b6]} Nxc6 15. Bg2 Rb8 16. Qc1 {Erro: a avaliação do motor vai de -1,1 para -2,8. Melhor era Nh4. [%cal Rd1c1,Gf3h4]} d3 17. e3 e4 18. Nd2 f5 {Lance forte. É o melhor segundo o motor (vantagem de 2,4 para as pretas); a alternativa Bd5 daria só vantagem de 1,2. [%cal Gf6f5]} 19. O-O Re8 20. f3 {Erro: a avaliação do motor vai de -1,9 para -3,5. Melhor era Rb1. [%cal Rf2f3,Ga1b1]} Nd4 21. exd4 Qxd4+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,8 para as pretas); a alternativa e3 daria só vantagem de 3,4. [%cal Gd8d4]} 22. Kh1 e3 {Lance forte. É o melhor segundo o motor (vantagem de 4,8 para as pretas); a alternativa exf3 daria só vantagem de 1,6. [%cal Ge4e3]} 23. Nc3 Bf6 24. Ndb1 d2 25. Qc2 Bb3 26. Qxf5 d1=Q 27. Nxd1 Bxd1 28. Nc3 e2 29. Raxd1 Qxc3 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "dxc4",
+    "Bb4"
+   ],
+   "9": [
+    "h6",
+    "Nbd7"
+   ],
+   "11": [
+    "h6",
+    "c6"
+   ],
+   "13": [
+    "a5",
+    "Ne4",
+    "h6"
+   ],
+   "15": [
+    "h6"
+   ],
+   "17": [
+    "Ne4",
+    "h6"
+   ],
+   "19": [
+    "Bxf6"
+   ],
+   "21": [
+    "axb4",
+    "Na6",
+    "Bd7"
+   ],
+   "23": [
+    "c6",
+    "Qd5"
+   ],
+   "25": [
+    "Qd5",
+    "Qd7"
+   ],
+   "29": [
+    "f5",
+    "e4"
+   ],
+   "31": [
+    "e4",
+    "f5",
+    "Qd5"
+   ],
+   "33": [
+    "f5",
+    "Qc7"
+   ],
+   "37": [
+    "Ne5",
+    "h5"
+   ],
+   "39": [
+    "Bg5"
+   ],
+   "45": [
+    "Rec8"
+   ],
+   "47": [
+    "Bb3",
+    "Rec8"
+   ],
+   "49": [
+    "Qxc5",
+    "Rec8",
+    "Rbc8"
+   ],
+   "51": [
+    "d1=R"
+   ],
+   "53": [
+    "e2",
+    "Qxa1"
+   ],
+   "55": [
+    "Qxc3"
+   ],
+   "57": [
+    "exf1=Q+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "zukertort-steinitz-1886-19",
+   "moveNo": 18,
+   "color": "b",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "f5",
+    "Bd5",
+    "Ne5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,4 para as pretas); a alternativa Bd5 daria só vantagem de 1,2."
+  },
+  {
+   "type": "position",
+   "game": "zukertort-steinitz-1886-19",
+   "moveNo": 21,
+   "color": "b",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "e3",
+    "Qxd4+",
+    "Bg5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,8 para as pretas); a alternativa e3 daria só vantagem de 3,4."
+  },
+  {
+   "type": "position",
+   "game": "zukertort-steinitz-1886-19",
+   "moveNo": 22,
+   "color": "b",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "exf3",
+    "Qxa4",
+    "e3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,8 para as pretas); a alternativa exf3 daria só vantagem de 1,6."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

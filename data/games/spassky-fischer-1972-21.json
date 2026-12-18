@@ -1,0 +1,207 @@
+{
+ "id": "spassky-fischer-1972-21",
+ "white": "Boris Spassky",
+ "black": "Bobby Fischer",
+ "year": 1972,
+ "event": "World Championship 28th",
+ "site": "Reykjavik",
+ "round": "21",
+ "result": "0-1",
+ "why": "Vitória de Bobby Fischer com as pretas em 41 lances.",
+ "context": "Partida do Campeonato Mundial de 1972 (World Championship 28th, partida 21), em Reykjavik.",
+ "lessons": [
+  "Em 21... Rxd5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "B46",
+  "name": "Sicilian Defense: Taimanov Variation",
+  "id": "siciliana-taimanov",
+  "family": "Siciliana Taimanov",
+  "line": "5.Nc3 a6",
+  "depth": 10
+ },
+ "masters": [
+  "fischer",
+  "spassky"
+ ],
+ "plies": 81,
+ "key": [
+  27,
+  29,
+  41
+ ],
+ "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 5. Nc3 Nc6 6. Be3 Nf6 7. Bd3 d5 8. exd5 exd5 9. O-O Bd6 10. Nxc6 bxc6 11. Bd4 O-O 12. Qf3 Be6 13. Rfe1 c5 14. Bxf6 Qxf6 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,4 para as pretas); a alternativa gxf6 daria vantagem de 4,1 ao adversário. [%cal Gd8f6]} 15. Qxf6 gxf6 {Lance forte — captura a dama. É o melhor segundo o motor (igualdade); a alternativa Bxh2+ daria vantagem de 4,8 ao adversário. [%cal Gg7f6]} 16. Rad1 Rfd8 17. Be2 Rab8 18. b3 c4 19. Nxd5 Bxd5 20. Rxd5 Bxh2+ 21. Kxh2 Rxd5 {Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa cxb3 daria vantagem de 5,1 ao adversário. [%cal Gd8d5]} 22. Bxc4 Rd2 23. Bxa6 Rxc2 24. Re2 Rxe2 25. Bxe2 Rd8 26. a4 Rd2 27. Bc4 Ra2 28. Kg3 Kf8 29. Kf3 Ke7 30. g4 f5 31. gxf5 f6 32. Bg8 h6 33. Kg3 Kd6 34. Kf3 Ra1 35. Kg2 Ke5 36. Be6 Kf4 37. Bd7 Rb1 38. Be6 Rb2 39. Bc4 Ra2 40. Be6 h5 41. Bd7 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nf6",
+    "Nc6"
+   ],
+   "9": [
+    "b5",
+    "Qc7",
+    "d6"
+   ],
+   "11": [
+    "Nxd4",
+    "Qc7"
+   ],
+   "13": [
+    "Qc7",
+    "e5"
+   ],
+   "15": [
+    "Nxd5",
+    "Nxd4"
+   ],
+   "17": [
+    "Be7",
+    "Bb4"
+   ],
+   "21": [
+    "Be6",
+    "Qe7"
+   ],
+   "23": [
+    "Ng4",
+    "Nd7",
+    "Rb8"
+   ],
+   "25": [
+    "Re8",
+    "a5"
+   ],
+   "31": [
+    "Be5",
+    "Bc7"
+   ],
+   "33": [
+    "Be5",
+    "d4"
+   ],
+   "35": [
+    "Be5",
+    "a5"
+   ],
+   "39": [
+    "cxb3"
+   ],
+   "43": [
+    "Rh5+",
+    "Rc5"
+   ],
+   "45": [
+    "Ra8"
+   ],
+   "47": [
+    "Rbc8",
+    "Rc1"
+   ],
+   "49": [
+    "Kf8",
+    "Re8"
+   ],
+   "51": [
+    "Kf8",
+    "Rd5"
+   ],
+   "53": [
+    "Rxf2",
+    "Kf8"
+   ],
+   "55": [
+    "f5",
+    "h5"
+   ],
+   "57": [
+    "f5",
+    "Ke8"
+   ],
+   "59": [
+    "Ke8",
+    "h6"
+   ],
+   "61": [
+    "Kf6",
+    "Ra3"
+   ],
+   "63": [
+    "Rd2",
+    "Ra3",
+    "Rb2"
+   ],
+   "65": [
+    "Kd7",
+    "Ra1"
+   ],
+   "71": [
+    "Ra2",
+    "Rb1"
+   ],
+   "73": [
+    "Rd1",
+    "Kg5"
+   ],
+   "75": [
+    "Rc1",
+    "Rd1",
+    "Ra1"
+   ],
+   "79": [
+    "Kg4",
+    "Rc2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "spassky-fischer-1972-21",
+   "moveNo": 14,
+   "color": "b",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Qxf6",
+    "gxf6",
+    "Qd7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,4 para as pretas); a alternativa gxf6 daria vantagem de 4,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "spassky-fischer-1972-21",
+   "moveNo": 15,
+   "color": "b",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Bxh2+",
+    "c4",
+    "gxf6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (igualdade); a alternativa Bxh2+ daria vantagem de 4,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "spassky-fischer-1972-21",
+   "moveNo": 21,
+   "color": "b",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Rxd5",
+    "cxb3",
+    "Kf8"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa cxb3 daria vantagem de 5,1 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

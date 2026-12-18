@@ -1,0 +1,175 @@
+{
+ "id": "karpov-kasparov-1990-23",
+ "white": "Anatoly Karpov",
+ "black": "Garry Kasparov",
+ "year": 1990,
+ "event": "World Championship 35th-KK5",
+ "site": "Lyon/New York",
+ "round": "23",
+ "result": "1-0",
+ "why": "Vitória de Anatoly Karpov com as brancas em 29 lances.",
+ "context": "Partida do Campeonato Mundial de 1990 (World Championship 35th-KK5, partida 23), em Lyon/New York.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 24... d5, a avaliação foi de +1,9 para +3,9. Confira as ameaças antes de cada lance.",
+  "Em 28. Kb1, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "E87",
+  "name": "King's Indian Defense: Sämisch Variation, Closed Variation",
+  "id": "india-do-rei",
+  "family": "Defesa Índia do Rei",
+  "line": "Sämisch",
+  "depth": 15
+ },
+ "masters": [
+  "karpov",
+  "kasparov"
+ ],
+ "plies": 57,
+ "key": [
+  40,
+  47,
+  50,
+  54
+ ],
+ "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. d5 Nh5 8. Qd2 Qh4+ 9. g3 Qe7 10. O-O-O f5 11. exf5 gxf5 12. Nh3 Na6 13. Rg1 Nf6 14. Nf2 Kh8 15. Be2 Bd7 16. Bg5 Nc5 17. g4 e4 18. fxe4 fxe4 19. Be3 Na4 20. g5 Nxc3 21. bxc3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,5 para as brancas); a alternativa gxf6 daria igualdade. [%cal Gb2c3]} Ng8 22. Ng4 c5 23. dxc6 Bxc6 24. h4 d5 {Erro: a avaliação do motor vai de +1,9 para +3,9. Melhor era Be8. [%cal Rd6d5,Gc6e8]} 25. cxd5 Bxd5 26. Qxd5 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 3,8 para as brancas); a alternativa Bd4 daria só vantagem de 1,3. [%cal Gd2d5]} Rac8 27. Qd6 Rxc3+ 28. Kb1 {Lance forte. É o melhor segundo o motor (vantagem de 4,3 para as brancas); a alternativa Kb2 daria vantagem de 6,3 ao adversário. [%cal Gc1b1]} Qf7 29. Bd4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "h4",
+    "Nf3"
+   ],
+   "8": [
+    "h3",
+    "Nf3",
+    "Be2"
+   ],
+   "10": [
+    "Nge2",
+    "Bg5"
+   ],
+   "12": [
+    "Nge2"
+   ],
+   "14": [
+    "g4",
+    "Nge2"
+   ],
+   "16": [
+    "Bf2",
+    "Kd1"
+   ],
+   "18": [
+    "Nh3",
+    "g4"
+   ],
+   "20": [
+    "Bg5",
+    "Re1"
+   ],
+   "22": [
+    "Re1",
+    "Bg5"
+   ],
+   "24": [
+    "Re1",
+    "Nf2"
+   ],
+   "26": [
+    "Re1",
+    "g4"
+   ],
+   "28": [
+    "h4",
+    "Bd3",
+    "Kb1"
+   ],
+   "30": [
+    "Kb1",
+    "h4"
+   ],
+   "32": [
+    "Rdf1",
+    "h4"
+   ],
+   "34": [
+    "gxf5",
+    "Rdf1"
+   ],
+   "36": [
+    "Rde1",
+    "Rdf1"
+   ],
+   "38": [
+    "h4",
+    "Rdf1"
+   ],
+   "42": [
+    "h4",
+    "Rdf1",
+    "Bg4"
+   ],
+   "46": [
+    "Rdf1",
+    "g6"
+   ],
+   "48": [
+    "h5"
+   ],
+   "52": [
+    "Kb1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1990-23",
+   "moveNo": 21,
+   "color": "w",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "gxf6",
+    "Qxc3",
+    "bxc3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,5 para as brancas); a alternativa gxf6 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1990-23",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "Qxd5",
+    "Bd4",
+    "h5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 3,8 para as brancas); a alternativa Bd4 daria só vantagem de 1,3."
+  },
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1990-23",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "Kb1",
+    "Kb2",
+    "Kd2"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,3 para as brancas); a alternativa Kb2 daria vantagem de 6,3 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

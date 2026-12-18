@@ -1,0 +1,224 @@
+{
+ "id": "karpov-kasparov-1985-22",
+ "white": "Anatoly Karpov",
+ "black": "Garry Kasparov",
+ "year": 1985,
+ "event": "World Championship 32th-KK2",
+ "site": "Moscow",
+ "round": "22",
+ "result": "1-0",
+ "why": "Vitória de Anatoly Karpov com as brancas em 42 lances.",
+ "context": "Partida do Campeonato Mundial de 1985 (World Championship 32th-KK2, partida 22), em Moscow.",
+ "lessons": [
+  "Em 38. Nxf5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "D31",
+  "name": "Queen's Gambit Declined: Charousek Variation"
+ },
+ "masters": [
+  "karpov",
+  "kasparov"
+ ],
+ "plies": 83,
+ "key": [
+  74,
+  76,
+  78
+ ],
+ "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Be7 4. cxd5 exd5 5. Bf4 Nf6 6. e3 O-O 7. Nf3 Bf5 8. h3 c6 9. g4 Bg6 10. Ne5 Nfd7 11. Nxg6 fxg6 12. Bg2 Nb6 13. O-O Kh8 14. Ne2 g5 15. Bg3 Bd6 16. Qd3 Na6 17. b3 Qe7 18. Bxd6 Qxd6 19. f4 gxf4 20. exf4 Rae8 21. f5 Nc7 22. Rf2 Nd7 23. g5 Qe7 24. h4 Qe3 25. Rd1 Nb5 26. Qxe3 Rxe3 27. Kh2 Nb6 28. Ng3 Nc8 29. Nf1 Re7 30. Rd3 Ncd6 31. Ng3 Ne4 32. Bxe4 dxe4 33. Re3 Nxd4 34. Kh3 Re5 35. Kg4 h5+ 36. Kxh5 Nxf5 37. Rxf5 Rfxf5 38. Nxf5 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Rxe4 daria vantagem de 3,4 ao adversário. [%cal Gg3f5]} Rxf5 39. Rxe4 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Kg4 daria só vantagem de 0,4. [%cal Ge3e4]} Kh7 40. Re7 {Lance forte. É o melhor segundo o motor (vantagem de 2,2 para as brancas); a alternativa Re6 daria só vantagem de 0,9. [%cal Ge4e7]} b5 41. Rxa7 b4 42. Kg4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bf4",
+    "Nf3"
+   ],
+   "8": [
+    "Nf3",
+    "h3"
+   ],
+   "10": [
+    "Nf3",
+    "h3"
+   ],
+   "12": [
+    "Be2",
+    "Bd3"
+   ],
+   "14": [
+    "Qb3",
+    "Be2"
+   ],
+   "16": [
+    "Qb3",
+    "Nd2"
+   ],
+   "18": [
+    "Qb3",
+    "Nh4"
+   ],
+   "20": [
+    "Nf3"
+   ],
+   "22": [
+    "Bd3",
+    "Qc2"
+   ],
+   "24": [
+    "Qb3",
+    "Rc1"
+   ],
+   "26": [
+    "Bh2",
+    "Bg3"
+   ],
+   "28": [
+    "Bh2",
+    "Be5"
+   ],
+   "30": [
+    "Bxd6",
+    "Qb3",
+    "Rb1"
+   ],
+   "32": [
+    "Bxd6",
+    "Qc3",
+    "Qb3"
+   ],
+   "34": [
+    "Qd2",
+    "Rae1"
+   ],
+   "36": [
+    "Qc3",
+    "Rae1",
+    "Qd2"
+   ],
+   "38": [
+    "Rxf4",
+    "Nxf4"
+   ],
+   "40": [
+    "Rf2",
+    "Rac1"
+   ],
+   "42": [
+    "Qd2",
+    "a4",
+    "Ng3"
+   ],
+   "44": [
+    "Raf1",
+    "Nf4"
+   ],
+   "46": [
+    "Qg3",
+    "Qd2"
+   ],
+   "48": [
+    "Qxe3",
+    "Nf4"
+   ],
+   "50": [
+    "Bh3",
+    "a4"
+   ],
+   "52": [
+    "Nf4"
+   ],
+   "54": [
+    "Rdf1",
+    "Nf4"
+   ],
+   "56": [
+    "a4",
+    "Nh5",
+    "Rf3"
+   ],
+   "58": [
+    "Ng3",
+    "a4"
+   ],
+   "60": [
+    "a4",
+    "Ne3"
+   ],
+   "62": [
+    "Re3"
+   ],
+   "66": [
+    "f6",
+    "Rf4"
+   ],
+   "68": [
+    "f6"
+   ],
+   "70": [
+    "gxh6"
+   ],
+   "72": [
+    "Nxf5"
+   ],
+   "80": [
+    "Kg4",
+    "Rc7"
+   ],
+   "82": [
+    "Rc7",
+    "Rb7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1985-22",
+   "moveNo": 38,
+   "color": "w",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "Rxe4",
+    "Kg4",
+    "Nxf5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Rxe4 daria vantagem de 3,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1985-22",
+   "moveNo": 39,
+   "color": "w",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "Kg4",
+    "Rxe4",
+    "a4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Kg4 daria só vantagem de 0,4."
+  },
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1985-22",
+   "moveNo": 40,
+   "color": "w",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "Re6",
+    "Re7",
+    "Kg4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,2 para as brancas); a alternativa Re6 daria só vantagem de 0,9."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

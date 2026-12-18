@@ -1,0 +1,288 @@
+{
+ "id": "steinitz-lasker-1896-17",
+ "white": "Wilhelm Steinitz",
+ "black": "Emanuel Lasker",
+ "year": 1896,
+ "event": "World Championship 6th",
+ "site": "Moscow",
+ "round": "17",
+ "result": "0-1",
+ "why": "Vitória de Emanuel Lasker com as pretas em 59 lances.",
+ "context": "Partida do Campeonato Mundial de 1896 (World Championship 6th, partida 17), em Moscow.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 35. Qc3, a avaliação foi de -0,8 para -2,8. Confira as ameaças antes de cada lance.",
+  "Em 57... Kh7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "D60",
+  "name": "Queen's Gambit Declined: Orthodox Defense, Rauzer Variation",
+  "id": "gambito-da-dama-recusado",
+  "family": "Gambito da Dama Recusado",
+  "line": "Ortodoxa (Tartakower)",
+  "depth": 10
+ },
+ "masters": [
+  "lasker",
+  "steinitz"
+ ],
+ "plies": 118,
+ "key": [
+  64,
+  68,
+  73,
+  75,
+  113
+ ],
+ "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Qb3 Nbd7 7. Nf3 c6 8. Bd3 dxc4 9. Bxc4 b5 10. Be2 a6 11. a4 b4 12. Nb1 c5 13. Nbd2 Bb7 14. a5 cxd4 15. exd4 Nd5 16. Be3 Bd6 17. Nc4 Bc7 18. Bg5 f6 19. Bd2 Qe7 20. Ne3 Rab8 21. Bc4 Rfd8 22. O-O Nf8 23. Rfe1 Qf7 24. Nf1 Kh8 25. Ng3 Bxg3 26. hxg3 Ng6 27. Qd3 Rd6 28. Re2 Bc8 29. Ne1 Qd7 30. Nc2 e5 31. Rae1 Bb7 32. Qb3 Bc6 33. Nxb4 {Erro: a avaliação do motor vai de +0,2 para -1,4. Melhor era Qd3. [%cal Rc2b4,Gb3d3]} Nxb4 34. Bxb4 Rxd4 35. Qc3 {Erro: a avaliação do motor vai de -0,8 para -2,8. Melhor era Rc1. [%cal Rb3c3,Ge1c1]} Bxg2 36. Kxg2 Qc6+ 37. Re4 Rxe4 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,7 para as pretas); a alternativa f5 daria igualdade. [%cal Gd4e4]} 38. Rxe4 Qxe4+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,0 para as pretas); a alternativa f5 daria só vantagem de 0,3. [%cal Gc6e4]} 39. Kg1 Qb7 40. Bc5 Rd8 41. Be2 e4 42. b4 Ne5 43. Be3 Nd3 44. Bb6 Rc8 45. Qd4 h6 46. Kh2 Ne5 47. Qd1 Rc3 48. Qd6 Nf3+ 49. Kg2 Qf7 50. g4 Qa2 51. Bf1 Nh4+ 52. Kg1 Rc1 53. Be3 Nf3+ 54. Kg2 Rxf1 55. Qxa6 Rg1+ 56. Kh3 Qd5 57. Qc8+ Kh7 {Lance forte. É o melhor segundo o motor (vantagem de 5,0 para as pretas); a alternativa Qg8 daria só vantagem de 1,9. [%cal Gh8h7]} 58. a6 Rh1+ 59. Kg2 Nh4+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "c5",
+    "Bb4",
+    "dxc4"
+   ],
+   "9": [
+    "Nbd7",
+    "h6"
+   ],
+   "11": [
+    "c5",
+    "dxc4"
+   ],
+   "13": [
+    "dxc4",
+    "h6",
+    "c5"
+   ],
+   "15": [
+    "h6",
+    "c5"
+   ],
+   "17": [
+    "a6",
+    "h6"
+   ],
+   "19": [
+    "Bb7",
+    "h6"
+   ],
+   "21": [
+    "Bb7",
+    "h6"
+   ],
+   "23": [
+    "Bb7",
+    "a5"
+   ],
+   "25": [
+    "a5",
+    "cxd4",
+    "h6"
+   ],
+   "27": [
+    "h6",
+    "Rc8",
+    "Bd5"
+   ],
+   "29": [
+    "h6",
+    "Rc8",
+    "Nb8"
+   ],
+   "31": [
+    "Rc8",
+    "Nxe3",
+    "N7f6"
+   ],
+   "33": [
+    "Nxe3",
+    "Bf4"
+   ],
+   "35": [
+    "N7f6",
+    "Qe8",
+    "Qb8"
+   ],
+   "37": [
+    "Kh8",
+    "Rf7",
+    "Rb8"
+   ],
+   "39": [
+    "Nxe3",
+    "f5",
+    "Rfe8"
+   ],
+   "41": [
+    "Rfe8",
+    "Nxe3"
+   ],
+   "43": [
+    "Nxe3",
+    "Qd6"
+   ],
+   "45": [
+    "Qd6",
+    "Nxe3"
+   ],
+   "47": [
+    "h6",
+    "f5"
+   ],
+   "49": [
+    "Ne7",
+    "f5",
+    "Bf4"
+   ],
+   "51": [
+    "Qd7",
+    "h6",
+    "Nc7"
+   ],
+   "53": [
+    "Nc7",
+    "Ra8"
+   ],
+   "55": [
+    "Qd7",
+    "Rbd8",
+    "Nge7"
+   ],
+   "57": [
+    "Qa7",
+    "Nde7",
+    "Qc7"
+   ],
+   "59": [
+    "Bb7",
+    "Nge7"
+   ],
+   "61": [
+    "Qd8",
+    "Qb7"
+   ],
+   "63": [
+    "Ba8",
+    "Rd8"
+   ],
+   "77": [
+    "h5",
+    "Qd4",
+    "Rc8"
+   ],
+   "79": [
+    "e4",
+    "h6"
+   ],
+   "81": [
+    "Ra8"
+   ],
+   "85": [
+    "Rb8",
+    "h6"
+   ],
+   "87": [
+    "Qc8",
+    "Rf8"
+   ],
+   "89": [
+    "Ne1",
+    "Qc6",
+    "Ne5"
+   ],
+   "91": [
+    "Qc6",
+    "Ne1"
+   ],
+   "93": [
+    "Nd3",
+    "Nf3+"
+   ],
+   "95": [
+    "Rc2",
+    "Qc8"
+   ],
+   "97": [
+    "Rc1",
+    "Ne1+"
+   ],
+   "99": [
+    "Qg6",
+    "h5",
+    "f5"
+   ],
+   "101": [
+    "Kh7",
+    "Rc1"
+   ],
+   "105": [
+    "Re1"
+   ],
+   "111": [
+    "Qg8",
+    "Rh1+",
+    "Kh7"
+   ],
+   "115": [
+    "Qd1",
+    "Qd3"
+   ],
+   "117": [
+    "Rg1+",
+    "Qd1",
+    "Qd3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "steinitz-lasker-1896-17",
+   "moveNo": 37,
+   "color": "b",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "f5",
+    "Nf4+",
+    "Rxe4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,7 para as pretas); a alternativa f5 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "steinitz-lasker-1896-17",
+   "moveNo": 38,
+   "color": "b",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "f5",
+    "Nf4+",
+    "Qxe4+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,0 para as pretas); a alternativa f5 daria só vantagem de 0,3."
+  },
+  {
+   "type": "position",
+   "game": "steinitz-lasker-1896-17",
+   "moveNo": 57,
+   "color": "b",
+   "q": "Qual lance Lasker jogou aqui?",
+   "options": [
+    "Kh7",
+    "Qg8",
+    "Qd8"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 5,0 para as pretas); a alternativa Qg8 daria só vantagem de 1,9."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

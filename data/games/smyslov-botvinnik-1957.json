@@ -1,0 +1,204 @@
+{
+ "id": "smyslov-botvinnik-1957",
+ "white": "Vasily Smyslov",
+ "black": "Mikhail Botvinnik",
+ "year": 1957,
+ "event": "World Championship 21th",
+ "site": "Moscow",
+ "round": "4",
+ "result": "0-1",
+ "why": "Botvinnik vence esta partida, mas Smyslov ganha o match e se torna campeão.",
+ "context": "Partida do match pelo título mundial de 1957, em Moscou, que Smyslov venceu.",
+ "lessons": [
+  "Jogo sólido nas aberturas leva a meio-jogos favoráveis."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B66",
+  "name": "Sicilian Defense: Richter-Rauzer Variation, Neo-Modern Variation, Early Deviations",
+  "id": "siciliana-sveshnikov",
+  "family": "Siciliana Sveshnikov",
+  "line": "Principal 9.Bxf6",
+  "depth": 9
+ },
+ "masters": [
+  "botvinnik",
+  "smyslov"
+ ],
+ "plies": 81,
+ "key": [
+  21,
+  68,
+  71,
+  73
+ ],
+ "pgn": "1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 d6 6. Bg5 e6 7. Qd2 a6 8. O-O-O h6 9. Be3 Bd7 10. f3 b5 11. Nxc6 Bxc6 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,6 ao adversário); a alternativa Qc7 daria vantagem de 4,2 ao adversário. [%cal Gd7c6]} 12. Qf2 Qc7 13. Bd3 Be7 14. Qg3 g6 15. Kb1 O-O-O 16. Qf2 Kb7 17. Ne2 e5 18. Nc1 d5 19. exd5 Nxd5 20. Rhe1 f5 21. Nb3 Nxe3 22. Qxe3 Bd6 23. c4 bxc4 24. Bxc4 Qb6 25. Qe2 Ka7 26. Rc1 Bb7 27. Red1 e4 28. Bd5 Bf4 29. Bxb7 Bxc1 30. Bd5 Be3 31. fxe4 fxe4 32. Qc4 Rh7 33. Qxe4 Rhd7 34. Rd3 Bg5 35. Qf3 {Erro: a avaliação do motor vai de -1,3 para -3,7. Melhor era a3. [%cal Re4f3,Ga2a3]} Rxd5 36. Rxd5 Qg1+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,8 para as pretas); a alternativa Rxd5 daria vantagem de 0,6 ao adversário. [%cal Gb6g1]} 37. Kc2 Rc8+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,7 para as pretas); a alternativa Qxh2 daria vantagem de 0,4 ao adversário. [%cal Gd8c8]} 38. Kd3 Qb1+ 39. Kd4 Qxb2+ 40. Ke4 Re8+ 41. Kd3 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "g6",
+    "e5"
+   ],
+   "9": [
+    "g6",
+    "e6",
+    "e5"
+   ],
+   "11": [
+    "a6",
+    "Bd7"
+   ],
+   "13": [
+    "Be7",
+    "Nxd4"
+   ],
+   "15": [
+    "Bd7",
+    "Nxd4"
+   ],
+   "17": [
+    "Ng4",
+    "Be7",
+    "Qc7"
+   ],
+   "19": [
+    "Qc7",
+    "Rc8"
+   ],
+   "23": [
+    "b4",
+    "Be7"
+   ],
+   "25": [
+    "Nd7",
+    "Rc8"
+   ],
+   "27": [
+    "Nh5",
+    "b4"
+   ],
+   "29": [
+    "b4",
+    "h5",
+    "Rc8"
+   ],
+   "31": [
+    "Nd7",
+    "Qb7"
+   ],
+   "33": [
+    "d5",
+    "Rc8"
+   ],
+   "35": [
+    "Rd7",
+    "Bd7"
+   ],
+   "39": [
+    "Nxe3",
+    "Bb4",
+    "a5"
+   ],
+   "41": [
+    "Bb4",
+    "Rhe8"
+   ],
+   "43": [
+    "Bb4",
+    "Rd5"
+   ],
+   "45": [
+    "Bb4",
+    "Rhe8"
+   ],
+   "49": [
+    "Bb4"
+   ],
+   "51": [
+    "e4",
+    "Rhe8"
+   ],
+   "53": [
+    "Bc7",
+    "Bb8"
+   ],
+   "55": [
+    "Bxd5",
+    "exf3"
+   ],
+   "59": [
+    "Bg5",
+    "Bf4"
+   ],
+   "61": [
+    "Rd7",
+    "Rh7"
+   ],
+   "63": [
+    "Rhe8",
+    "Kb8"
+   ],
+   "65": [
+    "Bg5",
+    "Rc7"
+   ],
+   "67": [
+    "Bc5",
+    "Bg1"
+   ],
+   "79": [
+    "Qc2+",
+    "Qb1+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "smyslov-botvinnik-1957",
+   "moveNo": 11,
+   "color": "b",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Qc7",
+    "Qc8",
+    "Bxc6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,6 ao adversário); a alternativa Qc7 daria vantagem de 4,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "smyslov-botvinnik-1957",
+   "moveNo": 36,
+   "color": "b",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Rxd5",
+    "Qg1+",
+    "Qb7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,8 para as pretas); a alternativa Rxd5 daria vantagem de 0,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "smyslov-botvinnik-1957",
+   "moveNo": 37,
+   "color": "b",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Qxh2",
+    "Rc8+",
+    "Rxd5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,7 para as pretas); a alternativa Qxh2 daria vantagem de 0,4 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

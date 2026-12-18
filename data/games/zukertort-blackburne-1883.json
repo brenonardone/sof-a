@@ -1,0 +1,166 @@
+{
+ "id": "zukertort-blackburne-1883",
+ "white": "Johannes Hermann Zukertort",
+ "black": "Joseph Henry Blackburne",
+ "year": 1883,
+ "event": "London",
+ "site": "London",
+ "round": null,
+ "result": "1-0",
+ "why": "Zukertort sacrifica a dama numa combinação longa que termina com um ataque direto ao rei.",
+ "context": "Partida do torneio de Londres de 1883, vencido por Zukertort.",
+ "lessons": [
+  "Na posição de peões fechados, o lado que abre linhas primeiro dita o jogo.",
+  "Uma combinação longa começa com uma avaliação correta: as peças brancas estavam mais perto do rei."
+ ],
+ "theme": "combinacao",
+ "era": "romantica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "A13",
+  "name": "English Opening: Agincourt Defense"
+ },
+ "masters": [],
+ "plies": 65,
+ "key": [
+  26,
+  46,
+  54
+ ],
+ "pgn": "1. c4 e6 2. e3 Nf6 3. Nf3 b6 4. Be2 Bb7 5. O-O d5 6. d4 Bd6 7. Nc3 O-O 8. b3 Nbd7 9. Bb2 Qe7 10. Nb5 Ne4 11. Nxd6 cxd6 12. Nd2 Ndf6 13. f3 Nxd2 14. Qxd2 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,7 para as brancas); a alternativa Rf2 daria vantagem de 1,6 ao adversário. [%cal Gd1d2]} dxc4 15. Bxc4 d5 16. Bd3 Rfc8 17. Rae1 Rc7 18. e4 Rac8 19. e5 Ne8 20. f4 g6 21. Re3 f5 22. exf6 Nxf6 23. f5 Ne4 24. Bxe4 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,7 para as brancas); a alternativa Qe1 daria vantagem de 1,2 ao adversário. [%cal Gd3e4]} dxe4 25. fxg6 Rc2 26. gxh7+ Kh8 27. d5+ e5 28. Qb4 {Lance forte — sacrifício: a dama pode ser tomado(a), mas isso custa caro. É o melhor segundo o motor (vantagem de 5,3 para as brancas); a alternativa d6 daria só vantagem de 0,9. [%cal Gd2b4]} R8c5 29. Rf8+ Kxh7 30. Qxe4+ Kg7 31. Bxe5+ Kxf8 32. Bg7+ Kg8 33. Qxe7 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d4",
+    "Nc3"
+   ],
+   "8": [
+    "b3",
+    "Nc3"
+   ],
+   "10": [
+    "b3",
+    "Nc3"
+   ],
+   "12": [
+    "b3",
+    "Nbd2"
+   ],
+   "14": [
+    "a3",
+    "Qc2"
+   ],
+   "16": [
+    "a4",
+    "Qc2"
+   ],
+   "18": [
+    "a4",
+    "Bd3"
+   ],
+   "20": [
+    "cxd5",
+    "Qc2"
+   ],
+   "22": [
+    "cxd5",
+    "Ne1",
+    "Rc1"
+   ],
+   "24": [
+    "Nb1",
+    "cxd5",
+    "Nxe4"
+   ],
+   "28": [
+    "bxc4"
+   ],
+   "30": [
+    "Be2",
+    "Bb5"
+   ],
+   "32": [
+    "a4",
+    "Rfc1",
+    "Rfe1"
+   ],
+   "34": [
+    "Bb1",
+    "Rf2"
+   ],
+   "36": [
+    "Rf2",
+    "Qe2"
+   ],
+   "38": [
+    "g4",
+    "Rf2",
+    "Ra1"
+   ],
+   "40": [
+    "h3",
+    "Rd1"
+   ],
+   "42": [
+    "Ra1",
+    "a4"
+   ],
+   "44": [
+    "Re5",
+    "Rfe1"
+   ],
+   "60": [
+    "Rg8+",
+    "Rf5",
+    "Rf1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "zukertort-blackburne-1883",
+   "moveNo": 14,
+   "color": "w",
+   "q": "Qual lance Zukertort jogou aqui?",
+   "options": [
+    "Rf2",
+    "Qxd2",
+    "Re1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,7 para as brancas); a alternativa Rf2 daria vantagem de 1,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "zukertort-blackburne-1883",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Zukertort jogou aqui?",
+   "options": [
+    "Qe1",
+    "Qe2",
+    "Bxe4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,7 para as brancas); a alternativa Qe1 daria vantagem de 1,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "zukertort-blackburne-1883",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Zukertort jogou aqui?",
+   "options": [
+    "d6",
+    "Qb4",
+    "Qd1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — sacrifício: a dama pode ser tomado(a), mas isso custa caro. É o melhor segundo o motor (vantagem de 5,3 para as brancas); a alternativa d6 daria só vantagem de 0,9."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

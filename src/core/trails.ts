@@ -1,7 +1,7 @@
 import type { DateStr } from './dates';
 import { daysBetween } from './dates';
 
-export type TaskKind = 'lesson' | 'tactics' | 'learn' | 'train' | 'daily' | 'review' | 'adaptive';
+export type TaskKind = 'lesson' | 'tactics' | 'learn' | 'train' | 'daily' | 'review' | 'adaptive' | 'endgame' | 'game';
 export interface TrailTask {
   kind: TaskKind;
   ref?: string;
@@ -39,6 +39,10 @@ export function taskHref(task: TrailTask, level = 'iniciante'): string {
       return '#/aberturas/revisar';
     case 'adaptive':
       return '#/taticas/adaptativo';
+    case 'endgame':
+      return `#/finais/${task.ref}`;
+    case 'game':
+      return `#/partidas/${task.ref}`;
   }
 }
 

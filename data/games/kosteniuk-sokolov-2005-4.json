@@ -1,0 +1,220 @@
+{
+ "id": "kosteniuk-sokolov-2005-4",
+ "white": "A. Kosteniuk",
+ "black": "I. Sokolov",
+ "year": 2005,
+ "event": "Ordix Open",
+ "site": "Mainz GER",
+ "round": "4",
+ "result": "1-0",
+ "why": "Vitória de A. Kosteniuk com as brancas em 48 lances.",
+ "context": "Partida do evento Ordix Open, rodada 4, em Mainz GER, 2005.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 42... Qc4, a avaliação foi de +2,4 para +4,8. Confira as ameaças antes de cada lance.",
+  "Em 38. Qxg3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "mulheres",
+ "opening": {
+  "eco": "C95",
+  "name": "Ruy Lopez: Closed, Breyer Defense",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Fechada",
+  "depth": 17
+ },
+ "masters": [],
+ "plies": 95,
+ "key": [
+  72,
+  74,
+  83,
+  84
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 Nb8 10. d4 Nbd7 11. Nbd2 Bb7 12. Bc2 c5 13. d5 g6 14. Nf1 Qc7 15. Bh6 Rfb8 16. g4 Bf8 17. Qd2 Bxh6 18. Qxh6 Qd8 19. Ng3 Qf8 20. Qe3 c4 21. Nd2 Nc5 22. b4 cxb3 23. axb3 a5 24. b4 axb4 25. cxb4 Na4 26. Bd3 Bc8 27. Nb3 Bd7 28. f4 Rc8 29. Ne2 exf4 30. Qxf4 Qe7 31. Rf1 Kg7 32. Rf3 Be8 33. Raf1 Nd7 34. Ned4 Ne5 35. Rg3 Rc3 36. Bxb5 Bxb5 37. Nxb5 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Rf2 daria vantagem de 3,4 ao adversário. [%cal Gd4b5]} Rxg3+ 38. Qxg3 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Kh2 daria vantagem de 7,1 ao adversário. [%cal Gf4g3]} Nb2 39. Na5 Nbd3 40. Nc6 Nxc6 41. dxc6 Qxe4 42. Qf3 Qc4 {Erro: a avaliação do motor vai de +2,4 para +4,8. Melhor era Qxf3 (captura a dama). [%cal Re4c4,Ge4f3]} 43. Qf6+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,8 para as brancas); a alternativa c7 daria só vantagem de 1,3. [%cal Gf3f6]} Kg8 44. Nxd6 Qxb4 45. Qxf7+ Kh8 46. Qf6+ Kg8 47. Qe6+ Kg7 48. Rf7+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bc4",
+    "Bxc6"
+   ],
+   "8": [
+    "d3",
+    "Nc3"
+   ],
+   "10": [
+    "d3",
+    "Nc3"
+   ],
+   "14": [
+    "a4",
+    "a3"
+   ],
+   "16": [
+    "a4",
+    "d3"
+   ],
+   "18": [
+    "d3",
+    "a4"
+   ],
+   "20": [
+    "c4",
+    "Bc2"
+   ],
+   "22": [
+    "a4",
+    "a3"
+   ],
+   "24": [
+    "Nf1",
+    "a4"
+   ],
+   "26": [
+    "b3",
+    "a4"
+   ],
+   "28": [
+    "c4",
+    "Ng3"
+   ],
+   "30": [
+    "c4",
+    "Qd2",
+    "Kh1"
+   ],
+   "32": [
+    "Be3",
+    "Bd2"
+   ],
+   "36": [
+    "Ne3",
+    "Kh2"
+   ],
+   "38": [
+    "Qh4",
+    "Qd2"
+   ],
+   "40": [
+    "g5",
+    "Kg2",
+    "Rf1"
+   ],
+   "42": [
+    "g5",
+    "Kg2"
+   ],
+   "46": [
+    "Rec1",
+    "g5"
+   ],
+   "48": [
+    "Rxa8"
+   ],
+   "50": [
+    "Rec1",
+    "g5"
+   ],
+   "52": [
+    "Rec1",
+    "Bf1"
+   ],
+   "54": [
+    "Na5",
+    "Be2",
+    "Bf1"
+   ],
+   "56": [
+    "fxe5",
+    "Na5",
+    "Nd2"
+   ],
+   "58": [
+    "Qd4",
+    "Nxf4"
+   ],
+   "60": [
+    "Ra2",
+    "Ned4"
+   ],
+   "62": [
+    "Ra2",
+    "Rf2"
+   ],
+   "64": [
+    "Ned4",
+    "Ng3"
+   ],
+   "66": [
+    "Nbd4",
+    "Rg3"
+   ],
+   "68": [
+    "Re3"
+   ],
+   "76": [
+    "N3d4",
+    "N5d4"
+   ],
+   "82": [
+    "c7"
+   ],
+   "92": [
+    "Qf7+"
+   ],
+   "94": [
+    "Qf6+",
+    "Qe7+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kosteniuk-sokolov-2005-4",
+   "moveNo": 37,
+   "color": "w",
+   "q": "Qual lance Kosteniuk jogou aqui?",
+   "options": [
+    "Nxb5",
+    "Rf2",
+    "Ra1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Rf2 daria vantagem de 3,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kosteniuk-sokolov-2005-4",
+   "moveNo": 38,
+   "color": "w",
+   "q": "Qual lance Kosteniuk jogou aqui?",
+   "options": [
+    "Kh2",
+    "Kf2",
+    "Qxg3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Kh2 daria vantagem de 7,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kosteniuk-sokolov-2005-4",
+   "moveNo": 43,
+   "color": "w",
+   "q": "Qual lance Kosteniuk jogou aqui?",
+   "options": [
+    "c7",
+    "Qf6+",
+    "Nc7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,8 para as brancas); a alternativa c7 daria só vantagem de 1,3."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

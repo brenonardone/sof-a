@@ -1,0 +1,174 @@
+{
+ "id": "spassky-petrosian-1966-23",
+ "white": "Boris Spassky",
+ "black": "Tigran Petrosian",
+ "year": 1966,
+ "event": "World Championship 26th",
+ "site": "Moscow",
+ "round": "23",
+ "result": "1-0",
+ "why": "Vitória de Boris Spassky com as brancas em 31 lances.",
+ "context": "Partida do Campeonato Mundial de 1966 (World Championship 26th, partida 23), em Moscow.",
+ "lessons": [
+  "Em 17. Rxd4, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "C13",
+  "name": "French Defense: Classical Variation",
+  "id": "francesa",
+  "family": "Defesa Francesa",
+  "line": "Clássica (3...Nf6 4.Bg5)",
+  "depth": 7
+ },
+ "masters": [
+  "petrosian",
+  "spassky"
+ ],
+ "plies": 62,
+ "key": [
+  32,
+  60
+ ],
+ "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 dxe4 5. Nxe4 Be7 6. Bxf6 Bxf6 7. Nf3 Bd7 8. Qd2 Bc6 9. Nxf6+ Qxf6 10. Ne5 O-O 11. O-O-O Nd7 12. Nxc6 bxc6 13. h4 Rab8 14. Rh3 c5 15. Qg5 cxd4 16. Qxf6 Nxf6 17. Rxd4 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 2,0 para as brancas); a alternativa Ra3 daria igualdade. [%cal Gd1d4]} Rb7 18. Rb3 Rxb3 19. axb3 Ra8 20. Rc4 Ne8 21. Ra4 Nd6 22. g3 Kf8 23. Bg2 Rc8 24. Rxa7 Ke7 25. Kd2 h6 26. c4 g5 27. hxg5 hxg5 28. Kc3 Kd7 29. b4 Rh8 30. b5 Rh2 31. Bc6+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,9 para as brancas); a alternativa Bf3 daria só vantagem de 3,6. [%cal Gg2c6]} Kd8 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "e5",
+    "Bd3"
+   ],
+   "8": [
+    "Nge2"
+   ],
+   "10": [
+    "Nxf6+",
+    "Nc3"
+   ],
+   "12": [
+    "c3",
+    "Nxf6+"
+   ],
+   "14": [
+    "c3",
+    "Bc4",
+    "Bd3"
+   ],
+   "16": [
+    "Qe3",
+    "Qe2"
+   ],
+   "18": [
+    "Be2"
+   ],
+   "20": [
+    "h4",
+    "f4"
+   ],
+   "22": [
+    "Qe3",
+    "Nxd7"
+   ],
+   "24": [
+    "f4",
+    "g3"
+   ],
+   "34": [
+    "Rc3",
+    "Ra3",
+    "Ba6"
+   ],
+   "38": [
+    "Ra4",
+    "Be2"
+   ],
+   "40": [
+    "h5",
+    "Be2"
+   ],
+   "42": [
+    "Be2",
+    "Ra6"
+   ],
+   "44": [
+    "b4",
+    "c3"
+   ],
+   "46": [
+    "b4",
+    "Bc6"
+   ],
+   "48": [
+    "c4",
+    "b4",
+    "Bc6"
+   ],
+   "50": [
+    "Bc6"
+   ],
+   "52": [
+    "c5",
+    "h5"
+   ],
+   "54": [
+    "c5",
+    "Kd3"
+   ],
+   "56": [
+    "Ra6"
+   ],
+   "58": [
+    "Ra6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "spassky-petrosian-1966-23",
+   "moveNo": 17,
+   "color": "w",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Ra3",
+    "c3",
+    "Rxd4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 2,0 para as brancas); a alternativa Ra3 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "spassky-petrosian-1966-23",
+   "moveNo": 31,
+   "color": "w",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "Bc6+",
+    "Bf3",
+    "Ba8"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,9 para as brancas); a alternativa Bf3 daria só vantagem de 3,6."
+  },
+  {
+   "type": "position",
+   "game": "spassky-petrosian-1966-23",
+   "moveNo": 19,
+   "color": "w",
+   "q": "Qual lance Spassky jogou aqui?",
+   "options": [
+    "axb3",
+    "cxb3",
+    "Ra4"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Spassky jogou axb3."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

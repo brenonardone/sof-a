@@ -1,0 +1,152 @@
+{
+ "id": "carlsen-ernst-2004",
+ "white": "Magnus Carlsen",
+ "black": "Sipke Ernst",
+ "year": 2004,
+ "event": "GMC",
+ "site": "Wijk aan Zee NED",
+ "round": "12",
+ "result": "1-0",
+ "why": "Carlsen sacrifica cavalo, bispo e torre contra a Caro-Kann e dá mate.",
+ "context": "Partida do grupo C de Wijk aan Zee, 2004. Magnus Carlsen tinha 13 anos.",
+ "lessons": [
+  "Peões avançados na ala do rei (h5) preparam sacrifícios.",
+  "Depois de abrir o rei, a dama e as torres entram com xeques."
+ ],
+ "theme": "sacrificio",
+ "era": "moderna",
+ "level": "iniciante",
+ "group": "famosa",
+ "opening": {
+  "eco": "B19",
+  "name": "Caro-Kann Defense: Classical Variation, Spassky Variation",
+  "id": "caro-kann",
+  "family": "Defesa Caro-Kann",
+  "line": "Clássica (4...Bf5)",
+  "depth": 20
+ },
+ "masters": [
+  "carlsen"
+ ],
+ "plies": 57,
+ "key": [
+  34,
+  40,
+  42,
+  44,
+  56
+ ],
+ "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7 8. h5 Bh7 9. Bd3 Bxd3 10. Qxd3 e6 11. Bf4 Ngf6 12. O-O-O Be7 13. Ne4 Qa5 14. Kb1 O-O 15. Nxf6+ Nxf6 16. Ne5 Rad8 17. Qe2 c5 18. Ng6 {O primeiro sacrifício: o cavalo não pode ser ignorado. [%cal Ge5g6]} fxg6 19. Qxe6+ Kh8 20. hxg6 Ng8 21. Bxh6 {Mais um sacrifício: o bispo destrói a última proteção do rei.} gxh6 22. Rxh6+ {Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,8 para as brancas); a alternativa Qe3 daria vantagem de 2,8 ao adversário. [%cal Gh1h6]} Nxh6 23. Qxe7 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 5,1 para as brancas); a alternativa Rh1 daria vantagem de 0,8 ao adversário. [%cal Ge6e7]} Nf7 24. gxf7 Kg7 25. Rd3 Rd6 26. Rg3+ Rg6 27. Qe5+ Kxf7 28. Qf5+ Rf6 29. Qd7# {Mate com a dama, apoiada pelo peão de f7 e a torre.} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nge2"
+   ],
+   "8": [
+    "Qf3",
+    "Nc5"
+   ],
+   "10": [
+    "Nf3",
+    "N1e2"
+   ],
+   "12": [
+    "Bd3",
+    "Bf4"
+   ],
+   "14": [
+    "Bd3",
+    "Bf4"
+   ],
+   "16": [
+    "c4",
+    "a3"
+   ],
+   "20": [
+    "Ne4",
+    "Bd2"
+   ],
+   "22": [
+    "O-O",
+    "c3"
+   ],
+   "24": [
+    "Kb1",
+    "Ne5"
+   ],
+   "26": [
+    "Nxf6+",
+    "a3"
+   ],
+   "28": [
+    "Ne5",
+    "c4"
+   ],
+   "30": [
+    "a3",
+    "Bd2"
+   ],
+   "32": [
+    "g4",
+    "a3",
+    "Qh3"
+   ],
+   "34": [
+    "g4",
+    "Be3"
+   ],
+   "46": [
+    "Qf6+"
+   ],
+   "48": [
+    "Qe5+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "carlsen-ernst-2004",
+   "moveNo": 18,
+   "color": "w",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "Ng6",
+    "g4",
+    "Be3"
+   ],
+   "answer": 0,
+   "explain": "O primeiro sacrifício: o cavalo não pode ser ignorado."
+  },
+  {
+   "type": "position",
+   "game": "carlsen-ernst-2004",
+   "moveNo": 21,
+   "color": "w",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "Rxh6+",
+    "Qe5",
+    "Bxh6"
+   ],
+   "answer": 2,
+   "explain": "Mais um sacrifício: o bispo destrói a última proteção do rei."
+  },
+  {
+   "type": "position",
+   "game": "carlsen-ernst-2004",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Carlsen jogou aqui?",
+   "options": [
+    "Rxh6+",
+    "Qe3",
+    "d5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,8 para as brancas); a alternativa Qe3 daria vantagem de 2,8 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

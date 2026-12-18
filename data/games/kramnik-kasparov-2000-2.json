@@ -1,0 +1,209 @@
+{
+ "id": "kramnik-kasparov-2000-2",
+ "white": "Vladimir Kramnik",
+ "black": "Garry Kasparov",
+ "year": 2000,
+ "event": "Braingames WCC",
+ "site": "London ENG",
+ "round": "2",
+ "result": "1-0",
+ "why": "Kramnik vence Kasparov e abre caminho para o título. No mesmo match, a Defesa Berlim de Kramnik neutralizou Kasparov.",
+ "context": "Segunda partida do match pelo título mundial clássico entre Kramnik e Kasparov, em Londres, 2000.",
+ "lessons": [
+  "Peões passados no final são uma vantagem que cresce com as trocas.",
+  "Jogo sólido também vence campeões."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "D85",
+  "name": "Grünfeld Defense: Exchange Variation, Modern Exchange Variation",
+  "id": "grunfeld",
+  "family": "Defesa Grünfeld",
+  "line": "Trocas",
+  "depth": 14
+ },
+ "masters": [
+  "kasparov",
+  "kramnik"
+ ],
+ "plies": 79,
+ "key": [
+  10,
+  28,
+  77,
+  78
+ ],
+ "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,4 para as brancas); a alternativa Qc2 daria vantagem de 2,0 ao adversário. [%cal Gb2c3]} Bg7 7. Nf3 c5 8. Be3 Qa5 9. Qd2 Bg4 10. Rb1 a6 11. Rxb7 Bxf3 12. gxf3 Nc6 13. Bc4 O-O 14. O-O cxd4 15. cxd4 {Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Bf4 daria vantagem de 2,5 ao adversário. [%cal Gc3d4]} Bxd4 16. Bd5 Bc3 17. Qc1 Nd4 18. Bxd4 Bxd4 19. Rxe7 Ra7 20. Rxa7 Bxa7 21. f4 Qd8 22. Qc3 Bb8 23. Qf3 Qh4 24. e5 g5 25. Re1 Qxf4 26. Qxf4 gxf4 27. e6 fxe6 28. Rxe6 Kg7 29. Rxa6 Rf5 30. Be4 Re5 31. f3 Re7 32. a4 Ra7 33. Rb6 Be5 34. Rb4 Rd7 35. Kg2 Rd2+ 36. Kh3 h5 37. Rb5 Kf6 38. a5 Ra2 39. Rb6+ Ke7 {Erro: a avaliação do motor vai de +1,1 para +4,3. Melhor era Kg7. [%cal Rf6e7,Gf6g7]} 40. Bd5 {Lance forte. É o melhor segundo o motor (vantagem de 4,3 para as brancas); a alternativa a6 daria só vantagem de 0,9. [%cal Ge4d5]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nf3",
+    "Bf4"
+   ],
+   "8": [
+    "Nf3",
+    "Bd2"
+   ],
+   "12": [
+    "Be2",
+    "Rb1"
+   ],
+   "14": [
+    "Be2",
+    "Bb5+"
+   ],
+   "16": [
+    "Bd2",
+    "Qb3"
+   ],
+   "18": [
+    "Bc4",
+    "Rc1"
+   ],
+   "20": [
+    "Bc4",
+    "Ng5"
+   ],
+   "24": [
+    "Bh3",
+    "Bg2"
+   ],
+   "26": [
+    "Bd5",
+    "Ke2"
+   ],
+   "30": [
+    "Bh6",
+    "Rc1"
+   ],
+   "32": [
+    "Qc2",
+    "Qd1"
+   ],
+   "34": [
+    "Kg2",
+    "Qd1"
+   ],
+   "40": [
+    "h4",
+    "Qh6",
+    "Kg2"
+   ],
+   "42": [
+    "Qa3",
+    "Kg2"
+   ],
+   "44": [
+    "Qg3",
+    "Qe3"
+   ],
+   "46": [
+    "Qg3",
+    "Rb1"
+   ],
+   "48": [
+    "Rb1",
+    "Kg2"
+   ],
+   "52": [
+    "Kg2"
+   ],
+   "54": [
+    "Bxe6+"
+   ],
+   "56": [
+    "Re7+",
+    "Rb6"
+   ],
+   "58": [
+    "Bf3",
+    "Bc6"
+   ],
+   "60": [
+    "Ra4",
+    "Bf3"
+   ],
+   "62": [
+    "Ra8",
+    "Kf1",
+    "Ra5"
+   ],
+   "64": [
+    "Bd3",
+    "Rxa7+"
+   ],
+   "66": [
+    "Kg2",
+    "Re6"
+   ],
+   "68": [
+    "a5",
+    "Rb5"
+   ],
+   "70": [
+    "Kh1"
+   ],
+   "72": [
+    "Rb7+",
+    "Bc6"
+   ],
+   "74": [
+    "Rc5",
+    "Rb6+"
+   ],
+   "76": [
+    "Rc5",
+    "Bd5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kramnik-kasparov-2000-2",
+   "moveNo": 6,
+   "color": "w",
+   "q": "Qual lance Kramnik jogou aqui?",
+   "options": [
+    "Qc2",
+    "bxc3",
+    "Qd3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,4 para as brancas); a alternativa Qc2 daria vantagem de 2,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kramnik-kasparov-2000-2",
+   "moveNo": 15,
+   "color": "w",
+   "q": "Qual lance Kramnik jogou aqui?",
+   "options": [
+    "cxd4",
+    "Bf4",
+    "Bg5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Bf4 daria vantagem de 2,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kramnik-kasparov-2000-2",
+   "moveNo": 40,
+   "color": "w",
+   "q": "Qual lance Kramnik jogou aqui?",
+   "options": [
+    "a6",
+    "Bd5",
+    "Rb7+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,3 para as brancas); a alternativa a6 daria só vantagem de 0,9."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,202 @@
+{
+ "id": "fischer-petrosian-1971-7",
+ "white": "Bobby Fischer",
+ "black": "Tigran Petrosian",
+ "year": 1971,
+ "event": "Candidats final",
+ "site": "Buenos Aires",
+ "round": "7",
+ "result": "1-0",
+ "why": "Fischer troca o seu bom bispo por um cavalo e vence o final com o cavalo melhor que o bispo.",
+ "context": "Sétima partida da final dos Candidatos de 1971, em Buenos Aires.",
+ "lessons": [
+  "Um cavalo forte contra um bispo ruim é uma vantagem duradoura.",
+  "Saber quando trocar é tão importante quanto atacar."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B42",
+  "name": "Sicilian Defense: Kan Variation, Modern Variation",
+  "id": "siciliana-kan",
+  "family": "Siciliana Kan (Paulsen)",
+  "line": "5.Bd3",
+  "depth": 9
+ },
+ "masters": [
+  "fischer",
+  "petrosian"
+ ],
+ "plies": 67,
+ "key": [
+  26,
+  62,
+  64,
+  65
+ ],
+ "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 5. Bd3 Nc6 6. Nxc6 bxc6 7. O-O d5 8. c4 Nf6 9. cxd5 cxd5 10. exd5 exd5 11. Nc3 Be7 12. Qa4+ Qd7 13. Re1 Qxa4 14. Nxa4 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 0,7 para as brancas); a alternativa Rxe7+ daria vantagem de 0,8 ao adversário. [%cal Gc3a4]} Be6 15. Be3 O-O 16. Bc5 Rfe8 17. Bxe7 Rxe7 18. b4 Kf8 19. Nc5 Bc8 20. f3 Rea7 21. Re5 Bd7 22. Nxd7+ Rxd7 23. Rc1 Rd6 24. Rc7 Nd7 25. Re2 g6 26. Kf2 h5 27. f4 h4 28. Kf3 f5 29. Ke3 d4+ 30. Kd2 Nb6 31. Ree7 Nd5 32. Rf7+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,2 para as brancas); a alternativa Red7 daria só vantagem de 0,4. [%cal Ge7f7]} Ke8 33. Rb7 {Lance forte. É o melhor segundo o motor (vantagem de 2,0 para as brancas); a alternativa Ra7 daria igualdade. [%cal Gc7b7]} Nxb4 {Erro: a avaliação do motor vai de +2,0 para +5,8. Melhor era Rb8 (sacrifício: a torre pode ser tomado(a), mas isso custa caro). [%cal Rd5b4,Ga8b8]} 34. Bc4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Be2",
+    "Qxd4"
+   ],
+   "8": [
+    "c4",
+    "Qf3"
+   ],
+   "10": [
+    "Be3",
+    "Nf3"
+   ],
+   "12": [
+    "Qe2",
+    "Bf4"
+   ],
+   "14": [
+    "Bf4",
+    "Re1"
+   ],
+   "16": [
+    "Qe2",
+    "Qa4"
+   ],
+   "18": [
+    "Nc3",
+    "e5",
+    "Nd2"
+   ],
+   "20": [
+    "h3",
+    "Bf4"
+   ],
+   "22": [
+    "Re1",
+    "Be3",
+    "h3"
+   ],
+   "24": [
+    "Bb5",
+    "Be3"
+   ],
+   "28": [
+    "Bf4",
+    "a3"
+   ],
+   "30": [
+    "Nc5",
+    "Rac1"
+   ],
+   "32": [
+    "Rac1",
+    "b4"
+   ],
+   "34": [
+    "f3",
+    "Nc5"
+   ],
+   "36": [
+    "Rec1",
+    "Kf1"
+   ],
+   "38": [
+    "Rec1",
+    "a3"
+   ],
+   "40": [
+    "Rac1",
+    "Rec1"
+   ],
+   "42": [
+    "a4",
+    "Rc1"
+   ],
+   "44": [
+    "Kf2",
+    "Ree1"
+   ],
+   "46": [
+    "a3",
+    "Kf2"
+   ],
+   "48": [
+    "Re1",
+    "Re3"
+   ],
+   "50": [
+    "a4",
+    "a3"
+   ],
+   "52": [
+    "h4",
+    "a4",
+    "a3"
+   ],
+   "54": [
+    "Rec2",
+    "a3"
+   ],
+   "56": [
+    "g4",
+    "a4"
+   ],
+   "58": [
+    "Kf2"
+   ],
+   "60": [
+    "Rh7"
+   ],
+   "66": [
+    "Rh7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "fischer-petrosian-1971-7",
+   "moveNo": 14,
+   "color": "w",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Rxe7+",
+    "Bb5+",
+    "Nxa4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 0,7 para as brancas); a alternativa Rxe7+ daria vantagem de 0,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "fischer-petrosian-1971-7",
+   "moveNo": 32,
+   "color": "w",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Rf7+",
+    "Red7",
+    "Rcd7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,2 para as brancas); a alternativa Red7 daria só vantagem de 0,4."
+  },
+  {
+   "type": "position",
+   "game": "fischer-petrosian-1971-7",
+   "moveNo": 33,
+   "color": "w",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Rb7",
+    "Ra7",
+    "Bc4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,0 para as brancas); a alternativa Ra7 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

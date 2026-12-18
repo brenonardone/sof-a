@@ -1,0 +1,198 @@
+{
+ "id": "anand-topalov-2010",
+ "white": "Viswanathan Anand",
+ "black": "Veselin Topalov",
+ "year": 2010,
+ "event": "WCh",
+ "site": "Sofia BUL",
+ "round": "2",
+ "result": "1-0",
+ "why": "Anand vence com as brancas uma Catalã e empata o match.",
+ "context": "Segunda partida do match pelo título mundial de 2010, em Sófia, Bulgária.",
+ "lessons": [
+  "Na Catalã, o bispo em g2 pressiona a ala da dama."
+ ],
+ "theme": "final",
+ "era": "atual",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "E04",
+  "name": "Catalan Opening: Open Defense",
+  "id": "catala",
+  "family": "Abertura Catalã",
+  "line": "Aberta (5...Be7)",
+  "depth": 9
+ },
+ "masters": [
+  "anand"
+ ],
+ "plies": 85,
+ "key": [
+  46,
+  74,
+  84
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. g3 dxc4 5. Bg2 a6 6. Ne5 c5 7. Na3 cxd4 8. Naxc4 Bc5 9. O-O O-O 10. Bd2 Nd5 11. Rc1 Nd7 12. Nd3 Ba7 13. Ba5 Qe7 14. Qb3 Rb8 15. Qa3 Qxa3 16. bxa3 N7f6 17. Nce5 Re8 18. Rc2 b6 19. Bd2 Bb7 20. Rfc1 Rbd8 21. f4 Bb8 22. a4 a5 23. Nc6 Bxc6 24. Rxc6 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Rc4 daria vantagem de 5,3 ao adversário. [%cal Gc2c6]} h5 25. R1c4 Ne3 26. Bxe3 dxe3 27. Bf3 g6 28. Rxb6 Ba7 29. Rb3 Rd4 30. Rc7 Bb8 31. Rc5 Bd6 32. Rxa5 Rc8 33. Kg2 Rc2 34. a3 Ra2 35. Nb4 Bxb4 36. axb4 Nd5 37. b5 Raxa4 38. Rxa4 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 4,0 para as brancas); a alternativa Ra6 daria só vantagem de 0,5. [%cal Ga5a4]} Rxa4 39. Bxd5 exd5 40. b6 Ra8 41. b7 Rb8 42. Kf3 d4 43. Ke4 {Lance forte — ataque duplo. É o melhor segundo o motor (vantagem de 5,0 para as brancas); a alternativa Rb6 daria só vantagem de 3,2. [%cal Gf3e4]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nc3",
+    "Bg5"
+   ],
+   "8": [
+    "Qa4+",
+    "Nc3"
+   ],
+   "10": [
+    "O-O",
+    "a4"
+   ],
+   "12": [
+    "Nd2",
+    "Be3"
+   ],
+   "16": [
+    "e3",
+    "Bd2"
+   ],
+   "18": [
+    "e3",
+    "Bg5"
+   ],
+   "20": [
+    "a4",
+    "Ba5"
+   ],
+   "22": [
+    "Ba5",
+    "Re1"
+   ],
+   "24": [
+    "h4",
+    "Bxd5"
+   ],
+   "26": [
+    "Qd2",
+    "a3"
+   ],
+   "28": [
+    "Rc2",
+    "Rfd1"
+   ],
+   "30": [
+    "Nxa3"
+   ],
+   "32": [
+    "Nde5",
+    "Nd6"
+   ],
+   "34": [
+    "Rfe1",
+    "Rfd1"
+   ],
+   "36": [
+    "Nc6",
+    "Bb4"
+   ],
+   "38": [
+    "Nc6",
+    "a4"
+   ],
+   "40": [
+    "a4",
+    "Nb4",
+    "Kf1"
+   ],
+   "42": [
+    "Nc6",
+    "Rc4"
+   ],
+   "44": [
+    "Bf3",
+    "Kf1"
+   ],
+   "48": [
+    "Bf3",
+    "Kh1"
+   ],
+   "52": [
+    "Rxb6"
+   ],
+   "56": [
+    "Rb1",
+    "Rb7"
+   ],
+   "60": [
+    "Rcb7"
+   ],
+   "64": [
+    "a3",
+    "Rb2"
+   ],
+   "66": [
+    "Ra8+",
+    "Ra7"
+   ],
+   "68": [
+    "Ra8+",
+    "Ra7"
+   ],
+   "76": [
+    "b6"
+   ],
+   "78": [
+    "Kf3"
+   ],
+   "80": [
+    "Kf3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "anand-topalov-2010",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Rc4",
+    "Rxc6",
+    "Kf1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Rc4 daria vantagem de 5,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "anand-topalov-2010",
+   "moveNo": 38,
+   "color": "w",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Ra6",
+    "Rxa4",
+    "Ra3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 4,0 para as brancas); a alternativa Ra6 daria só vantagem de 0,5."
+  },
+  {
+   "type": "position",
+   "game": "anand-topalov-2010",
+   "moveNo": 43,
+   "color": "w",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Rb6",
+    "Ke4",
+    "g4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — ataque duplo. É o melhor segundo o motor (vantagem de 5,0 para as brancas); a alternativa Rb6 daria só vantagem de 3,2."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

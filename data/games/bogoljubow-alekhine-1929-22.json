@@ -1,0 +1,209 @@
+{
+ "id": "bogoljubow-alekhine-1929-22",
+ "white": "Efim Bogoljubow",
+ "black": "Alexander Alekhine",
+ "year": 1929,
+ "event": "World Championship 14th",
+ "site": "GER/NLD",
+ "round": "22",
+ "result": "0-1",
+ "why": "Vitória de Alexander Alekhine com as pretas em 39 lances.",
+ "context": "Partida do Campeonato Mundial de 1929 (World Championship 14th, partida 22), em GER/NLD.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 37. Nf3, a avaliação foi de -2,1 para -5,3. Confira as ameaças antes de cada lance.",
+  "Em 37... Nxf3+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "classica",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "C76",
+  "name": "Ruy Lopez: Morphy Defense, Modern Steinitz Defense, Fianchetto Variation",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Fechada",
+  "depth": 7
+ },
+ "masters": [
+  "alekhine"
+ ],
+ "plies": 78,
+ "key": [
+  64,
+  67,
+  72,
+  73
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. c3 Bd7 6. d4 g6 7. Bg5 f6 8. Be3 Nh6 9. O-O Bg7 10. h3 Nf7 11. Nbd2 O-O 12. dxe5 dxe5 13. Bc5 Re8 14. Bb3 b6 15. Be3 Qe7 16. Qe2 Nd8 17. Bd5 Bc6 18. c4 Bxd5 19. cxd5 f5 20. Nc4 Nb7 21. Rac1 Rad8 22. d6 Nbxd6 23. Nxd6 Rxd6 24. Qxa6 Qd7 25. Rc2 c5 26. a4 f4 27. Bd2 g5 28. Qb5 Qxb5 29. axb5 Rd3 30. Ra1 Nd6 31. Ra6 Rb8 32. Bc3 Nxe4 33. Bxe5 {Erro: a avaliação do motor vai de -0,7 para -2,3. Melhor era Ra4. [%cal Rc3e5,Ga6a4]} Bxe5 34. Nxe5 Rd1+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa Rd5 daria igualdade. [%cal Gd3d1]} 35. Kh2 Nd2 36. h4 Re8 37. Nf3 {Erro: a avaliação do motor vai de -2,1 para -5,3. Melhor era Ng4. [%cal Re5f3,Ge5g4]} Nxf3+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,3 para as pretas); a alternativa Nf1+ daria igualdade. [%cal Gd2f3]} 38. gxf3 Ree1 39. Kh3 h5 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nf6",
+    "Be7",
+    "Bc5"
+   ],
+   "9": [
+    "Nf6",
+    "Be7"
+   ],
+   "11": [
+    "Nf6",
+    "h6"
+   ],
+   "13": [
+    "Be7",
+    "Qc8"
+   ],
+   "15": [
+    "Bg7",
+    "Bh6"
+   ],
+   "17": [
+    "Ng4",
+    "Nf7"
+   ],
+   "19": [
+    "O-O",
+    "b5"
+   ],
+   "21": [
+    "f5",
+    "Qe7"
+   ],
+   "23": [
+    "fxe5",
+    "Ncxe5"
+   ],
+   "25": [
+    "Ne7",
+    "Nd6"
+   ],
+   "27": [
+    "Be6",
+    "Bf8"
+   ],
+   "29": [
+    "Be6",
+    "Rf8"
+   ],
+   "31": [
+    "Be6",
+    "Kh8"
+   ],
+   "33": [
+    "Ra7",
+    "Bb5"
+   ],
+   "35": [
+    "f5",
+    "Rb8",
+    "a5"
+   ],
+   "37": [
+    "Nd6",
+    "Qd7"
+   ],
+   "39": [
+    "b5",
+    "fxe4"
+   ],
+   "41": [
+    "fxe4",
+    "Rac8"
+   ],
+   "43": [
+    "cxd6"
+   ],
+   "47": [
+    "f4",
+    "Red8"
+   ],
+   "49": [
+    "f4",
+    "Bf8"
+   ],
+   "51": [
+    "h5",
+    "Bf8"
+   ],
+   "53": [
+    "Rd3",
+    "h5"
+   ],
+   "55": [
+    "h5",
+    "Bf8"
+   ],
+   "57": [
+    "h5",
+    "Rdd8"
+   ],
+   "59": [
+    "h5",
+    "Red8"
+   ],
+   "61": [
+    "Nxe4",
+    "Nxb5"
+   ],
+   "63": [
+    "Nxb5",
+    "Rd1+"
+   ],
+   "65": [
+    "Rd1+"
+   ],
+   "71": [
+    "h5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "bogoljubow-alekhine-1929-22",
+   "moveNo": 34,
+   "color": "b",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "Rd1+",
+    "Rd5",
+    "Rd4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa Rd5 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "bogoljubow-alekhine-1929-22",
+   "moveNo": 37,
+   "color": "b",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "Nf1+",
+    "Re2",
+    "Nxf3+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,3 para as pretas); a alternativa Nf1+ daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "bogoljubow-alekhine-1929-22",
+   "moveNo": 38,
+   "color": "b",
+   "q": "Qual lance Alekhine jogou aqui?",
+   "options": [
+    "h5",
+    "Ree1",
+    "h6"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Alekhine jogou Ree1."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

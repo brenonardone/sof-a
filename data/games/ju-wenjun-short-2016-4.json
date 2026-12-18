@@ -1,0 +1,164 @@
+{
+ "id": "ju-wenjun-short-2016-4",
+ "white": "Ju Wenjun",
+ "black": "Nigel D Short",
+ "year": 2016,
+ "event": "123rd ch-NZL Open 2016",
+ "site": "Auckland NZL",
+ "round": "4.1",
+ "result": "1-0",
+ "why": "Vitória de Ju Wenjun com as brancas em 30 lances.",
+ "context": "Partida do evento 123rd ch-NZL Open 2016, rodada 4.1, em Auckland NZL, 2016.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 25... Bxg2+, a avaliação foi de +1,7 para +4,3. Confira as ameaças antes de cada lance.",
+  "Em 23. Bxc4, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Ataques ao rei funcionam quando mais peças atacam do que defendem."
+ ],
+ "theme": "ataque",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "mulheres",
+ "opening": {
+  "eco": "A40",
+  "name": "English Defense",
+  "id": "owen",
+  "family": "Defesa Owen (1...b6)",
+  "line": "2.d4 e6 3.c4",
+  "depth": 6
+ },
+ "masters": [],
+ "plies": 59,
+ "key": [
+  44,
+  48,
+  49,
+  50
+ ],
+ "pgn": "1. d4 e6 2. c4 b6 3. e4 Bb7 4. Bd3 Bb4+ 5. Kf1 c5 6. a3 Ba5 7. Nf3 Ne7 8. Bf4 Na6 9. d5 O-O 10. Bd6 Re8 11. h4 Nc8 12. Bg3 exd5 13. exd5 Qf6 14. Qc2 h6 15. Nbd2 Nd6 16. h5 Bxd2 17. Nxd2 b5 18. cxb5 Nc7 19. Qc3 Qg5 20. Bxd6 Qxd5 21. Ne4 Nxb5 22. Qc4 Qxc4 23. Bxc4 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Nf6+ daria vantagem de 5,4 ao adversário. [%cal Gd3c4]} Nxa3 24. Bxf7+ Kxf7 25. Nxc5 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 3,7 para as brancas); a alternativa Bxc5 daria igualdade. [%cal Ge4c5]} Bxg2+ {Erro: a avaliação do motor vai de +1,7 para +4,3. Melhor era Nc2. [%cal Rb7g2,Ga3c2]} 26. Kxg2 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 4,3 para as brancas); a alternativa Kg1 daria vantagem de 3,4 ao adversário. [%cal Gf1g2]} Nc4 27. Bg3 Nxb2 28. Nxd7 a5 29. Ne5+ Kg8 30. Rhb1 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nc3",
+    "f3"
+   ],
+   "8": [
+    "Bd2",
+    "Nc3"
+   ],
+   "10": [
+    "d5",
+    "Qa4"
+   ],
+   "12": [
+    "h4",
+    "Be3"
+   ],
+   "14": [
+    "h4",
+    "Kg1"
+   ],
+   "16": [
+    "Bd6",
+    "h4"
+   ],
+   "18": [
+    "h4",
+    "Nbd2"
+   ],
+   "20": [
+    "Nbd2",
+    "Qb3"
+   ],
+   "22": [
+    "Be5",
+    "Bh2"
+   ],
+   "24": [
+    "e5",
+    "Ng5"
+   ],
+   "26": [
+    "Nc3",
+    "Nbd2"
+   ],
+   "28": [
+    "Nc3",
+    "h5"
+   ],
+   "30": [
+    "Nb3",
+    "Kg1",
+    "Ng5"
+   ],
+   "32": [
+    "Qxd2"
+   ],
+   "34": [
+    "Bh4",
+    "Qc3"
+   ],
+   "46": [
+    "Nf6+",
+    "bxa3",
+    "Bd3"
+   ],
+   "52": [
+    "Rhd1",
+    "Bh2"
+   ],
+   "54": [
+    "Ra6",
+    "Rhb1"
+   ],
+   "58": [
+    "Ra2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "ju-wenjun-short-2016-4",
+   "moveNo": 23,
+   "color": "w",
+   "q": "Qual lance Wenjun jogou aqui?",
+   "options": [
+    "Bxc4",
+    "Nf6+",
+    "Rh3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Nf6+ daria vantagem de 5,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "ju-wenjun-short-2016-4",
+   "moveNo": 25,
+   "color": "w",
+   "q": "Qual lance Wenjun jogou aqui?",
+   "options": [
+    "Bxc5",
+    "Nxc5",
+    "Rxa3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 3,7 para as brancas); a alternativa Bxc5 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "ju-wenjun-short-2016-4",
+   "moveNo": 20,
+   "color": "w",
+   "q": "Qual lance Wenjun jogou aqui?",
+   "options": [
+    "Nf3",
+    "Bxd6",
+    "Qc2"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Wenjun jogou Bxd6."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

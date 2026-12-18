@@ -1,0 +1,198 @@
+{
+ "id": "giri-abdusattorov-2021-3",
+ "white": "A. Giri",
+ "black": "Nodirbek Abdusattorov",
+ "year": 2021,
+ "event": "FIDE World Cup 2021",
+ "site": "Krasnaya Polyana RUS",
+ "round": "3.3",
+ "result": "0-1",
+ "why": "Vitória de Nodirbek Abdusattorov com as pretas em 41 lances.",
+ "context": "Partida do evento FIDE World Cup 2021, rodada 3.3, em Krasnaya Polyana RUS, 2021.",
+ "lessons": [
+  "Em 30... Rxa2, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "atual",
+ "level": "avancado",
+ "group": "jovens",
+ "opening": {
+  "eco": "C09",
+  "name": "French Defense: Tarrasch Variation, Open System, Main Line"
+ },
+ "masters": [],
+ "plies": 82,
+ "key": [
+  27,
+  59,
+  81
+ ],
+ "pgn": "1. e4 e6 2. d4 d5 3. Nd2 c5 4. Ngf3 Nc6 5. exd5 exd5 6. Bb5 Qe7+ 7. Be2 Qc7 8. dxc5 Bxc5 9. Nb3 Bb6 10. O-O Nge7 11. Nfd4 O-O 12. Be3 a6 13. Nxc6 bxc6 14. Bxb6 Qxb6 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Qb8 daria vantagem de 6,1 ao adversário. [%cal Gc7b6]} 15. Qd4 Qxd4 16. Nxd4 Rb8 17. Nb3 Bf5 18. Rfc1 a5 19. Rab1 a4 20. Nc5 Ra8 21. Bd3 Ra5 22. Bxf5 Nxf5 23. Nd7 Re8 24. c4 d4 25. b4 axb3 26. axb3 Ra2 27. Nc5 Ree2 28. Nd3 Nd6 29. Ra1 Ne4 30. Rxa2 Rxa2 {Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa g6 daria vantagem de 7,8 ao adversário. [%cal Ge2a2]} 31. Re1 f5 32. g4 Ng5 33. Kg2 fxg4 34. Kg3 Nf3 35. Re7 Rd2 36. Nf4 d3 37. Re3 h5 38. Nxh5 Rd1 39. Kxg4 Nxh2+ 40. Kf4 d2 41. Rd3 Nf1 {Lance forte. É o melhor segundo o motor (vantagem de 3,5 para as pretas); a alternativa Ng4 daria igualdade. [%cal Gh2f1]} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "cxd4",
+    "Nf6"
+   ],
+   "9": [
+    "Qxd5"
+   ],
+   "11": [
+    "Bd6",
+    "cxd4"
+   ],
+   "13": [
+    "Nf6",
+    "cxd4"
+   ],
+   "17": [
+    "Be7",
+    "Bd6"
+   ],
+   "19": [
+    "Be6",
+    "Nf6"
+   ],
+   "21": [
+    "Nf5",
+    "Nxd4"
+   ],
+   "23": [
+    "Nxd4",
+    "Re8"
+   ],
+   "25": [
+    "Qxc6",
+    "Nxc6"
+   ],
+   "29": [
+    "Rb8",
+    "Qa7"
+   ],
+   "31": [
+    "Re8",
+    "Bd7",
+    "a5"
+   ],
+   "33": [
+    "Rd8",
+    "Re8"
+   ],
+   "35": [
+    "Rb6",
+    "Ra8"
+   ],
+   "37": [
+    "Ra8",
+    "Rb4"
+   ],
+   "39": [
+    "a3",
+    "Rb4"
+   ],
+   "41": [
+    "g6",
+    "Rfd8"
+   ],
+   "43": [
+    "Rxc5"
+   ],
+   "45": [
+    "Rd8",
+    "Rc8"
+   ],
+   "47": [
+    "Rd8",
+    "f6"
+   ],
+   "51": [
+    "c5",
+    "f6"
+   ],
+   "53": [
+    "g5",
+    "h5",
+    "f6"
+   ],
+   "55": [
+    "h5",
+    "g6",
+    "f6"
+   ],
+   "57": [
+    "g6",
+    "g5"
+   ],
+   "61": [
+    "Kf8",
+    "Nf6"
+   ],
+   "63": [
+    "g6",
+    "Nd2"
+   ],
+   "67": [
+    "h5",
+    "Rd2"
+   ],
+   "69": [
+    "Kf8",
+    "h5"
+   ],
+   "71": [
+    "Rd1",
+    "g5"
+   ],
+   "77": [
+    "Nd4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "giri-abdusattorov-2021-3",
+   "moveNo": 14,
+   "color": "b",
+   "q": "Qual lance Abdusattorov jogou aqui?",
+   "options": [
+    "Qb8",
+    "Qd6",
+    "Qxb6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Qb8 daria vantagem de 6,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "giri-abdusattorov-2021-3",
+   "moveNo": 30,
+   "color": "b",
+   "q": "Qual lance Abdusattorov jogou aqui?",
+   "options": [
+    "Rxa2",
+    "g6",
+    "h6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa g6 daria vantagem de 7,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "giri-abdusattorov-2021-3",
+   "moveNo": 41,
+   "color": "b",
+   "q": "Qual lance Abdusattorov jogou aqui?",
+   "options": [
+    "Ng4",
+    "Rg1",
+    "Nf1"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,5 para as pretas); a alternativa Ng4 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

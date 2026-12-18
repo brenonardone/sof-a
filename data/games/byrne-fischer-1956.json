@@ -1,0 +1,189 @@
+{
+ "id": "byrne-fischer-1956",
+ "white": "Donald Byrne",
+ "black": "Bobby Fischer",
+ "year": 1956,
+ "event": "New York Rosenwald",
+ "site": "New York",
+ "round": null,
+ "result": "0-1",
+ "why": "Fischer entrega a dama (17...Be6) e recebe em troca uma avalanche de peças que dão mate.",
+ "context": "Partida do torneio Rosenwald, em Nova York, em 1956. Bobby Fischer tinha 13 anos. Ficou conhecida como a \"Partida do Século\".",
+ "lessons": [
+  "Com o rei adversário no centro, desenvolver rápido vale mais que material.",
+  "O \"moinho\" (xeques descobertos repetidos) ganha muito material."
+ ],
+ "theme": "sacrificio",
+ "era": "posguerra",
+ "level": "iniciante",
+ "group": "famosa",
+ "opening": {
+  "eco": "A15",
+  "name": "English Opening: Anglo-Indian Defense, King's Indian Formation"
+ },
+ "masters": [
+  "fischer"
+ ],
+ "plies": 82,
+ "key": [
+  21,
+  33,
+  34,
+  35,
+  37,
+  81
+ ],
+ "pgn": "1. Nf3 Nf6 2. c4 g6 3. Nc3 Bg7 4. d4 O-O 5. Bf4 d5 6. Qb3 dxc4 7. Qxc4 c6 8. e4 Nbd7 9. Rd1 Nb6 10. Qc5 Bg4 11. Bg5 Na4 {O lance que começa tudo: o cavalo se oferece para desmontar as peças brancas no centro.} 12. Qa3 Nxc3 13. bxc3 Nxe4 14. Bxe7 Qb6 15. Bc4 Nxc3 16. Bc5 Rfe8+ 17. Kf1 Be6 {O famoso sacrifício de dama: Fischer recebe torre, bispos e peões em troca. [%cal Gg4e6]} 18. Bxb6 {Erro: a avaliação do motor vai de -1,9 para -4,3. Melhor era Qxc3 (captura o cavalo). [%cal Rc5b6,Ga3c3]} Bxc4+ {Começa o moinho: xeques sucessivos do cavalo e do bispo recolhem material.} 19. Kg1 Ne2+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,5 para as pretas); a alternativa Nxd1 daria só vantagem de 0,9. [%cal Gc3e2]} 20. Kf1 Nxd4+ 21. Kg1 Ne2+ 22. Kf1 Nc3+ 23. Kg1 axb6 24. Qb4 Ra4 25. Qxb6 Nxd1 26. h3 Rxa2 27. Kh2 Nxf2 28. Re1 Rxe1 29. Qd8+ Bf8 30. Nxe1 Bd5 31. Nf3 Ne4 32. Qb8 b5 33. h4 h5 34. Ne5 Kg7 35. Kg1 Bc5+ 36. Kf1 Ng3+ 37. Ke1 Bb4+ 38. Kd1 Bb3+ 39. Kc1 Ne2+ 40. Kb1 Nc3+ 41. Kc1 Rc2# {Mate com a torre e as peças menores. [%csl Rc1]} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "d5",
+    "d6"
+   ],
+   "9": [
+    "d6",
+    "Nh5"
+   ],
+   "11": [
+    "c5",
+    "Nh5"
+   ],
+   "13": [
+    "Na6",
+    "Be6",
+    "Bg4"
+   ],
+   "15": [
+    "b5",
+    "Qa5",
+    "Bg4"
+   ],
+   "17": [
+    "Qb6",
+    "Nh5"
+   ],
+   "19": [
+    "Be6",
+    "h6"
+   ],
+   "27": [
+    "Qd5",
+    "Qe8"
+   ],
+   "31": [
+    "Nb5"
+   ],
+   "39": [
+    "Nf4+",
+    "Nc3+"
+   ],
+   "41": [
+    "axb6"
+   ],
+   "43": [
+    "Ng3+",
+    "Nd4+"
+   ],
+   "45": [
+    "Ne2+"
+   ],
+   "47": [
+    "Ne2+"
+   ],
+   "49": [
+    "Ne2+"
+   ],
+   "51": [
+    "Bd5",
+    "Nc3"
+   ],
+   "59": [
+    "Ne4",
+    "b5"
+   ],
+   "61": [
+    "Bxf3",
+    "Nd3"
+   ],
+   "63": [
+    "Kg7",
+    "Nd6",
+    "h6"
+   ],
+   "65": [
+    "Nd6",
+    "Kg7"
+   ],
+   "71": [
+    "Rf2+",
+    "Ra1+"
+   ],
+   "73": [
+    "Re2+",
+    "Bb3",
+    "Bf2+"
+   ],
+   "75": [
+    "Rd2+"
+   ],
+   "77": [
+    "Bc3",
+    "Ba3+"
+   ],
+   "79": [
+    "Ba3",
+    "Bc3"
+   ],
+   "81": [
+    "Ba3#",
+    "Ne2+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "byrne-fischer-1956",
+   "moveNo": 11,
+   "color": "b",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Bxf3",
+    "Re8",
+    "Na4"
+   ],
+   "answer": 2,
+   "explain": "O lance que começa tudo: o cavalo se oferece para desmontar as peças brancas no centro."
+  },
+  {
+   "type": "position",
+   "game": "byrne-fischer-1956",
+   "moveNo": 17,
+   "color": "b",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Be6",
+    "Nb5",
+    "Nb1"
+   ],
+   "answer": 0,
+   "explain": "O famoso sacrifício de dama: Fischer recebe torre, bispos e peões em troca."
+  },
+  {
+   "type": "position",
+   "game": "byrne-fischer-1956",
+   "moveNo": 18,
+   "color": "b",
+   "q": "Qual lance Fischer jogou aqui?",
+   "options": [
+    "Bxc4+",
+    "Nxd1",
+    "Nb5"
+   ],
+   "answer": 0,
+   "explain": "Começa o moinho: xeques sucessivos do cavalo e do bispo recolhem material."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

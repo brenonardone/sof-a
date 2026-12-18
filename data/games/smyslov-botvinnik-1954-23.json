@@ -1,0 +1,156 @@
+{
+ "id": "smyslov-botvinnik-1954-23",
+ "white": "Vasily Smyslov",
+ "black": "Mikhail Botvinnik",
+ "year": 1954,
+ "event": "World Championship 20th",
+ "site": "Moscow",
+ "round": "23",
+ "result": "1-0",
+ "why": "Vitória de Vasily Smyslov com as brancas em 28 lances.",
+ "context": "Partida do Campeonato Mundial de 1954 (World Championship 20th, partida 23), em Moscow.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 24... Rf3, a avaliação foi de +0,7 para +2,6. Confira as ameaças antes de cada lance.",
+  "Em 19. Nxd2, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "C00",
+  "name": "French Defense: King's Indian Attack"
+ },
+ "masters": [
+  "botvinnik",
+  "smyslov"
+ ],
+ "plies": 55,
+ "key": [
+  36,
+  42,
+  47,
+  52
+ ],
+ "pgn": "1. e4 e6 2. d3 c5 3. Nd2 Nc6 4. g3 g6 5. Bg2 Bg7 6. Ngf3 Nge7 7. O-O O-O 8. c3 d6 9. a4 f5 10. Qb3 d5 11. exd5 exd5 12. Re1 f4 13. Nf1 Bg4 14. gxf4 Bxf3 15. Bxf3 Kh8 16. Bd2 Bh6 17. Re6 Bxf4 18. Rae1 Bxd2 19. Nxd2 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,3 para as brancas); a alternativa Rxe7 daria vantagem de 4,6 ao adversário. [%cal Gf1d2]} Nf5 20. Bg2 Nh4 21. Qxd5 Nxg2 22. Qxg2 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa Qxd8 daria vantagem de 2,7 ao adversário. [%cal Gd5g2]} Qxd3 23. Ne4 Rf5 24. Nd6 Rf3 {Erro: a avaliação do motor vai de +0,7 para +2,6. Melhor era Rf4. [%cal Rf5f3,Gf5f4]} 25. Nxb7 Raf8 26. Nxc5 Qf5 27. Re8 {Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Nd3 daria igualdade. [%cal Ge6e8]} Kg8 28. Rxf8+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "c3",
+    "Ne2"
+   ],
+   "8": [
+    "f4",
+    "Ngf3",
+    "c3"
+   ],
+   "10": [
+    "Ne2",
+    "c3"
+   ],
+   "12": [
+    "c3",
+    "a3"
+   ],
+   "14": [
+    "Nb3",
+    "a3"
+   ],
+   "16": [
+    "Re1",
+    "h4"
+   ],
+   "18": [
+    "Nc4",
+    "Re1",
+    "Rb1"
+   ],
+   "20": [
+    "Re1",
+    "Qd1"
+   ],
+   "22": [
+    "d4",
+    "Qa3"
+   ],
+   "24": [
+    "Qa3",
+    "d4"
+   ],
+   "26": [
+    "Ng5"
+   ],
+   "30": [
+    "Bg2",
+    "Ng3",
+    "Ne3"
+   ],
+   "32": [
+    "Bg2",
+    "Re2",
+    "a5"
+   ],
+   "34": [
+    "Bxf4"
+   ],
+   "38": [
+    "Qxb7",
+    "Kh1"
+   ],
+   "44": [
+    "Qg5"
+   ],
+   "46": [
+    "Qg3",
+    "Ng5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "smyslov-botvinnik-1954-23",
+   "moveNo": 19,
+   "color": "w",
+   "q": "Qual lance Smyslov jogou aqui?",
+   "options": [
+    "Rxe7",
+    "Nxd2",
+    "R1e2"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,3 para as brancas); a alternativa Rxe7 daria vantagem de 4,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "smyslov-botvinnik-1954-23",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Smyslov jogou aqui?",
+   "options": [
+    "Qxg2",
+    "Qxd8",
+    "Rd6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa Qxd8 daria vantagem de 2,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "smyslov-botvinnik-1954-23",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Smyslov jogou aqui?",
+   "options": [
+    "Re8",
+    "Nd3",
+    "Nd7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as brancas); a alternativa Nd3 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

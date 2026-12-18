@@ -1,0 +1,169 @@
+{
+ "id": "polugaevsky-nezhmetdinov-1958",
+ "white": "Lev Polugaevsky",
+ "black": "Rashid Nezhmetdinov",
+ "year": 1958,
+ "event": "Sochi",
+ "site": "Sochi",
+ "round": null,
+ "result": "0-1",
+ "why": "Nezhmetdinov sacrifica a dama e caça o rei branco pelo tabuleiro inteiro.",
+ "context": "Partida jogada em Sochi em 1958, por Rashid Nezhmetdinov, famoso por seus ataques.",
+ "lessons": [
+  "Um rei que sai de casa pode ser caçado com xeques.",
+  "Peças coordenadas valem mais que a dama."
+ ],
+ "theme": "sacrificio",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "A54",
+  "name": "Old Indian Defense: Ukrainian Variation",
+  "id": "velha-india",
+  "family": "Defesa Índia Antiga",
+  "line": "3...e5 4.Nf3",
+  "depth": 6
+ },
+ "masters": [],
+ "plies": 66,
+ "key": [
+  20,
+  47,
+  49,
+  52
+ ],
+ "pgn": "1. d4 Nf6 2. c4 d6 3. Nc3 e5 4. e4 exd4 5. Qxd4 Nc6 6. Qd2 g6 7. b3 Bg7 8. Bb2 O-O 9. Bd3 Ng4 10. Nge2 Qh4 11. Ng3 {Erro: a avaliação do motor vai de +0,1 para -1,9. Melhor era g3. [%cal Re2g3,Gg2g3]} Nge5 12. O-O f5 13. f3 Bh6 14. Qd1 f4 15. Nge2 g5 16. Nd5 g4 17. g3 fxg3 18. hxg3 Qh3 19. f4 Be6 20. Bc2 Rf7 21. Kf2 Qh2+ 22. Ke3 Bxd5 23. cxd5 Nb4 24. Rh1 Rxf4 {Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o peão. É o melhor segundo o motor (vantagem de 0,5 para as pretas); a alternativa Bxf4+ daria vantagem de 2,4 ao adversário. [%cal Gf7f4]} 25. Rxh2 Rf3+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (igualdade); a alternativa Nc4+ daria vantagem de 4,3 ao adversário. [%cal Gf4f3]} 26. Kd4 Bg7 27. a4 {Erro: a avaliação do motor vai de +0,5 para mate para as pretas. Melhor era Ng1. [%cal Ra2a4,Ge2g1]} c5+ 28. dxc6 bxc6 29. Bd3 Nexd3+ 30. Kc4 d5+ 31. exd5 cxd5+ 32. Kb5 Rb8+ 33. Ka5 Nc6+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nc6"
+   ],
+   "9": [
+    "Be6",
+    "a5"
+   ],
+   "11": [
+    "a5",
+    "Nd7"
+   ],
+   "13": [
+    "a5",
+    "Nd7"
+   ],
+   "15": [
+    "Nd7",
+    "a5"
+   ],
+   "17": [
+    "Nd7",
+    "a5",
+    "Nb4"
+   ],
+   "19": [
+    "Nce5",
+    "Nb4",
+    "f5"
+   ],
+   "21": [
+    "Bd4",
+    "f5",
+    "Be6"
+   ],
+   "23": [
+    "Ng4",
+    "Nxd3"
+   ],
+   "25": [
+    "f4",
+    "Rf7",
+    "Nxd3"
+   ],
+   "27": [
+    "Be3+",
+    "Nb4"
+   ],
+   "29": [
+    "Rf7",
+    "Bg7"
+   ],
+   "31": [
+    "Rf7",
+    "Bg7"
+   ],
+   "33": [
+    "Qh3",
+    "Qd8"
+   ],
+   "39": [
+    "Bxd5",
+    "Nb4",
+    "Bg7"
+   ],
+   "41": [
+    "Bxd5"
+   ],
+   "43": [
+    "Bg7",
+    "Qg2",
+    "Raf8"
+   ],
+   "45": [
+    "Rxf4",
+    "Bxf4+"
+   ],
+   "51": [
+    "Rb8"
+   ],
+   "65": [
+    "Bf6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "polugaevsky-nezhmetdinov-1958",
+   "moveNo": 24,
+   "color": "b",
+   "q": "Qual lance Nezhmetdinov jogou aqui?",
+   "options": [
+    "Bxf4+",
+    "Qg2",
+    "Rxf4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o peão. É o melhor segundo o motor (vantagem de 0,5 para as pretas); a alternativa Bxf4+ daria vantagem de 2,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "polugaevsky-nezhmetdinov-1958",
+   "moveNo": 25,
+   "color": "b",
+   "q": "Qual lance Nezhmetdinov jogou aqui?",
+   "options": [
+    "Rf3+",
+    "Nc4+",
+    "Rf6+"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (igualdade); a alternativa Nc4+ daria vantagem de 4,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "polugaevsky-nezhmetdinov-1958",
+   "moveNo": 18,
+   "color": "b",
+   "q": "Qual lance Nezhmetdinov jogou aqui?",
+   "options": [
+    "Qh5",
+    "Qd8",
+    "Qh3"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Nezhmetdinov jogou Qh3."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,208 @@
+{
+ "id": "polgar-kasparov-2002",
+ "white": "Judit Polgár",
+ "black": "Garry Kasparov",
+ "year": 2002,
+ "event": "RUS vs. ROW",
+ "site": "Moscow RUS",
+ "round": "5",
+ "result": "1-0",
+ "why": "Judit Polgár vence Kasparov com as brancas, no final da Defesa Berlim, a mesma linha que Kasparov enfrentou contra Kramnik em 2000.",
+ "context": "Partida do match Rússia x Resto do Mundo, em Moscou, 2002.",
+ "lessons": [
+  "No final da Berlim, a estrutura de peões e o rei ativo decidem.",
+  "Torres na sétima fileira são muito fortes."
+ ],
+ "theme": "final",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "C67",
+  "name": "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Defesa Berlinense",
+  "depth": 17
+ },
+ "masters": [
+  "judit-polgar",
+  "kasparov"
+ ],
+ "plies": 84,
+ "key": [
+  48,
+  76,
+  78
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 9. Nc3 h6 10. Rd1+ Ke8 11. h3 Be7 12. Ne2 Nh4 13. Nxh4 Bxh4 14. Be3 Bf5 15. Nd4 Bh7 16. g4 Be7 17. Kg2 h5 18. Nf5 Bf8 19. Kf3 Bg6 20. Rd2 hxg4+ 21. hxg4 Rh3+ 22. Kg2 Rh7 23. Kg3 f6 24. Bf4 Bxf5 25. gxf5 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa exf6 daria vantagem de 2,1 ao adversário. [%cal Gg4f5]} fxe5 26. Re1 Bd6 27. Bxe5 Kd7 28. c4 c5 29. Bxd6 cxd6 30. Re6 Rah8 31. Rexd6+ Kc8 32. R2d5 Rh3+ 33. Kg2 Rh2+ 34. Kf3 R2h3+ 35. Ke4 b6 36. Rc6+ Kb8 37. Rd7 Rh2 38. Ke3 Rf8 39. Rcc7 {Lance forte. É o melhor segundo o motor (vantagem de 3,6 para as brancas); a alternativa Rg6 daria só vantagem de 1,7. [%cal Gc6c7]} Rxf5 40. Rb7+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa f4 daria só vantagem de 1,1. [%cal Gc7b7]} Kc8 41. Rdc7+ Kd8 42. Rxg7 Kc8 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d3",
+    "Nc3"
+   ],
+   "8": [
+    "Re1",
+    "Qe1"
+   ],
+   "10": [
+    "Ba4",
+    "dxe5"
+   ],
+   "12": [
+    "Bg5",
+    "Nxe5"
+   ],
+   "14": [
+    "Qe2",
+    "Nc3"
+   ],
+   "16": [
+    "Rd1+",
+    "h3"
+   ],
+   "18": [
+    "Ne2",
+    "h3"
+   ],
+   "20": [
+    "b3",
+    "Ne2"
+   ],
+   "22": [
+    "g4",
+    "a4"
+   ],
+   "24": [
+    "Nfd4",
+    "Ne1"
+   ],
+   "26": [
+    "Nd4",
+    "Bf4",
+    "a4"
+   ],
+   "28": [
+    "c4",
+    "c3"
+   ],
+   "30": [
+    "c4",
+    "c3"
+   ],
+   "32": [
+    "Nf5",
+    "f4"
+   ],
+   "34": [
+    "Kf3",
+    "Kg3"
+   ],
+   "36": [
+    "Kg3",
+    "Rh1"
+   ],
+   "38": [
+    "Bg5",
+    "Kg3"
+   ],
+   "42": [
+    "Ke4",
+    "Ng3"
+   ],
+   "44": [
+    "Kf3",
+    "Ng3"
+   ],
+   "46": [
+    "f4",
+    "Nh4"
+   ],
+   "56": [
+    "Red1",
+    "b4"
+   ],
+   "60": [
+    "Rdxd6+",
+    "Rd5"
+   ],
+   "62": [
+    "Rg6",
+    "b3"
+   ],
+   "66": [
+    "Kf1",
+    "Kg1"
+   ],
+   "68": [
+    "Kg2",
+    "Ke2"
+   ],
+   "70": [
+    "Rd7",
+    "Rg6"
+   ],
+   "72": [
+    "Rg6",
+    "Re6"
+   ],
+   "74": [
+    "f3",
+    "Rcc7"
+   ],
+   "80": [
+    "Rbc7+"
+   ],
+   "82": [
+    "Rd7+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "polgar-kasparov-2002",
+   "moveNo": 25,
+   "color": "w",
+   "q": "Qual lance Polgár jogou aqui?",
+   "options": [
+    "gxf5",
+    "exf6",
+    "Re1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa exf6 daria vantagem de 2,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "polgar-kasparov-2002",
+   "moveNo": 39,
+   "color": "w",
+   "q": "Qual lance Polgár jogou aqui?",
+   "options": [
+    "Rg6",
+    "Re6",
+    "Rcc7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,6 para as brancas); a alternativa Rg6 daria só vantagem de 1,7."
+  },
+  {
+   "type": "position",
+   "game": "polgar-kasparov-2002",
+   "moveNo": 40,
+   "color": "w",
+   "q": "Qual lance Polgár jogou aqui?",
+   "options": [
+    "Rb7+",
+    "f4",
+    "f3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa f4 daria só vantagem de 1,1."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

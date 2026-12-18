@@ -1,0 +1,214 @@
+{
+ "id": "mamedyarov-ding-liren-2018-12",
+ "white": "S. Mamedyarov",
+ "black": "Ding Liren",
+ "year": 2018,
+ "event": "FIDE Candidates 2018",
+ "site": "Berlin GER",
+ "round": "12.1",
+ "result": "0-1",
+ "why": "Vitória de Ding Liren com as pretas em 43 lances.",
+ "context": "Partida do evento FIDE Candidates 2018, rodada 12.1, em Berlin GER, 2018.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 39. dxe6, a avaliação foi de -2,2 para -4,0. Confira as ameaças antes de cada lance.",
+  "Em 40... Bxf7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "avancado",
+ "group": "jovens",
+ "opening": {
+  "eco": "D41",
+  "name": "Queen's Gambit Declined: Semi-Tarrasch Defense, Exchange Variation",
+  "id": "semi-tarrasch",
+  "family": "Defesa Semi-Tarrasch",
+  "line": "5.cxd5 Nxd5 6.e4",
+  "depth": 20
+ },
+ "masters": [
+  "ding-liren"
+ ],
+ "plies": 86,
+ "key": [
+  76,
+  77,
+  79,
+  85
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5 Nxd5 6. e4 Nxc3 7. bxc3 cxd4 8. cxd4 Bb4+ 9. Bd2 Bxd2+ 10. Qxd2 O-O 11. Bc4 Nd7 12. O-O b6 13. Rad1 Bb7 14. Rfe1 Rc8 15. Bb3 Re8 16. h3 Nf6 17. Qf4 Nh5 18. Qh2 h6 19. Ne5 Nf6 20. Qf4 b5 21. Re3 Rc7 22. Nd3 Rc3 23. Nc5 Rxe3 24. Qxe3 Bc6 25. Rc1 Qb6 26. f3 Rd8 27. Kf2 a5 28. g4 a4 29. Bc2 Nd7 30. Bd3 Nxc5 31. Rxc5 b4 32. Bc4 Bd7 33. g5 hxg5 34. Qxg5 Be8 35. Qe7 b3 36. axb3 a3 37. b4 Ra8 38. d5 a2 39. dxe6 {Erro: a avaliação do motor vai de -2,2 para -4,0. Melhor era Bxa2 (sacrifício: o bispo pode ser tomado(a), mas isso custa caro, captura o peão). [%cal Rd5e6,Gc4a2]} a1=Q {Lance forte — promoção. É o melhor segundo o motor (vantagem de 4,0 para as pretas); a alternativa f6 daria só vantagem de 1,6. [%cal Ga2a1]} 40. exf7+ Bxf7 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 4,2 para as pretas); a alternativa Kh7 daria vantagem de 0,7 ao adversário. [%cal Ge8f7]} 41. Bxf7+ Kh7 42. Qh4+ Qh6 43. Rh5 Qa7+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,2 para as pretas); a alternativa Qb2+ daria só vantagem de 0,6. [%cal Ga1a7]} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Be7",
+    "Bb4"
+   ],
+   "9": [
+    "cxd4",
+    "exd5"
+   ],
+   "11": [
+    "cxd4",
+    "Nf6"
+   ],
+   "13": [
+    "a6",
+    "Be7"
+   ],
+   "15": [
+    "Nc6",
+    "Be7"
+   ],
+   "17": [
+    "Be7",
+    "Nc6"
+   ],
+   "19": [
+    "a6",
+    "Nc6"
+   ],
+   "21": [
+    "b5",
+    "Nc6"
+   ],
+   "23": [
+    "Nf6",
+    "a6"
+   ],
+   "25": [
+    "Nf6",
+    "Qc7"
+   ],
+   "27": [
+    "Nf6",
+    "Qf6"
+   ],
+   "29": [
+    "h6",
+    "Qf6",
+    "a5"
+   ],
+   "31": [
+    "h6",
+    "Qf6"
+   ],
+   "33": [
+    "Qc7",
+    "h6"
+   ],
+   "35": [
+    "a5",
+    "Qc7",
+    "a6"
+   ],
+   "37": [
+    "b5",
+    "a5"
+   ],
+   "39": [
+    "Qe7",
+    "a5",
+    "Re7"
+   ],
+   "41": [
+    "Re7",
+    "Qe7"
+   ],
+   "43": [
+    "Ba8",
+    "Qe7",
+    "a5"
+   ],
+   "47": [
+    "Qc7",
+    "Ba8"
+   ],
+   "49": [
+    "Qa8",
+    "Qb8"
+   ],
+   "51": [
+    "a5",
+    "Nd7"
+   ],
+   "53": [
+    "Be8",
+    "b4"
+   ],
+   "55": [
+    "Be8",
+    "Bb7"
+   ],
+   "57": [
+    "Qc7",
+    "Rc8"
+   ],
+   "59": [
+    "b4",
+    "Qc7"
+   ],
+   "61": [
+    "Be8",
+    "Kf8"
+   ],
+   "63": [
+    "Be8",
+    "Bb7"
+   ],
+   "65": [
+    "h5",
+    "Rc8"
+   ],
+   "67": [
+    "b3",
+    "Ra8"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "mamedyarov-ding-liren-2018-12",
+   "moveNo": 39,
+   "color": "b",
+   "q": "Qual lance Liren jogou aqui?",
+   "options": [
+    "a1=Q",
+    "f6",
+    "f5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — promoção. É o melhor segundo o motor (vantagem de 4,0 para as pretas); a alternativa f6 daria só vantagem de 1,6."
+  },
+  {
+   "type": "position",
+   "game": "mamedyarov-ding-liren-2018-12",
+   "moveNo": 40,
+   "color": "b",
+   "q": "Qual lance Liren jogou aqui?",
+   "options": [
+    "Kh7",
+    "Kh8",
+    "Bxf7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 4,2 para as pretas); a alternativa Kh7 daria vantagem de 0,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "mamedyarov-ding-liren-2018-12",
+   "moveNo": 43,
+   "color": "b",
+   "q": "Qual lance Liren jogou aqui?",
+   "options": [
+    "Qb2+",
+    "Qa7+",
+    "Qd4+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,2 para as pretas); a alternativa Qb2+ daria só vantagem de 0,6."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

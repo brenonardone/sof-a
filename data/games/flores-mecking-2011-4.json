@@ -1,0 +1,213 @@
+{
+ "id": "flores-mecking-2011-4",
+ "white": "D. Flores",
+ "black": "Henrique Mecking (Mequinho)",
+ "year": 2011,
+ "event": "I Antonio Rocha Mem",
+ "site": "Campinas BRA",
+ "round": "4.3",
+ "result": "0-1",
+ "why": "Vitória de Henrique Mecking (Mequinho) com as pretas em 42 lances.",
+ "context": "Partida do evento I Antonio Rocha Mem, rodada 4.3, em Campinas BRA, 2011.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 41. Qb7, a avaliação foi de -2,3 para -5,6. Confira as ameaças antes de cada lance.",
+  "Em 39... Qxe6, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "avancado",
+ "group": "brasileiros",
+ "opening": {
+  "eco": "A16",
+  "name": "English Opening: Anglo-Indian Defense, Queen's Knight Variation"
+ },
+ "masters": [
+  "mequinho"
+ ],
+ "plies": 84,
+ "key": [
+  60,
+  67,
+  76,
+  77,
+  80,
+  81
+ ],
+ "pgn": "1. c4 Nf6 2. Nc3 g6 3. e4 d6 4. g3 c5 5. Bg2 Nc6 6. Nge2 Bg7 7. d3 O-O 8. O-O Bd7 9. h3 Rb8 10. Be3 Ne8 11. d4 cxd4 12. Nxd4 Nc7 13. Rc1 Ne6 14. Nb3 b6 15. Qe2 Rc8 16. Rfd1 Qc7 17. f4 Bxc3 18. Rxc3 Nc5 19. Nc1 f6 20. Qd2 a5 21. Ne2 Kh8 22. Rcc1 Be6 23. Nc3 Bxc4 24. Nd5 Bxd5 25. exd5 Nb8 26. Bd4 Kg8 27. Re1 Kf7 28. Rc3 Nbd7 29. Bf1 f5 30. g4 Nf6 31. Qe2 {Erro: a avaliação do motor vai de +1,2 para -0,6. Melhor era gxf5 (captura o peão). [%cal Rd2e2,Gg4f5]} Nfe4 32. gxf5 Nxc3 33. bxc3 Qd7 34. fxg6+ hxg6 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,1 ao adversário); a alternativa Ke8 daria vantagem de 5,5 ao adversário. [%cal Gh7g6]} 35. f5 Kg8 36. fxg6 Qf5 37. Qg2 e5 38. dxe6 Nxe6 39. Rxe6 {Erro: a avaliação do motor vai de +0,1 para -2,1. Melhor era Bd3 (sacrifício: o bispo pode ser tomado(a), mas isso custa caro). [%cal Re1e6,Gf1d3]} Qxe6 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa Qf3 daria vantagem de 5,4 ao adversário. [%cal Gf5e6]} 40. Bd3 Rxc3 41. Qb7 {Erro: a avaliação do motor vai de -2,3 para -5,6. Melhor era Be4. [%cal Rg2b7,Gd3e4]} Qe1+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,6 para as pretas); a alternativa Rc7 daria igualdade. [%cal Ge6e1]} 42. Kg2 Qd2+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nc6",
+    "e5"
+   ],
+   "9": [
+    "Bg7",
+    "Bg4"
+   ],
+   "11": [
+    "Bg4",
+    "a6"
+   ],
+   "13": [
+    "a6",
+    "Rb8"
+   ],
+   "15": [
+    "a6",
+    "Rb8",
+    "Nd7"
+   ],
+   "17": [
+    "Ne8",
+    "a6"
+   ],
+   "19": [
+    "a6",
+    "e5"
+   ],
+   "21": [
+    "Qc8",
+    "Nxd4"
+   ],
+   "23": [
+    "Nxd4",
+    "Qa5"
+   ],
+   "25": [
+    "Bxd4",
+    "Nxd4",
+    "a6"
+   ],
+   "27": [
+    "a5",
+    "Re8"
+   ],
+   "29": [
+    "a5",
+    "Nc5",
+    "Qc8"
+   ],
+   "31": [
+    "Nc5",
+    "Ne5",
+    "Kh8"
+   ],
+   "33": [
+    "Nc5",
+    "Rfe8"
+   ],
+   "35": [
+    "f6",
+    "Kh8",
+    "a5"
+   ],
+   "37": [
+    "a5",
+    "Rfe8",
+    "Na4"
+   ],
+   "39": [
+    "Rcd8",
+    "Be6"
+   ],
+   "41": [
+    "a4",
+    "Nb4",
+    "Nd8"
+   ],
+   "43": [
+    "Rf7",
+    "Nb4"
+   ],
+   "45": [
+    "Qd7"
+   ],
+   "49": [
+    "Na7",
+    "Nd8"
+   ],
+   "51": [
+    "Qd7",
+    "Nba6",
+    "Rf7"
+   ],
+   "53": [
+    "Nba6",
+    "Rf7",
+    "Qd7"
+   ],
+   "55": [
+    "Kg8",
+    "Qd7"
+   ],
+   "57": [
+    "Qd8",
+    "Qb7"
+   ],
+   "59": [
+    "Qb7",
+    "Qd8"
+   ],
+   "61": [
+    "Nxd5",
+    "Qd7"
+   ],
+   "65": [
+    "Ke8"
+   ],
+   "71": [
+    "Rxf1+"
+   ],
+   "73": [
+    "Nd7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "flores-mecking-2011-4",
+   "moveNo": 34,
+   "color": "b",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "hxg6",
+    "Ke8",
+    "Kxg6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,1 ao adversário); a alternativa Ke8 daria vantagem de 5,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "flores-mecking-2011-4",
+   "moveNo": 39,
+   "color": "b",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Qxe6",
+    "Qf3",
+    "Rc7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa Qf3 daria vantagem de 5,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "flores-mecking-2011-4",
+   "moveNo": 41,
+   "color": "b",
+   "q": "Qual lance Mecking jogou aqui?",
+   "options": [
+    "Rc7",
+    "Qe1+",
+    "Rf1+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,6 para as pretas); a alternativa Rc7 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

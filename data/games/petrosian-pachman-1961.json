@@ -1,0 +1,143 @@
+{
+ "id": "petrosian-pachman-1961",
+ "white": "Tigran Petrosian",
+ "black": "Ludek Pachman",
+ "year": 1961,
+ "event": "Bled",
+ "site": "Bled",
+ "round": "6",
+ "result": "1-0",
+ "why": "Petrosian, conhecido como jogador posicional, sacrifica a dama em f6 e dá mate.",
+ "context": "Partida do torneio de Bled, 1961.",
+ "lessons": [
+  "Jogadores posicionais também calculam combinações.",
+  "Bispo e torre contra o rei sem dama podem dar mate."
+ ],
+ "theme": "sacrificio",
+ "era": "posguerra",
+ "level": "iniciante",
+ "group": "famosa",
+ "opening": {
+  "eco": "A04",
+  "name": "Zukertort Opening: Sicilian Invitation"
+ },
+ "masters": [
+  "petrosian"
+ ],
+ "plies": 41,
+ "key": [
+  28,
+  36,
+  40
+ ],
+ "pgn": "1. Nf3 c5 2. g3 Nc6 3. Bg2 g6 4. O-O Bg7 5. d3 e6 6. e4 Nge7 7. Re1 O-O 8. e5 d6 9. exd6 Qxd6 10. Nbd2 Qc7 11. Nb3 Nd4 12. Bf4 Qb6 13. Ne5 Nxb3 14. Nc4 Qb5 15. axb3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa cxb3 daria só vantagem de 0,6. [%cal Ga2b3]} a5 16. Bd6 Bf6 17. Qf3 Kg7 18. Re4 Rd8 19. Qxf6+ {O sacrifício de dama que arrasta o rei para fora. [%cal Gf3f6]} Kxf6 20. Be5+ Kg5 21. Bg7 {As pretas abandonaram: h4# ou Rf4 ameaçam mate.} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d4",
+    "c4"
+   ],
+   "8": [
+    "c4",
+    "e4",
+    "c3"
+   ],
+   "10": [
+    "c3",
+    "Re1"
+   ],
+   "12": [
+    "c3",
+    "a3"
+   ],
+   "14": [
+    "c3",
+    "a3"
+   ],
+   "16": [
+    "Bf4"
+   ],
+   "18": [
+    "Na3",
+    "a4"
+   ],
+   "20": [
+    "c3",
+    "Nc4"
+   ],
+   "22": [
+    "Nbxd4",
+    "c3"
+   ],
+   "24": [
+    "Nfd2",
+    "Nfxd4"
+   ],
+   "26": [
+    "axb3"
+   ],
+   "30": [
+    "h4",
+    "Qd2"
+   ],
+   "32": [
+    "Qd2",
+    "Qg4"
+   ],
+   "34": [
+    "Qxf6+",
+    "h4",
+    "h3"
+   ],
+   "40": [
+    "Bf4+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "petrosian-pachman-1961",
+   "moveNo": 15,
+   "color": "w",
+   "q": "Qual lance Petrosian jogou aqui?",
+   "options": [
+    "cxb3",
+    "axb3",
+    "a4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa cxb3 daria só vantagem de 0,6."
+  },
+  {
+   "type": "position",
+   "game": "petrosian-pachman-1961",
+   "moveNo": 19,
+   "color": "w",
+   "q": "Qual lance Petrosian jogou aqui?",
+   "options": [
+    "g4",
+    "Qxf6+",
+    "Bc7"
+   ],
+   "answer": 1,
+   "explain": "O sacrifício de dama que arrasta o rei para fora."
+  },
+  {
+   "type": "position",
+   "game": "petrosian-pachman-1961",
+   "moveNo": 21,
+   "color": "w",
+   "q": "Qual lance Petrosian jogou aqui?",
+   "options": [
+    "Bf4+",
+    "Rh4",
+    "Bg7"
+   ],
+   "answer": 2,
+   "explain": "As pretas abandonaram: h4# ou Rf4 ameaçam mate."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

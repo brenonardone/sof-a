@@ -1,0 +1,145 @@
+{
+ "id": "anderssen-dufresne-1852",
+ "white": "Adolf Anderssen",
+ "black": "Jean Dufresne",
+ "year": 1852,
+ "event": "Berlin 'Evergreen'",
+ "site": "Berlin",
+ "round": null,
+ "result": "1-0",
+ "why": "Um Gambito Evans que termina numa das combinações mais bonitas do século XIX.",
+ "context": "Partida amistosa jogada em Berlim em 1852. O apelido \"Sempre-Viva\" (Evergreen) é atribuído a Steinitz.",
+ "lessons": [
+  "No gambito, o material entregue compra tempo e linhas abertas.",
+  "Antes do lance brilhante vem a preparação: Anderssen coloca todas as peças em jogo."
+ ],
+ "theme": "combinacao",
+ "era": "romantica",
+ "level": "iniciante",
+ "group": "famosa",
+ "opening": {
+  "eco": "C52",
+  "name": "Italian Game: Evans Gambit, Dufresne Defense",
+  "id": "gambito-evans",
+  "family": "Gambito Evans",
+  "line": "Aceito, 5...Ba5",
+  "depth": 13
+ },
+ "masters": [],
+ "plies": 47,
+ "key": [
+  24,
+  29,
+  34,
+  36,
+  38,
+  39,
+  40,
+  46
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Ba5 6. d4 exd4 7. O-O d3 8. Qb3 Qf6 9. e5 Qg6 10. Re1 Nge7 11. Ba3 b5 12. Qxb5 Rb8 13. Qa4 {Lance forte. É o melhor segundo o motor (vantagem de 0,9 para as brancas); a alternativa Nh4 daria vantagem de 1,3 ao adversário. [%cal Gb5a4]} Bb6 14. Nbd2 Bb7 15. Ne4 Qf5 {Erro: a avaliação do motor vai de +1,5 para +3,7. Melhor era d2. [%cal Rg6f5,Gd3d2]} 16. Bxd3 Qh5 17. Nf6+ gxf6 18. exf6 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,2 para as brancas); a alternativa Bxe7 daria vantagem de 2,5 ao adversário. [%cal Ge5f6]} Rg8 19. Rad1 {Lance calmo no meio do ataque: Anderssen deixa a dama preta tomar o cavalo de f3 e coloca a última peça em jogo.} Qxf3 20. Rxe7+ {Começa a combinação: a torre se entrega para abrir a coluna e e tirar o defensor de d7.} Nxe7 {Erro: a avaliação do motor vai de -0,9 para mate para as brancas. Melhor era Kd8. [%cal Rc6e7,Ge8d8]} 21. Qxd7+ {Sacrifício de dama! O rei é obrigado a tomar e cai numa rede de bispos.} Kxd7 22. Bf5+ Ke8 23. Bd7+ Kf8 24. Bxe7# {Mate com dois bispos, apoiados pela torre em d1.} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "c3",
+    "Nc3",
+    "d3"
+   ],
+   "8": [
+    "O-O"
+   ],
+   "10": [
+    "Qb3",
+    "O-O"
+   ],
+   "12": [
+    "Qb3",
+    "Nxd4"
+   ],
+   "14": [
+    "Re1"
+   ],
+   "16": [
+    "Bg5",
+    "Ba3"
+   ],
+   "18": [
+    "Rd1",
+    "Ba3",
+    "Na3"
+   ],
+   "20": [
+    "Re3",
+    "Bg5",
+    "Nbd2"
+   ],
+   "22": [
+    "Bxb5"
+   ],
+   "26": [
+    "Bxe7",
+    "Qd1"
+   ],
+   "28": [
+    "Rad1",
+    "Nh4"
+   ],
+   "32": [
+    "Rad1",
+    "Ng3",
+    "Rab1"
+   ],
+   "36": [
+    "Be4",
+    "Qd1",
+    "Qf4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "anderssen-dufresne-1852",
+   "moveNo": 13,
+   "color": "w",
+   "q": "Qual lance Anderssen jogou aqui?",
+   "options": [
+    "Nh4",
+    "Qc5",
+    "Qa4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,9 para as brancas); a alternativa Nh4 daria vantagem de 1,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "anderssen-dufresne-1852",
+   "moveNo": 18,
+   "color": "w",
+   "q": "Qual lance Anderssen jogou aqui?",
+   "options": [
+    "exf6",
+    "Bxe7",
+    "Rad1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,2 para as brancas); a alternativa Bxe7 daria vantagem de 2,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "anderssen-dufresne-1852",
+   "moveNo": 19,
+   "color": "w",
+   "q": "Qual lance Anderssen jogou aqui?",
+   "options": [
+    "Be4",
+    "Qd1",
+    "Rad1"
+   ],
+   "answer": 2,
+   "explain": "Lance calmo no meio do ataque: Anderssen deixa a dama preta tomar o cavalo de f3 e coloca a última peça em jogo."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

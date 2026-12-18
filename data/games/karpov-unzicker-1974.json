@@ -1,0 +1,244 @@
+{
+ "id": "karpov-unzicker-1974",
+ "white": "Anatoly Karpov",
+ "black": "Wolfgang Unzicker",
+ "year": 1974,
+ "event": "Nice olm fin-A",
+ "site": "Nice",
+ "round": "3",
+ "result": "1-0",
+ "why": "Karpov estrangula a posição das pretas numa Ruy López fechada: controle de espaço até não sobrar jogada útil.",
+ "context": "Partida da Olimpíada de Nice, em 1974.",
+ "lessons": [
+  "Ganhar espaço tira as casas das peças adversárias.",
+  "Às vezes a vitória vem sem nenhuma combinação."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "C98",
+  "name": "Ruy Lopez: Closed, Chigorin Defense",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Fechada",
+  "depth": 21
+ },
+ "masters": [
+  "karpov"
+ ],
+ "plies": 87,
+ "key": [
+  12
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 {Lance forte. É o melhor segundo o motor (vantagem de 0,5 para as brancas); a alternativa d4 daria vantagem de 1,9 ao adversário. [%cal Ga4b3]} d6 8. c3 O-O 9. h3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 Nc6 13. d5 Nd8 14. a4 Rb8 15. axb5 axb5 16. b4 Nb7 17. Nf1 Bd7 18. Be3 Ra8 19. Qd2 Rfc8 20. Bd3 g6 21. Ng3 Bf8 22. Ra2 c4 23. Bb1 Qd8 24. Ba7 Ne8 25. Bc2 Nc7 26. Rea1 Qe7 27. Bb1 Be8 28. Ne2 Nd8 29. Nh2 Bg7 30. f4 f6 31. f5 g5 32. Bc2 Bf7 33. Ng3 Nb7 34. Bd1 h6 35. Bh5 Qe8 36. Qd1 Nd8 37. Ra3 Kf8 38. R1a2 Kg8 39. Ng4 Kf8 40. Ne3 Kg8 41. Bxf7+ Nxf7 42. Qh5 Nd8 43. Qg6 Kh8 44. Nh5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bc4",
+    "Bxc6"
+   ],
+   "8": [
+    "d4",
+    "Nc3"
+   ],
+   "10": [
+    "d3",
+    "d4"
+   ],
+   "14": [
+    "a4",
+    "a3"
+   ],
+   "16": [
+    "d3",
+    "a4"
+   ],
+   "20": [
+    "d3",
+    "a4"
+   ],
+   "22": [
+    "d5",
+    "Qe2"
+   ],
+   "24": [
+    "a3",
+    "Bb1"
+   ],
+   "26": [
+    "Nf1",
+    "Qe2"
+   ],
+   "28": [
+    "b4",
+    "b3"
+   ],
+   "30": [
+    "Qe2",
+    "b3"
+   ],
+   "32": [
+    "Bd3",
+    "Nh4"
+   ],
+   "34": [
+    "Qe2",
+    "Bd3"
+   ],
+   "36": [
+    "Qe2",
+    "Bd3"
+   ],
+   "38": [
+    "Rxa8",
+    "Rac1"
+   ],
+   "40": [
+    "Qe2",
+    "Reb1"
+   ],
+   "42": [
+    "Be2",
+    "Qb2"
+   ],
+   "44": [
+    "Be2",
+    "Bf1"
+   ],
+   "46": [
+    "Nh2",
+    "Rf1",
+    "Rb2"
+   ],
+   "48": [
+    "Kh2",
+    "Nf1"
+   ],
+   "50": [
+    "Rb1",
+    "Nf1"
+   ],
+   "52": [
+    "Bd1",
+    "h4",
+    "Nh2"
+   ],
+   "54": [
+    "Nh2",
+    "Ne1",
+    "Bc2"
+   ],
+   "56": [
+    "Ne1",
+    "Ng3"
+   ],
+   "58": [
+    "f3",
+    "Qe3"
+   ],
+   "62": [
+    "Ng3",
+    "g4"
+   ],
+   "64": [
+    "Bd1",
+    "Qe3"
+   ],
+   "66": [
+    "Qf2",
+    "Nhf1"
+   ],
+   "68": [
+    "Nhf1",
+    "Qf2",
+    "Qe2"
+   ],
+   "70": [
+    "Bg6",
+    "Qe2"
+   ],
+   "72": [
+    "Bg4",
+    "Qf3"
+   ],
+   "74": [
+    "Ra5",
+    "Bg4",
+    "R3a2"
+   ],
+   "76": [
+    "Nhf1",
+    "Be2",
+    "Qf3"
+   ],
+   "78": [
+    "Bg6",
+    "Nh2"
+   ],
+   "80": [
+    "Bg6",
+    "Qg4",
+    "Bf3"
+   ],
+   "82": [
+    "Ng4",
+    "Nh5"
+   ],
+   "84": [
+    "Bb6",
+    "Qxe8+"
+   ],
+   "86": [
+    "Bb6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "karpov-unzicker-1974",
+   "moveNo": 7,
+   "color": "w",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "d4",
+    "Nxe5",
+    "Bb3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,5 para as brancas); a alternativa d4 daria vantagem de 1,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "karpov-unzicker-1974",
+   "moveNo": 20,
+   "color": "w",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "Rxa8",
+    "Rac1",
+    "Bd3"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Karpov jogou Bd3."
+  },
+  {
+   "type": "position",
+   "game": "karpov-unzicker-1974",
+   "moveNo": 17,
+   "color": "w",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "Nf1",
+    "Bd3",
+    "Nh4"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Karpov jogou Nf1."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

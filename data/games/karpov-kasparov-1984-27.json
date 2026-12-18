@@ -1,0 +1,259 @@
+{
+ "id": "karpov-kasparov-1984-27",
+ "white": "Anatoly Karpov",
+ "black": "Garry Kasparov",
+ "year": 1984,
+ "event": "World Championship 31th-KK1",
+ "site": "Moscow",
+ "round": "27",
+ "result": "1-0",
+ "why": "Karpov vence e chega a 5 vitórias contra 0, antes da recuperação de Kasparov.",
+ "context": "Partida 27 do primeiro match Karpov x Kasparov, em Moscou, 1984/85, que foi interrompido sem vencedor.",
+ "lessons": [
+  "Pequenas vantagens acumuladas decidem partidas longas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "D53",
+  "name": "Queen's Gambit Declined",
+  "id": "gambito-da-dama-recusado",
+  "family": "Gambito da Dama Recusado",
+  "line": "5.Bf4",
+  "depth": 8
+ },
+ "masters": [
+  "karpov",
+  "kasparov"
+ ],
+ "plies": 117,
+ "key": [
+  24,
+  54,
+  62
+ ],
+ "pgn": "1. Nf3 d5 2. d4 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 h6 6. Bxf6 Bxf6 7. e3 O-O 8. Qc2 c5 9. dxc5 dxc4 10. Bxc4 Qa5 11. O-O Bxc3 12. Qxc3 Qxc3 13. bxc3 {Lance forte — captura a dama. É o melhor segundo o motor (igualdade); a alternativa Bxe6 daria vantagem de 5,8 ao adversário. [%cal Gb2c3]} Nd7 14. c6 bxc6 15. Rab1 Nb6 16. Be2 c5 17. Rfc1 Bb7 18. Kf1 Bd5 19. Rb5 Nd7 20. Ra5 Rfb8 21. c4 Bc6 22. Ne1 Rb4 23. Bd1 Rb7 24. f3 Rd8 25. Nd3 g5 26. Bb3 Kf8 27. Nxc5 Nxc5 28. Rxc5 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa h4 daria vantagem de 4,2 ao adversário. [%cal Ga5c5]} Rd6 29. Ke2 Ke7 30. Rd1 Rxd1 31. Kxd1 Kd6 32. Ra5 {Lance forte. É o melhor segundo o motor (vantagem de 1,8 para as brancas); a alternativa Rxc6+ daria vantagem de 3,9 ao adversário. [%cal Gc5a5]} f5 33. Ke2 h5 34. e4 fxe4 35. fxe4 Bxe4 36. Rxg5 Bf5 37. Ke3 h4 38. Kd4 e5+ 39. Kc3 Bb1 40. a3 Re7 41. Rg4 h3 42. g3 Re8 43. Rg7 Rf8 44. Rxa7 Rf2 45. Kb4 Rxh2 46. c5+ Kc6 47. Ba4+ Kd5 48. Rd7+ Ke4 49. c6 Rb2+ 50. Ka5 Rb8 51. c7 Rc8 52. Kb6 Ke3 53. Bc6 h2 54. g4 Rh8 55. Rd1 Ba2 56. Re1+ Kf4 57. Re4+ Kg3 58. Rxe5 Kxg4 59. Re2 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bg5",
+    "cxd5"
+   ],
+   "8": [
+    "Bf4",
+    "a3"
+   ],
+   "10": [
+    "Bh4",
+    "Bf4"
+   ],
+   "12": [
+    "cxd5",
+    "Qc2"
+   ],
+   "14": [
+    "Rc1",
+    "Qd2"
+   ],
+   "16": [
+    "cxd5",
+    "Rd1"
+   ],
+   "18": [
+    "Rb1",
+    "a3"
+   ],
+   "20": [
+    "O-O-O",
+    "Nd2"
+   ],
+   "26": [
+    "Rfd1",
+    "Rad1"
+   ],
+   "28": [
+    "Rfd1",
+    "Be2"
+   ],
+   "30": [
+    "Bd3",
+    "Bb3"
+   ],
+   "32": [
+    "Ne5",
+    "Rb3",
+    "h4"
+   ],
+   "34": [
+    "Rb3",
+    "c4"
+   ],
+   "36": [
+    "c4",
+    "Ne5"
+   ],
+   "38": [
+    "c4",
+    "Nd2"
+   ],
+   "40": [
+    "Rd1",
+    "Ne1"
+   ],
+   "42": [
+    "Bd1",
+    "h4"
+   ],
+   "44": [
+    "Ra6",
+    "Bf3"
+   ],
+   "46": [
+    "Bb3",
+    "Be2"
+   ],
+   "48": [
+    "Bb3",
+    "h3"
+   ],
+   "50": [
+    "Ke2",
+    "h3"
+   ],
+   "52": [
+    "Ke1",
+    "Ke2"
+   ],
+   "56": [
+    "Ke1",
+    "e4"
+   ],
+   "58": [
+    "e4",
+    "Ra5"
+   ],
+   "64": [
+    "Kd2",
+    "Kc2"
+   ],
+   "66": [
+    "Kd3",
+    "g3",
+    "Kd2"
+   ],
+   "70": [
+    "Ke3"
+   ],
+   "72": [
+    "Kf3",
+    "h4",
+    "g3"
+   ],
+   "74": [
+    "g4",
+    "g3"
+   ],
+   "76": [
+    "Ke3"
+   ],
+   "78": [
+    "c5+",
+    "a4",
+    "Rg4"
+   ],
+   "80": [
+    "a4",
+    "Ba4"
+   ],
+   "82": [
+    "gxh3",
+    "Bd1"
+   ],
+   "84": [
+    "Rg5",
+    "Rh4"
+   ],
+   "86": [
+    "Ba4",
+    "c5+"
+   ],
+   "88": [
+    "Ra6+",
+    "c5+"
+   ],
+   "94": [
+    "c6",
+    "Bb3+"
+   ],
+   "98": [
+    "Kc3",
+    "Kc4"
+   ],
+   "102": [
+    "Bc6+"
+   ],
+   "104": [
+    "Rd5",
+    "Re7"
+   ],
+   "106": [
+    "Rd1",
+    "Re7"
+   ],
+   "108": [
+    "Rd8"
+   ],
+   "112": [
+    "a4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1984-27",
+   "moveNo": 13,
+   "color": "w",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "Bxe6",
+    "b3",
+    "bxc3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (igualdade); a alternativa Bxe6 daria vantagem de 5,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1984-27",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "h4",
+    "Rxc5",
+    "Rd1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa h4 daria vantagem de 4,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "karpov-kasparov-1984-27",
+   "moveNo": 32,
+   "color": "w",
+   "q": "Qual lance Karpov jogou aqui?",
+   "options": [
+    "Rxc6+",
+    "Ra5",
+    "Rb5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,8 para as brancas); a alternativa Rxc6+ daria vantagem de 3,9 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

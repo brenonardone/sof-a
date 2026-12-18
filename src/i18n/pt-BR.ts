@@ -193,6 +193,7 @@ const ptBR = {
   'engine.cached': 'Motor disponível offline.',
   'engine.downloadFailed': 'Não foi possível baixar o motor. Confira a conexão e tente de novo.',
   'nav.masters': 'Mestres',
+  'nav.games': 'Partidas',
   'nav.glossary': 'Glossário',
   'nav.shortcuts': 'Atalhos de teclado',
   'home.title': 'Bom treino!',

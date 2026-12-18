@@ -1,0 +1,131 @@
+{
+ "id": "steinitz-bardeleben-1895",
+ "white": "Wilhelm Steinitz",
+ "black": "Curt von Bardeleben",
+ "year": 1895,
+ "event": "Hastings",
+ "site": "Hastings",
+ "round": null,
+ "result": "1-0",
+ "why": "Steinitz usa a torre em xeques sucessivos (22.Rxe7+) e as pretas não podem tomá-la sem levar mate.",
+ "context": "Partida do torneio de Hastings de 1895, um dos mais fortes do século XIX.",
+ "lessons": [
+  "Peças que não podem tomar porque estão sobrecarregadas são a base das combinações.",
+  "Rei sem roque no centro é alvo de ataques com torres."
+ ],
+ "theme": "combinacao",
+ "era": "classica",
+ "level": "intermediario",
+ "group": "famosa",
+ "opening": {
+  "eco": "C54",
+  "name": "Italian Game: Giuoco Piano, Greco's Attack",
+  "id": "italiana",
+  "family": "Abertura Italiana",
+  "line": "Giuoco Piano com c3 e d4",
+  "depth": 12
+ },
+ "masters": [
+  "steinitz"
+ ],
+ "plies": 49,
+ "key": [
+  32,
+  37,
+  40,
+  42,
+  48
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Nc3 d5 8. exd5 Nxd5 9. O-O Be6 10. Bg5 Be7 11. Bxd5 Bxd5 12. Nxd5 Qxd5 13. Bxe7 Nxe7 14. Re1 f6 15. Qe2 Qd7 16. Rac1 c6 17. d5 {Steinitz sacrifica um peão para abrir a coluna d e a diagonal para o cavalo.} cxd5 18. Nd4 Kf7 19. Ne6 Rhc8 {Erro: a avaliação do motor vai de +1,6 para +4,2. Melhor era Nc6. [%cal Rh8c8,Ge7c6]} 20. Qg4 g6 21. Ng5+ {Lance forte — sacrifício: o cavalo pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,5 para as brancas); a alternativa Rxc8 daria só vantagem de 0,5. [%cal Ge6g5]} Ke8 22. Rxe7+ {A torre se oferece e não pode ser tomada: se Qxe7 ou Kxe7, as brancas ganham com xeques. [%cal Ge1e7]} Kf8 23. Rf7+ Kg8 24. Rg7+ Kh8 25. Rxh7+ {As pretas abandonaram aqui: há mate forçado em poucos lances.} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d3",
+    "O-O"
+   ],
+   "8": [
+    "d3",
+    "b4"
+   ],
+   "10": [
+    "e5",
+    "b4"
+   ],
+   "12": [
+    "Nbd2",
+    "Bd2"
+   ],
+   "18": [
+    "Re1",
+    "Qb3"
+   ],
+   "20": [
+    "Nxd5",
+    "Bxe7"
+   ],
+   "22": [
+    "Bxe7",
+    "Bf4"
+   ],
+   "26": [
+    "Qe2",
+    "Qa4+"
+   ],
+   "28": [
+    "Qa4+",
+    "Rc1"
+   ],
+   "30": [
+    "d5",
+    "Rad1",
+    "Nd2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "steinitz-bardeleben-1895",
+   "moveNo": 17,
+   "color": "w",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "Nd2",
+    "d5",
+    "Qc4"
+   ],
+   "answer": 1,
+   "explain": "Steinitz sacrifica um peão para abrir a coluna d e a diagonal para o cavalo."
+  },
+  {
+   "type": "position",
+   "game": "steinitz-bardeleben-1895",
+   "moveNo": 21,
+   "color": "w",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "Ng5+",
+    "Rxc8",
+    "Qh3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — sacrifício: o cavalo pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,5 para as brancas); a alternativa Rxc8 daria só vantagem de 0,5."
+  },
+  {
+   "type": "position",
+   "game": "steinitz-bardeleben-1895",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Steinitz jogou aqui?",
+   "options": [
+    "Rxe7+",
+    "Nxh7",
+    "Rxc8+"
+   ],
+   "answer": 0,
+   "explain": "A torre se oferece e não pode ser tomada: se Qxe7 ou Kxe7, as brancas ganham com xeques."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,173 @@
+{
+ "id": "praggnanandhaa-topalov-2020-6",
+ "white": "Viswanathan Anand",
+ "black": "Veselin Topalov",
+ "year": 2020,
+ "event": "Gibraltar Masters 2020",
+ "site": "Caleta ENG",
+ "round": "6.3",
+ "result": "1-0",
+ "why": "Vitória de Viswanathan Anand com as brancas em 33 lances.",
+ "context": "Partida do evento Gibraltar Masters 2020, rodada 6.3, em Caleta ENG, 2020.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 22... Qd8, a avaliação foi de +0,6 para +2,9. Confira as ameaças antes de cada lance.",
+  "Em 24. Rad1, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "jovens",
+ "opening": {
+  "eco": "C11",
+  "name": "French Defense: Steinitz Variation",
+  "id": "francesa",
+  "family": "Defesa Francesa",
+  "line": "Steinitz (4.e5)",
+  "depth": 11
+ },
+ "masters": [
+  "anand"
+ ],
+ "plies": 65,
+ "key": [
+  43,
+  46,
+  48,
+  58
+ ],
+ "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. f4 c5 6. Nf3 Be7 7. Be3 b6 8. Qd2 Nc6 9. Be2 O-O 10. O-O cxd4 11. Nxd4 Nxd4 12. Bxd4 Nb8 13. Bf2 Ba6 14. Bxa6 Nxa6 15. f5 exf5 16. Nxd5 Nb4 17. c4 Rc8 18. a3 Nc6 19. Rfe1 Bc5 20. b4 Bxf2+ 21. Qxf2 Qd7 22. Qh4 Qd8 {Erro: a avaliação do motor vai de +0,6 para +2,9. Melhor era Rfe8. [%cal Rd7d8,Gf8e8]} 23. Nf6+ gxf6 24. Rad1 {Lance forte. É o melhor segundo o motor (vantagem de 2,3 para as brancas); a alternativa Red1 daria vantagem de 2,7 ao adversário. [%cal Ga1d1]} Nxe5 25. Rxd8 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 3,4 para as brancas); a alternativa Qg3+ daria só vantagem de 0,6. [%cal Gd1d8]} Rfxd8 26. Qxf6 Ng6 27. h4 h5 28. Rf1 f4 29. g4 Rd3 30. gxh5 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 4,6 para as brancas); a alternativa Rf2 daria só vantagem de 2,0. [%cal Gg4h5]} Rg3+ 31. Kf2 Nxh4 32. Qxh4 Rxc4 33. Re1 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bg5",
+    "Bb5+"
+   ],
+   "8": [
+    "Be3",
+    "Nce2"
+   ],
+   "10": [
+    "Be3",
+    "Nce2"
+   ],
+   "12": [
+    "a3",
+    "Be2"
+   ],
+   "14": [
+    "Bd3",
+    "h4"
+   ],
+   "16": [
+    "Bb5",
+    "O-O-O",
+    "Bd3"
+   ],
+   "18": [
+    "a3",
+    "Bb5"
+   ],
+   "20": [
+    "Bxd4"
+   ],
+   "22": [
+    "Qxd4"
+   ],
+   "24": [
+    "Rf3",
+    "Rad1"
+   ],
+   "26": [
+    "Nb5",
+    "f5"
+   ],
+   "28": [
+    "Qe2",
+    "a3"
+   ],
+   "30": [
+    "Qxd5",
+    "Qd3"
+   ],
+   "34": [
+    "b3"
+   ],
+   "36": [
+    "Rae1",
+    "Qf4"
+   ],
+   "38": [
+    "Bxc5",
+    "Rad1"
+   ],
+   "42": [
+    "Rad1",
+    "Qg3"
+   ],
+   "52": [
+    "Qxf5",
+    "h3"
+   ],
+   "54": [
+    "Qg5",
+    "Rc1"
+   ],
+   "60": [
+    "Kh1"
+   ],
+   "62": [
+    "Rg1"
+   ],
+   "64": [
+    "Qd8+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "praggnanandhaa-topalov-2020-6",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Red1",
+    "Rad1",
+    "Qh6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,3 para as brancas); a alternativa Red1 daria vantagem de 2,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "praggnanandhaa-topalov-2020-6",
+   "moveNo": 25,
+   "color": "w",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Qg3+",
+    "Qh5",
+    "Rxd8"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 3,4 para as brancas); a alternativa Qg3+ daria só vantagem de 0,6."
+  },
+  {
+   "type": "position",
+   "game": "praggnanandhaa-topalov-2020-6",
+   "moveNo": 30,
+   "color": "w",
+   "q": "Qual lance Anand jogou aqui?",
+   "options": [
+    "Rf2",
+    "Rxf4",
+    "gxh5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 4,6 para as brancas); a alternativa Rf2 daria só vantagem de 2,0."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

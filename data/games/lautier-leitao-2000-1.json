@@ -1,0 +1,219 @@
+{
+ "id": "lautier-leitao-2000-1",
+ "white": "J. Lautier",
+ "black": "Rafael Leitão",
+ "year": 2000,
+ "event": "FIDE WCh KO",
+ "site": "New Delhi ITA",
+ "round": "1.1",
+ "result": "0-1",
+ "why": "Vitória de Rafael Leitão com as pretas em 44 lances.",
+ "context": "Partida do evento FIDE WCh KO, rodada 1.1, em New Delhi ITA, 2000.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 38. Rd1, a avaliação foi de -0,3 para -2,7. Confira as ameaças antes de cada lance.",
+  "Em 25... Rxf2, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "brasileiros",
+ "opening": {
+  "eco": "E45",
+  "name": "Nimzo-Indian Defense: St. Petersburg Variation, Fischer Variation",
+  "id": "nimzo-india",
+  "family": "Defesa Nimzo-Índia",
+  "line": "Rubinstein (4.e3)",
+  "depth": 7
+ },
+ "masters": [
+  "rafael-leitao"
+ ],
+ "plies": 88,
+ "key": [
+  26,
+  47,
+  49,
+  55,
+  74
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6 5. Ne2 Ba6 6. Ng3 c5 7. d5 exd5 8. cxd5 Bxf1 9. Kxf1 O-O 10. e4 d6 11. Bf4 Re8 12. f3 Bxc3 13. bxc3 Nfd7 14. Bxd6 {Erro: a avaliação do motor vai de +1,7 para +0,1. Melhor era h4. [%cal Rf4d6,Gh2h4]} Qf6 15. Bxb8 Raxb8 16. Qc2 Ne5 17. Kf2 c4 18. Rhb1 b5 19. Kg1 Nd3 20. Kh1 b4 21. cxb4 Rxb4 22. a3 Rb3 23. Rf1 Rb2 24. Qxc4 Nf2+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (igualdade); a alternativa Rd2 daria vantagem de 2,1 ao adversário. [%cal Gd3f2]} 25. Rxf2 Rxf2 {Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa Reb8 daria vantagem de 5,5 ao adversário. [%cal Gb2f2]} 26. Rb1 g6 27. a4 h5 28. Ne2 Qg5 {Lance forte. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa Rxf3 daria igualdade. [%cal Gf6g5]} 29. Rg1 Qe3 30. Nd4 Rb8 31. Qc7 Rb6 32. Qd8+ Kh7 33. Ne6 Rxg2 34. Ng5+ Rxg5 35. Qxg5 Qxf3+ 36. Qg2 Qe3 37. Rf1 Kg7 38. Rd1 {Erro: a avaliação do motor vai de -0,3 para -2,7. Melhor era Qf3. [%cal Rf1d1,Gg2f3]} Rf6 39. d6 Rf2 40. Qg3 Qe2 41. Rc1 Qxe4+ 42. Kg1 Rf3 43. Qe1 Qd4+ 44. Kg2 Rd3 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "O-O",
+    "c5"
+   ],
+   "9": [
+    "O-O",
+    "a5",
+    "Bb7"
+   ],
+   "11": [
+    "Bxc3+",
+    "O-O",
+    "Bb7"
+   ],
+   "13": [
+    "Bxc3+",
+    "O-O",
+    "d6"
+   ],
+   "15": [
+    "O-O",
+    "Bxc3+"
+   ],
+   "17": [
+    "d6",
+    "Bxc3"
+   ],
+   "19": [
+    "Bxc3",
+    "Re8"
+   ],
+   "21": [
+    "Nbd7",
+    "c4"
+   ],
+   "23": [
+    "Nbd7",
+    "g6"
+   ],
+   "25": [
+    "g6",
+    "Nbd7"
+   ],
+   "29": [
+    "Rexb8"
+   ],
+   "31": [
+    "b5",
+    "c4"
+   ],
+   "33": [
+    "b5",
+    "Ng4+"
+   ],
+   "35": [
+    "Nd3+",
+    "Qf4"
+   ],
+   "37": [
+    "a5",
+    "b4"
+   ],
+   "39": [
+    "a5",
+    "g6"
+   ],
+   "41": [
+    "Qd4"
+   ],
+   "43": [
+    "Qd4",
+    "Rxb1+"
+   ],
+   "45": [
+    "Qd4"
+   ],
+   "51": [
+    "h5",
+    "Rb2"
+   ],
+   "53": [
+    "Qf4",
+    "Rd2"
+   ],
+   "57": [
+    "Rb8",
+    "a6",
+    "Qd2"
+   ],
+   "59": [
+    "a6",
+    "h4"
+   ],
+   "61": [
+    "Rbb2",
+    "Rfb2"
+   ],
+   "63": [
+    "Kg7"
+   ],
+   "65": [
+    "Rd2",
+    "Rb7"
+   ],
+   "69": [
+    "Qc3",
+    "Qd4"
+   ],
+   "71": [
+    "Qd3",
+    "Qc3"
+   ],
+   "73": [
+    "Rb7",
+    "Rb4"
+   ],
+   "77": [
+    "h4"
+   ],
+   "79": [
+    "Qxe4+"
+   ],
+   "81": [
+    "h4"
+   ],
+   "87": [
+    "Qd5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "lautier-leitao-2000-1",
+   "moveNo": 24,
+   "color": "b",
+   "q": "Qual lance Leitão jogou aqui?",
+   "options": [
+    "Rd2",
+    "Nf2+",
+    "Nf4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (igualdade); a alternativa Rd2 daria vantagem de 2,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "lautier-leitao-2000-1",
+   "moveNo": 25,
+   "color": "b",
+   "q": "Qual lance Leitão jogou aqui?",
+   "options": [
+    "Rxf2",
+    "Reb8",
+    "Rb5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa Reb8 daria vantagem de 5,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "lautier-leitao-2000-1",
+   "moveNo": 28,
+   "color": "b",
+   "q": "Qual lance Leitão jogou aqui?",
+   "options": [
+    "Rxf3",
+    "Qg5",
+    "Qe5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,1 para as pretas); a alternativa Rxf3 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

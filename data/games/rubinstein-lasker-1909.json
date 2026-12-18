@@ -1,0 +1,209 @@
+{
+ "id": "rubinstein-lasker-1909",
+ "white": "Akiba Rubinstein",
+ "black": "Emanuel Lasker",
+ "year": 1909,
+ "event": "St Petersburg",
+ "site": "St Petersburg",
+ "round": null,
+ "result": "1-0",
+ "why": "Rubinstein vence o campeão mundial com jogo posicional.",
+ "context": "Partida do torneio de São Petersburgo de 1909.",
+ "lessons": [
+  "Pressão constante sobre fraquezas fixas vence."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "D30",
+  "name": "Queen's Gambit Declined: Traditional Variation",
+  "id": "ragozin",
+  "family": "Defesa Ragozin",
+  "line": "5.Bg5 h6",
+  "depth": 6
+ },
+ "masters": [
+  "lasker"
+ ],
+ "plies": 79,
+ "key": [
+  22,
+  32,
+  38
+ ],
+ "pgn": "1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Bg5 c5 5. cxd5 exd5 6. Nc3 cxd4 7. Nxd4 Nc6 8. e3 Be7 9. Bb5 Bd7 10. Bxf6 Bxf6 11. Nxd5 Bxd4 12. exd4 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,4 para as brancas); a alternativa O-O daria vantagem de 2,8 ao adversário. [%cal Ge3d4]} Qg5 13. Bxc6 Bxc6 14. Ne3 O-O-O 15. O-O Rhe8 16. Rc1 Rxe3 17. Rxc6+ {Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa d5 daria vantagem de 4,9 ao adversário. [%cal Gc1c6]} bxc6 18. Qc1 Rxd4 19. fxe3 Rd7 20. Qxc6+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,0 para as brancas); a alternativa Qc3 daria igualdade. [%cal Gc1c6]} Kd8 21. Rf4 f5 22. Qc5 Qe7 23. Qxe7+ Kxe7 24. Rxf5 Rd1+ 25. Kf2 Rd2+ 26. Kf3 Rxb2 27. Ra5 Rb7 28. Ra6 Kf8 29. e4 Rc7 30. h4 Kf7 31. g4 Kf8 32. Kf4 Ke7 33. h5 h6 34. Kf5 Kf7 35. e5 Rb7 36. Rd6 Ke7 37. Ra6 Kf7 38. Rd6 Kf8 39. Rc6 Kf7 40. a3 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "g3",
+    "Nc3"
+   ],
+   "8": [
+    "Bxf6",
+    "Nc3"
+   ],
+   "10": [
+    "Bxf6",
+    "e3"
+   ],
+   "12": [
+    "Bxf6",
+    "Qxd4"
+   ],
+   "14": [
+    "Rc1",
+    "a3"
+   ],
+   "16": [
+    "Be2",
+    "Rc1"
+   ],
+   "18": [
+    "O-O",
+    "Ba4",
+    "Nde2"
+   ],
+   "20": [
+    "Bxc6",
+    "Nde2"
+   ],
+   "24": [
+    "Qe2+",
+    "Nc3"
+   ],
+   "26": [
+    "Qe2+",
+    "Nc7+"
+   ],
+   "28": [
+    "Qd2"
+   ],
+   "30": [
+    "d5",
+    "Qd2"
+   ],
+   "36": [
+    "Qxc6+"
+   ],
+   "42": [
+    "Qc3",
+    "h3",
+    "Qb5"
+   ],
+   "44": [
+    "Qc3",
+    "Qa5+"
+   ],
+   "50": [
+    "Kg3"
+   ],
+   "52": [
+    "Rg5",
+    "Re5+"
+   ],
+   "54": [
+    "g3",
+    "h4",
+    "g4"
+   ],
+   "56": [
+    "Ra4",
+    "Ra5"
+   ],
+   "58": [
+    "g3",
+    "h3"
+   ],
+   "60": [
+    "Kf4",
+    "a4"
+   ],
+   "62": [
+    "h5",
+    "g5"
+   ],
+   "64": [
+    "Kf5",
+    "a4"
+   ],
+   "66": [
+    "a4",
+    "e5"
+   ],
+   "68": [
+    "a4",
+    "Rd6"
+   ],
+   "70": [
+    "Rc6",
+    "a4"
+   ],
+   "72": [
+    "Rc6",
+    "a4"
+   ],
+   "74": [
+    "Rc6",
+    "a4",
+    "a3"
+   ],
+   "76": [
+    "Rd8+",
+    "a4"
+   ],
+   "78": [
+    "a4",
+    "Rc8",
+    "Rc5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "rubinstein-lasker-1909",
+   "moveNo": 12,
+   "color": "w",
+   "q": "Qual lance Rubinstein jogou aqui?",
+   "options": [
+    "O-O",
+    "Qc2",
+    "exd4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,4 para as brancas); a alternativa O-O daria vantagem de 2,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "rubinstein-lasker-1909",
+   "moveNo": 17,
+   "color": "w",
+   "q": "Qual lance Rubinstein jogou aqui?",
+   "options": [
+    "Rxc6+",
+    "d5",
+    "g3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa d5 daria vantagem de 4,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "rubinstein-lasker-1909",
+   "moveNo": 20,
+   "color": "w",
+   "q": "Qual lance Rubinstein jogou aqui?",
+   "options": [
+    "Qxc6+",
+    "Qc3",
+    "a4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,0 para as brancas); a alternativa Qc3 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

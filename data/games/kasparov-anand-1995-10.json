@@ -1,0 +1,166 @@
+{
+ "id": "kasparov-anand-1995-10",
+ "white": "Garry Kasparov",
+ "black": "Viswanathan Anand",
+ "year": 1995,
+ "event": "PCA-World Championship",
+ "site": "New York",
+ "round": "10",
+ "result": "1-0",
+ "why": "Kasparov usa uma novidade preparada na Ruy López Aberta e sacrifica uma torre para atacar.",
+ "context": "Décima partida do match pelo título mundial da PCA, em Nova York, 1995.",
+ "lessons": [
+  "Preparação de abertura pode decidir uma partida de alto nível.",
+  "Material sacrificado volta quando o ataque é forte."
+ ],
+ "theme": "sacrificio",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "C80",
+  "name": "Ruy Lopez: Open, Karpov Gambit",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Aberta",
+  "depth": 19
+ },
+ "masters": [
+  "anand",
+  "kasparov"
+ ],
+ "plies": 75,
+ "key": [
+  38,
+  40,
+  46
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 b5 7. Bb3 d5 8. dxe5 Be6 9. Nbd2 Nc5 10. c3 d4 11. Ng5 dxc3 12. Nxe6 fxe6 13. bxc3 Qd3 14. Bc2 Qxc3 15. Nb3 Nxb3 16. Bxb3 Nd4 17. Qg4 Qxa1 18. Bxe6 Rd8 19. Bh6 Qc3 20. Bxg7 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,0 para as brancas); a alternativa Rc1 daria vantagem de 2,2 ao adversário. [%cal Gh6g7]} Qd3 21. Bxh8 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,5 para as brancas); a alternativa Bb3 daria vantagem de 3,0 ao adversário. [%cal Gg7h8]} Qg6 22. Bf6 Be7 23. Bxe7 Qxg4 24. Bxg4 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Bxd8 daria vantagem de 5,8 ao adversário. [%cal Ge6g4]} Kxe7 25. Rc1 c6 26. f4 a5 27. Kf2 a4 28. Ke3 b4 29. Bd1 a3 30. g4 Rd5 31. Rc4 c5 32. Ke4 Rd8 33. Rxc5 Ne6 34. Rd5 Rc8 35. f5 Rc4+ 36. Ke3 Nc5 37. g5 Rc1 38. Rd6 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bxc6",
+    "Bc4"
+   ],
+   "8": [
+    "d3",
+    "Nc3"
+   ],
+   "10": [
+    "Re1",
+    "Bxc6"
+   ],
+   "12": [
+    "Nxe5",
+    "Re1"
+   ],
+   "14": [
+    "Nxe5",
+    "a4"
+   ],
+   "16": [
+    "c3",
+    "Be3",
+    "Qe2"
+   ],
+   "18": [
+    "Qe2",
+    "a4"
+   ],
+   "20": [
+    "Nxd4",
+    "cxd4",
+    "Bxe6"
+   ],
+   "22": [
+    "Bxe6",
+    "bxc3"
+   ],
+   "26": [
+    "a4"
+   ],
+   "32": [
+    "Be3",
+    "Bg5",
+    "Rb1"
+   ],
+   "50": [
+    "g3",
+    "h3"
+   ],
+   "52": [
+    "Kf1",
+    "h3"
+   ],
+   "54": [
+    "f5",
+    "Rc3"
+   ],
+   "56": [
+    "f5"
+   ],
+   "58": [
+    "g3",
+    "Ba4"
+   ],
+   "60": [
+    "h4",
+    "h3",
+    "Ba4"
+   ],
+   "62": [
+    "Ba4",
+    "Rc1"
+   ],
+   "70": [
+    "Kd3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kasparov-anand-1995-10",
+   "moveNo": 20,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Rc1",
+    "Bxg7",
+    "Bg5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,0 para as brancas); a alternativa Rc1 daria vantagem de 2,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-anand-1995-10",
+   "moveNo": 21,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Bb3",
+    "Bf6",
+    "Bxh8"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,5 para as brancas); a alternativa Bb3 daria vantagem de 3,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-anand-1995-10",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Bxd8",
+    "h3",
+    "Bxg4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 1,9 para as brancas); a alternativa Bxd8 daria vantagem de 5,8 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

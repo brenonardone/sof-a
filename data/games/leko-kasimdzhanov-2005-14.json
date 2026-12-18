@@ -1,0 +1,246 @@
+{
+ "id": "leko-kasimdzhanov-2005-14",
+ "white": "P. Leko",
+ "black": "R. Kasimdzhanov",
+ "year": 2005,
+ "event": "WCh-FIDE",
+ "site": "San Luis ARG",
+ "round": "14",
+ "result": "1-0",
+ "why": "Vitória de P. Leko com as brancas em 48 lances.",
+ "context": "Partida do Campeonato Mundial de 2005 (WCh-FIDE, partida 14), em San Luis ARG.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 36... Bf5, a avaliação foi de +1,1 para +2,7. Confira as ameaças antes de cada lance.",
+  "Em 18. Qxg4, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "mundial",
+ "opening": {
+  "eco": "B42",
+  "name": "Sicilian Defense: Kan Variation, Polugaevsky Variation",
+  "id": "siciliana",
+  "family": "Defesa Siciliana",
+  "line": "Kan",
+  "depth": 15
+ },
+ "masters": [],
+ "plies": 95,
+ "key": [
+  34,
+  70,
+  71,
+  77,
+  80
+ ],
+ "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 5. Bd3 Bc5 6. Nb3 Ba7 7. Qe2 Nc6 8. Be3 d6 9. f4 Qc7 10. O-O Nf6 11. Bxa7 Rxa7 12. Nc3 b5 13. a4 b4 14. Nd1 a5 15. Ne3 O-O 16. Kh1 Bb7 17. Ng4 Nxg4 18. Qxg4 {Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Nxa5 daria vantagem de 4,2 ao adversário. [%cal Ge2g4]} Raa8 19. Rae1 Qe7 20. Re3 g6 21. Qg3 Rfe8 22. Bb5 Rac8 23. c3 Red8 24. f5 bxc3 25. bxc3 Ra8 26. f6 Qf8 27. Qf4 h6 28. Rh3 g5 29. Qe3 Ne5 30. Rh5 Ng6 31. Qh3 Bxe4 32. Nd2 Bc2 33. Rxh6 Rac8 34. Rh5 Rc5 35. Rc1 g4 36. Qxg4 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 0,9 para as brancas); a alternativa Qe3 daria vantagem de 3,4 ao adversário. [%cal Gh3g4]} Bf5 {Erro: a avaliação do motor vai de +1,1 para +2,7. Melhor era Rxc3 (captura o peão). [%cal Rc2f5,Gc5c3]} 37. Qg3 d5 38. Nb3 Rcc8 39. Nd4 Be4 {Erro: a avaliação do motor vai de +2,4 para +4,0. Melhor era Qd6. [%cal Rf5e4,Gf8d6]} 40. Nc6 Rxc6 41. Bxc6 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,7 para as brancas); a alternativa Qh3 daria vantagem de 1,0 ao adversário. [%cal Gb5c6]} Qd6 42. Qg5 Qf4 43. Qxf4 Nxf4 44. Rg5+ Kh7 45. Bb5 Kh6 46. h4 Nxg2 47. Rxg2 Rg8 48. Rc2 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Be2",
+    "Qxd4"
+   ],
+   "8": [
+    "c4",
+    "Qf3"
+   ],
+   "10": [
+    "Be3",
+    "c3"
+   ],
+   "12": [
+    "Nc3",
+    "Qf3"
+   ],
+   "14": [
+    "Nc3",
+    "c4"
+   ],
+   "16": [
+    "Bxa7",
+    "c4"
+   ],
+   "18": [
+    "Bxa7",
+    "Nc3",
+    "c4"
+   ],
+   "20": [
+    "c4",
+    "h3"
+   ],
+   "22": [
+    "c4",
+    "h3",
+    "Kh1"
+   ],
+   "24": [
+    "Qf2",
+    "h3"
+   ],
+   "26": [
+    "Nb1",
+    "Na2"
+   ],
+   "28": [
+    "Bb5",
+    "Rc1",
+    "Qe3"
+   ],
+   "30": [
+    "Qf2",
+    "Rfe1",
+    "h3"
+   ],
+   "32": [
+    "Rae1",
+    "Qf2",
+    "f5"
+   ],
+   "36": [
+    "Rf3",
+    "Rad1"
+   ],
+   "38": [
+    "Nd2",
+    "Rf3"
+   ],
+   "40": [
+    "Rg3",
+    "Qh3"
+   ],
+   "42": [
+    "Nd2",
+    "h3"
+   ],
+   "44": [
+    "Ree1",
+    "h3",
+    "Qf2"
+   ],
+   "46": [
+    "c4",
+    "h3"
+   ],
+   "48": [
+    "f6",
+    "Rxc3"
+   ],
+   "50": [
+    "c4",
+    "h4",
+    "Qf4"
+   ],
+   "52": [
+    "c4",
+    "h4"
+   ],
+   "54": [
+    "c4",
+    "Rc1"
+   ],
+   "56": [
+    "Qg3"
+   ],
+   "58": [
+    "Nd4",
+    "Nd2"
+   ],
+   "60": [
+    "h4",
+    "Nd4"
+   ],
+   "62": [
+    "Rxh6",
+    "Nd4"
+   ],
+   "66": [
+    "g4",
+    "Be2"
+   ],
+   "68": [
+    "Qg3",
+    "c4",
+    "Nf3"
+   ],
+   "72": [
+    "Qf3",
+    "Qd4"
+   ],
+   "76": [
+    "Rf1",
+    "Qg5",
+    "Qe3"
+   ],
+   "78": [
+    "Rf1",
+    "Qg5",
+    "Qe3"
+   ],
+   "82": [
+    "Bb5",
+    "Qxd6"
+   ],
+   "84": [
+    "Bb5",
+    "c4",
+    "h4"
+   ],
+   "88": [
+    "h4",
+    "Rg7+"
+   ],
+   "90": [
+    "Rg4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "leko-kasimdzhanov-2005-14",
+   "moveNo": 18,
+   "color": "w",
+   "q": "Qual lance Leko jogou aqui?",
+   "options": [
+    "Qxg4",
+    "Nxa5",
+    "c3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Nxa5 daria vantagem de 4,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "leko-kasimdzhanov-2005-14",
+   "moveNo": 36,
+   "color": "w",
+   "q": "Qual lance Leko jogou aqui?",
+   "options": [
+    "Qe3",
+    "Qg3",
+    "Qxg4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 0,9 para as brancas); a alternativa Qe3 daria vantagem de 3,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "leko-kasimdzhanov-2005-14",
+   "moveNo": 41,
+   "color": "w",
+   "q": "Qual lance Leko jogou aqui?",
+   "options": [
+    "Qh3",
+    "Bxc6",
+    "Re1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,7 para as brancas); a alternativa Qh3 daria vantagem de 1,0 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

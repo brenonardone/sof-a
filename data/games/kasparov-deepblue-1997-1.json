@@ -1,0 +1,215 @@
+{
+ "id": "kasparov-deepblue-1997-1",
+ "white": "Garry Kasparov",
+ "black": "Deep Blue (computador)",
+ "year": 1997,
+ "event": "New York man vs machine",
+ "site": "New York",
+ "round": "1",
+ "result": "1-0",
+ "why": "Kasparov vence com jogo posicional, evitando as posições táticas em que a máquina era mais forte.",
+ "context": "Primeira partida da revanche de 1997 entre Kasparov e o Deep Blue, em Nova York.",
+ "lessons": [
+  "Contra um adversário forte em cálculo, busque posições fechadas e planos longos."
+ ],
+ "theme": "maquina",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "A07",
+  "name": "King's Indian Attack: Keres Variation"
+ },
+ "masters": [
+  "kasparov"
+ ],
+ "plies": 89,
+ "key": [
+  58,
+  84,
+  86
+ ],
+ "pgn": "1. Nf3 d5 2. g3 Bg4 3. b3 Nd7 4. Bb2 e6 5. Bg2 Ngf6 6. O-O c6 7. d3 Bd6 8. Nbd2 O-O 9. h3 Bh5 10. e3 h6 11. Qe1 Qa5 12. a3 Bc7 13. Nh4 g5 14. Nhf3 e5 15. e4 Rfe8 16. Nh2 Qb6 17. Qc1 a5 18. Re1 Bd6 19. Ndf1 dxe4 20. dxe4 Bc5 21. Ne3 Rad8 22. Nhf1 g4 23. hxg4 Nxg4 24. f3 Nxe3 25. Nxe3 Be7 26. Kh1 Bg5 27. Re2 a4 28. b4 f5 29. exf5 e4 30. f4 {Lance forte. É o melhor segundo o motor (vantagem de 0,3 ao adversário); a alternativa g4 daria vantagem de 3,0 ao adversário. [%cal Gf3f4]} Bxe2 31. fxg5 Ne5 32. g6 Bf3 33. Bc3 Qb5 34. Qf1 Qxf1+ 35. Rxf1 h5 36. Kg1 Kf8 37. Bh3 b5 38. Kf2 Kg7 39. g4 Kh6 40. Rg1 hxg4 41. Bxg4 Bxg4 42. Nxg4+ Nxg4+ 43. Rxg4 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 2,8 para as brancas); a alternativa Kg3 daria vantagem de 2,8 ao adversário. [%cal Gg1g4]} Rd5 44. f6 {Lance forte. É o melhor segundo o motor (vantagem de 2,6 para as brancas); a alternativa Ke1 daria igualdade. [%cal Gf5f6]} Rd1 45. g7 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "h3",
+    "d4"
+   ],
+   "8": [
+    "c4",
+    "d4"
+   ],
+   "10": [
+    "c4",
+    "d4"
+   ],
+   "12": [
+    "Re1",
+    "c4",
+    "h3"
+   ],
+   "14": [
+    "e4",
+    "h3",
+    "c4"
+   ],
+   "16": [
+    "c4",
+    "e3"
+   ],
+   "18": [
+    "g4",
+    "c4"
+   ],
+   "20": [
+    "g4",
+    "e4"
+   ],
+   "22": [
+    "e4",
+    "Ne4"
+   ],
+   "24": [
+    "e4",
+    "c4",
+    "Rc1"
+   ],
+   "26": [
+    "g4"
+   ],
+   "28": [
+    "b4",
+    "c4",
+    "Qb1"
+   ],
+   "30": [
+    "Qc1",
+    "b4",
+    "Qd1"
+   ],
+   "32": [
+    "Ng4",
+    "Bf3",
+    "Rb1"
+   ],
+   "34": [
+    "Ng4",
+    "Bf3"
+   ],
+   "36": [
+    "Nhf1",
+    "Bf3"
+   ],
+   "38": [
+    "Bxe4"
+   ],
+   "40": [
+    "Qd2"
+   ],
+   "42": [
+    "Bc3",
+    "Rb1",
+    "Qd2"
+   ],
+   "44": [
+    "Nd2",
+    "Kh2",
+    "Nh2"
+   ],
+   "46": [
+    "Bc3",
+    "Nxg4"
+   ],
+   "50": [
+    "Bc3",
+    "Kh2"
+   ],
+   "52": [
+    "Qd2",
+    "f4"
+   ],
+   "56": [
+    "Qe1"
+   ],
+   "64": [
+    "Qe1",
+    "f6"
+   ],
+   "66": [
+    "Qe1",
+    "Bxf3"
+   ],
+   "70": [
+    "b5",
+    "Re1"
+   ],
+   "72": [
+    "b5"
+   ],
+   "74": [
+    "Re1",
+    "Kh2"
+   ],
+   "76": [
+    "Rg1"
+   ],
+   "78": [
+    "gxh5",
+    "Kg3"
+   ],
+   "82": [
+    "Bxe5"
+   ],
+   "88": [
+    "f7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kasparov-deepblue-1997-1",
+   "moveNo": 30,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "g4",
+    "f4",
+    "Qf1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,3 ao adversário); a alternativa g4 daria vantagem de 3,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-deepblue-1997-1",
+   "moveNo": 43,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Kg3",
+    "Rxg4",
+    "Ke2"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 2,8 para as brancas); a alternativa Kg3 daria vantagem de 2,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-deepblue-1997-1",
+   "moveNo": 44,
+   "color": "w",
+   "q": "Qual lance Kasparov jogou aqui?",
+   "options": [
+    "Ke1",
+    "f6",
+    "g7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,6 para as brancas); a alternativa Ke1 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

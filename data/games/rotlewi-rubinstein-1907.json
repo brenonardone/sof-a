@@ -1,0 +1,154 @@
+{
+ "id": "rotlewi-rubinstein-1907",
+ "white": "Georg A. Rotlewi",
+ "black": "Akiba Rubinstein",
+ "year": 1907,
+ "event": "Lodz1",
+ "site": "Lodz",
+ "round": null,
+ "result": "0-1",
+ "why": "Rubinstein entrega a dama (22...Rxc3) e as torres para dar mate com os bispos.",
+ "context": "Partida jogada em Łódź em 1907. É chamada de \"Imortal de Rubinstein\".",
+ "lessons": [
+  "Bispos em diagonais longas e abertas apontando para o roque são uma arma decisiva.",
+  "O momento certo para o sacrifício é quando todas as peças estão prontas."
+ ],
+ "theme": "combinacao",
+ "era": "classica",
+ "level": "intermediario",
+ "group": "famosa",
+ "opening": {
+  "eco": "D32",
+  "name": "Tarrasch Defense: Symmetrical Variation",
+  "id": "semi-tarrasch",
+  "family": "Defesa Semi-Tarrasch",
+  "line": "5.e3",
+  "depth": 15
+ },
+ "masters": [],
+ "plies": 50,
+ "key": [
+  31,
+  43,
+  45,
+  49
+ ],
+ "pgn": "1. d4 d5 2. Nf3 e6 3. e3 c5 4. c4 Nc6 5. Nc3 Nf6 6. dxc5 Bxc5 7. a3 a6 8. b4 Bd6 9. Bb2 O-O 10. Qd2 Qe7 11. Bd3 dxc4 12. Bxc4 b5 13. Bd3 Rd8 14. Qe2 Bb7 15. O-O Ne5 16. Nxe5 Bxe5 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,6 para as pretas); a alternativa Rac8 daria vantagem de 3,2 ao adversário. [%cal Gd6e5]} 17. f4 Bc7 18. e4 Rac8 19. e5 Bb6+ 20. Kh1 Ng4 21. Be4 Qh4 22. g3 Rxc3 {Primeiro golpe: a torre elimina o defensor de e4 e deixa a dama ser tomada. [%cal Rc8c3]} 23. gxh4 Rd2 {Mais um sacrifício: a torre desvia a dama branca da defesa.} 24. Qxd2 Bxe4+ 25. Qg2 Rh3 {Nada mais segura o mate em h2. [%csl Rh2]} 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nf6",
+    "a6"
+   ],
+   "9": [
+    "cxd4",
+    "dxc4"
+   ],
+   "11": [
+    "dxc4",
+    "Be7"
+   ],
+   "13": [
+    "dxc4",
+    "O-O",
+    "Bd6"
+   ],
+   "15": [
+    "Ba7",
+    "Be7"
+   ],
+   "17": [
+    "dxc4",
+    "h6"
+   ],
+   "19": [
+    "dxc4",
+    "Bc7"
+   ],
+   "21": [
+    "Rd8"
+   ],
+   "23": [
+    "Rd8",
+    "b6"
+   ],
+   "25": [
+    "Bb7",
+    "Ne5"
+   ],
+   "27": [
+    "Ne5",
+    "h6"
+   ],
+   "29": [
+    "Rac8",
+    "Nb8"
+   ],
+   "33": [
+    "Bb8",
+    "Bd6"
+   ],
+   "35": [
+    "h5",
+    "Nh5",
+    "Bb6+"
+   ],
+   "37": [
+    "Ng4"
+   ],
+   "41": [
+    "Nxh2",
+    "Ne3"
+   ],
+   "49": [
+    "Rc2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "rotlewi-rubinstein-1907",
+   "moveNo": 16,
+   "color": "b",
+   "q": "Qual lance Rubinstein jogou aqui?",
+   "options": [
+    "Rac8",
+    "Bxe5",
+    "Bxg2"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,6 para as pretas); a alternativa Rac8 daria vantagem de 3,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "rotlewi-rubinstein-1907",
+   "moveNo": 22,
+   "color": "b",
+   "q": "Qual lance Rubinstein jogou aqui?",
+   "options": [
+    "Qe7",
+    "Rxc3",
+    "Bxe4+"
+   ],
+   "answer": 1,
+   "explain": "Primeiro golpe: a torre elimina o defensor de e4 e deixa a dama ser tomada."
+  },
+  {
+   "type": "position",
+   "game": "rotlewi-rubinstein-1907",
+   "moveNo": 23,
+   "color": "b",
+   "q": "Qual lance Rubinstein jogou aqui?",
+   "options": [
+    "Re3",
+    "Bxe4+",
+    "Rd2"
+   ],
+   "answer": 2,
+   "explain": "Mais um sacrifício: a torre desvia a dama branca da defesa."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,194 @@
+{
+ "id": "deepblue-kasparov-1996-1",
+ "white": "Deep Blue (computador)",
+ "black": "Garry Kasparov",
+ "year": 1996,
+ "event": "Philadelphia m",
+ "site": "Philadelphia",
+ "round": "1",
+ "result": "1-0",
+ "why": "Foi a primeira vitória de um computador sobre um campeão mundial numa partida com ritmo de torneio. Kasparov venceu o match.",
+ "context": "Primeira partida do match de 1996 entre Kasparov e o computador Deep Blue, da IBM, em Filadélfia.",
+ "lessons": [
+  "Computadores calculam bem as posições abertas e táticas.",
+  "Ganhar material e defender com precisão é o ponto forte das máquinas."
+ ],
+ "theme": "maquina",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "famosa",
+ "opening": {
+  "eco": "B22",
+  "name": "Sicilian Defense: Alapin Variation, Barmen Defense, Modern Line",
+  "id": "siciliana-alapin",
+  "family": "Siciliana Alapin (2.c3)",
+  "line": "2...d5 3.exd5 Qxd5",
+  "depth": 12
+ },
+ "masters": [
+  "kasparov"
+ ],
+ "plies": 73,
+ "key": [
+  28,
+  60,
+  68
+ ],
+ "pgn": "1. e4 c5 2. c3 d5 3. exd5 Qxd5 4. d4 Nf6 5. Nf3 Bg4 6. Be2 e6 7. h3 Bh5 8. O-O Nc6 9. Be3 cxd4 10. cxd4 Bb4 11. a3 Ba5 12. Nc3 Qd6 13. Nb5 Qe7 14. Ne5 Bxe2 15. Qxe2 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Nxc6 daria vantagem de 4,3 ao adversário. [%cal Gd1e2]} O-O 16. Rac1 Rac8 17. Bg5 Bb6 18. Bxf6 gxf6 19. Nc4 Rfd8 20. Nxb6 axb6 21. Rfd1 f5 22. Qe3 Qf6 23. d5 Rxd5 24. Rxd5 exd5 25. b3 Kh8 26. Qxb6 Rg8 27. Qc5 d4 28. Nd6 f4 29. Nxb7 Ne5 30. Qd5 f3 31. g3 {Lance forte. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa Nd6 daria vantagem de 2,5 ao adversário. [%cal Gg2g3]} Nd3 32. Rc7 Re8 33. Nd6 Re1+ 34. Kh2 Nxf2 35. Nxf7+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,9 para as brancas); a alternativa Rc8+ daria vantagem de 4,7 ao adversário. [%cal Gd6f7]} Kg7 36. Ng5+ Kh6 37. Rxh7+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nf3",
+    "Na3"
+   ],
+   "8": [
+    "Na3",
+    "dxc5"
+   ],
+   "10": [
+    "Nbd2",
+    "dxc5"
+   ],
+   "12": [
+    "O-O",
+    "Na3"
+   ],
+   "14": [
+    "Na3",
+    "c4"
+   ],
+   "16": [
+    "Na3",
+    "Re1"
+   ],
+   "18": [
+    "Nxd4",
+    "Bxd4"
+   ],
+   "20": [
+    "Nc3",
+    "g4"
+   ],
+   "22": [
+    "b4",
+    "g4"
+   ],
+   "24": [
+    "d5",
+    "Bg5"
+   ],
+   "26": [
+    "Rc1",
+    "b4"
+   ],
+   "30": [
+    "Bg5",
+    "Nxc6"
+   ],
+   "32": [
+    "Nxc6",
+    "Nc4"
+   ],
+   "34": [
+    "Rfd1",
+    "Qd3"
+   ],
+   "36": [
+    "Nxc6"
+   ],
+   "38": [
+    "Rfd1",
+    "Qg4+"
+   ],
+   "40": [
+    "Qg4+",
+    "Rcd1"
+   ],
+   "42": [
+    "Rc4",
+    "d5"
+   ],
+   "44": [
+    "Rc4",
+    "Qb3"
+   ],
+   "46": [
+    "Qg3+",
+    "Nd6"
+   ],
+   "48": [
+    "Qg3+",
+    "b4",
+    "Qxb6"
+   ],
+   "50": [
+    "Qf4",
+    "Nd4"
+   ],
+   "52": [
+    "Kh1",
+    "Kh2"
+   ],
+   "56": [
+    "Qd5",
+    "Re1"
+   ],
+   "62": [
+    "Rc2",
+    "Rc6"
+   ],
+   "70": [
+    "Ne5+"
+   ],
+   "72": [
+    "Nxf3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "deepblue-kasparov-1996-1",
+   "moveNo": 15,
+   "color": "w",
+   "q": "Qual lance Blue jogou aqui?",
+   "options": [
+    "Qxe2",
+    "Nxc6",
+    "Nd6+"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Nxc6 daria vantagem de 4,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "deepblue-kasparov-1996-1",
+   "moveNo": 31,
+   "color": "w",
+   "q": "Qual lance Blue jogou aqui?",
+   "options": [
+    "Nd6",
+    "g3",
+    "Qxd4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa Nd6 daria vantagem de 2,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "deepblue-kasparov-1996-1",
+   "moveNo": 35,
+   "color": "w",
+   "q": "Qual lance Blue jogou aqui?",
+   "options": [
+    "Rc8+",
+    "Qxf3",
+    "Nxf7+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,9 para as brancas); a alternativa Rc8+ daria vantagem de 4,7 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

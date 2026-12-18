@@ -1,0 +1,175 @@
+{
+ "id": "botvinnik-tal-1961-21",
+ "white": "Mikhail Botvinnik",
+ "black": "Mikhail Tal",
+ "year": 1961,
+ "event": "World Championship 24th",
+ "site": "Moscow",
+ "round": "21",
+ "result": "1-0",
+ "why": "Vitória de Mikhail Botvinnik com as brancas em 33 lances.",
+ "context": "Partida do Campeonato Mundial de 1961 (World Championship 24th, partida 21), em Moscow.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 24... Bxg4, a avaliação foi de +1,1 para +2,9. Confira as ameaças antes de cada lance.",
+  "Em 15. hxg3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "mundial",
+ "opening": {
+  "eco": "E80",
+  "name": "King's Indian Defense: Sämisch Variation",
+  "id": "india-do-rei",
+  "family": "Defesa Índia do Rei",
+  "line": "Sämisch",
+  "depth": 9
+ },
+ "masters": [
+  "botvinnik",
+  "tal"
+ ],
+ "plies": 65,
+ "key": [
+  28,
+  47,
+  50,
+  52
+ ],
+ "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 Nbd7 6. Be3 e5 7. Nge2 O-O 8. d5 Nh5 9. Qd2 f5 10. O-O-O a6 11. Kb1 Ndf6 12. exf5 gxf5 13. Ng3 Qe8 14. Bd3 Nxg3 15. hxg3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,6 para as brancas); a alternativa Rhg1 daria vantagem de 3,3 ao adversário. [%cal Gh2g3]} c5 16. Bh6 Qg6 17. g4 b5 18. Bxg7 Kxg7 19. Rh4 bxc4 20. Bc2 h6 21. Rdh1 Qg5 22. Qxg5+ hxg5 23. Rh6 fxg4 24. fxg4 Bxg4 {Erro: a avaliação do motor vai de +1,1 para +2,9. Melhor era Rf7. [%cal Rc8g4,Gf8f7]} 25. Rg6+ Kf7 26. Rf1 {Lance forte. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa Rhh6 daria igualdade. [%cal Gh1f1]} Ke7 27. Rg7+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Ne4 daria igualdade. [%cal Gg6g7]} Ke8 28. Ne4 Nd7 29. Nxd6+ Kd8 30. Rxf8+ Nxf8 31. Nxc4 Bd7 32. Rf7 Kc7 33. d6+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "h4",
+    "Nf3"
+   ],
+   "8": [
+    "Be2",
+    "h3",
+    "Nf3"
+   ],
+   "10": [
+    "Be2",
+    "Nh3"
+   ],
+   "12": [
+    "d5",
+    "g4"
+   ],
+   "14": [
+    "Qd2",
+    "Qc2"
+   ],
+   "16": [
+    "g4",
+    "Qc2"
+   ],
+   "18": [
+    "exf5",
+    "Bg5"
+   ],
+   "20": [
+    "exf5",
+    "Rg1"
+   ],
+   "22": [
+    "Ng3",
+    "h3"
+   ],
+   "24": [
+    "Nc1",
+    "Ka1"
+   ],
+   "26": [
+    "Ka1",
+    "Nxh5",
+    "Bf2"
+   ],
+   "30": [
+    "dxc6",
+    "g4"
+   ],
+   "32": [
+    "Bxg7",
+    "Ka1"
+   ],
+   "34": [
+    "g5"
+   ],
+   "36": [
+    "cxb5",
+    "Bc2",
+    "g5"
+   ],
+   "38": [
+    "g5",
+    "gxf5"
+   ],
+   "40": [
+    "Rh3",
+    "Rh2"
+   ],
+   "42": [
+    "Qe1"
+   ],
+   "46": [
+    "Rg6+",
+    "Ne4"
+   ],
+   "60": [
+    "Nb7+",
+    "Kc1"
+   ],
+   "62": [
+    "d6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "botvinnik-tal-1961-21",
+   "moveNo": 15,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Rhg1",
+    "hxg3",
+    "Rhe1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 1,6 para as brancas); a alternativa Rhg1 daria vantagem de 3,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "botvinnik-tal-1961-21",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Rf1",
+    "Rhh6",
+    "Rgh6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa Rhh6 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "botvinnik-tal-1961-21",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Botvinnik jogou aqui?",
+   "options": [
+    "Ne4",
+    "Kc1",
+    "Rg7+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Ne4 daria igualdade."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

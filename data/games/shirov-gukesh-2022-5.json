@@ -1,0 +1,218 @@
+{
+ "id": "shirov-gukesh-2022-5",
+ "white": "Alexei Shirov",
+ "black": "Gukesh Dommaraju",
+ "year": 2022,
+ "event": "44th Olympiad 2022",
+ "site": "Chennai IND",
+ "round": "5.2",
+ "result": "0-1",
+ "why": "Vitória de Gukesh Dommaraju com as pretas em 44 lances.",
+ "context": "Partida do evento 44th Olympiad 2022, rodada 5.2, em Chennai IND, 2022.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 40. Kc1, a avaliação foi de -2,5 para -4,1. Confira as ameaças antes de cada lance.",
+  "Em 11... fxe6, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "atual",
+ "level": "avancado",
+ "group": "jovens",
+ "opening": {
+  "eco": "B30",
+  "name": "Sicilian Defense: Closed, Anti-Sveshnikov Variation"
+ },
+ "masters": [
+  "gukesh"
+ ],
+ "plies": 88,
+ "key": [
+  21,
+  75,
+  78
+ ],
+ "pgn": "1. e4 c5 2. Nf3 Nc6 3. Nc3 e5 4. Bc4 d6 5. d3 h6 6. Nd5 Nf6 7. c3 Be7 8. a3 a5 9. Rg1 Nxd5 10. Bxd5 Be6 11. Bxe6 fxe6 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Bg5 daria vantagem de 5,3 ao adversário. [%cal Gf7e6]} 12. g4 Qd7 13. g5 hxg5 14. Bxg5 Bxg5 15. Rxg5 O-O-O 16. Qe2 Rdf8 17. O-O-O Rf7 18. Rg2 a4 19. Rdg1 b5 20. Ng5 Re7 21. d4 exd4 22. Qxb5 Ne5 23. Qa6+ Qb7 24. Qxb7+ Kxb7 25. cxd4 cxd4 26. Rd1 Nc6 27. f4 e5 28. f5 Na5 29. Ne6 Nb3+ 30. Kb1 Kb6 31. Rc2 Rh4 32. Rc4 Rxe4 33. Rxa4 Nc5 34. Rb4+ Kc6 35. Rc1 Re2 36. h4 Kd5 37. Rb5 Ke4 38. Nxc5+ dxc5 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 2,3 para as pretas); a alternativa Kxf5 daria vantagem de 2,0 ao adversário. [%cal Gd6c5]} 39. Rcxc5 d3 40. Kc1 {Erro: a avaliação do motor vai de -2,5 para -4,1. Melhor era Rd5. [%cal Rb1c1,Gc5d5]} Kf3 41. Rc3 e4 42. Rd5 Ke3 43. b4 Re1+ 44. Kb2 Ke2 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Be7",
+    "h6"
+   ],
+   "9": [
+    "Be7",
+    "Be6"
+   ],
+   "11": [
+    "Be7",
+    "g6"
+   ],
+   "13": [
+    "Nxd5",
+    "Rb8"
+   ],
+   "15": [
+    "Nxd5",
+    "O-O"
+   ],
+   "17": [
+    "a4",
+    "Bd7"
+   ],
+   "19": [
+    "a4",
+    "Bg5"
+   ],
+   "23": [
+    "g5",
+    "Qb6"
+   ],
+   "25": [
+    "Bxg5",
+    "O-O-O"
+   ],
+   "27": [
+    "Bf6",
+    "a4"
+   ],
+   "29": [
+    "a4",
+    "Rf8"
+   ],
+   "31": [
+    "Qf7",
+    "a4"
+   ],
+   "33": [
+    "Qf7",
+    "a4"
+   ],
+   "35": [
+    "Kb8",
+    "b5"
+   ],
+   "37": [
+    "Kb8",
+    "Na5",
+    "Rhf8"
+   ],
+   "39": [
+    "Rf4",
+    "Rf6"
+   ],
+   "43": [
+    "dxc3",
+    "Qb7"
+   ],
+   "47": [
+    "Rxb7"
+   ],
+   "49": [
+    "Nd3+"
+   ],
+   "51": [
+    "Ng6",
+    "Rc8+"
+   ],
+   "53": [
+    "Na5",
+    "Kb6"
+   ],
+   "55": [
+    "Kb6",
+    "Ka6"
+   ],
+   "57": [
+    "Kb6",
+    "Ka6"
+   ],
+   "59": [
+    "Rh4",
+    "Ka6"
+   ],
+   "61": [
+    "Rd7",
+    "g6"
+   ],
+   "63": [
+    "Ka5",
+    "Ra7"
+   ],
+   "65": [
+    "Kc6",
+    "Re3"
+   ],
+   "69": [
+    "Re3"
+   ],
+   "71": [
+    "d3"
+   ],
+   "73": [
+    "d3",
+    "Rxe6"
+   ],
+   "77": [
+    "Re1+",
+    "Kd3"
+   ],
+   "79": [
+    "Kf4"
+   ],
+   "81": [
+    "Rd7",
+    "Ke3"
+   ],
+   "83": [
+    "Re1+",
+    "Kf2",
+    "Rf2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "shirov-gukesh-2022-5",
+   "moveNo": 11,
+   "color": "b",
+   "q": "Qual lance Dommaraju jogou aqui?",
+   "options": [
+    "Bg5",
+    "a4",
+    "fxe6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Bg5 daria vantagem de 5,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "shirov-gukesh-2022-5",
+   "moveNo": 38,
+   "color": "b",
+   "q": "Qual lance Dommaraju jogou aqui?",
+   "options": [
+    "dxc5",
+    "Kxf5",
+    "Kf3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 2,3 para as pretas); a alternativa Kxf5 daria vantagem de 2,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "shirov-gukesh-2022-5",
+   "moveNo": 34,
+   "color": "b",
+   "q": "Qual lance Dommaraju jogou aqui?",
+   "options": [
+    "Ka7",
+    "Kc6",
+    "Ka6"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Dommaraju jogou Kc6."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

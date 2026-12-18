@@ -1,0 +1,209 @@
+{
+ "id": "navara-fier-2015-8",
+ "white": "D. Navara",
+ "black": "Alexandr Fier",
+ "year": 2015,
+ "event": "Reykjavik Open 2015",
+ "site": "Reykjavik ISL",
+ "round": "8.4",
+ "result": "0-1",
+ "why": "Vitória de Alexandr Fier com as pretas em 44 lances.",
+ "context": "Partida do evento Reykjavik Open 2015, rodada 8.4, em Reykjavik ISL, 2015.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 32. Qe2, a avaliação foi de -0,4 para -2,9. Confira as ameaças antes de cada lance.",
+  "Em 22... Bxf6, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "avancado",
+ "group": "brasileiros",
+ "opening": {
+  "eco": "B47",
+  "name": "Sicilian Defense: Taimanov Variation, Bastrikov Variation",
+  "id": "siciliana-taimanov",
+  "family": "Siciliana Taimanov",
+  "line": "6.Be2",
+  "depth": 14
+ },
+ "masters": [
+  "alexandr-fier"
+ ],
+ "plies": 88,
+ "key": [
+  43,
+  55,
+  62,
+  67
+ ],
+ "pgn": "1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 Qc7 6. Be2 a6 7. O-O Nf6 8. Be3 Be7 9. f4 d6 10. Kh1 O-O 11. Qe1 Nxd4 12. Bxd4 b5 13. a3 Bb7 14. Qg3 Bc6 15. Rae1 Qb7 16. Bd3 b4 17. Nd1 bxa3 18. bxa3 Rad8 19. Nf2 Qc7 20. Bxa6 Ra8 21. Bd3 Ra4 22. Bxf6 Bxf6 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa g6 daria vantagem de 5,6 ao adversário. [%cal Ge7f6]} 23. Ng4 Qe7 24. f5 e5 25. Re3 Rxa3 26. h4 Kh8 27. Qe1 Bxh4 28. f6 Bxf6 {Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Qxf6 daria vantagem de 1,7 ao adversário. [%cal Gh4f6]} 29. Rxf6 Bd7 30. Rf5 Bxf5 31. exf5 Qg5 32. Qe2 {Erro: a avaliação do motor vai de -0,4 para -2,9. Melhor era Be4. [%cal Re1e2,Gd3e4]} e4 33. Bc4 Qh4+ 34. Rh3 Rxh3+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,9 para as pretas); a alternativa Ra1+ daria vantagem de 1,0 ao adversário. [%cal Ga3h3]} 35. gxh3 Qxh3+ 36. Kg1 Qg3+ 37. Qg2 Qf4 38. Nf2 e3 39. Ne4 Ra8 40. Ng3 Ra1+ 41. Bf1 h6 42. c4 Kh7 43. f6 g6 44. Kh2 Rxf1 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nf6",
+    "a6"
+   ],
+   "9": [
+    "Nf6",
+    "a6",
+    "d6"
+   ],
+   "11": [
+    "Nf6",
+    "Be7"
+   ],
+   "13": [
+    "Be7",
+    "b5"
+   ],
+   "15": [
+    "Bb4",
+    "d6"
+   ],
+   "17": [
+    "d5",
+    "Nxd4"
+   ],
+   "19": [
+    "Nxd4",
+    "Bd7"
+   ],
+   "21": [
+    "d5",
+    "Bd7"
+   ],
+   "23": [
+    "Nd7",
+    "Bd7"
+   ],
+   "25": [
+    "Nd7",
+    "Rd8"
+   ],
+   "27": [
+    "Rad8",
+    "Rae8",
+    "Rac8"
+   ],
+   "29": [
+    "Rac8",
+    "Rad8"
+   ],
+   "31": [
+    "a5",
+    "Qc7"
+   ],
+   "33": [
+    "g6",
+    "a5"
+   ],
+   "35": [
+    "Rae8",
+    "Rfe8",
+    "Rac8"
+   ],
+   "37": [
+    "Qd7",
+    "Nh5"
+   ],
+   "39": [
+    "Nh5",
+    "Qa5"
+   ],
+   "41": [
+    "Nh5",
+    "Ra5"
+   ],
+   "45": [
+    "Bc3",
+    "Qd8"
+   ],
+   "49": [
+    "Rfa8",
+    "Kh8"
+   ],
+   "51": [
+    "Rb8",
+    "Ra4"
+   ],
+   "53": [
+    "Ra4",
+    "Rg8",
+    "Rfa8"
+   ],
+   "61": [
+    "Qa7",
+    "f6"
+   ],
+   "65": [
+    "Qh5+",
+    "Ra1+"
+   ],
+   "71": [
+    "Rb8",
+    "Ra8"
+   ],
+   "77": [
+    "Rb8"
+   ],
+   "81": [
+    "d5",
+    "Kg8",
+    "h5"
+   ],
+   "83": [
+    "Qxg3",
+    "Kg8"
+   ],
+   "87": [
+    "h5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "navara-fier-2015-8",
+   "moveNo": 22,
+   "color": "b",
+   "q": "Qual lance Fier jogou aqui?",
+   "options": [
+    "g6",
+    "Bxf6",
+    "d5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa g6 daria vantagem de 5,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "navara-fier-2015-8",
+   "moveNo": 28,
+   "color": "b",
+   "q": "Qual lance Fier jogou aqui?",
+   "options": [
+    "Qxf6",
+    "Bxf6",
+    "Bxe1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (igualdade); a alternativa Qxf6 daria vantagem de 1,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "navara-fier-2015-8",
+   "moveNo": 34,
+   "color": "b",
+   "q": "Qual lance Fier jogou aqui?",
+   "options": [
+    "Rxh3+",
+    "Ra1+",
+    "Qg5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,9 para as pretas); a alternativa Ra1+ daria vantagem de 1,0 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}
