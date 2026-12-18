@@ -1,0 +1,20 @@
+{
+  "id": "chigorin",
+  "name": "Defesa Chigorin",
+  "eco": "D07",
+  "side": "black",
+  "level": "intermediario",
+  "group": "d4",
+  "idea": "Contra o Gambito da Dama, as pretas jogam 2...Nc6 e pressionam d4 com as peças, não com os peões. Elas aceitam dar o par de bispos em troca de jogo ativo.",
+  "plan": ["Pressionar d4 com ...Nc6 e ...Bg4.", "Trocar o bispo de g4 pelo cavalo de f3.", "Jogar com peças ativas e abrir o centro com ...e5."],
+  "mistakes": ["Deixar as brancas montarem um centro grande sem resistência.", "Ficar passivo depois de dar o par de bispos.", "Esquecer a fraqueza de b7 quando o bispo sai."],
+  "structure": "Estrutura irregular: as pretas bloqueiam o peão c com ...Nc6 e jogam com ...e5 e ...Bg4.",
+  "planOther": ["Ficar com o par de bispos e abrir o jogo.", "Montar o centro e4 e d4 com apoio.", "Atacar b7 com Qb3."],
+  "catalog": ["Queen's Gambit Declined: Chigorin Defense"],
+  "lines": [
+    {"name": "3.Nf3 Bg4 4.cxd5", "pgn": "1. d4 d5 2. c4 Nc6 {A Chigorin: pressão em d4 com peças.} 3. Nf3 Bg4 {Ataca o defensor de d4.} 4. cxd5 Bxf3 5. gxf3 Qxd5 6. e3 e5 7. Nc3 Bb4"},
+    {"name": "3.Nc3 dxc4", "pgn": "1. d4 d5 2. c4 Nc6 3. Nc3 dxc4 {Toma o peão e ataca d4.} 4. Nf3 Nf6 5. e4 Bg4 6. Be3 e6 7. Bxc4 Bb4"},
+    {"name": "3.cxd5 Qxd5", "pgn": "1. d4 d5 2. c4 Nc6 3. cxd5 Qxd5 4. e3 e5 5. Nc3 Bb4 6. Bd2 Bxc3 7. Bxc3 exd4"},
+    {"name": "3.Nf3 Bg4 4.Nc3", "pgn": "1. d4 d5 2. c4 Nc6 3. Nf3 Bg4 4. Nc3 e6 5. e3 Nf6 6. h3 Bxf3 7. Qxf3 Bb4"}
+  ]
+}

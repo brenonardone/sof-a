@@ -1,0 +1,20 @@
+{
+  "id": "velha-india",
+  "name": "Defesa Índia Antiga",
+  "eco": "A53–A55",
+  "side": "black",
+  "level": "iniciante",
+  "group": "d4",
+  "idea": "As pretas jogam ...Nf6, ...d6, ...Nbd7 e ...e5, com o bispo em e7 em vez de g7. É uma defesa sólida e simples, com planos parecidos com a Índia do Rei, mas menos teoria.",
+  "plan": ["Montar ...d6, ...Nbd7 e ...e5 para disputar o centro.", "Bispo em e7, roque pequeno e ...c6.", "Ganhar espaço com ...exd4 ou ...e4 conforme a posição."],
+  "mistakes": ["Ficar sem espaço e passivo depois de d5.", "Deixar o bispo de e7 sem função.", "Trocar em d4 cedo e dar o centro às brancas."],
+  "structure": "Peões pretos em d6 e e5, às vezes c6: estrutura sólida, um pouco apertada, que lembra a Philidor.",
+  "planOther": ["Ganhar espaço com e4 e d5.", "Jogar g3, Bg2 e pressão no centro.", "Atacar na ala da dama com b4 e c5."],
+  "catalog": ["Old Indian Defense"],
+  "lines": [
+    {"name": "Principal com Nc3 e e4", "pgn": "1. d4 Nf6 2. c4 d6 {A Índia Antiga: ...d6 e ...e5 em vez de ...g6.} 3. Nc3 Nbd7 4. e4 e5 5. Nf3 Be7 6. Be2 O-O 7. O-O c6 {Prepara ...Qc7 e ...a6.}"},
+    {"name": "Com fianqueto g3", "pgn": "1. d4 Nf6 2. c4 d6 3. Nc3 Nbd7 4. Nf3 e5 5. g3 c6 6. Bg2 Be7 7. O-O O-O 8. h3"},
+    {"name": "3.Nf3 Bg4", "pgn": "1. d4 Nf6 2. c4 d6 3. Nf3 Bg4 {O bispo sai antes de ...e5 e pressiona d4 pela cravada.} 4. Nc3 Nbd7 5. e4 e5 6. Be2 Be7 7. Be3 a6"},
+    {"name": "3...e5 4.Nf3", "pgn": "1. d4 Nf6 2. c4 d6 3. Nc3 e5 {Ataca o centro logo.} 4. Nf3 Nbd7 5. e4 Be7 6. Be2 O-O 7. O-O Re8"}
+  ]
+}

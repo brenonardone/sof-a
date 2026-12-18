@@ -1,0 +1,22 @@
+{
+  "id": "englund",
+  "name": "Gambito Englund",
+  "eco": "A40",
+  "side": "black",
+  "level": "iniciante",
+  "group": "d4",
+  "idea": "As pretas respondem a 1.d4 com 1...e5, entregando um peão por armadilhas rápidas. É duvidoso, mas útil para aprender a punir quem joga no automático.",
+  "plan": ["Atacar o peão e5 com ...Nc6 e ...Qe7.", "Usar a diagonal da dama contra b2.", "Desenvolver rápido e buscar armadilhas."],
+  "mistakes": ["Contar com as armadilhas contra um adversário atento.", "Perder mais tempo com a dama.", "Ficar um peão atrás sem compensação real."],
+  "structure": "Depois de dxe5 as brancas ficam com um peão a mais em e5; as pretas jogam com peças contra ele.",
+  "planOther": ["Defender e5 com Nf3 e Bf4.", "Não cair na armadilha Qb4+ e Qxb2.", "Desenvolver e devolver o peão se for preciso."],
+  "catalog": ["Englund Gambit"],
+  "lines": [
+    {"name": "2.dxe5 Nc6 3.Nf3 Qe7", "pgn": "1. d4 e5 {O Englund: entrega o peão e5.} 2. dxe5 Nc6 3. Nf3 Qe7 {Ataca e5 duas vezes.} 4. Bf4 {Defende e5 e evita a armadilha. [%cal Gf4e5]} 4... Qb4+ 5. Bd2 Qxb2 6. Nc3 Bb4 7. Rb1 Qa3"},
+    {"name": "4.Qd5", "pgn": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Qd5 {Defende e5 com a dama.} 4... f6 5. exf6 Nxf6 6. Qb3 d5 7. Bf4 Bd7"},
+    {"name": "4.Nc3", "pgn": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Nc3 Nxe5 5. e4 Nf6 6. Nxe5 Qxe5 7. f4 Qe6"}
+  ],
+  "traps": [
+    {"name": "Armadilha Englund", "side": "black", "summary": "Se as brancas defendem e5 com 4.Bf4 e depois tomam o peão b2 de forma automática, a dama preta dá xeque e as brancas perdem a torre ou levam mate.", "pgn": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ {Garfo: xeque e ataque a b2.} 5. Bd2 {Natural, mas errado.} 5... Qxb2 6. Bc3 {Parece prender a dama...} 6... Bb4 {...mas o bispo crava o bispo de c3.} 7. Qd2 Bxc3 8. Qxc3 Qc1# {Mate na primeira fileira.}"}
+  ]
+}

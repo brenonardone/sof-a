@@ -1,0 +1,19 @@
+{
+  "id": "sistema-barry",
+  "name": "Ataque Barry",
+  "eco": "D00",
+  "side": "white",
+  "level": "intermediario",
+  "group": "d4",
+  "idea": "Contra a montagem da Índia do Rei com ...d5, as brancas jogam Nf3, Nc3 e Bf4 e preparam Qd2, Bh6 e ataque com h4. É simples de aprender e agressivo.",
+  "plan": ["Desenvolver com Nf3, Nc3, Bf4, e3 e Be2.", "Colocar o cavalo em e5 e atacar com h4–h5.", "Roque grande se o centro estiver fechado."],
+  "mistakes": ["Deixar o cavalo de c3 ser atacado por ...Ne4 sem plano.", "Atacar antes de completar o desenvolvimento.", "Esquecer o contra-ataque ...c5."],
+  "structure": "Peões em d4 e e3 com o cavalo em c3: o centro fica estável e as brancas atacam no flanco do rei.",
+  "planOther": ["Ocupar e4 com o cavalo.", "Atacar d4 com ...c5.", "Trocar o bispo de f4 com ...Nh5."],
+  "catalog": ["Queen's Pawn Game: Barry Attack"],
+  "lines": [
+    {"name": "Principal 5.e3", "pgn": "1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 {O Barry: os dois cavalos e o bispo saem rápido.} 4... Bg7 5. e3 O-O 6. Be2 c5 7. Ne5 Nc6 8. O-O"},
+    {"name": "5...Ne4", "pgn": "1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 O-O 6. Be2 Ne4 {Ataca o cavalo de c3.} 7. Nxe4 dxe4 8. Nd2 c5"},
+    {"name": "Com h4", "pgn": "1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 O-O 6. Be2 b6 7. Ne5 Bb7 8. h4 {O ataque com o peão h.}"}
+  ]
+}

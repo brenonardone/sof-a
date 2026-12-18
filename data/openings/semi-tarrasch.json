@@ -1,0 +1,19 @@
+{
+  "id": "semi-tarrasch",
+  "name": "Defesa Semi-Tarrasch",
+  "eco": "D40–D42",
+  "side": "black",
+  "level": "intermediario",
+  "group": "d4",
+  "idea": "As pretas jogam ...c5 contra o Gambito da Dama e recapturam em d5 com o cavalo, evitando o peão isolado da Tarrasch. É ativa e com estrutura saudável.",
+  "plan": ["Romper com ...c5 e recapturar com ...Nxd5.", "Trocar no centro para ficar com uma estrutura simples.", "Atacar o centro branco depois de e4."],
+  "mistakes": ["Deixar as brancas montarem e4 e d4 sem pressão.", "Rocar tarde e sofrer na coluna d.", "Trocar peças demais e entrar num final pior."],
+  "structure": "Muitas vezes as brancas ficam com peões em d4 e e4 (às vezes isolado em d4) contra a maioria preta na ala da dama.",
+  "planOther": ["Montar o centro e4–d4 com tempo.", "Atacar o rei preto com o centro móvel.", "Usar a maioria central para avançar d5."],
+  "catalog": ["Queen's Gambit Declined: Semi-Tarrasch Defense"],
+  "lines": [
+    {"name": "5.cxd5 Nxd5 6.e4", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 {A Semi-Tarrasch.} 5. cxd5 Nxd5 {Recaptura com o cavalo: sem peão isolado.} 6. e4 Nxc3 7. bxc3 cxd4 8. cxd4 Bb4+ 9. Bd2 Bxd2+ 10. Qxd2 O-O"},
+    {"name": "6.e3", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5 Nxd5 6. e3 Nc6 7. Bd3 Be7 8. O-O O-O"},
+    {"name": "5.e3", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. e3 Nc6 6. a3 a6 7. dxc5 Bxc5 8. b4 Ba7"}
+  ]
+}

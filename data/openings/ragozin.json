@@ -1,0 +1,20 @@
+{
+  "id": "ragozin",
+  "name": "Defesa Ragozin",
+  "eco": "D38–D39",
+  "side": "black",
+  "level": "avancado",
+  "group": "d4",
+  "idea": "Uma mistura do Gambito da Dama Recusado com a Nimzo-Índia: as pretas jogam ...d5 e ...Bb4. A posição é ativa e muito usada em alto nível.",
+  "plan": ["Cravar o cavalo de c3 com ...Bb4.", "Trocar em c4 ou manter a tensão com ...h6.", "Atacar a casa e4 e usar a coluna c."],
+  "mistakes": ["Trocar o bispo em c3 sem ganhar nada.", "Deixar as brancas montarem e4 com tempo.", "Esquecer a fraqueza das casas pretas sem o bispo."],
+  "structure": "Estrutura do Gambito da Dama: peões d5 e e6, às vezes com peão isolado depois de ...c5.",
+  "planOther": ["Jogar Bg5 e cxd5 para uma estrutura de minoria.", "Ganhar o par de bispos com a3.", "Jogar e4 com centro forte."],
+  "catalog": ["Queen's Gambit Declined: Ragozin Defense"],
+  "lines": [
+    {"name": "5.Bg5 h6", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Bb4 {A Ragozin: cravada como na Nimzo.} 5. Bg5 h6 6. Bxf6 Qxf6 7. e3 O-O 8. Rc1 dxc4 9. Bxc4 c5"},
+    {"name": "5.cxd5", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Bb4 5. cxd5 exd5 6. Bg5 h6 7. Bh4 O-O 8. e3 Bf5"},
+    {"name": "5.Qa4+", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Bb4 5. Qa4+ Nc6 6. e3 O-O 7. Bd2 dxc4 8. Bxc4 Bd6"},
+    {"name": "Viena 5.Bg5 dxc4", "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Bb4 5. Bg5 dxc4 {A Variante Viena: posição muito afiada.} 6. e4 c5 7. Bxc4 cxd4 8. Nxd4"}
+  ]
+}

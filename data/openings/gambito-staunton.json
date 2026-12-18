@@ -1,0 +1,19 @@
+{
+  "id": "gambito-staunton",
+  "name": "Gambito Staunton (contra a Holandesa)",
+  "eco": "A82–A83",
+  "side": "white",
+  "level": "intermediario",
+  "group": "d4",
+  "idea": "Contra 1...f5, as brancas entregam o peão e4 para abrir linhas contra o rei preto. É a resposta mais agressiva à Holandesa.",
+  "plan": ["Jogar 2.e4 e desenvolver com Nc3 e Bg5.", "Recuperar o peão com f3 ou atacar com Bd3.", "Explorar a diagonal h5–e8 enfraquecida."],
+  "mistakes": ["Recuperar o peão cedo demais e perder a iniciativa.", "Deixar as pretas se desenvolverem com tranquilidade.", "Esquecer que o rei preto fica fraco na diagonal e8–h5."],
+  "structure": "Depois de ...fxe4, a coluna f fica semiaberta para as pretas e as brancas têm linhas abertas para as peças.",
+  "planOther": ["Ficar com o peão e se desenvolver com ...Nf6, ...e6 e ...Be7.", "Devolver o peão com ...d5 para liberar o jogo.", "Rocar rápido."],
+  "catalog": ["Dutch Defense: Staunton Gambit"],
+  "lines": [
+    {"name": "4.Bg5", "pgn": "1. d4 f5 2. e4 {O Staunton: abre o centro contra o rei preto.} 2... fxe4 3. Nc3 Nf6 4. Bg5 {Pressiona o defensor de e4.} 4... Nc6 5. d5 Ne5 6. Qd4 Nf7 7. Bxf6 exf6 8. Nxe4"},
+    {"name": "4.f3", "pgn": "1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. f3 {Recupera o peão abrindo a coluna f.} 4... d5 5. fxe4 dxe4 6. Bg5 Bf5 7. Bc4 Nc6"},
+    {"name": "4.Bg5 e6", "pgn": "1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. Bg5 e6 5. Nxe4 Be7 6. Bxf6 Bxf6 7. Nf3 O-O"}
+  ]
+}
