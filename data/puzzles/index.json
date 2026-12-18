@@ -1,8 +1,9 @@
 {
   "source": "Lichess Puzzle Database — https://database.lichess.org/#puzzles",
   "license": "CC0 1.0",
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-18",
   "rowsRead": 6217719,
+  "invalidSkipped": 0,
   "levels": [
     {
       "id": "iniciante",
@@ -17,100 +18,355 @@
     {
       "id": "avancado",
       "min": 1900,
+      "max": 2299
+    },
+    {
+      "id": "mestre",
+      "min": 2300,
       "max": 9999
     }
   ],
   "themes": {
     "mateIn1": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 8
     },
     "mateIn2": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
     },
     "mateIn3": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "mateIn4": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
     },
     "backRankMate": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 58
     },
-    "fork": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
-    },
-    "pin": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
-    },
-    "skewer": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
-    },
-    "discoveredAttack": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
-    },
-    "doubleCheck": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
-    },
-    "deflection": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
-    },
-    "attraction": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
-    },
-    "hangingPiece": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
-    },
-    "sacrifice": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
-    },
-    "capturingDefender": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
+    "smotheredMate": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 44,
+      "mestre": 0
     },
     "anastasiaMate": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 82
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 79,
+      "mestre": 4
     },
-    "promotion": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
+    "arabianMate": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 21
     },
-    "rookEndgame": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
+    "bodenMate": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 33,
+      "mestre": 3
+    },
+    "doubleBishopMate": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 20,
+      "mestre": 1
+    },
+    "dovetailMate": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 24
+    },
+    "hookMate": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 39
+    },
+    "fork": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "pin": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "skewer": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "discoveredAttack": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
     },
     "discoveredCheck": {
-      "iniciante": 110,
-      "intermediario": 110,
-      "avancado": 110
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "doubleCheck": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "deflection": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "attraction": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "interference": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "clearance": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "xRayAttack": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "intermezzo": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "hangingPiece": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "trappedPiece": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "capturingDefender": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "sacrifice": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "quietMove": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "defensiveMove": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "zugzwang": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "kingsideAttack": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "exposedKing": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "attackingF2F7": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "promotion": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "opening": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "middlegame": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "crushing": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "equality": {
+      "iniciante": 92,
+      "intermediario": 58,
+      "avancado": 1,
+      "mestre": 0
+    },
+    "pawnEndgame": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "rookEndgame": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "bishopEndgame": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "knightEndgame": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
+    },
+    "queenEndgame": {
+      "iniciante": 92,
+      "intermediario": 92,
+      "avancado": 92,
+      "mestre": 92
     }
   },
-  "uniquePuzzles": 4794
+  "openings": {
+    "abertura-do-bispo": 24,
+    "abertura-do-centro": 24,
+    "albin": 24,
+    "alekhine": 24,
+    "ataque-austriaco": 24,
+    "ataque-indio-do-rei": 24,
+    "benko": 24,
+    "benoni": 24,
+    "bird": 24,
+    "blumenfeld": 24,
+    "budapeste": 24,
+    "catala": 24,
+    "chigorin": 24,
+    "colle": 24,
+    "defesa-berlim": 24,
+    "defesa-from": 24,
+    "defesa-hungara": 24,
+    "dois-cavalos": 24,
+    "englund": 24,
+    "escandinava": 24,
+    "escocesa": 24,
+    "eslava": 24,
+    "falkbeer": 24,
+    "francesa": 24,
+    "francesa-avanco": 24,
+    "gambito-da-dama-aceito": 24,
+    "gambito-da-dama-recusado": 24,
+    "gambito-danes": 24,
+    "gambito-do-rei": 24,
+    "gambito-elefante": 24,
+    "gambito-evans": 24,
+    "gambito-letao": 24,
+    "gambito-stafford": 24,
+    "gambito-staunton": 24,
+    "grand-prix": 24,
+    "grob": 24,
+    "hipopotamo": 24,
+    "holandesa": 24,
+    "india-da-dama": 24,
+    "india-do-rei": 24,
+    "inglesa": 24,
+    "inglesa-simetrica": 24,
+    "italiana": 24,
+    "londres": 24,
+    "moderna": 24,
+    "nimzowitsch": 24,
+    "owen": 24,
+    "petrov": 24,
+    "philidor": 24,
+    "pirc": 24,
+    "polonesa": 24,
+    "ponziani": 24,
+    "quatro-cavalos": 24,
+    "ragozin": 24,
+    "reti": 24,
+    "ruy-lopez": 24,
+    "schliemann": 24,
+    "siciliana": 24,
+    "siciliana-alapin": 24,
+    "siciliana-dragao": 24,
+    "siciliana-kan": 24,
+    "siciliana-moscou": 24,
+    "siciliana-najdorf": 24,
+    "siciliana-scheveningen": 24,
+    "siciliana-taimanov": 24,
+    "sistema-barry": 24,
+    "stonewall-brancas": 24,
+    "tarrasch": 24,
+    "torre": 24,
+    "tres-cavalos": 24,
+    "trompowsky": 24,
+    "velha-india": 24,
+    "veresov": 24,
+    "vienense": 24
+  },
+  "uniquePuzzles": 15113
 }

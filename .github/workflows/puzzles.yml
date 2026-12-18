@@ -7,7 +7,7 @@ on:
     inputs:
       per_bucket:
         description: 'Puzzles por tema × nível'
-        default: '110'
+        default: '92'
 
 permissions:
   contents: write
@@ -26,7 +26,7 @@ jobs:
       - name: Baixar base de puzzles do Lichess (CC0)
         run: curl -sSfL --retry 3 -o "$RUNNER_TEMP/puzzles.csv.zst" https://database.lichess.org/lichess_db_puzzle.csv.zst
       - name: Gerar JSONs
-        run: node scripts/build-puzzles.mjs "$RUNNER_TEMP/puzzles.csv.zst" --per-bucket "${{ inputs.per_bucket || '110' }}"
+        run: node scripts/build-puzzles.mjs "$RUNNER_TEMP/puzzles.csv.zst" --per-bucket "${{ inputs.per_bucket || '92' }}"
       - name: Validar puzzles
         run: npm test
       - name: Abrir pull request

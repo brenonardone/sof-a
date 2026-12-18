@@ -12,12 +12,13 @@ import { enginePanel } from '../ui/engine-panel';
 import { toDateStr } from '../core/dates';
 import { moveToUci, sanToPt, uciToMove } from '../core/moves';
 import { pieceWithArticle } from '../core/explain';
-import { dailySet, dailyThemes, LEVELS, levelOf, loadAll, loadTheme, PuzzleSession, rng, shuffle, THEMES, type Level, type Puzzle, type Theme } from '../core/puzzles';
+import { dailySet, dailyThemes, LEVELS, levelOf, loadByIds, loadLevel, loadOpeningPuzzles, loadTheme, PuzzleSession, rng, shuffle, THEMES, type Level, type Puzzle, type Theme } from '../core/puzzles';
 import { adaptiveOrder, updateRating } from '../core/rating';
 import { duePuzzleErrors, puzzleErrors, recordPuzzle } from '../core/stats';
 import index from '../../data/puzzles/index.json';
 import lessons from '../../data/lessons.json';
 import type { Cleanup, View } from '../router';
+import { openingIndex } from '../core/openings';
 
 const counts = index.themes as Record<string, Record<Level, number>>;
 interface Lesson {
@@ -65,6 +66,13 @@ export const tacticsListView: View = (root) => {
       ),
       h(
         'section',
+        { class: 'card', 'aria-labelledby': 'op-h' },
+        h('h2', { id: 'op-h' }, icon('openings', 20), t('tactics.openingsTitle')),
+        h('p', {}, t('tactics.openingsCard', { n: Object.keys(index.openings).length })),
+        h('div', { class: 'actions' }, h('a', { class: 'btn', href: '#/taticas/aberturas' }, icon('play', 18), t('tactics.openingsGo'))),
+      ),
+      h(
+        'section',
         { class: 'card', 'aria-labelledby': 'errors-h' },
         h('h2', { id: 'errors-h' }, icon('retry', 20), t('home.reviewErrors')),
         h('p', {}, errors ? t('home.reviewErrorsDesc', { n: errors }) : 'Os puzzles que você errar aparecem aqui para revisão espaçada.'),
@@ -96,7 +104,7 @@ export const tacticsListView: View = (root) => {
             h(
               'div',
               { class: 'btn-row', role: 'group', 'aria-labelledby': `th-${theme}` },
-              ...LEVELS.map((level) =>
+              ...LEVELS.filter((level) => (counts[theme]?.[level] ?? 0) > 0).map((level) =>
                 h(
                   'a',
                   {
@@ -153,8 +161,7 @@ export const themeView: View = (root, [theme, level]) => {
   if (level === 'aula') return lessonView(root, [theme]);
   const lv = (LEVELS as string[]).includes(level) ? (level as Level) : 'iniciante';
   return loading(root, `${t(`theme.${theme}`)} · ${t(`level.${lv}`)}`, async () => {
-    const all = await loadTheme(theme);
-    const atLevel = all.filter((p) => levelOf(p.rating) === lv);
+    const atLevel = await loadLevel(theme, lv);
     const random = rng(Date.now());
     const fresh = shuffle(
       atLevel.filter((p) => !solvedOk(p.id)),
@@ -171,7 +178,12 @@ export const themeView: View = (root, [theme, level]) => {
 /** Puzzles de vários temas, perto do rating (treino adaptativo e "no estilo do mestre"). */
 function mixed(root: HTMLElement, title: string, themes: string[], intro?: string): Cleanup {
   return loading(root, title, async () => {
-    const lists = await Promise.all(themes.filter(isTheme).map((th) => loadTheme(th)));
+    // Só os níveis perto do rating: arquivos pequenos em vez de todos os temas inteiros.
+    const r = store.state.rating.value;
+    const levels = [...new Set([levelOf(r - 250), levelOf(r), levelOf(r + 250)])];
+    const pool = themes.filter(isTheme);
+    const pick = pool.length > 14 ? shuffle([...pool], rng(Date.now())).slice(0, 14) : pool;
+    const lists = await Promise.all(pick.map((th) => loadTheme(th, levels)));
     const seen = new Set<string>();
     const all = lists.flat().filter((p) => (seen.has(p.id) ? false : (seen.add(p.id), true)));
     const queue = adaptiveOrder(shuffle(all, rng(Date.now())), store.state.rating.value, solvedOk).slice(0, 60);
@@ -197,7 +209,7 @@ export const dailyView: View = (root) => {
     // Só os primeiros temas sorteados entram na sequência: carrega esses (10 de 18 arquivos).
     const byTheme: Record<string, Puzzle[]> = {};
     const loadThemes = async (themes: readonly string[]) => {
-      const lists = await Promise.all(themes.map((th) => loadTheme(th as Theme)));
+      const lists = await Promise.all(themes.map((th) => loadLevel(th as Theme, level)));
       themes.forEach((th, i) => (byTheme[th] = lists[i]));
     };
     await loadThemes(dailyThemes(today, level).slice(0, DAILY_COUNT));
@@ -239,9 +251,9 @@ export const dailyView: View = (root) => {
 
 export const reviewErrorsView: View = (root) =>
   loading(root, t('tactics.reviewTitle'), async () => {
-    const all = await loadAll();
     let ids = duePuzzleErrors(store.state, toDateStr());
     if (!ids.length) ids = puzzleErrors(store.state);
+    const all = await loadByIds(ids, ids.flatMap((id) => store.state.puzzles[id]?.themes ?? []));
     return { queue: ids.map((id) => all.get(id)).filter((p): p is Puzzle => !!p), opts: {} };
   });
 
@@ -263,7 +275,7 @@ export const lessonView: View = (root, [theme]) => {
     h('p', {}, 'Agora, 3 exemplos guiados: a peça que joga já vem destacada. Depois de cada um, você vê a explicação.'),
   );
   return loading(root, `Aprenda o padrão: ${t(`theme.${theme}`)}`, async () => {
-    const all = await loadTheme(theme);
+    const all = await loadTheme(theme, ['iniciante', 'intermediario']);
     const easy = [...all].sort((a, b) => a.rating - b.rating);
     const pool = easy.filter((p) => p.moves.length <= 4).slice(0, 30);
     const examples = shuffle(pool.length >= 3 ? pool : easy.slice(0, 30), rng(Date.now())).slice(0, 3);
@@ -617,3 +629,35 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
     board = undefined;
   };
 }
+
+/** Puzzles tirados de partidas de uma abertura do repertório (OpeningTags do Lichess). */
+export const openingPuzzlesView: View = (root, [id]) => {
+  const op = openingIndex(store.state.customOpenings).find((o) => o.id === id);
+  const name = op?.name ?? id;
+  return loading(root, t('tactics.openingTitle', { name }), async () => {
+    const list = await loadOpeningPuzzles(id);
+    const r = store.state.rating.value;
+    // Primeiro os puzzles perto do nível, do mais fácil ao mais difícil; os resolvidos vão para o fim.
+    const near = [...list].sort((a, b) => Math.abs(a.rating - r) - Math.abs(b.rating - r));
+    const queue = [...near.filter((p) => !solvedOk(p.id)), ...near.filter((p) => solvedOk(p.id))];
+    return { queue, opts: { backHref: `#/aberturas/${id}`, intro: t('tactics.openingIntro') } };
+  });
+};
+
+/** Lista das aberturas que têm puzzles. */
+export const openingPuzzleListView: View = (root) => {
+  const counts = index.openings as Record<string, number>;
+  const ops = openingIndex().filter((o) => counts[o.id]);
+  root.append(
+    h('p', { class: 'crumbs' }, h('a', { href: '#/taticas' }, icon('arrowLeft', 16), t('tactics.back'))),
+    h('h1', {}, t('tactics.openingsTitle')),
+    h('p', { class: 'lead' }, t('tactics.openingsIntro')),
+    h(
+      'ul',
+      { class: 'grid', role: 'list' },
+      ...ops.map((o) =>
+        h('li', { class: 'card' }, h('h2', { class: 'h3' }, o.name), h('p', { class: 'muted small' }, t('tactics.count', { n: counts[o.id] })), h('div', { class: 'actions' }, h('a', { class: 'btn btn-sm', href: `#/taticas/abertura/${o.id}` }, icon('play', 18), t('home.start')))),
+      ),
+    ),
+  );
+};

@@ -39,6 +39,13 @@ test.describe('fluxos principais', () => {
     expect(Object.keys(saved.puzzles ?? {})).toHaveLength(1);
   });
 
+  test('puzzles de abertura: abre pela página da abertura', async ({ page }) => {
+    await page.goto('#/aberturas/italiana');
+    await page.getByRole('link', { name: /Resolver puzzles/ }).click();
+    await expect(page.getByRole('heading', { level: 1, name: /Puzzles: Abertura Italiana/ })).toBeVisible();
+    await expect(page.locator('.board-surface').first()).toHaveAttribute('data-fen', /./);
+  });
+
   test('sequência diária: resolver o primeiro e avançar', async ({ page }) => {
     await page.goto('#/taticas/diaria');
     await expect(page.getByText(/Puzzle 1 de 10/)).toBeVisible();

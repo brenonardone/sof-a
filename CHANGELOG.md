@@ -4,6 +4,21 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### Conteúdo: puzzles (fase 2)
+- **15.113 puzzles em 44 temas** (antes 4.800 em 18). Temas novos: mate em 4 ou mais, sufocado, árabe,
+  Boden, dois bispos, cauda de andorinha, gancho, interferência, desobstrução, raio X, lance
+  intermediário, peça presa, lance silencioso, defesa, zugzwang, ataque ao rei, rei exposto, f2/f7,
+  abertura, meio-jogo, vantagem decisiva, equalizar e finais de peões, bispos, cavalos e dama.
+- **Faixa "mestre"** (rating 2300 ou mais) além de iniciante, intermediário e avançado. Também nos Ajustes
+  e na apresentação inicial.
+- **Mini-aula** (padrão, regra de ouro, o que procurar e 3 exemplos guiados) para cada tema novo.
+- **Puzzles de abertura**: novo modo com táticas de partidas reais de 74 aberturas do repertório, na tela
+  de Táticas e na página de cada abertura.
+- Arquivos por tema e por nível: a sequência diária, o treino adaptativo e cada tema carregam só o
+  necessário. "Revisar erros" procura primeiro nos temas do puzzle errado.
+- Gerador (`npm run puzzles`) com balanceamento por tema e nível, deduplicação (cada puzzle em um tema
+  só, o mais raro) e validação de todos os lances com o chess.js.
+
 ### Conteúdo: aberturas (fase 1)
 - **92 famílias e 455 variantes** (antes 44 e 184). Novas: Evans, Três Cavalos, Ponziani, Danês, Centro,
   Bispo, Letão, Stafford, Elefante, Schliemann, Húngara, Berlim, Owen, Nimzowitsch, Hipopótamo, Falkbeer,

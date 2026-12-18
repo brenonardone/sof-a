@@ -1,6 +1,6 @@
 import { expect, type Page } from '@playwright/test';
 import { Chess } from 'chess.js';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 
 type Row = [string, string, string, number, string];
 
@@ -8,7 +8,8 @@ type Row = [string, string, string, number, string];
 export async function solutionFor(page: Page, themes: string[]): Promise<string[]> {
   const fen = await page.locator('.board-surface').first().getAttribute('data-fen');
   for (const theme of themes) {
-    const rows = (JSON.parse(readFileSync(new URL(`../data/puzzles/${theme}.json`, import.meta.url), 'utf8')) as { puzzles: Row[] }).puzzles;
+    const dir = new URL(`../data/puzzles/${theme}/`, import.meta.url);
+    const rows = readdirSync(dir).flatMap((f) => (JSON.parse(readFileSync(new URL(f, dir), 'utf8')) as { puzzles: Row[] }).puzzles);
     for (const [, start, moves] of rows) {
       const list = moves.split(' ');
       const c = new Chess(start);

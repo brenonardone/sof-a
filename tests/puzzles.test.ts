@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readdirSync, readFileSync } from 'node:fs';
 import { Chess } from 'chess.js';
-import { dailySet, fromRow, levelOf, PuzzleSession, rng, THEMES, type Puzzle, type PuzzleFile } from '../src/core/puzzles';
+import { dailySet, fromRow, LEVELS, levelOf, PuzzleSession, rng, THEMES, type Puzzle, type PuzzleFile, type PuzzleRow } from '../src/core/puzzles';
 import { uciToMove } from '../src/core/moves';
 
 // Puzzle real do Lichess (CC0): 0000D — garfo com Dd6.
@@ -55,7 +55,8 @@ describe('níveis e sequência diária', () => {
   it('classifica rating em níveis', () => {
     expect(levelOf(800)).toBe('iniciante');
     expect(levelOf(1400)).toBe('intermediario');
-    expect(levelOf(2300)).toBe('avancado');
+    expect(levelOf(2299)).toBe('avancado');
+    expect(levelOf(2300)).toBe('mestre');
   });
 
   it('rng é determinístico', () => {
@@ -90,26 +91,55 @@ describe('níveis e sequência diária', () => {
 
 describe('dados de puzzles gerados', () => {
   const dir = new URL('../data/puzzles/', import.meta.url);
-  const files = readdirSync(dir).filter((f) => f.endsWith('.json') && f !== 'index.json');
+  const read = (f: string) => JSON.parse(readFileSync(new URL(f, dir), 'utf8')) as PuzzleFile & { level: string };
 
-  it('existe um arquivo por tema', () => {
-    expect(files.map((f) => f.replace('.json', '')).sort()).toEqual([...THEMES].sort());
+  it('existe um arquivo por tema e nível, sem puzzles repetidos', () => {
+    const ids = new Set<string>();
+    let total = 0;
+    for (const th of THEMES) {
+      expect(readdirSync(new URL(`${th}/`, dir)).sort()).toEqual(LEVELS.map((l) => `${l}.json`).sort());
+      for (const l of LEVELS) {
+        const data = read(`${th}/${l}.json`);
+        expect(data.theme).toBe(th);
+        expect(data.level).toBe(l);
+        for (const row of data.puzzles) {
+          expect(levelOf(row[3])).toBe(l);
+          ids.add(row[0]);
+          total++;
+        }
+      }
+    }
+    expect(ids.size, 'cada puzzle entra em um tema só').toBe(total);
+    expect(total).toBeGreaterThanOrEqual(15000);
+    expect(THEMES.length).toBeGreaterThanOrEqual(30);
   });
 
   // Um teste por tema: a validação completa é pesada em runners lentos.
-  for (const f of files) {
-    it(`${f}: todos os puzzles são legais e o tema confere`, { timeout: 30_000 }, () => {
-      const data = JSON.parse(readFileSync(new URL(f, dir), 'utf8')) as PuzzleFile;
-      expect(data.puzzles.length).toBeGreaterThan(0);
-      for (const row of data.puzzles) {
-        const p = fromRow(row);
-        expect(p.themes).toContain(data.theme);
-        const chess = new Chess(p.fen);
-        for (const uci of p.moves) chess.move(uciToMove(uci)); // lança erro se ilegal
-        if (p.themes.includes('mateIn1') || p.themes.includes('mateIn2')) expect(chess.isCheckmate()).toBe(true);
+  for (const th of THEMES) {
+    it(`${th}: todos os puzzles são legais e o tema confere`, { timeout: 60_000 }, () => {
+      for (const l of LEVELS) {
+        for (const row of read(`${th}/${l}.json`).puzzles) {
+          const p = fromRow(row);
+          const chess = new Chess(p.fen);
+          for (const uci of p.moves) chess.move(uciToMove(uci)); // lança erro se ilegal
+          if (p.themes.includes('mateIn1') || p.themes.includes('mateIn2')) expect(chess.isCheckmate()).toBe(true);
+        }
       }
     });
   }
+
+  it('aberturas.json: famílias existentes e todos os lances legais', { timeout: 60_000 }, () => {
+    const data = JSON.parse(readFileSync(new URL('aberturas.json', dir), 'utf8')) as Record<string, PuzzleRow[]>;
+    const families = new Set(readdirSync(new URL('../data/openings/', import.meta.url)).map((f) => f.replace('.json', '')));
+    expect(Object.keys(data).length).toBeGreaterThanOrEqual(50);
+    for (const [id, rows] of Object.entries(data)) {
+      expect(families.has(id), id).toBe(true);
+      for (const row of rows) {
+        const chess = new Chess(row[1]);
+        for (const uci of row[2].split(' ')) chess.move(uciToMove(uci));
+      }
+    }
+  });
 });
 
 describe('sequência diária com temas carregados aos poucos', () => {

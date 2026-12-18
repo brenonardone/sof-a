@@ -97,3 +97,24 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
   Hipopótamo, Grob, Polonesa, Tango), porque o pedido não tinha uma definição precisa.
 - **Sicilianas em famílias próprias** além da família "Siciliana" antiga, que continua como resumo com
   uma linha de cada sistema.
+
+## Conteúdo — Fase 2 (puzzles)
+
+- **Temas do Lichess, sem inventar.** "Mate da dama e do bispo", "bloqueio" e "sacrifício de qualidade"
+  não existem como tema na base do Lichess; não entraram. No lugar, há outros temas reais da base
+  (cauda de andorinha, gancho, dois bispos, interferência, desobstrução, rei exposto, f2/f7).
+  "Desvio de linha" virou **interferência**, o nome do tema no Lichess.
+- **Mate em 4 ou mais** junta os temas `mateIn4` e `mateIn5`; **promoção** inclui subpromoção; **final de
+  dama** inclui dama e torre.
+- **Faixa mestre a partir de 2300** de rating de puzzle. Alguns temas quase não têm puzzles de bom nível
+  nessa faixa (ex.: mate sufocado e equalizar: 0); o botão do nível só aparece quando há puzzles.
+- **Filtro de qualidade um pouco mais largo** (popularidade ≥ 80 e ≥ 200 jogadas, antes 85 e 300) para
+  chegar a 15 mil puzzles bons sem repetir.
+- **Deduplicação:** cada puzzle fica em um tema só, o mais raro da lista dele. A lista completa de temas
+  do puzzle continua no arquivo e vale para as estatísticas.
+- **Erros antigos:** puzzles errados antes da troca de base podem não existir mais; a revisão mostra os
+  que ainda existem. O progresso salvo não muda.
+- **Uso offline:** o pré-cache do app passou de cerca de 1,5 MB para 3,5 MB, para que todos os puzzles
+  funcionem sem internet. O carregamento inicial não mudou (continua no orçamento de 32 kB gzip).
+- **Puzzles de abertura** vêm do campo `OpeningTags` do Lichess, ligado ao campo `catalog` de cada
+  abertura. 18 aberturas ficaram sem puzzles porque a base não marca partidas com o nome delas.

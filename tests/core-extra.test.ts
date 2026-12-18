@@ -1,7 +1,7 @@
 /** Casos extras dos módulos de src/core: carregamento de dados, explicações e caminhos de erro. */
 import { describe, expect, it } from 'vitest';
 import { START_FEN, allOpenings, findOpening, openingIndex } from '../src/core/openings';
-import { loadAll, loadTheme, PuzzleSession, fromRow, THEMES } from '../src/core/puzzles';
+import { loadAll, loadLevel, loadTheme, PuzzleSession, fromRow, THEMES } from '../src/core/puzzles';
 import { hintSquares, hintText, moveIdea, whyWrong } from '../src/core/explain';
 import { allMasters, findMaster, initials, lifespan } from '../src/core/masters';
 import { isDue, newCard, nextEf, qualityFrom, review, MIN_EF } from '../src/core/srs';
@@ -9,9 +9,10 @@ import { sanToPt } from '../src/core/moves';
 
 describe('dados carregados sob demanda', () => {
   it('cada tema de puzzle carrega e fica em cache', async () => {
-    const a = await loadTheme('fork');
-    expect(a.length).toBeGreaterThan(100);
-    expect(await loadTheme('fork')).toBe(a);
+    const a = await loadLevel('fork', 'iniciante');
+    expect(a.length).toBeGreaterThan(50);
+    expect(await loadLevel('fork', 'iniciante')).toBe(a);
+    expect((await loadTheme('fork')).length).toBeGreaterThan(300);
     expect(await loadTheme('tema-que-nao-existe')).toEqual([]);
   });
   it('loadAll junta todos os temas sem repetir ids', async () => {

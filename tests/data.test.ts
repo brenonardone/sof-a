@@ -5,7 +5,7 @@
 import { describe, expect, it } from 'vitest';
 import { readdirSync, readFileSync } from 'node:fs';
 import { z } from 'zod';
-import { THEMES } from '../src/core/puzzles';
+import { LEVELS, THEMES } from '../src/core/puzzles';
 
 const root = new URL('../data/', import.meta.url);
 const read = (p: string): unknown => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
@@ -94,16 +94,20 @@ describe('data/style-quiz.json', () => {
 });
 
 describe('data/puzzles', () => {
-  const row = z.tuple([z.string().regex(/^\w+$/), text, z.string().regex(/^([a-h][1-8]){2}[qrbn]?( ([a-h][1-8]){2}[qrbn]?)+$/), z.number().int().min(400).max(3500), text]);
-  const file = z.object({ theme: z.string(), fields: z.array(z.string()), puzzles: z.array(row).min(10) }).strict();
-  it('um arquivo por tema, com o tema certo e ids únicos', () => {
-    const names = files('puzzles/').filter((f) => f !== 'index.json');
-    for (const th of THEMES) expect(names, `falta data/puzzles/${th}.json`).toContain(`${th}.json`);
-    for (const f of names) {
-      const data = file.parse(read(`puzzles/${f}`));
-      expect(data.theme).toBe(f.replace(/\.json$/, ''));
-      const ids = data.puzzles.map((p) => p[0]);
-      expect(new Set(ids).size, `${f}: ids repetidos`).toBe(ids.length);
+  const row = z.tuple([z.string().regex(/^\w+$/), text, z.string().regex(/^([a-h][1-8]){2}[qrbn]?( ([a-h][1-8]){2}[qrbn]?)+$/), z.number().int().min(100).max(3500), text]);
+  const file = z.object({ theme: z.string(), level: z.enum(LEVELS as [string, ...string[]]), fields: z.array(z.string()), puzzles: z.array(row) }).strict();
+  it('um arquivo por tema e nível, com o tema certo e ids únicos', () => {
+    for (const th of THEMES) {
+      let n = 0;
+      for (const l of LEVELS) {
+        const data = file.parse(read(`puzzles/${th}/${l}.json`));
+        expect(data.theme).toBe(th);
+        expect(data.level).toBe(l);
+        const ids = data.puzzles.map((p) => p[0]);
+        expect(new Set(ids).size, `${th}/${l}: ids repetidos`).toBe(ids.length);
+        n += ids.length;
+      }
+      expect(n, `${th}: poucos puzzles`).toBeGreaterThanOrEqual(150);
     }
   });
 });

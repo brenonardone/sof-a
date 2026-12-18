@@ -2,28 +2,58 @@ import { Chess, type Move } from 'chess.js';
 import type { DateStr } from './dates';
 import { moveToUci, uciToMove } from './moves';
 
-export type Level = 'iniciante' | 'intermediario' | 'avancado';
-export const LEVELS: Level[] = ['iniciante', 'intermediario', 'avancado'];
+export type Level = 'iniciante' | 'intermediario' | 'avancado' | 'mestre';
+export const LEVELS: Level[] = ['iniciante', 'intermediario', 'avancado', 'mestre'];
 
 export const THEMES = [
+  // Mates
   'mateIn1',
   'mateIn2',
   'mateIn3',
+  'mateIn4',
   'backRankMate',
+  'smotheredMate',
+  'anastasiaMate',
+  'arabianMate',
+  'bodenMate',
+  'doubleBishopMate',
+  'dovetailMate',
+  'hookMate',
+  // Táticas
   'fork',
   'pin',
   'skewer',
   'discoveredAttack',
+  'discoveredCheck',
   'doubleCheck',
   'deflection',
   'attraction',
+  'interference',
+  'clearance',
+  'xRayAttack',
+  'intermezzo',
   'hangingPiece',
-  'sacrifice',
+  'trappedPiece',
   'capturingDefender',
-  'anastasiaMate',
+  'sacrifice',
+  'quietMove',
+  'defensiveMove',
+  'zugzwang',
+  'kingsideAttack',
+  'exposedKing',
+  'attackingF2F7',
   'promotion',
+  // Fases e avaliação
+  'opening',
+  'middlegame',
+  'crushing',
+  'equality',
+  // Finais
+  'pawnEndgame',
   'rookEndgame',
-  'discoveredCheck',
+  'bishopEndgame',
+  'knightEndgame',
+  'queenEndgame',
 ] as const;
 export type Theme = (typeof THEMES)[number];
 
@@ -53,22 +83,41 @@ export function fromRow([id, fen, moves, rating, themes]: PuzzleRow): Puzzle {
 export function levelOf(rating: number): Level {
   if (rating < 1400) return 'iniciante';
   if (rating < 1900) return 'intermediario';
-  return 'avancado';
+  if (rating < 2300) return 'avancado';
+  return 'mestre';
 }
 
-// Cada tema vira um chunk separado, carregado só quando necessário.
-const files = import.meta.glob<PuzzleFile>('../../data/puzzles/*.json', { import: 'default' });
+// Cada tema × nível vira um arquivo separado, carregado só quando necessário.
+const files = import.meta.glob<PuzzleFile>('../../data/puzzles/*/*.json', { import: 'default' });
 const cache = new Map<string, Puzzle[]>();
 
-export async function loadTheme(theme: string): Promise<Puzzle[]> {
-  const hit = cache.get(theme);
+/** Puzzles de um tema num nível (um arquivo pequeno). */
+export async function loadLevel(theme: string, level: Level): Promise<Puzzle[]> {
+  const key = `${theme}/${level}`;
+  const hit = cache.get(key);
   if (hit) return hit;
-  const loader = files[`../../data/puzzles/${theme}.json`];
+  const loader = files[`../../data/puzzles/${key}.json`];
   if (!loader) return [];
   const data = await loader();
   const list = data.puzzles.map(fromRow);
-  cache.set(theme, list);
+  cache.set(key, list);
   return list;
+}
+
+/** Todos os níveis de um tema. */
+export async function loadTheme(theme: string, levels: readonly Level[] = LEVELS): Promise<Puzzle[]> {
+  return (await Promise.all(levels.map((l) => loadLevel(theme, l)))).flat();
+}
+
+/** Procura puzzles pelo id, olhando primeiro nos temas indicados e só depois em todos. */
+export async function loadByIds(ids: string[], hintThemes: readonly string[] = []): Promise<Map<string, Puzzle>> {
+  const want = new Set(ids);
+  const found = new Map<string, Puzzle>();
+  const take = (list: Puzzle[]) => list.forEach((p) => want.has(p.id) && found.set(p.id, p));
+  const hints = [...new Set(hintThemes)].filter((th) => (THEMES as readonly string[]).includes(th));
+  (await Promise.all(hints.map((th) => loadTheme(th)))).forEach(take);
+  if (found.size < want.size) (await Promise.all(THEMES.filter((th) => !hints.includes(th)).map((th) => loadTheme(th)))).forEach(take);
+  return found;
 }
 
 export async function loadAll(): Promise<Map<string, Puzzle>> {
@@ -78,7 +127,14 @@ export async function loadAll(): Promise<Map<string, Puzzle>> {
   return all;
 }
 
-/** Gerador pseudoaleatório determinístico (mulberry32). */
+type OpeningPuzzles = Record<string, PuzzleRow[]>;
+let openingPuzzles: Promise<OpeningPuzzles> | undefined;
+/** Puzzles saídos de partidas de uma abertura do repertório (OpeningTags do Lichess). */
+export async function loadOpeningPuzzles(id: string): Promise<Puzzle[]> {
+  openingPuzzles ??= import('../../data/puzzles/aberturas.json').then((m) => m.default as unknown as OpeningPuzzles);
+  return ((await openingPuzzles)[id] ?? []).map(fromRow);
+}
+
 export function rng(seed: number): () => number {
   let a = seed >>> 0;
   return () => {

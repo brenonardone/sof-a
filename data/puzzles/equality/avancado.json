@@ -1,0 +1,8 @@
+{
+  "theme": "equality",
+  "level": "avancado",
+  "fields": ["id", "fen", "moves", "rating", "themes"],
+  "puzzles": [
+    ["ELVnH","r4r1k/p6q/1p2Bp2/2p5/3p4/1P3Q2/P1P2PPP/R5K1 b - - 7 25","h7c2 e6f5 c2f5 f3f5",1922,"discoveredAttack endgame equality short"]
+  ]
+}

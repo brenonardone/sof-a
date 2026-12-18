@@ -1,0 +1,27 @@
+{
+  "theme": "doubleBishopMate",
+  "level": "avancado",
+  "fields": ["id", "fen", "moves", "rating", "themes"],
+  "puzzles": [
+    ["5t7IV","r1b1kb1r/p1qn1p1p/4p1p1/2p1P1B1/2Pp1PQ1/3B4/PP4PP/RN2R1K1 b kq - 0 13","h7h6 g4e6 f7e6 d3g6",1912,"deflection doubleBishopMate mate mateIn2 middlegame sacrifice short"],
+    ["EueBX","1k6/p1pQ4/bb2P3/1p4P1/8/2P3PB/PP2p2P/4Rq1K w - - 1 36","h3f1 e2f1q e1f1 a6b7 d7c6 b7c6 f1f3 c6f3",1921,"advancedPawn doubleBishopMate endgame mate mateIn4 promotion veryLong"],
+    ["mIeU4","4q2k/3b3p/3Q1bp1/1p1B1p2/p1pP1B1P/2P3P1/5P1K/8 b - - 1 48","e8e7 d6e7 f6e7 f4e5 e7f6 e5f6",1954,"doubleBishopMate endgame long mate mateIn3"],
+    ["sqqFI","r4rk1/pbp3p1/1p2p1Q1/2b5/4nP2/2Pq2P1/PP4BP/R1B1R2K w - - 0 18","g2e4 d3f3 e4f3 b7f3",1962,"doubleBishopMate kingsideAttack mate mateIn2 middlegame sacrifice short xRayAttack"],
+    ["zpRTR","r3r2k/pp3Q1p/3b2p1/8/6b1/1BBP4/PPP2PPq/RN3K2 b - - 2 19","d6e5 f7f6 e5f6 c3f6",1973,"doubleBishopMate kingsideAttack mate mateIn2 middlegame sacrifice short xRayAttack"],
+    ["bDGBY","r3r1k1/pp3ppp/3p1n2/2bP3b/2N1P3/1QN2P1q/PPB4P/R1B2R1K w - - 1 19","c4d2 h3f1 d2f1 h5f3",1982,"doubleBishopMate kingsideAttack mate mateIn2 middlegame sacrifice short"],
+    ["1pZe2","r2r3k/3bBBbp/p1p2pp1/4P3/5P2/1P6/P1PQNqPP/3R3K b - - 5 25","d7h3 d2d8 a8d8 d1d8 g7f8 e7f6",1986,"doubleBishopMate kingsideAttack long mate mateIn3 middlegame pin"],
+    ["Bu8HO","4r1k1/3qR2p/3p2p1/2pP1rB1/2Bb1Pb1/RP1Q2P1/7P/7K w - - 1 30","e7d7 e8e1 d3f1 g4f3",2002,"doubleBishopMate kingsideAttack mate mateIn2 middlegame pin short"],
+    ["BTIqI","r4k1r/pb3ppp/2B2n2/4pqB1/Q1Pb4/2N3P1/PP3P1P/R2R2K1 w - - 1 16","g5f6 f5f2 g1h1 f2f3 c6f3 b7f3",2025,"doubleBishopMate long mate mateIn3 middlegame sacrifice xRayAttack"],
+    ["Q89k9","r1b2r1k/pp1nQ1bp/2pp2p1/4p3/2B1P2B/2NPq3/PPP1N1PP/R4n1K b - - 3 16","g7f6 e7f8 d7f8 h4f6",2029,"doubleBishopMate kingsideAttack mate mateIn2 middlegame short"],
+    ["MHY5R","8/Q6p/3p1kp1/4bb2/8/2P1B1qP/PP4P1/R6K w - - 1 30","e3g1 g3h3 g2h3 f5e4",2030,"doubleBishopMate endgame mate mateIn2 sacrifice short"],
+    ["ZAN8y","r1b4k/1p3B1p/p1n2n2/6R1/4P3/4B3/1q4PP/3R2K1 b - - 0 21","b2c2 d1d8 c6d8 g5g8 f6g8 e3d4 g8f6 d4f6",2039,"doubleBishopMate mate mateIn4 middlegame sacrifice veryLong"],
+    ["hdsa7","r1bq1bkr/pp4pp/2n2R2/3p3Q/2Bpp3/8/PPP3PP/RNB3K1 b - - 0 11","d8f6 h5d5 c8e6 d5e6 f6e6 c4e6",2070,"doubleBishopMate kingsideAttack long mate mateIn3 opening"],
+    ["7WMhh","r6k/1p2b2p/p1b1BN2/4B3/8/1P1p3P/P5r1/3n3K b - - 1 41","g2e2 f6e4 e7f6 e5f6",2071,"discoveredAttack discoveredCheck doubleBishopMate master mate mateIn2 middlegame short"],
+    ["DUTya","r1b2bk1/ppnn3p/3p2p1/2P5/1PP1p1Bq/P3Pp1P/1B3PP1/1R1Q1RK1 b - - 0 19","f3g2 d1d5 c7d5 g4e6",2079,"deflection doubleBishopMate kingsideAttack mate mateIn2 middlegame sacrifice short"],
+    ["XdmZO","3rR2k/1p4bp/p1nB2p1/8/3p4/1BPQ1r1q/PP3P2/4R1K1 b - - 1 27","g7f8 d3d4 c6d4 d6e5 f3f6 e5f6",2114,"doubleBishopMate kingsideAttack long mate mateIn3 middlegame sacrifice"],
+    ["JnsRf","3r2k1/pp3p2/1bb1p2Q/2q1p3/4P1P1/P5N1/1P1r1PBP/R4RK1 w - - 7 24","g3h5 c5f2 f1f2 b6f2 g1h1 d2d1 a1d1 d8d1 g2f1 c6e4",2136,"doubleBishopMate kingsideAttack mate mateIn5 middlegame pin sacrifice veryLong"],
+    ["xACSw","1r2r1k1/pp3p1p/1b4p1/5b2/5B2/1Q4P1/PP2qPBP/2RR2K1 w - - 3 21","d1d2 b6f2 g1h1 e2e1 c1e1 e8e1 g2f1 f5e4 b3f3 e4f3",2146,"doubleBishopMate kingsideAttack mate mateIn5 middlegame pin sacrifice veryLong"],
+    ["VAOtj","rn2kb1r/p6p/1pp5/2q1PQB1/4B2P/2P5/PP4K1/8 b kq - 0 22","b8d7 f5g6 h7g6 e4g6",2180,"doubleBishopMate mate mateIn2 middlegame sacrifice short"],
+    ["8DEww","2r1kb1r/2qn1pp1/p1Np3p/1p1Qp3/5P1B/3B4/PPP3PP/2KRR3 b k - 0 16","c7c6 d5e6 f7e6 d3g6",2280,"doubleBishopMate mate mateIn2 middlegame sacrifice short"]
+  ]
+}

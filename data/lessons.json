@@ -2,91 +2,397 @@
   "mateIn1": {
     "pattern": "Existe um lance que dá xeque e deixa o rei sem nenhuma saída: não pode fugir, bloquear nem capturar a peça que ataca.",
     "rule": "Antes de qualquer outro lance, confira todos os xeques.",
-    "lookFor": ["Casas de fuga do rei: quem as controla?", "Peças que defendem o rei: alguma está sobrecarregada?", "Xeques de dama, torre e cavalo perto do rei."]
+    "lookFor": [
+      "Casas de fuga do rei: quem as controla?",
+      "Peças que defendem o rei: alguma está sobrecarregada?",
+      "Xeques de dama, torre e cavalo perto do rei."
+    ]
   },
   "mateIn2": {
     "pattern": "O primeiro lance (muitas vezes um xeque ou um sacrifício) força a resposta do adversário e prepara o mate no lance seguinte.",
     "rule": "Lances forçantes primeiro: xeques, capturas e ameaças.",
-    "lookFor": ["Um xeque que tira uma casa de fuga.", "Um sacrifício que atrai o rei ou desvia um defensor.", "Depois da resposta forçada, existe mate em 1?"]
+    "lookFor": [
+      "Um xeque que tira uma casa de fuga.",
+      "Um sacrifício que atrai o rei ou desvia um defensor.",
+      "Depois da resposta forçada, existe mate em 1?"
+    ]
   },
   "mateIn3": {
     "pattern": "Uma sequência de lances forçantes leva ao mate. Cada lance limita as opções do adversário até não sobrar defesa.",
     "rule": "Calcule só as respostas forçadas: elas são poucas.",
-    "lookFor": ["Qual peça mais perto do rei pode entrar com xeque?", "Quais casas de fuga precisam ser fechadas?", "Sacrifícios que abrem a posição do rei."]
+    "lookFor": [
+      "Qual peça mais perto do rei pode entrar com xeque?",
+      "Quais casas de fuga precisam ser fechadas?",
+      "Sacrifícios que abrem a posição do rei."
+    ]
   },
   "backRankMate": {
     "pattern": "O rei está preso atrás dos próprios peões na primeira (ou última) fila. Uma torre ou dama que chega a essa fila dá mate.",
     "rule": "Rei sem 'janela' (casa de fuga) na última fila é alvo de mate no corredor.",
-    "lookFor": ["Os peões na frente do rei ainda estão na casa inicial?", "Quem defende a última fila? Dá para desviar essa peça?", "Torre ou dama podem chegar à última fila com xeque?"]
+    "lookFor": [
+      "Os peões na frente do rei ainda estão na casa inicial?",
+      "Quem defende a última fila? Dá para desviar essa peça?",
+      "Torre ou dama podem chegar à última fila com xeque?"
+    ]
   },
   "fork": {
     "pattern": "Uma peça ataca duas (ou mais) peças inimigas ao mesmo tempo. O adversário só consegue salvar uma.",
     "rule": "Procure casas de onde uma peça sua ataca dois alvos valiosos, principalmente com xeque.",
-    "lookFor": ["Rei e dama na mesma 'forma' de cavalo.", "Peças soltas (sem defesa) próximas.", "Peão que avança atacando duas peças."]
+    "lookFor": [
+      "Rei e dama na mesma 'forma' de cavalo.",
+      "Peças soltas (sem defesa) próximas.",
+      "Peão que avança atacando duas peças."
+    ]
   },
   "pin": {
     "pattern": "Uma peça não pode (ou não deve) sair do lugar porque deixaria uma peça mais valiosa, ou o rei, atrás dela exposta.",
     "rule": "Peça cravada não defende de verdade: ataque-a de novo.",
-    "lookFor": ["Peças na mesma linha, coluna ou diagonal do rei ou da dama.", "Bispos, torres e damas apontando para essa linha.", "Mais um atacante contra a peça cravada (um peão é ótimo)."]
+    "lookFor": [
+      "Peças na mesma linha, coluna ou diagonal do rei ou da dama.",
+      "Bispos, torres e damas apontando para essa linha.",
+      "Mais um atacante contra a peça cravada (um peão é ótimo)."
+    ]
   },
   "skewer": {
     "pattern": "É a cravada ao contrário: a peça mais valiosa está na frente. Quando ela foge, a de trás é capturada.",
     "rule": "Ataque a peça valiosa pela linha em que há outra peça atrás dela.",
-    "lookFor": ["Rei ou dama alinhados com uma torre ou peça solta.", "Xeques de torre ou bispo ao longo dessa linha.", "Finais com rei e torre na mesma coluna ou fila."]
+    "lookFor": [
+      "Rei ou dama alinhados com uma torre ou peça solta.",
+      "Xeques de torre ou bispo ao longo dessa linha.",
+      "Finais com rei e torre na mesma coluna ou fila."
+    ]
   },
   "discoveredAttack": {
     "pattern": "Uma peça sai do caminho e revela o ataque de outra peça que estava atrás. Com isso, dois ataques acontecem num só lance.",
     "rule": "Quando duas peças suas estão alinhadas com um alvo, mova a da frente com uma ameaça.",
-    "lookFor": ["Torre, bispo ou dama atrás de uma peça sua, mirando algo valioso.", "Um lance da peça da frente que capture ou ameace outra coisa.", "Se o ataque revelado for xeque, melhor ainda."]
+    "lookFor": [
+      "Torre, bispo ou dama atrás de uma peça sua, mirando algo valioso.",
+      "Um lance da peça da frente que capture ou ameace outra coisa.",
+      "Se o ataque revelado for xeque, melhor ainda."
+    ]
   },
   "doubleCheck": {
     "pattern": "Duas peças dão xeque ao mesmo tempo. Não dá para bloquear nem capturar as duas: o rei é obrigado a fugir.",
     "rule": "Contra xeque duplo, só o rei pode se mexer. Use isso para mates.",
-    "lookFor": ["Um xeque descoberto em que a peça que sai também dá xeque.", "Casas de fuga do rei: depois do xeque duplo, sobra alguma?", "Sacrifícios que abrem a linha da peça de trás."]
+    "lookFor": [
+      "Um xeque descoberto em que a peça que sai também dá xeque.",
+      "Casas de fuga do rei: depois do xeque duplo, sobra alguma?",
+      "Sacrifícios que abrem a linha da peça de trás."
+    ]
   },
   "deflection": {
     "pattern": "Uma peça adversária tem uma função importante (defender uma casa, uma peça ou o rei). Você a força a sair dessa função.",
     "rule": "Pergunte: 'quem defende?' e depois 'como tiro esse defensor de lá?'.",
-    "lookFor": ["Uma peça que defende duas coisas (está sobrecarregada).", "Um xeque ou captura que obriga o defensor a se mover.", "O que fica sem defesa depois que ele sai."]
+    "lookFor": [
+      "Uma peça que defende duas coisas (está sobrecarregada).",
+      "Um xeque ou captura que obriga o defensor a se mover.",
+      "O que fica sem defesa depois que ele sai."
+    ]
   },
   "attraction": {
     "pattern": "Você atrai uma peça (muitas vezes o rei) para uma casa ruim, geralmente com um sacrifício, e então aplica outro golpe.",
     "rule": "Às vezes vale entregar material para levar o rei ou a dama a uma casa fatal.",
-    "lookFor": ["Uma casa onde o rei ficaria sujeito a garfo ou mate.", "Um sacrifício que o adversário é obrigado a aceitar.", "O golpe seguinte: garfo, cravada ou mate."]
+    "lookFor": [
+      "Uma casa onde o rei ficaria sujeito a garfo ou mate.",
+      "Um sacrifício que o adversário é obrigado a aceitar.",
+      "O golpe seguinte: garfo, cravada ou mate."
+    ]
   },
   "hangingPiece": {
     "pattern": "Uma peça está sem defesa e pode ser capturada de graça.",
     "rule": "Antes de jogar, sempre veja o que o adversário deixou sem defesa e o que o lance dele ameaça.",
-    "lookFor": ["Peças que acabaram de se mexer.", "Peças que ninguém protege.", "Trocas que parecem iguais, mas deixam algo solto no fim."]
+    "lookFor": [
+      "Peças que acabaram de se mexer.",
+      "Peças que ninguém protege.",
+      "Trocas que parecem iguais, mas deixam algo solto no fim."
+    ]
   },
   "sacrifice": {
     "pattern": "Você entrega material de propósito para ganhar algo maior: mate, mais material de volta ou um ataque decisivo.",
     "rule": "Um sacrifício precisa de um motivo concreto. Calcule até o fim.",
-    "lookFor": ["O rei adversário está mal protegido?", "Depois do sacrifício, os lances são forçados?", "Quanto material você recupera no final?"]
+    "lookFor": [
+      "O rei adversário está mal protegido?",
+      "Depois do sacrifício, os lances são forçados?",
+      "Quanto material você recupera no final?"
+    ]
   },
   "capturingDefender": {
     "pattern": "Você captura (ou troca) a peça que defende algo importante. Sem o defensor, o alvo cai.",
     "rule": "Para ganhar uma peça defendida, elimine o defensor primeiro.",
-    "lookFor": ["Qual peça defende a casa de mate ou a peça-alvo?", "Dá para capturá-la, mesmo entregando material?", "O que você ganha logo depois?"]
+    "lookFor": [
+      "Qual peça defende a casa de mate ou a peça-alvo?",
+      "Dá para capturá-la, mesmo entregando material?",
+      "O que você ganha logo depois?"
+    ]
   },
   "anastasiaMate": {
     "pattern": "Um cavalo tira as casas de fuga do rei na borda e uma torre (ou dama) dá mate pela coluna ou fila.",
     "rule": "Rei na borda com cavalo inimigo por perto: procure o mate de Anastasia.",
-    "lookFor": ["Rei na coluna h (ou a) com um peão ao lado.", "Cavalo em e7 (ou e2) tirando as casas de fuga.", "Torre ou dama que chega à coluna do rei, às vezes depois de um sacrifício."]
+    "lookFor": [
+      "Rei na coluna h (ou a) com um peão ao lado.",
+      "Cavalo em e7 (ou e2) tirando as casas de fuga.",
+      "Torre ou dama que chega à coluna do rei, às vezes depois de um sacrifício."
+    ]
   },
   "promotion": {
     "pattern": "Um peão chega à última fila e vira dama (ou outra peça). Muitas vezes é preciso desviar ou bloquear quem o impede.",
     "rule": "Peão passado perto da promoção vale muito: empurre e tire os bloqueadores.",
-    "lookFor": ["Peões passados na 6ª ou 7ª fila.", "Quem controla a casa de promoção? Dá para desviar essa peça?", "Promover a cavalo pode dar xeque ou garfo."]
+    "lookFor": [
+      "Peões passados na 6ª ou 7ª fila.",
+      "Quem controla a casa de promoção? Dá para desviar essa peça?",
+      "Promover a cavalo pode dar xeque ou garfo."
+    ]
   },
   "rookEndgame": {
     "pattern": "Finais de torre são os mais comuns. Torre ativa, rei ativo e peões passados decidem o resultado.",
     "rule": "Torre atrás do peão passado: seu ou do adversário.",
-    "lookFor": ["Xeques que afastam o rei adversário.", "Corte do rei na coluna ou fila.", "Ponte de Lucena e outras técnicas para promover."]
+    "lookFor": [
+      "Xeques que afastam o rei adversário.",
+      "Corte do rei na coluna ou fila.",
+      "Ponte de Lucena e outras técnicas para promover."
+    ]
   },
   "discoveredCheck": {
     "pattern": "Uma peça sai do caminho e revela xeque de outra peça. A peça que se moveu fica livre para capturar ou atacar qualquer coisa.",
     "rule": "Com um xeque descoberto armado, a peça da frente pode ir a qualquer lugar: escolha o maior ganho.",
-    "lookFor": ["Peça sua entre uma peça de longo alcance e o rei inimigo.", "O que a peça da frente pode capturar com segurança.", "Repetir o xeque descoberto (o 'moinho')."]
+    "lookFor": [
+      "Peça sua entre uma peça de longo alcance e o rei inimigo.",
+      "O que a peça da frente pode capturar com segurança.",
+      "Repetir o xeque descoberto (o 'moinho')."
+    ]
+  },
+  "mateIn4": {
+    "pattern": "Uma sequência longa de xeques e lances forçados termina em mate. Cada lance tira uma opção do rei até não sobrar nenhuma.",
+    "rule": "Em mates longos, prefira lances forçados: xeques primeiro, depois capturas e ameaças.",
+    "lookFor": [
+      "Xeques que empurram o rei para a borda.",
+      "Sacrifícios que abrem as casas em volta do rei.",
+      "Qual peça dá o golpe final e de onde ela vem."
+    ]
+  },
+  "smotheredMate": {
+    "pattern": "O cavalo dá mate num rei cercado pelas próprias peças: ele não tem para onde fugir porque as casas estão ocupadas.",
+    "rule": "Rei no canto, cercado pelas próprias peças? Procure o xeque de cavalo.",
+    "lookFor": [
+      "Rei em g8 ou h8 com peças em volta.",
+      "Um sacrifício de dama que atrai a torre para g8.",
+      "O cavalo que chega a f7 ou g6 com xeque."
+    ]
+  },
+  "arabianMate": {
+    "pattern": "Torre e cavalo trabalham juntos: o cavalo protege a torre e controla a casa de fuga, e a torre dá mate ao lado do rei.",
+    "rule": "Rei no canto, cavalo em f6: a torre em h7 (ou g7) dá mate.",
+    "lookFor": [
+      "Rei em h8 sem casas livres.",
+      "Cavalo que defende a casa de mate da torre.",
+      "A sétima fileira aberta para a torre."
+    ]
+  },
+  "bodenMate": {
+    "pattern": "Dois bispos cruzam as diagonais e dão mate num rei que rocou grande, bloqueado pelas próprias peças.",
+    "rule": "Rei em c8 com peças em d7 e b8? Procure dois bispos em diagonais cruzadas.",
+    "lookFor": [
+      "Diagonais a6–c8 e h4–d8 (ou parecidas) abertas.",
+      "Um sacrifício que abre a diagonal do rei.",
+      "Peças do adversário que tiram as casas do próprio rei."
+    ]
+  },
+  "doubleBishopMate": {
+    "pattern": "Os dois bispos, lado a lado em diagonais paralelas, prendem o rei e dão mate.",
+    "rule": "Dois bispos em diagonais vizinhas valem como uma torre contra o rei.",
+    "lookFor": [
+      "Rei preso na borda.",
+      "Um bispo que tira a casa de fuga e outro que dá o xeque.",
+      "Lances que abrem a diagonal longa."
+    ]
+  },
+  "dovetailMate": {
+    "pattern": "A dama dá mate encostada no rei, protegida por outra peça, enquanto as casas de trás estão bloqueadas pelas peças do próprio rei.",
+    "rule": "Dama colada ao rei e protegida: confira se as casas de fuga estão bloqueadas.",
+    "lookFor": [
+      "Peças do adversário que bloqueiam as diagonais de fuga.",
+      "Uma peça que protege a dama.",
+      "Xeques de dama na diagonal do rei."
+    ]
+  },
+  "hookMate": {
+    "pattern": "Torre, cavalo e peão formam um gancho: o peão protege o cavalo, o cavalo protege a torre e a torre dá mate.",
+    "rule": "Torre ao lado do rei, protegida pelo cavalo que é protegido por um peão: é o gancho.",
+    "lookFor": [
+      "Rei na borda com um peão do adversário perto.",
+      "Cavalo que cobre a casa da torre.",
+      "Peão que defende o cavalo."
+    ]
+  },
+  "interference": {
+    "pattern": "Uma peça entra entre duas peças do adversário e corta a ligação entre elas: uma deixa de defender a outra.",
+    "rule": "Se duas peças se defendem por uma linha, procure uma casa no meio dessa linha.",
+    "lookFor": [
+      "Torres ou bispos que defendem de longe.",
+      "Uma casa entre o defensor e a peça defendida.",
+      "Sacrifícios que bloqueiam uma coluna ou diagonal."
+    ]
+  },
+  "clearance": {
+    "pattern": "Uma peça sai do caminho, muitas vezes com ganho de tempo, para liberar uma casa ou uma linha para outra peça.",
+    "rule": "Uma peça sua atrapalha a outra? Tire-a com ameaça.",
+    "lookFor": [
+      "Casas importantes ocupadas pela própria peça.",
+      "Linhas (colunas e diagonais) bloqueadas por peças suas.",
+      "Lances com xeque ou captura que liberam o caminho."
+    ]
+  },
+  "xRayAttack": {
+    "pattern": "Uma peça ataca ou defende através de outra: quando a peça do meio sai, a ação aparece.",
+    "rule": "Olhe através das peças: a linha continua depois delas.",
+    "lookFor": [
+      "Torres dobradas e dama atrás do bispo.",
+      "Trocas em que a última peça a capturar está escondida.",
+      "Defesas que só existem através de outra peça."
+    ]
+  },
+  "intermezzo": {
+    "pattern": "Em vez de recapturar na hora, você joga antes um lance com ameaça maior (xeque, ataque à dama) e só depois recaptura.",
+    "rule": "Antes de recapturar no automático, pergunte: tenho um xeque ou uma ameaça maior?",
+    "lookFor": [
+      "Xeques disponíveis no meio de uma troca.",
+      "Ataques à dama ou a peças soltas.",
+      "Recapturas que podem esperar um lance."
+    ]
+  },
+  "trappedPiece": {
+    "pattern": "Uma peça do adversário fica sem casas seguras: basta atacá-la para ganhá-la.",
+    "rule": "Antes de atacar, conte as casas de fuga da peça; se não houver nenhuma, ela é sua.",
+    "lookFor": [
+      "Bispos e cavalos na borda.",
+      "Damas que pegaram peões longe de casa.",
+      "Peões que tiram as casas de fuga."
+    ]
+  },
+  "quietMove": {
+    "pattern": "O lance vencedor não é xeque nem captura: é um lance calmo que cria uma ameaça impossível de defender.",
+    "rule": "Se nenhum xeque ou captura funciona, procure o lance que prepara uma ameaça dupla.",
+    "lookFor": [
+      "Ameaças de mate depois de um lance de preparação.",
+      "Peças que podem melhorar sem dar tempo ao adversário.",
+      "Lances que tiram a última defesa do rei."
+    ]
+  },
+  "defensiveMove": {
+    "pattern": "Você está sob ataque: o melhor lance é a defesa precisa que salva a posição ou o material.",
+    "rule": "Primeiro veja a ameaça do adversário; só depois pense no seu ataque.",
+    "lookFor": [
+      "O que o último lance do adversário ameaça.",
+      "Lances que defendem e ainda criam contra-ameaça.",
+      "Trocas que aliviam a pressão."
+    ]
+  },
+  "zugzwang": {
+    "pattern": "O adversário seria feliz se pudesse passar a vez: qualquer lance dele piora a própria posição.",
+    "rule": "Às vezes o melhor é um lance de espera que obriga o outro a se mexer.",
+    "lookFor": [
+      "Finais de peões e reis com oposição.",
+      "Peças do adversário que só podem fazer lances ruins.",
+      "Um lance de espera que você ainda tem."
+    ]
+  },
+  "kingsideAttack": {
+    "pattern": "Vários atacantes contra o roque: sacrifícios abrem a defesa e o rei fica exposto.",
+    "rule": "Conte atacantes e defensores perto do rei; com mais atacantes, o sacrifício costuma funcionar.",
+    "lookFor": [
+      "Sacrifícios em h7, g7, f7 ou h6.",
+      "Colunas abertas contra o rei.",
+      "Peças que podem chegar rápido ao ataque."
+    ]
+  },
+  "exposedKing": {
+    "pattern": "O rei do adversário está sem a proteção dos peões: xeques sucessivos ganham material ou dão mate.",
+    "rule": "Rei sem peões em volta: procure xeques de dama e garfos.",
+    "lookFor": [
+      "Xeques que também atacam peças soltas.",
+      "Casas de fuga do rei.",
+      "Garfos de dama e de cavalo."
+    ]
+  },
+  "attackingF2F7": {
+    "pattern": "As casas f2 e f7 são defendidas só pelo rei no começo da partida. Um ataque com dama, bispo ou cavalo ali pode decidir tudo.",
+    "rule": "No começo da partida, quem cuida de f7 (ou f2)? Se só o rei, ataque ali.",
+    "lookFor": [
+      "Bispo em c4 (ou c5) mirando f7.",
+      "Cavalo em g5 (ou g4).",
+      "Sacrifícios em f7 que tiram o rei do roque."
+    ]
+  },
+  "opening": {
+    "pattern": "Táticas que aparecem nos primeiros lances: armadilhas, peças desenvolvidas sem defesa e o rei ainda no centro.",
+    "rule": "Na abertura, desenvolva com cuidado: peça solta e rei no centro são os maiores perigos.",
+    "lookFor": [
+      "Peças sem defesa logo nos primeiros lances.",
+      "O rei que ainda não rocou.",
+      "Cravadas contra o rei ou a dama."
+    ]
+  },
+  "middlegame": {
+    "pattern": "Táticas típicas do meio-jogo: peças por todo o tabuleiro, reis rocados e muitas trocas possíveis.",
+    "rule": "Confira xeques, capturas e ameaças, nessa ordem, a cada lance.",
+    "lookFor": [
+      "Peças soltas ou mal defendidas.",
+      "Cravadas e garfos.",
+      "Fraquezas no roque."
+    ]
+  },
+  "crushing": {
+    "pattern": "Há um lance que dá vantagem esmagadora: ganha muito material ou leva a um ataque decisivo.",
+    "rule": "Procure o lance mais forçado: muitas vezes a vitória está num xeque ou num sacrifício.",
+    "lookFor": [
+      "Capturas que ganham peça limpa.",
+      "Ataques duplos.",
+      "Mates escondidos."
+    ]
+  },
+  "equality": {
+    "pattern": "Você está pior: o lance certo salva a partida e devolve o equilíbrio.",
+    "rule": "Em posição ruim, busque o lance que cria contra-jogo ou força o empate.",
+    "lookFor": [
+      "Xeque perpétuo.",
+      "Trocas que simplificam para um final de empate.",
+      "Contra-ataques que obrigam o adversário a se defender."
+    ]
+  },
+  "pawnEndgame": {
+    "pattern": "Só reis e peões: cada tempo conta. Oposição, peão passado e a regra do quadrado decidem.",
+    "rule": "Nos finais de peões, conte os lances antes de jogar.",
+    "lookFor": [
+      "Peões passados e se o rei alcança.",
+      "Oposição entre os reis.",
+      "Rupturas de peões que criam um passado."
+    ]
+  },
+  "bishopEndgame": {
+    "pattern": "Finais de bispos: a cor das casas do bispo decide quais casas ele controla e quais peões são alvos.",
+    "rule": "Coloque seus peões na cor contrária à do seu bispo e ataque os peões fixos do adversário.",
+    "lookFor": [
+      "Bispos de cores iguais ou opostas.",
+      "Peões fixos na cor do bispo do adversário.",
+      "Casas que o bispo não alcança."
+    ]
+  },
+  "knightEndgame": {
+    "pattern": "Finais de cavalos parecem finais de peões: o cavalo é lento, então tempos e garfos são decisivos.",
+    "rule": "Cavalos são lentos para voltar: um peão passado longe deles costuma vencer.",
+    "lookFor": [
+      "Garfos de cavalo no rei e no peão.",
+      "Peões passados na borda.",
+      "Casas onde o cavalo bloqueia o peão."
+    ]
+  },
+  "queenEndgame": {
+    "pattern": "Finais de dama: os xeques são o maior perigo. O rei precisa de abrigo e o peão passado é a maior arma.",
+    "rule": "Antes de avançar o peão, garanta abrigo para o rei contra xeques perpétuos.",
+    "lookFor": [
+      "Xeques perpétuos.",
+      "Garfos de dama no rei e numa peça ou peão.",
+      "Peões passados apoiados pela dama."
+    ]
   }
 }

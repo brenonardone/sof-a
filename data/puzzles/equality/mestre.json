@@ -1,0 +1,8 @@
+{
+  "theme": "equality",
+  "level": "mestre",
+  "fields": ["id", "fen", "moves", "rating", "themes"],
+  "puzzles": [
+
+  ]
+}

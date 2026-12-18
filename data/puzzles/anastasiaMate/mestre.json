@@ -1,0 +1,11 @@
+{
+  "theme": "anastasiaMate",
+  "level": "mestre",
+  "fields": ["id", "fen", "moves", "rating", "themes"],
+  "puzzles": [
+    ["JHYam","r1r5/3kn3/5p2/1P3bpp/p1PP4/P1K2NP1/5PP1/R3R3 w - - 1 27","c3b4 c8c4 b4c4 a8c8 c4b4 e7d5 b4a4 f5c2 a4a5 c8a8",2367,"anastasiaMate attraction mate mateIn5 middlegame sacrifice veryLong"],
+    ["kHMy1","r2q1rk1/p2n1ppp/bpN1pn2/8/2N5/3BP1P1/PP3PP1/R2QK2R b KQ - 2 13","d8c7 d3h7 f6h7 c6e7 g8h8 h1h7 h8h7 d1h5",2382,"anastasiaMate attraction kingsideAttack mate mateIn4 middlegame sacrifice veryLong"],
+    ["VxX2j","r2q1rk1/3n1ppp/b1N1pn2/pNpp4/8/P2BP1P1/1PP2PP1/R2QK2R b KQ - 1 13","d8b6 d3h7 f6h7 c6e7 g8h8 h1h7 h8h7 d1h5",2392,"anastasiaMate attraction kingsideAttack mate mateIn4 middlegame sacrifice veryLong"],
+    ["Qelhu","rq2nr1k/2p1Nppp/3p4/5N2/2n1PP1Q/Pp6/1P4PP/2KR3R b - - 0 26","c4a3 h4h7 h8h7 d1d3 e8f6 d3h3 f6h5 h3h5",2396,"anastasiaMate kingsideAttack mate mateIn4 middlegame sacrifice veryLong"]
+  ]
+}

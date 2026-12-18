@@ -1,0 +1,15 @@
+{
+  "theme": "mateIn1",
+  "level": "mestre",
+  "fields": ["id", "fen", "moves", "rating", "themes"],
+  "puzzles": [
+    ["0jbFz","8/pBP3q1/1pRkb3/3N1p2/3P2p1/P2KP1P1/r7/8 b - - 3 30","d6d5 c6b6",2304,"discoveredAttack discoveredCheck endgame mate mateIn1 morphysMate oneMove"],
+    ["WT7Y0","1RQ5/6pk/p3p2p/3pN3/3P4/1p2PKP1/4bP1P/5q2 w - - 9 41","f3f4 g7g5",2307,"endgame mate mateIn1 oneMove"],
+    ["VZok1","3r4/6p1/2Q5/6k1/1NK1p2R/P3P3/3qb3/7R w - - 5 47","c4c5 d2e3",2319,"mate mateIn1 middlegame oneMove"],
+    ["2zZ6K","5rr1/p3k3/8/2N1pn2/1PP4p/3PnK2/P2R2PP/4R3 w - - 3 28","e1e3 f5g3",2332,"discoveredAttack discoveredCheck endgame epauletteMate mate mateIn1 oneMove"],
+    ["JS7Ul","2knR3/ppb3r1/8/3Q1pqP/3p1N2/P2P1K1P/1PB2P2/R1B5 w - - 5 32","f4e6 g5h5",2334,"mate mateIn1 middlegame oneMove"],
+    ["1nech","r1b5/3n3R/2p2p2/p4P2/qpkP4/1P2P3/5PQ1/1NK5 b - - 0 32","c4b3 g2g8",2369,"mate mateIn1 middlegame oneMove"],
+    ["srdqV","r2q1r2/p3kp1R/1pn1p1P1/3P4/6Q1/P1b5/1P3PP1/2KR4 b - - 0 22","c6e5 g4e6",2375,"master mate mateIn1 middlegame oneMove pin"],
+    ["mHfem","3Q4/5rkp/4p1p1/p2pBp2/8/Pp3q2/1r4RP/7K b - - 3 38","g7h6 d8g5",2401,"endgame mate mateIn1 oneMove"]
+  ]
+}

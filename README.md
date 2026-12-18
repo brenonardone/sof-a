@@ -49,10 +49,16 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
 - **Repetição espaçada** (SM-2) por posição.
 
 ### Táticas
-- Cerca de **4.800 puzzles** da [Lichess Puzzle Database](https://database.lichess.org/#puzzles) (CC0)
-  em **18 temas**: mates (1, 2, 3, corredor, Anastasia), garfo, cravada, espeto, ataque e xeque
-  descoberto, xeque duplo, desvio, atração, peça solta, sacrifício, remoção do defensor,
-  promoção e final de torres.
+- **15.113 puzzles** da [Lichess Puzzle Database](https://database.lichess.org/#puzzles) (CC0)
+  em **44 temas**, cada um em 4 faixas de rating (iniciante, intermediário, avançado e mestre):
+  mates (1, 2, 3, 4 ou mais, corredor, sufocado, Anastasia, árabe, Boden, dois bispos, cauda de
+  andorinha, gancho), garfo, cravada, espeto, raio X, ataque e xeque descoberto, xeque duplo, desvio,
+  atração, interferência, desobstrução, lance intermediário, peça solta e presa, remoção do defensor,
+  sacrifício, lance silencioso, defesa, zugzwang, ataque ao rei, f2/f7, abertura, meio-jogo, vantagem
+  decisiva, equalizar, promoção e finais de peões, torres, bispos, cavalos e dama.
+- Cada puzzle aparece em um tema só e tem todos os lances conferidos com o chess.js.
+- **Puzzles de abertura**: táticas de partidas reais de 74 aberturas do repertório, a partir da página
+  de cada abertura.
 - **Aprenda o padrão**: mini-aula com regra de ouro e 3 exemplos guiados antes de praticar.
 - **Nível adaptativo**: seu rating sobe e desce conforme os acertos.
 - Dicas progressivas, **timer** opcional, explicação do tema e o lance vencedor animado no fim.
@@ -145,7 +151,7 @@ curl -LO https://database.lichess.org/lichess_db_puzzle.csv.zst
 ```
 
 ```bash
-npm run puzzles -- lichess_db_puzzle.csv.zst --per-bucket 110
+npm run puzzles -- lichess_db_puzzle.csv.zst --per-bucket 92
 ```
 
 Precisa do comando `zstd` instalado (ou passe o CSV já descompactado). O workflow
@@ -156,7 +162,7 @@ Precisa do comando `zstd` instalado (ou passe o CSV já descompactado). O workfl
 ```
 data/openings/   aberturas (JSON com variantes em PGN comentado)
 data/eco/        catálogo de nomes e códigos ECO (lichess-org/chess-openings)
-data/puzzles/    puzzles gerados por tema + index.json
+data/puzzles/    puzzles por tema/nível, aberturas.json e index.json
 data/masters/    mestres e partidas famosas (gerados de scripts/masters-src)
 data/*.json      glossário, mini-aulas, trilhas e quiz de estilo
 scripts/         geração e validação de puzzles, aberturas e mestres
@@ -222,7 +228,7 @@ Para mestres e partidas, veja [docs/formato-mestres.md](docs/formato-mestres.md)
 O que vem por aí (a ordem pode mudar):
 
 - [x] **Mais aberturas**: 92 famílias e 455 variantes, com estruturas de peões e planos para os dois lados.
-- [ ] **Mais puzzles**: mais de 15 mil, em mais de 30 temas, separados por faixa de rating.
+- [x] **Mais puzzles**: 15.113 puzzles em 44 temas, separados em 4 faixas de rating.
 - [ ] **Partidas comentadas**: seção própria, modo *Adivinhe o lance* e trilha *Finais essenciais*.
 - [ ] **Mais mestres**: mais de 60, com campeões e campeãs mundiais e brasileiros com fonte verificável.
 - [ ] **Busca global** e ligações entre aberturas, partidas, mestres e temas.

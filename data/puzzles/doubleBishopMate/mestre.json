@@ -1,0 +1,8 @@
+{
+  "theme": "doubleBishopMate",
+  "level": "mestre",
+  "fields": ["id", "fen", "moves", "rating", "themes"],
+  "puzzles": [
+    ["DUayU","r1b1kb1r/1p1n1pp1/p2pp2p/8/1q1Nn2B/1PN1Q3/P1P1BPPP/R4RK1 b kq - 1 12","e4c3 e3e6 f7e6 e2h5 g7g6 h5g6",2354,"doubleBishopMate long mate mateIn3 middlegame sacrifice"]
+  ]
+}

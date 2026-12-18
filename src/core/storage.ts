@@ -197,7 +197,7 @@ const settingsSchemas: { [K in keyof Settings]: z.ZodMiniType<Settings[K]> } = {
   reduceMotion: z.boolean(),
   coords: z.boolean(),
   announce: z.boolean(),
-  level: z.enum(['iniciante', 'intermediario', 'avancado']) as z.ZodMiniType<Level>,
+  level: z.enum(['iniciante', 'intermediario', 'avancado', 'mestre']) as z.ZodMiniType<Level>,
   goalMinutes: z.union([z.literal(5), z.literal(10), z.literal(20)]),
   timer: z.union([z.literal(0), z.literal(30), z.literal(60), z.literal(120)]),
   adaptive: z.boolean(),

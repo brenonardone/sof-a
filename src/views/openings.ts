@@ -1,5 +1,6 @@
 import type { Move, Square } from 'chess.js';
 import { t } from '../i18n';
+import puzzleIndex from '../../data/puzzles/index.json';
 import { playSound } from '../ui/sound';
 import { confirmAction } from '../ui/confirm';
 import { toast } from '../ui/toast';
@@ -399,7 +400,17 @@ export const learnView: View = (root, [id]) => {
   );
 
   const traps = op.traps ?? [];
+  const nPuzzles = (puzzleIndex.openings as Record<string, number>)[op.id] ?? 0;
   append(trapBox, [
+    nPuzzles
+      ? h(
+          'div',
+          { class: 'panel-card' },
+          h('h2', { class: 'h3' }, icon('tactics', 18), t('openings.puzzles')),
+          h('p', { class: 'small' }, t('openings.puzzlesDesc', { n: nPuzzles })),
+          h('a', { class: 'btn btn-ghost btn-sm', href: `#/taticas/abertura/${op.id}` }, icon('play', 18), t('openings.puzzlesGo')),
+        )
+      : null,
     traps.length
       ? h(
           'div',
