@@ -30,7 +30,7 @@ jobs:
       - name: Validar puzzles
         run: npm test
       - name: Abrir pull request
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           branch: bot/atualizar-puzzles
           commit-message: 'dados: atualiza puzzles do Lichess'
