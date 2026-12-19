@@ -4,6 +4,10 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### Correções
+- Reproduzir partida (Mestres e Partidas): a página não rola mais sozinha a cada lance. A lista de lances tem
+  rolagem própria e acompanha o lance atual; o foco do teclado fica no botão usado.
+
 ### Conteúdo: integração (fase 5)
 - **Busca global** (tecla `/` ou a lupa no topo): aberturas, 455 variantes, 62 mestres, 223 partidas, 44 temas,
   finais, trilhas e glossário. Os dados da busca são carregados só quando ela é aberta.

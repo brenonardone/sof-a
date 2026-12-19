@@ -146,5 +146,17 @@ test.describe('fluxos principais', () => {
     await rel.getByRole('link', { name: 'Ver partidas desta abertura' }).click();
     await expect(page.locator('#g-opening')).toHaveValue('caro-kann');
   });
+
+  test('reproduzir partida não rola a página a cada lance', async ({ page }) => {
+    await page.goto('#/partidas/kasparov-topalov-1999');
+    const next = page.getByRole('button', { name: 'Próximo lance' });
+    await next.scrollIntoViewIfNeeded();
+    await next.click();
+    const y = await page.evaluate(() => scrollY);
+    for (let k = 0; k < 25; k++) await page.keyboard.press('ArrowRight');
+    await expect(page.locator('.move-list-scroll [aria-current=step]')).toBeVisible();
+    expect(await page.evaluate(() => scrollY)).toBe(y);
+    await expect(next).toBeFocused();
+  });
 });
 

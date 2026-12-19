@@ -726,6 +726,13 @@ input[aria-invalid='true'] {
   list-style: none;
   font-variant-numeric: tabular-nums;
 }
+.move-list-scroll {
+  position: relative;
+  max-height: 11rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  align-content: flex-start;
+}
 .move-list a,
 .move-list span {
   display: inline-block;
