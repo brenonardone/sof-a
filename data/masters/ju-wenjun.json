@@ -1,0 +1,89 @@
+{
+ "slug": "ju-wenjun",
+ "name": "Ju Wenjun",
+ "born": 1991,
+ "died": null,
+ "country": "China",
+ "era": "mulheres",
+ "title": "Campeã mundial feminina desde 2018.",
+ "summary": [
+  "Conquistou o título em 2018 e o defendeu em vários matches.",
+  "Também foi campeã mundial de xadrez rápido.",
+  "Uma das jogadoras mais fortes do mundo."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Técnica",
+  "Defesa",
+  "Preparação"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 3,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "black"
+  },
+  {
+   "id": "catala",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Constância",
+  "text": "Ficar no topo exige jogar bem partida após partida. Evite riscos desnecessários e aproveite os erros do adversário."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Desde quando Ju Wenjun é campeã mundial feminina?",
+   "options": [
+    "2018",
+    "1991",
+    "2008"
+   ],
+   "answer": 0,
+   "explain": "Ela defendeu o título em matches seguintes."
+  },
+  {
+   "type": "text",
+   "q": "De que país é Ju Wenjun?",
+   "options": [
+    "China",
+    "Coreia do Sul",
+    "Vietnã"
+   ],
+   "answer": 0,
+   "explain": "Nasceu em Xangai."
+  },
+  {
+   "type": "text",
+   "q": "Ju Wenjun também venceu qual mundial?",
+   "options": [
+    "De xadrez rápido",
+    "De xadrez 960",
+    "De problemas"
+   ],
+   "answer": 0,
+   "explain": "O Mundial de rápidas feminino."
+  }
+ ],
+ "themes": [
+  "quietMove",
+  "pin",
+  "rookEndgame"
+ ],
+ "verify": [
+  "Ano de nascimento (1991)",
+  "Título desde 2018 e defesas",
+  "Mundial de rápidas",
+  "Cidade natal (Xangai)"
+ ],
+ "games": [],
+ "famous": []
+}

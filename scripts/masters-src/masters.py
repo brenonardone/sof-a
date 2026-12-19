@@ -397,3 +397,7 @@ add(slug='mekhitarian', name='Krikor Mekhitarian', born=1986, died=None, country
         Q('Qual hábito ajuda a melhorar?', ['Revisar os próprios erros', 'Esquecer as derrotas', 'Jogar só contra fracos'], 0, 'Erros revisados não se repetem.'),
         Q('Além de jogar, o que Mekhitarian faz?', ['Treina e comenta xadrez', 'Fabrica tabuleiros', 'Nada'], 0, 'Ele é treinador e comentarista.')],
   themes=['pin', 'fork', 'rookEndgame'], verify=['Ano de nascimento', 'Ano do título de GM', 'Títulos brasileiros', 'Aberturas'])
+
+# Mestres da fase 4 de conteúdo (precursores, escola soviética, nova geração etc.)
+from masters2 import N
+M.extend(N)

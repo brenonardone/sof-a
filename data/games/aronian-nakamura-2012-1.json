@@ -1,0 +1,187 @@
+{
+ "id": "aronian-nakamura-2012-1",
+ "white": "Levon Aronian",
+ "black": "Hikaru Nakamura",
+ "year": 2012,
+ "event": "4th London Chess Classic",
+ "site": "London ENG",
+ "round": "1.3",
+ "result": "0-1",
+ "why": "Vitória de Hikaru Nakamura com as pretas em 32 lances.",
+ "context": "Partida do evento 4th London Chess Classic, rodada 1.3, em London ENG, 2012.",
+ "lessons": [
+  "Em 30... Qxd5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "jovens",
+ "opening": {
+  "eco": "A30",
+  "name": "English Opening: Symmetrical Variation"
+ },
+ "masters": [
+  "nakamura"
+ ],
+ "plies": 64,
+ "key": [
+  59
+ ],
+ "pgn": "1. c4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. g3 e5 6. Nb5 Bb4+ 7. Bd2 a6 8. N5c3 d5 9. cxd5 Nxd5 10. Bg2 Be6 11. O-O Nb6 12. Be3 Nc4 13. Qc1 O-O 14. Rd1 Qc7 15. a3 Nxe3 16. Qxe3 Ba5 17. Nd2 Bb6 18. Qf3 Rad8 19. Na4 Ba7 20. Qc3 Rd4 21. Qc2 f5 22. e3 Rdd8 23. b4 e4 24. Nb3 Qf7 25. Nbc5 Bd5 26. Rd2 b6 27. Rxd5 Rxd5 28. Nxa6 Ne5 29. Rd1 Rfd8 30. Rxd5 Qxd5 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,3 para as pretas); a alternativa Rxd5 daria igualdade. [%cal Gf7d5]} 31. Nb2 Qd2 32. Qc7 Ng4 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "e5",
+    "e6"
+   ],
+   "9": [
+    "d5",
+    "g6"
+   ],
+   "11": [
+    "Bc5",
+    "a6"
+   ],
+   "13": [
+    "d5",
+    "Bc5",
+    "Be7"
+   ],
+   "15": [
+    "Bc5",
+    "d6"
+   ],
+   "17": [
+    "Bxc3"
+   ],
+   "19": [
+    "Nb6",
+    "Nxc3"
+   ],
+   "21": [
+    "Nxc3",
+    "Nf6"
+   ],
+   "23": [
+    "Qc7",
+    "Qxd1"
+   ],
+   "25": [
+    "Qa5",
+    "Nxe3"
+   ],
+   "27": [
+    "Qa5",
+    "Qf6"
+   ],
+   "29": [
+    "Bxc3",
+    "Qa5"
+   ],
+   "31": [
+    "Nd4",
+    "Bxc3"
+   ],
+   "33": [
+    "Rad8",
+    "Rfd8"
+   ],
+   "35": [
+    "f5",
+    "Rfd8"
+   ],
+   "37": [
+    "f5",
+    "Bd4"
+   ],
+   "39": [
+    "Rc8",
+    "Qb8",
+    "Qe7"
+   ],
+   "41": [
+    "Bg4",
+    "Rd7"
+   ],
+   "43": [
+    "Rd7",
+    "Rd6"
+   ],
+   "45": [
+    "Qf7",
+    "h6"
+   ],
+   "47": [
+    "Rc8",
+    "h5"
+   ],
+   "49": [
+    "Bxc5",
+    "Ne5"
+   ],
+   "53": [
+    "Qxd5"
+   ],
+   "55": [
+    "Qd7"
+   ],
+   "57": [
+    "b5",
+    "Nf3+"
+   ],
+   "61": [
+    "b5"
+   ],
+   "63": [
+    "Nf3+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "aronian-nakamura-2012-1",
+   "moveNo": 30,
+   "color": "b",
+   "q": "Qual lance Nakamura jogou aqui?",
+   "options": [
+    "Rxd5",
+    "Nf3+",
+    "Qxd5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 2,3 para as pretas); a alternativa Rxd5 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "aronian-nakamura-2012-1",
+   "moveNo": 26,
+   "color": "b",
+   "q": "Qual lance Nakamura jogou aqui?",
+   "options": [
+    "Ne5",
+    "Bxc5",
+    "b6"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Nakamura jogou b6."
+  },
+  {
+   "type": "position",
+   "game": "aronian-nakamura-2012-1",
+   "moveNo": 18,
+   "color": "b",
+   "q": "Qual lance Nakamura jogou aqui?",
+   "options": [
+    "Rad8",
+    "f5",
+    "Rfd8"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Nakamura jogou Rad8."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

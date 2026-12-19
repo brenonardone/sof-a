@@ -1,0 +1,188 @@
+{
+ "id": "nezhmetdinov-tal-1957-6",
+ "white": "Rashid Nezhmetdinov",
+ "black": "Mikhail Tal",
+ "year": 1957,
+ "event": "URS-ch24",
+ "site": "Moscow",
+ "round": "6",
+ "result": "1-0",
+ "why": "Vitória de Rashid Nezhmetdinov com as brancas em 32 lances.",
+ "context": "Partida do evento URS-ch24, rodada 6, em Moscow, 1957.",
+ "lessons": [
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "C17",
+  "name": "French Defense: Winawer Variation, Bogoljubow Variation",
+  "id": "francesa",
+  "family": "Defesa Francesa",
+  "line": "Winawer",
+  "depth": 8
+ },
+ "masters": [
+  "nezhmetdinov",
+  "tal"
+ ],
+ "plies": 63,
+ "key": [],
+ "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 c5 5. Bd2 Ne7 6. a3 Bxc3 7. Bxc3 b6 8. b4 Qc7 9. Nf3 Nd7 10. Be2 Nc6 11. O-O O-O 12. bxc5 bxc5 13. dxc5 Ncxe5 14. Nxe5 Nxe5 15. Qd4 f6 16. f4 Nc6 17. Qe3 Rd8 18. Rad1 e5 19. fxe5 fxe5 20. Bb5 Bb7 21. Qg3 Rd7 22. Rf2 Re8 23. h3 Ba8 24. Ba4 Bb7 25. Kh1 Ba8 26. Rf5 e4 27. Qxc7 Rxc7 28. Rfxd5 e3 29. Rd7 e2 30. Bb3+ Re6 31. Bxe6+ Kf8 32. Bxg7+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "exd5",
+    "Ne2"
+   ],
+   "8": [
+    "a3",
+    "Nf3"
+   ],
+   "10": [
+    "Nf3",
+    "Nb5"
+   ],
+   "12": [
+    "bxc3"
+   ],
+   "14": [
+    "h4",
+    "Bb5+",
+    "Nf3"
+   ],
+   "16": [
+    "Bb2",
+    "h4",
+    "b5"
+   ],
+   "18": [
+    "Qd2",
+    "Bd3",
+    "h4"
+   ],
+   "20": [
+    "Bb2",
+    "Qd3"
+   ],
+   "22": [
+    "Qd3",
+    "Bb5",
+    "Bd3"
+   ],
+   "24": [
+    "Bb5",
+    "Qd3"
+   ],
+   "26": [
+    "Re1",
+    "Rb1"
+   ],
+   "28": [
+    "f4",
+    "Rb1"
+   ],
+   "30": [
+    "Qe3",
+    "Rab1"
+   ],
+   "32": [
+    "Qf2",
+    "Qd3"
+   ],
+   "34": [
+    "Bd2",
+    "Rfd1"
+   ],
+   "36": [
+    "Qg3",
+    "Ba1"
+   ],
+   "40": [
+    "Qg5",
+    "Ba1"
+   ],
+   "42": [
+    "Rf5",
+    "h3"
+   ],
+   "44": [
+    "Rdf1",
+    "h4"
+   ],
+   "46": [
+    "Rdf1",
+    "Qg4"
+   ],
+   "48": [
+    "Rf5",
+    "Rf6",
+    "Bb5"
+   ],
+   "50": [
+    "Rdf1",
+    "Bb5",
+    "Kh2"
+   ],
+   "52": [
+    "Qe3"
+   ],
+   "54": [
+    "Rdxd5"
+   ],
+   "56": [
+    "Rd6",
+    "Re1",
+    "Bb3"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "nezhmetdinov-tal-1957-6",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Nezhmetdinov jogou aqui?",
+   "options": [
+    "Rdxd5",
+    "Rfxd5",
+    "Rh5"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Nezhmetdinov jogou Rfxd5."
+  },
+  {
+   "type": "position",
+   "game": "nezhmetdinov-tal-1957-6",
+   "moveNo": 6,
+   "color": "w",
+   "q": "Qual lance Nezhmetdinov jogou aqui?",
+   "options": [
+    "Nf3",
+    "Nb5",
+    "a3"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Nezhmetdinov jogou a3."
+  },
+  {
+   "type": "position",
+   "game": "nezhmetdinov-tal-1957-6",
+   "moveNo": 16,
+   "color": "w",
+   "q": "Qual lance Nezhmetdinov jogou aqui?",
+   "options": [
+    "Qe3",
+    "f4",
+    "Rab1"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Nezhmetdinov jogou f4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

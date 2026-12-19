@@ -1,0 +1,236 @@
+{
+ "id": "adhiban-kosteniuk-2015-3",
+ "white": "Baskaran Adhiban",
+ "black": "Alexandra Kosteniuk",
+ "year": 2015,
+ "event": "Qatar Masters Open 2015",
+ "site": "Doha QAT",
+ "round": "3.18",
+ "result": "0-1",
+ "why": "Vitória de Alexandra Kosteniuk com as pretas em 45 lances.",
+ "context": "Partida do evento Qatar Masters Open 2015, rodada 3.18, em Doha QAT, 2015.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 41. Nc6, a avaliação foi de +1,6 para -4,6. Confira as ameaças antes de cada lance.",
+  "Em 41... Qa1+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "avancado",
+ "group": "mulheres",
+ "opening": {
+  "eco": "E17",
+  "name": "Queen's Indian Defense: Fianchetto Variation, Kramnik Variation",
+  "id": "india-da-dama",
+  "family": "Defesa Índia da Dama",
+  "line": "4.g3 Bb7",
+  "depth": 12
+ },
+ "masters": [
+  "kosteniuk"
+ ],
+ "plies": 90,
+ "key": [
+  80,
+  81
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. O-O O-O 7. Re1 d5 8. cxd5 exd5 9. Nc3 Na6 10. Bf4 c5 11. Rc1 Ne4 12. dxc5 Naxc5 13. Nd4 Nxc3 14. Rxc3 Bf6 15. Rc2 Qd7 16. Be3 Rfe8 17. Qc1 Rac8 18. Rd1 h6 19. h4 Ne4 20. Rxc8 Rxc8 21. Qb1 Ba6 22. Kh2 Qe8 23. Bf3 Be5 24. Nf5 Nf6 25. Bd4 Bxd4 26. Nxd4 Qe5 27. Kg2 Ne4 28. e3 Rc5 29. Qa1 Qf6 30. a4 Bc8 31. b4 Rc4 32. Rc1 Qe5 33. Be2 Rxc1 34. Qxc1 Bd7 35. Bb5 Bg4 36. Qc6 Kh7 37. Bd3 g6 38. Qb7 Kg7 39. Qxa7 Bh3+ 40. Kg1 Nxg3 41. Nc6 {Erro: a avaliação do motor vai de +1,6 para -4,6. Melhor era Qxb6 (captura o peão). [%cal Rd4c6,Ga7b6]} Qa1+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,6 para as pretas); a alternativa Qc3 daria só vantagem de 1,6. [%cal Ge5a1]} 42. Kh2 Qh1+ 43. Kxg3 g5 44. hxg5 Qg2+ 45. Kf4 Qxg5+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Bb4+",
+    "Be7"
+   ],
+   "9": [
+    "Bb4+",
+    "c6"
+   ],
+   "11": [
+    "d5",
+    "c6"
+   ],
+   "13": [
+    "Ne4",
+    "Re8"
+   ],
+   "15": [
+    "Bb4"
+   ],
+   "17": [
+    "Nbd7",
+    "c5",
+    "Ne4"
+   ],
+   "19": [
+    "Re8",
+    "h6"
+   ],
+   "21": [
+    "Re8",
+    "Nc7"
+   ],
+   "23": [
+    "Nxc3",
+    "Bxc5"
+   ],
+   "25": [
+    "Bf6",
+    "Bd6"
+   ],
+   "27": [
+    "a5",
+    "Rc8"
+   ],
+   "29": [
+    "Rc8",
+    "Bxd4"
+   ],
+   "31": [
+    "Rfc8",
+    "Rac8"
+   ],
+   "33": [
+    "Ba6",
+    "h6"
+   ],
+   "35": [
+    "Ba6",
+    "Ne4"
+   ],
+   "37": [
+    "Ba6",
+    "Ne6"
+   ],
+   "39": [
+    "Bxc8",
+    "Qxc8"
+   ],
+   "41": [
+    "Re8",
+    "Rc4"
+   ],
+   "43": [
+    "Re8",
+    "Rc4"
+   ],
+   "45": [
+    "Qe5",
+    "Rc4",
+    "Qd7"
+   ],
+   "47": [
+    "Bb7",
+    "Rd8"
+   ],
+   "49": [
+    "Rc4",
+    "Bb7"
+   ],
+   "51": [
+    "Rc5",
+    "Ne4"
+   ],
+   "53": [
+    "g6",
+    "Rc7"
+   ],
+   "55": [
+    "Rc7",
+    "h5",
+    "Bc4"
+   ],
+   "57": [
+    "Bc8",
+    "h5",
+    "Rc4"
+   ],
+   "59": [
+    "Qe5",
+    "Bb7",
+    "Rc7"
+   ],
+   "61": [
+    "Rc7"
+   ],
+   "63": [
+    "Bh3+",
+    "Qe7"
+   ],
+   "65": [
+    "Rc7",
+    "Bh3+"
+   ],
+   "67": [
+    "Qb8",
+    "Bf5"
+   ],
+   "69": [
+    "Bxb5",
+    "Qf6",
+    "Qd6"
+   ],
+   "71": [
+    "g6",
+    "Qb8"
+   ],
+   "75": [
+    "Bh3+",
+    "Kg8"
+   ],
+   "77": [
+    "Qd6",
+    "Bf5"
+   ],
+   "79": [
+    "Qh5",
+    "Qd6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "adhiban-kosteniuk-2015-3",
+   "moveNo": 41,
+   "color": "b",
+   "q": "Qual lance Kosteniuk jogou aqui?",
+   "options": [
+    "Qa1+",
+    "Qc3",
+    "Qh5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,6 para as pretas); a alternativa Qc3 daria só vantagem de 1,6."
+  },
+  {
+   "type": "position",
+   "game": "adhiban-kosteniuk-2015-3",
+   "moveNo": 43,
+   "color": "b",
+   "q": "Qual lance Kosteniuk jogou aqui?",
+   "options": [
+    "g5",
+    "Qg2+",
+    "h5"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Kosteniuk jogou g5."
+  },
+  {
+   "type": "position",
+   "game": "adhiban-kosteniuk-2015-3",
+   "moveNo": 37,
+   "color": "b",
+   "q": "Qual lance Kosteniuk jogou aqui?",
+   "options": [
+    "g5",
+    "f5",
+    "g6"
+   ],
+   "answer": 2,
+   "explain": "Na partida, Kosteniuk jogou g6."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

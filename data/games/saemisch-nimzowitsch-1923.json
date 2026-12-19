@@ -1,7 +1,7 @@
 {
  "id": "saemisch-nimzowitsch-1923",
  "white": "Fritz Saemisch",
- "black": "Aaron Nimzowitsch",
+ "black": "Aron Nimzowitsch",
  "year": 1923,
  "event": "Copenhagen",
  "site": "Copenhagen",
@@ -25,7 +25,9 @@
   "line": "4.g3 Bb7",
   "depth": 13
  },
- "masters": [],
+ "masters": [
+  "nimzowitsch"
+ ],
  "plies": 50,
  "key": [
   25,

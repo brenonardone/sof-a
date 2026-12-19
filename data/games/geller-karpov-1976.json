@@ -1,0 +1,195 @@
+{
+ "id": "geller-karpov-1976",
+ "white": "Efim Geller",
+ "black": "Anatoly Karpov",
+ "year": 1976,
+ "event": "URS-ch44",
+ "site": "Moscow",
+ "round": null,
+ "result": "1-0",
+ "why": "Vitória de Efim Geller com as brancas em 42 lances.",
+ "context": "Partida do evento URS-ch44, em Moscow, 1976.",
+ "lessons": [
+  "Em 27. Nxg6+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Ataques ao rei funcionam quando mais peças atacam do que defendem."
+ ],
+ "theme": "ataque",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mestres",
+ "opening": {
+  "eco": "C16",
+  "name": "French Defense: Winawer Variation, Petrosian Variation",
+  "id": "francesa",
+  "family": "Defesa Francesa",
+  "line": "Winawer",
+  "depth": 7
+ },
+ "masters": [
+  "geller",
+  "karpov"
+ ],
+ "plies": 83,
+ "key": [
+  48,
+  52,
+  82
+ ],
+ "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 Qd7 5. Nf3 b6 6. Bd2 Ba6 7. Bxa6 Nxa6 8. O-O Nb8 9. Ne2 Be7 10. Rc1 b5 11. Nf4 h5 12. b3 Ba3 13. Rb1 a5 14. c4 c6 15. c5 Bb4 16. Bc1 a4 17. Nd3 Ba5 18. bxa4 bxa4 19. Qxa4 Qa7 20. Bg5 Bc7 21. Rxb8+ Qxb8 22. Qxc6+ Kf8 23. Nf4 Ra7 24. Nh4 Qe8 25. Qxe6 {Lance forte — sacrifício: a dama pode ser tomado(a), mas isso custa caro, captura o peão. É o melhor segundo o motor (vantagem de 3,1 para as brancas); a alternativa Nhg6+ daria vantagem de 0,6 ao adversário. [%cal Gc6e6]} fxe6 26. Nhg6+ Qxg6 27. Nxg6+ {Lance forte — xeque, que tira a escolha do adversário, ataque duplo. É o melhor segundo o motor (vantagem de 2,8 para as brancas); a alternativa h4 daria vantagem de 7,9 ao adversário. [%cal Gf4g6]} Ke8 28. Nxh8 Ra4 29. Rd1 Ne7 30. Bxe7 Kxe7 31. Ng6+ Kf7 32. Nf4 Bxe5 33. dxe5 Rxf4 34. Rc1 Ke8 35. c6 Kd8 36. c7+ Kc8 37. g3 Ra4 38. Rc6 Rxa2 39. Rxe6 g5 40. Rd6 Rd2 41. e6 Kxc7 42. e7 {Lance forte. É o melhor segundo o motor (vantagem de 4,7 para as brancas); a alternativa Rd7+ daria só vantagem de 1,2. [%cal Ge6e7]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "a3",
+    "Qg4"
+   ],
+   "8": [
+    "Bd2",
+    "h4",
+    "Qg4"
+   ],
+   "10": [
+    "h4",
+    "a4"
+   ],
+   "12": [
+    "Ne2",
+    "h4"
+   ],
+   "14": [
+    "Ne2",
+    "h4",
+    "Qe2"
+   ],
+   "16": [
+    "a4",
+    "b3"
+   ],
+   "18": [
+    "Re1",
+    "Ng3",
+    "Nf4"
+   ],
+   "20": [
+    "c3",
+    "a4"
+   ],
+   "22": [
+    "a4",
+    "c3"
+   ],
+   "24": [
+    "Ra1"
+   ],
+   "26": [
+    "Ng5",
+    "c3"
+   ],
+   "28": [
+    "Ng5",
+    "Ne1"
+   ],
+   "30": [
+    "Be3",
+    "Bxb4"
+   ],
+   "32": [
+    "a3",
+    "Qc2"
+   ],
+   "34": [
+    "Nb2"
+   ],
+   "36": [
+    "Bd2",
+    "Bg5",
+    "Rb2"
+   ],
+   "38": [
+    "Qc2",
+    "Qd1"
+   ],
+   "40": [
+    "Qd1",
+    "Qc2",
+    "Qb3"
+   ],
+   "44": [
+    "Qd7",
+    "Rc1"
+   ],
+   "46": [
+    "Nxe6+"
+   ],
+   "50": [
+    "Nfg6+"
+   ],
+   "60": [
+    "f4",
+    "h4"
+   ],
+   "62": [
+    "Nh4",
+    "Nh8+"
+   ],
+   "66": [
+    "Ra1"
+   ],
+   "68": [
+    "g3"
+   ],
+   "70": [
+    "g3"
+   ],
+   "76": [
+    "h4",
+    "Kf1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "geller-karpov-1976",
+   "moveNo": 25,
+   "color": "w",
+   "q": "Qual lance Geller jogou aqui?",
+   "options": [
+    "Nhg6+",
+    "Qxe6",
+    "Qxe8+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — sacrifício: a dama pode ser tomado(a), mas isso custa caro, captura o peão. É o melhor segundo o motor (vantagem de 3,1 para as brancas); a alternativa Nhg6+ daria vantagem de 0,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "geller-karpov-1976",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Geller jogou aqui?",
+   "options": [
+    "h4",
+    "Bd8",
+    "Nxg6+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário, ataque duplo. É o melhor segundo o motor (vantagem de 2,8 para as brancas); a alternativa h4 daria vantagem de 7,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "geller-karpov-1976",
+   "moveNo": 42,
+   "color": "w",
+   "q": "Qual lance Geller jogou aqui?",
+   "options": [
+    "Rd7+",
+    "Ra6",
+    "e7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,7 para as brancas); a alternativa Rd7+ daria só vantagem de 1,2."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

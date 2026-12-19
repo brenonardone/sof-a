@@ -20,7 +20,9 @@
   "eco": "A43",
   "name": "Benoni Defense: Old Benoni, Mujannah Formation"
  },
- "masters": [],
+ "masters": [
+  "staunton"
+ ],
  "plies": 63,
  "key": [
   17,

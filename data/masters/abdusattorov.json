@@ -1,0 +1,88 @@
+{
+ "slug": "abdusattorov",
+ "name": "Nodirbek Abdusattorov",
+ "born": 2004,
+ "died": null,
+ "country": "Uzbequistão",
+ "era": "contemporaneos",
+ "title": "Sem título mundial clássico; campeão mundial de xadrez rápido em 2021.",
+ "summary": [
+  "Venceu o Mundial de rápidas de 2021 aos 17 anos.",
+  "Liderou o Uzbequistão na conquista da Olimpíada de 2022.",
+  "Um dos jogadores jovens mais fortes do mundo."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Cálculo",
+  "Técnica",
+  "Sangue-frio"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 3
+ },
+ "openings": [
+  {
+   "id": "catala",
+   "side": "white"
+  },
+  {
+   "id": "grunfeld",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Sangue-frio no tempo curto",
+  "text": "Em partidas rápidas, lances simples e seguros valem mais do que cálculos longos. Guarde tempo para os momentos críticos."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual título Abdusattorov conquistou em 2021?",
+   "options": [
+    "Campeão mundial de xadrez rápido",
+    "Campeão mundial clássico",
+    "Campeão mundial júnior de blitz"
+   ],
+   "answer": 0,
+   "explain": "Em Varsóvia, aos 17 anos."
+  },
+  {
+   "type": "text",
+   "q": "Que competição o Uzbequistão venceu em 2022?",
+   "options": [
+    "A Olimpíada de Xadrez",
+    "A Copa do Mundo",
+    "O Grand Prix"
+   ],
+   "answer": 0,
+   "explain": "Em Chennai, Índia."
+  },
+  {
+   "type": "text",
+   "q": "De que país é Abdusattorov?",
+   "options": [
+    "Uzbequistão",
+    "Cazaquistão",
+    "Turquia"
+   ],
+   "answer": 0,
+   "explain": "Nasceu em Tashkent."
+  }
+ ],
+ "themes": [
+  "fork",
+  "quietMove",
+  "rookEndgame"
+ ],
+ "verify": [
+  "Ano de nascimento (2004)",
+  "Mundial de rápidas 2021 (Varsóvia)",
+  "Olimpíada 2022"
+ ],
+ "games": [],
+ "famous": []
+}

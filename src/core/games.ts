@@ -9,7 +9,7 @@ import index from '../../data/games/index.json';
 export type GameTheme = 'ataque' | 'sacrificio' | 'combinacao' | 'posicional' | 'final' | 'defesa' | 'miniatura' | 'maquina';
 export type GameEra = 'romantica' | 'classica' | 'posguerra' | 'moderna' | 'atual';
 export type GameLevel = 'iniciante' | 'intermediario' | 'avancado';
-export type GameGroup = 'famosa' | 'mundial' | 'mulheres' | 'brasileiros' | 'jovens';
+export type GameGroup = 'famosa' | 'mundial' | 'mulheres' | 'brasileiros' | 'jovens' | 'mestres';
 
 export const GAME_THEMES: [GameTheme, string][] = [
   ['ataque', 'Ataque ao rei'],
@@ -39,6 +39,7 @@ export const GAME_GROUPS: [GameGroup, string][] = [
   ['mulheres', 'Mulheres no xadrez'],
   ['brasileiros', 'Brasileiros'],
   ['jovens', 'Nova geração'],
+  ['mestres', 'Partidas dos mestres'],
 ];
 
 export interface GameOpening {
@@ -89,6 +90,17 @@ export function gameIndex(): GameSummary[] {
 }
 
 const cache = new Map<string, StudyGame>();
+const GROUP_RANK: Record<GameGroup, number> = { famosa: 0, mundial: 1, mulheres: 2, brasileiros: 2, jovens: 2, mestres: 3 };
+
+/** Partidas da coleção em que o mestre jogou: as famosas primeiro, depois os mundiais e as demais. */
+export function gamesOfMaster(slug: string, limit = 5, surname?: string): GameSummary[] {
+  const won = (g: GameSummary) => (surname && ((g.result === '1-0' && g.white.includes(surname)) || (g.result === '0-1' && g.black.includes(surname))) ? 0 : 1);
+  return gameIndex()
+    .filter((g) => g.masters.includes(slug))
+    .sort((a, b) => won(a) - won(b) || GROUP_RANK[a.group] - GROUP_RANK[b.group] || a.year - b.year)
+    .slice(0, limit);
+}
+
 export async function loadGame(id: string): Promise<StudyGame | undefined> {
   const hit = cache.get(id);
   if (hit) return hit;

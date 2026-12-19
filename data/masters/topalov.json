@@ -1,0 +1,92 @@
+{
+ "slug": "topalov",
+ "name": "Veselin Topalov",
+ "born": 1975,
+ "died": null,
+ "country": "Bulgária",
+ "era": "contemporaneos",
+ "title": "Campeão mundial da FIDE em 2005 (San Luis); perdeu o match de unificação para Kramnik em 2006.",
+ "summary": [
+  "Venceu o Mundial da FIDE de 2005, um torneio em San Luis, Argentina.",
+  "Jogador agressivo, famoso pelos sacrifícios de qualidade.",
+  "Disputou o título mundial contra Anand em 2010."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Sacrifício de qualidade",
+  "Iniciativa",
+  "Preparação"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 1
+ },
+ "openings": [
+  {
+   "id": "siciliana-najdorf",
+   "side": "black"
+  },
+  {
+   "id": "grunfeld",
+   "side": "black"
+  },
+  {
+   "id": "catala",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "A qualidade pela iniciativa",
+  "text": "Entregar uma torre por uma peça menor (o \"sacrifício de qualidade\") pode valer a pena quando as peças que ficam são muito ativas."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Onde Topalov conquistou o título mundial da FIDE em 2005?",
+   "options": [
+    "San Luis, Argentina",
+    "Moscou",
+    "Nova York"
+   ],
+   "answer": 0,
+   "explain": "Foi um torneio com oito jogadores."
+  },
+  {
+   "type": "text",
+   "q": "Contra quem Topalov disputou o título mundial em 2010?",
+   "options": [
+    "Viswanathan Anand",
+    "Magnus Carlsen",
+    "Garry Kasparov"
+   ],
+   "answer": 0,
+   "explain": "Em Sófia; Anand venceu."
+  },
+  {
+   "type": "text",
+   "q": "Topalov é famoso por qual tipo de sacrifício?",
+   "options": [
+    "De qualidade",
+    "De dama na abertura",
+    "De rei"
+   ],
+   "answer": 0,
+   "explain": "Torre por peça menor."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "kingsideAttack",
+  "deflection"
+ ],
+ "verify": [
+  "Ano de nascimento (1975)",
+  "San Luis 2005",
+  "Matches de 2006 e 2010"
+ ],
+ "games": [],
+ "famous": []
+}

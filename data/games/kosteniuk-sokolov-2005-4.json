@@ -1,13 +1,13 @@
 {
  "id": "kosteniuk-sokolov-2005-4",
- "white": "A. Kosteniuk",
+ "white": "Alexandra Kosteniuk",
  "black": "I. Sokolov",
  "year": 2005,
  "event": "Ordix Open",
  "site": "Mainz GER",
  "round": "4",
  "result": "1-0",
- "why": "Vitória de A. Kosteniuk com as brancas em 48 lances.",
+ "why": "Vitória de Alexandra Kosteniuk com as brancas em 48 lances.",
  "context": "Partida do evento Ordix Open, rodada 4, em Mainz GER, 2005.",
  "lessons": [
   "Um erro mudou a partida: depois de 42... Qc4, a avaliação foi de +2,4 para +4,8. Confira as ameaças antes de cada lance.",
@@ -26,7 +26,9 @@
   "line": "Fechada",
   "depth": 17
  },
- "masters": [],
+ "masters": [
+  "kosteniuk"
+ ],
  "plies": 95,
  "key": [
   72,

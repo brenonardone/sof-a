@@ -1,0 +1,167 @@
+{
+ "id": "mcdonnell-de-labourdonnais-1834-7",
+ "white": "Alexander McDonnell",
+ "black": "Louis-Charles de La Bourdonnais",
+ "year": 1834,
+ "event": "London m1",
+ "site": "London",
+ "round": "7",
+ "result": "0-1",
+ "why": "Vitória de Louis-Charles de La Bourdonnais com as pretas em 29 lances.",
+ "context": "Partida do evento London m1, rodada 7, em London, 1834.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 15. fxe5, a avaliação foi de -0,4 para -2,4. Confira as ameaças antes de cada lance.",
+  "Em 24... Rxf3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "romantica",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "B21",
+  "name": "Sicilian Defense: McDonnell Attack"
+ },
+ "masters": [
+  "la-bourdonnais"
+ ],
+ "plies": 58,
+ "key": [
+  28,
+  40,
+  43,
+  45,
+  47
+ ],
+ "pgn": "1. e4 c5 2. f4 e6 3. Nf3 Nc6 4. c3 d5 5. e5 f6 6. Be2 Be7 7. Na3 Qb6 8. Nc2 Nh6 9. d4 cxd4 10. cxd4 Bd7 11. Bd3 Nb4 12. Nxb4 Bxb4+ 13. Kf2 O-O 14. Rf1 fxe5 15. fxe5 {Erro: a avaliação do motor vai de -0,4 para -2,4. Melhor era Nxe5 (captura o peão). [%cal Rf4e5,Gf3e5]} Nf5 16. Bxf5 Rxf5 17. Kg1 Rc8 18. g4 Rf7 19. a4 Rcf8 20. Be3 Be7 21. Qe2 {Erro: a avaliação do motor vai de -1,0 para -2,7. Melhor era b3. [%cal Rd1e2,Gb2b3]} Qb3 22. Bg5 Bb4 {Lance forte. É o melhor segundo o motor (vantagem de 3,4 para as pretas); a alternativa Bxg5 daria só vantagem de 2,2. [%cal Ge7b4]} 23. Kg2 Rxf3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 4,6 para as pretas); a alternativa Bxa4 daria só vantagem de 2,8. [%cal Gf7f3]} 24. Rxf3 Rxf3 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 4,9 para as pretas); a alternativa Qc4 daria vantagem de 2,3 ao adversário. [%cal Gf8f3]} 25. Rc1 Rf8 26. Rc7 Bc6 27. Be3 Qc4 28. Qd1 Ba5 29. Re7 Bxa4 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Qc7",
+    "Be7"
+   ],
+   "9": [
+    "Qb6",
+    "Bd7",
+    "Nh6"
+   ],
+   "11": [
+    "d4",
+    "Nh6"
+   ],
+   "13": [
+    "Nh6",
+    "fxe5",
+    "Bd7"
+   ],
+   "15": [
+    "fxe5",
+    "Bd7"
+   ],
+   "17": [
+    "fxe5",
+    "O-O"
+   ],
+   "19": [
+    "O-O",
+    "fxe5"
+   ],
+   "21": [
+    "O-O",
+    "a5",
+    "Rc8"
+   ],
+   "23": [
+    "Qxb4+"
+   ],
+   "25": [
+    "Bb5",
+    "Rc8"
+   ],
+   "27": [
+    "Be8",
+    "Bb5"
+   ],
+   "29": [
+    "Qxd4+"
+   ],
+   "33": [
+    "Be7",
+    "Be8",
+    "Bb5"
+   ],
+   "35": [
+    "Rff8"
+   ],
+   "37": [
+    "a5",
+    "Be7"
+   ],
+   "39": [
+    "Be8",
+    "Qd8"
+   ],
+   "41": [
+    "Qb4",
+    "a5"
+   ],
+   "49": [
+    "Rf7"
+   ],
+   "51": [
+    "Qxa4",
+    "Be8"
+   ],
+   "53": [
+    "Ba5",
+    "Be8"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "mcdonnell-de-labourdonnais-1834-7",
+   "moveNo": 22,
+   "color": "b",
+   "q": "Qual lance Bourdonnais jogou aqui?",
+   "options": [
+    "Bb4",
+    "Bxg5",
+    "Bxa4"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,4 para as pretas); a alternativa Bxg5 daria só vantagem de 2,2."
+  },
+  {
+   "type": "position",
+   "game": "mcdonnell-de-labourdonnais-1834-7",
+   "moveNo": 23,
+   "color": "b",
+   "q": "Qual lance Bourdonnais jogou aqui?",
+   "options": [
+    "Rxf3",
+    "Bxa4",
+    "Be8"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 4,6 para as pretas); a alternativa Bxa4 daria só vantagem de 2,8."
+  },
+  {
+   "type": "position",
+   "game": "mcdonnell-de-labourdonnais-1834-7",
+   "moveNo": 24,
+   "color": "b",
+   "q": "Qual lance Bourdonnais jogou aqui?",
+   "options": [
+    "Rxf3",
+    "Qc4",
+    "Qxf3+"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 4,9 para as pretas); a alternativa Qc4 daria vantagem de 2,3 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

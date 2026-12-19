@@ -1,7 +1,7 @@
 {
  "id": "alekhine-nimzowitsch-1930",
  "white": "Alexander Alekhine",
- "black": "Aaron Nimzowitsch",
+ "black": "Aron Nimzowitsch",
  "year": 1930,
  "event": "San Remo",
  "site": "San Remo",
@@ -26,7 +26,8 @@
   "depth": 8
  },
  "masters": [
-  "alekhine"
+  "alekhine",
+  "nimzowitsch"
  ],
  "plies": 63,
  "key": [

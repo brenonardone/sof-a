@@ -1,6 +1,6 @@
 {
  "id": "reti-bogoljubow-1924",
- "white": "Richard Reti",
+ "white": "Richard Réti",
  "black": "Efim Bogoljubow",
  "year": 1924,
  "event": "New York",
@@ -25,7 +25,9 @@
   "line": "Principal (2.c4 e6)",
   "depth": 7
  },
- "masters": [],
+ "masters": [
+  "reti"
+ ],
  "plies": 49,
  "key": [
   39,
@@ -110,7 +112,7 @@
    "game": "reti-bogoljubow-1924",
    "moveNo": 21,
    "color": "w",
-   "q": "Qual lance Reti jogou aqui?",
+   "q": "Qual lance Réti jogou aqui?",
    "options": [
     "Rxf5",
     "Qc4+",
@@ -124,7 +126,7 @@
    "game": "reti-bogoljubow-1924",
    "moveNo": 22,
    "color": "w",
-   "q": "Qual lance Reti jogou aqui?",
+   "q": "Qual lance Réti jogou aqui?",
    "options": [
     "Qxf5",
     "Qc4+",
@@ -138,7 +140,7 @@
    "game": "reti-bogoljubow-1924",
    "moveNo": 23,
    "color": "w",
-   "q": "Qual lance Reti jogou aqui?",
+   "q": "Qual lance Réti jogou aqui?",
    "options": [
     "Qe6+",
     "Rd1",

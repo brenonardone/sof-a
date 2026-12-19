@@ -1,0 +1,89 @@
+{
+ "slug": "zukertort",
+ "name": "Johannes Zukertort",
+ "born": 1842,
+ "died": 1888,
+ "country": "Polônia / Alemanha",
+ "era": "classicos",
+ "title": "Vice-campeão mundial: perdeu o primeiro match oficial pelo título, contra Steinitz, em 1886.",
+ "summary": [
+  "Nasceu em Lublin e viveu na Alemanha e na Inglaterra.",
+  "Venceu o forte torneio de Londres de 1883, à frente de Steinitz.",
+  "Combinava preparação e um ataque perigoso."
+ ],
+ "style": "Tático",
+ "traits": [
+  "Combinações",
+  "Ataque",
+  "Memória"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 1
+ },
+ "openings": [
+  {
+   "id": "reti",
+   "side": "white"
+  },
+  {
+   "id": "colle",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Combinação nasce da posição",
+  "text": "As grandes combinações aparecem quando as peças já estão bem colocadas. Primeiro melhore as peças; depois procure o golpe."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Contra quem Zukertort disputou o primeiro match oficial pelo título mundial?",
+   "options": [
+    "Wilhelm Steinitz",
+    "Emanuel Lasker",
+    "Mikhail Chigorin"
+   ],
+   "answer": 0,
+   "explain": "Em 1886, nos Estados Unidos."
+  },
+  {
+   "type": "text",
+   "q": "Qual torneio Zukertort venceu em 1883?",
+   "options": [
+    "Londres",
+    "Hastings",
+    "São Petersburgo"
+   ],
+   "answer": 0,
+   "explain": "Ele terminou à frente de Steinitz."
+  },
+  {
+   "type": "text",
+   "q": "Qual abertura também é chamada pelo nome dele?",
+   "options": [
+    "1.Nf3 (Abertura Zukertort)",
+    "1.e4 e5 2.f4",
+    "1.d4 f5"
+   ],
+   "answer": 0,
+   "explain": "O lance 1.Nf3 às vezes é chamado de Abertura Zukertort."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "deflection",
+  "discoveredAttack"
+ ],
+ "verify": [
+  "Datas (1842–1888)",
+  "Local de nascimento (Lublin)",
+  "Londres 1883",
+  "Match de 1886"
+ ],
+ "games": [],
+ "famous": []
+}

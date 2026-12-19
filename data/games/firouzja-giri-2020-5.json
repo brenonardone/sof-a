@@ -21,7 +21,9 @@
   "eco": "D31",
   "name": "Queen's Gambit Declined: Charousek Variation"
  },
- "masters": [],
+ "masters": [
+  "firouzja"
+ ],
  "plies": 101,
  "key": [
   54,

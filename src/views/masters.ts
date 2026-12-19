@@ -7,7 +7,8 @@ import { announce } from '../ui/announce';
 import { replay } from '../ui/replay';
 import { sanToPt } from '../core/moves';
 import { openingIndex, playLine } from '../core/openings';
-import { allMasters, closestMasters, ERAS, findMaster, initials, lifespan, quizPosition, scoreAnswers, STYLES, styleOf, type Master, type QuizItem, type StyleQuestion } from '../core/masters';
+import { gamesOfMaster } from '../core/games';
+import { allMasters, closestMasters, ERAS, findMaster, initials, lifespan, quizPosition, scoreAnswers, STYLES, styleOf, suggestTrail, type Master, type QuizItem, type StyleQuestion } from '../core/masters';
 import styleQuiz from '../../data/style-quiz.json';
 import type { View } from '../router';
 
@@ -183,6 +184,10 @@ export const masterView: View = (root, [slug]) => {
   }
   const names = new Map(openingIndex().map((o) => [o.id, o.name]));
   const quiz = quizBlock(m);
+  const embedded = new Set(m.games.map((g) => `${g.year}|${g.white.split(' ').pop()}|${g.black.split(' ').pop()}`));
+  const collection = gamesOfMaster(m.slug, 8, m.name.split(' (')[0].split(' ').pop())
+    .filter((g) => !embedded.has(`${g.year}|${g.white.split(' ').pop()}|${g.black.split(' ').pop()}`))
+    .slice(0, Math.max(3, 5 - m.games.length));
 
   root.append(
     h('p', { class: 'crumbs' }, h('a', { href: '#/mestres' }, icon('arrowLeft', 16), 'Grandes Mestres')),
@@ -237,7 +242,7 @@ export const masterView: View = (root, [slug]) => {
       h(
         'section',
         { class: 'card', 'aria-labelledby': 'games-h' },
-        h('h2', { id: 'games-h' }, 'Partidas famosas'),
+        h('h2', { id: 'games-h' }, m.games.length ? 'Partidas famosas' : 'Partidas'),
         m.games.length
           ? h(
               'ul',
@@ -253,7 +258,27 @@ export const masterView: View = (root, [slug]) => {
               ),
             )
           : null,
-        ...m.famous.map((f) => h('p', { class: 'small muted' }, f)),
+        ...(collection.length ? [] : m.famous.map((f) => h('p', { class: 'small muted' }, f))),
+        collection.length
+          ? h(
+              'div',
+              {},
+              h('h3', { class: 'small-h' }, m.games.length ? 'Mais partidas comentadas' : 'Partidas comentadas'),
+              h(
+                'ul',
+                { class: 'plain' },
+                ...collection.map((g) =>
+                  h(
+                    'li',
+                    { class: 'game-item' },
+                    h('p', {}, h('a', { href: `#/partidas/${g.id}` }, `${g.white} x ${g.black}`), h('span', { class: 'muted' }, ` · ${g.year} · ${g.result}`)),
+                    h('p', { class: 'small' }, g.why),
+                  ),
+                ),
+              ),
+              h('a', { class: 'btn btn-ghost btn-sm', href: `#/partidas?mestre=${m.slug}` }, icon('games', 16), 'Ver todas na coleção'),
+            )
+          : null,
       ),
       quiz.el,
     ),
@@ -351,7 +376,8 @@ export const styleQuizView: View = (root) => {
     const names = new Map(openingIndex().map((o) => [o.id, o.name]));
     const ops = [...new Map(top.flatMap((m) => m.openings).map((o) => [o.id, o])).values()].slice(0, 4);
     const themes = [...new Set(top.flatMap((m) => m.themes))].slice(0, 5);
-    const trail = store.state.settings.level === 'iniciante' ? ['iniciante-30', 'Iniciante 30 dias'] : ['repertorio-e4', 'Repertório de 1.e4'];
+    const tr = suggestTrail(style, store.state.settings.level);
+    const trail = [tr.id, tr.name];
     const total = Object.values(p).reduce((a, b) => a + b, 0) || 1;
     append(box, [
       h(

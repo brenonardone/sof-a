@@ -1,0 +1,181 @@
+{
+ "id": "staunton-anderssen-1851-4",
+ "white": "Howard Staunton",
+ "black": "Adolf Anderssen",
+ "year": 1851,
+ "event": "London",
+ "site": "London",
+ "round": "4",
+ "result": "1-0",
+ "why": "Vitória de Howard Staunton com as brancas em 30 lances.",
+ "context": "Partida do evento London, rodada 4, em London, 1851.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 29... Kf7, a avaliação foi de -3,1 para mate para as brancas. Confira as ameaças antes de cada lance.",
+  "Em 13. Nxf3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "romantica",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "C54",
+  "name": "Italian Game: Classical Variation, Greco Gambit, Anderssen Variation",
+  "id": "escocesa",
+  "family": "Abertura Escocesa",
+  "line": "Gambito Escocês",
+  "depth": 16
+ },
+ "masters": [
+  "anderssen",
+  "staunton"
+ ],
+ "plies": 59,
+ "key": [
+  24,
+  44,
+  54,
+  57
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. e5 d5 7. Bb5 Ne4 8. cxd4 Bb4+ 9. Nbd2 O-O 10. O-O Bg4 11. Bxc6 bxc6 12. Qc2 Bxf3 13. Nxf3 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,3 para as brancas); a alternativa gxf3 daria vantagem de 1,5 ao adversário. [%cal Gd2f3]} Rb8 14. Qxc6 Rb6 15. Qc2 f5 16. a3 Be7 17. b4 f4 18. Ne1 Rh6 19. f3 Ng5 20. Nd3 Ne6 21. Bb2 Qe8 22. Rac1 Qh5 23. h3 {Lance forte. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa Kf2 daria vantagem de 1,3 ao adversário. [%cal Gh2h3]} Rg6 24. Nf2 Rg3 25. Kh2 Rf5 26. Qc6 Qg6 27. Rg1 Rfg5 28. Ng4 {Lance forte. É o melhor segundo o motor (igualdade); a alternativa Kh1 daria vantagem de 2,1 ao adversário. [%cal Gf2g4]} h5 29. Nf6+ Kf7 {Erro: a avaliação do motor vai de -3,1 para mate para as brancas. Melhor era Bxf6 (captura o cavalo). [%cal Rg8f7,Ge7f6]} 30. Qe8# 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d3",
+    "O-O"
+   ],
+   "8": [
+    "b4",
+    "d3"
+   ],
+   "10": [
+    "cxd4",
+    "b4"
+   ],
+   "12": [
+    "Be2",
+    "Bb3"
+   ],
+   "14": [
+    "Bxc6+"
+   ],
+   "16": [
+    "Bd2",
+    "Nfd2"
+   ],
+   "18": [
+    "h3",
+    "Bxc6"
+   ],
+   "20": [
+    "Qa4",
+    "Nb3"
+   ],
+   "22": [
+    "Qa4",
+    "h3"
+   ],
+   "26": [
+    "a3",
+    "Be3"
+   ],
+   "28": [
+    "Qa4"
+   ],
+   "30": [
+    "Nd2"
+   ],
+   "32": [
+    "Bd2",
+    "Ne1"
+   ],
+   "34": [
+    "Rb1",
+    "Qb3"
+   ],
+   "36": [
+    "Nd3",
+    "Qb3"
+   ],
+   "38": [
+    "Qa4",
+    "Qb3"
+   ],
+   "40": [
+    "Ra2",
+    "Qc3",
+    "Qa4"
+   ],
+   "42": [
+    "h3",
+    "Nf2"
+   ],
+   "46": [
+    "Kh2",
+    "Kh1"
+   ],
+   "48": [
+    "Nh1",
+    "Kh1"
+   ],
+   "50": [
+    "Rg1",
+    "Nh1",
+    "b5"
+   ],
+   "52": [
+    "Ng4"
+   ],
+   "56": [
+    "Qxd5",
+    "Rh1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "staunton-anderssen-1851-4",
+   "moveNo": 13,
+   "color": "w",
+   "q": "Qual lance Staunton jogou aqui?",
+   "options": [
+    "gxf3",
+    "Nxf3",
+    "Nb3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,3 para as brancas); a alternativa gxf3 daria vantagem de 1,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "staunton-anderssen-1851-4",
+   "moveNo": 23,
+   "color": "w",
+   "q": "Qual lance Staunton jogou aqui?",
+   "options": [
+    "Kf2",
+    "h3",
+    "Ne1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa Kf2 daria vantagem de 1,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "staunton-anderssen-1851-4",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Staunton jogou aqui?",
+   "options": [
+    "Kh1",
+    "Ng4",
+    "Qa8+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (igualdade); a alternativa Kh1 daria vantagem de 2,1 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

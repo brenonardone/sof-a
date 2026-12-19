@@ -1,0 +1,364 @@
+{
+ "id": "mekhitarian-gonzalez-zamora-2021-1-1",
+ "white": "Krikor Mekhitarian",
+ "black": "J. Gonzalez Zamora",
+ "year": 2021,
+ "event": "FIDE World Cup 2021",
+ "site": "Krasnaya Polyana RUS",
+ "round": "1.1",
+ "result": "1-0",
+ "why": "Vitória de Krikor Mekhitarian com as brancas em 87 lances.",
+ "context": "Partida do evento FIDE World Cup 2021, rodada 1.1, em Krasnaya Polyana RUS, 2021.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 54... Ke5, a avaliação foi de +1,2 para +2,7. Confira as ameaças antes de cada lance.",
+  "Em 35. Bxb7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "atual",
+ "level": "avancado",
+ "group": "brasileiros",
+ "opening": {
+  "eco": "E90",
+  "name": "King's Indian Defense: Normal Variation, Rare Defenses",
+  "id": "india-do-rei",
+  "family": "Defesa Índia do Rei",
+  "line": "Clássica (Mar del Plata)",
+  "depth": 10
+ },
+ "masters": [
+  "mekhitarian"
+ ],
+ "plies": 173,
+ "key": [
+  38,
+  52,
+  68,
+  107
+ ],
+ "pgn": "1. d4 Nf6 2. c4 d6 3. Nf3 g6 4. Nc3 Bg7 5. e4 O-O 6. h3 Na6 7. Be3 c5 8. d5 e6 9. dxe6 Bxe6 10. Be2 Re8 11. O-O Qb6 12. Rb1 Bd7 13. b4 Nxb4 14. a3 a5 15. axb4 axb4 16. e5 dxe5 17. Nd5 Qc6 18. Bxc5 Qxc5 19. Nxf6+ Bxf6 20. Qxd7 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa Ne1 daria vantagem de 3,7 ao adversário. [%cal Gd1d7]} e4 21. Nd2 e3 22. Nb3 exf2+ 23. Rxf2 Qe3 24. Qd3 Bh4 25. Qxe3 Rxe3 26. Bf3 Bxf2+ 27. Kxf2 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Kf1 daria vantagem de 5,5 ao adversário. [%cal Gg1f2]} Rc3 28. Bd5 Ra2+ 29. Kg1 Rac2 30. Kh2 Kg7 31. Nd4 Rd2 32. Nf3 Rdd3 33. Rxb4 Rb3 34. Rxb7 Rxb7 35. Bxb7 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa Ne5 daria vantagem de 4,5 ao adversário. [%cal Gd5b7]} Rc3 36. Bd5 f5 37. Kg1 Kf6 38. Kf2 g5 39. g4 fxg4 40. hxg4 h5 41. gxh5 g4 42. Nd2 Rh3 43. Ne4+ Ke5 44. Ng3 Kf4 45. Ne2+ Ke5 46. Bg2 Rxh5 47. Kg3 Kd6 48. Nf4 Ra5 49. Kxg4 Ra3 50. Bd5 Rc3 51. Ng6 Re3 52. Kf4 Re1 53. Kf3 Re8 54. Nf4 Ke5 {Erro: a avaliação do motor vai de +1,2 para +2,7. Melhor era Re1. [%cal Rd6e5,Ge8e1]} 55. Ne2 Rd8 56. Be4 Rd2 57. Nc1 Rh2 58. Bd5 Rh3+ 59. Ke2 Kd4 60. Kd2 Kc5 61. Kc2 Rh5 62. Nd3+ Kd4 63. Nf4 Rf5 64. Ne6+ Ke5 65. Kc3 Rf1 66. Nc5 Rc1+ 67. Kb4 Rd1 68. Be4 Rd8 69. Bc6 Rd1 70. Nb3 Kd6 71. Bf3 Rd3 72. c5+ Kc7 73. Be4 Re3 74. Bd5 Re5 75. Kc4 Re1 76. Bf3 Rf1 77. Nd4 Rc1+ 78. Kd5 Rb1 79. Ne6+ Kd7 80. c6+ Kc8 81. Kd6 Rf1 82. Nd4 Rc1 83. Bg4+ Kb8 84. Nb5 Rc4 85. Be6 Rc1 86. Bd5 Rc2 87. c7+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "h3",
+    "g3"
+   ],
+   "8": [
+    "g3",
+    "h3"
+   ],
+   "10": [
+    "Be3",
+    "Be2"
+   ],
+   "12": [
+    "g4",
+    "Bg5"
+   ],
+   "14": [
+    "Be2",
+    "Qd2"
+   ],
+   "16": [
+    "Bd3",
+    "Be2",
+    "a3"
+   ],
+   "18": [
+    "Bd3",
+    "Qd2"
+   ],
+   "20": [
+    "a3",
+    "Nh2"
+   ],
+   "22": [
+    "a3",
+    "Qc2"
+   ],
+   "26": [
+    "e5"
+   ],
+   "28": [
+    "Bd3",
+    "e5"
+   ],
+   "30": [
+    "Nd2",
+    "Bd3"
+   ],
+   "32": [
+    "Nb5",
+    "Nd2"
+   ],
+   "34": [
+    "Nxf6+"
+   ],
+   "40": [
+    "Nh2",
+    "Ne1"
+   ],
+   "46": [
+    "Bf1",
+    "Qg4"
+   ],
+   "50": [
+    "Rf4",
+    "Rb2",
+    "c5"
+   ],
+   "54": [
+    "c5",
+    "Bxb7"
+   ],
+   "56": [
+    "Ke1",
+    "Kf1"
+   ],
+   "58": [
+    "c5",
+    "Be4"
+   ],
+   "60": [
+    "Nc5"
+   ],
+   "62": [
+    "Nb5"
+   ],
+   "66": [
+    "Ra4",
+    "Rxb3"
+   ],
+   "70": [
+    "Ba6"
+   ],
+   "72": [
+    "g4",
+    "Nd4"
+   ],
+   "74": [
+    "h4",
+    "Nd4",
+    "Kf1"
+   ],
+   "76": [
+    "Nd4",
+    "h4"
+   ],
+   "82": [
+    "Ng1",
+    "Ne1"
+   ],
+   "84": [
+    "Bg2",
+    "Nf1"
+   ],
+   "86": [
+    "Nc5",
+    "Bb7"
+   ],
+   "88": [
+    "Ne4",
+    "Nf1"
+   ],
+   "90": [
+    "Ng3",
+    "Bc6"
+   ],
+   "92": [
+    "Ke3",
+    "c5"
+   ],
+   "94": [
+    "Bb7",
+    "Be4"
+   ],
+   "96": [
+    "Bd5",
+    "Kh4"
+   ],
+   "98": [
+    "Kg5",
+    "Ng6"
+   ],
+   "100": [
+    "Ne6",
+    "Ne2"
+   ],
+   "102": [
+    "Bg8",
+    "Kf5"
+   ],
+   "104": [
+    "Be4",
+    "Nh4"
+   ],
+   "106": [
+    "Bf7"
+   ],
+   "108": [
+    "Bf7",
+    "Ke3"
+   ],
+   "110": [
+    "Nc3",
+    "Bc6"
+   ],
+   "112": [
+    "c5",
+    "Bb1",
+    "Bg6"
+   ],
+   "114": [
+    "Ne2",
+    "Bd3"
+   ],
+   "116": [
+    "Kf2",
+    "Kg2"
+   ],
+   "118": [
+    "Bf7",
+    "Kd1"
+   ],
+   "120": [
+    "Be6",
+    "Ne2",
+    "Bg8"
+   ],
+   "128": [
+    "Nc5",
+    "Nd8"
+   ],
+   "130": [
+    "Kb4",
+    "Nd8"
+   ],
+   "132": [
+    "Kb3"
+   ],
+   "134": [
+    "Bb7",
+    "Bf3",
+    "Ba8"
+   ],
+   "136": [
+    "Bb7",
+    "Bf3"
+   ],
+   "138": [
+    "Bb7",
+    "Be4"
+   ],
+   "140": [
+    "Be4",
+    "Bg2"
+   ],
+   "142": [
+    "Be2",
+    "Be4"
+   ],
+   "144": [
+    "Be2",
+    "Bg4"
+   ],
+   "146": [
+    "Bc2",
+    "Bf5",
+    "Bg6"
+   ],
+   "148": [
+    "Bg2",
+    "Bf3"
+   ],
+   "150": [
+    "Kb5",
+    "Ba8"
+   ],
+   "152": [
+    "Be4",
+    "Bd5",
+    "Be2"
+   ],
+   "154": [
+    "Kb4",
+    "Kb5"
+   ],
+   "156": [
+    "Bg4",
+    "Be4"
+   ],
+   "158": [
+    "Bg4",
+    "Nd4"
+   ],
+   "160": [
+    "Be2",
+    "Bg4"
+   ],
+   "162": [
+    "Bg4",
+    "Be2",
+    "Bd5"
+   ],
+   "164": [
+    "Ne6",
+    "Bd5"
+   ],
+   "166": [
+    "Nb3",
+    "Bf5",
+    "Bd7"
+   ],
+   "170": [
+    "Bg4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "mekhitarian-gonzalez-zamora-2021-1-1",
+   "moveNo": 20,
+   "color": "w",
+   "q": "Qual lance Mekhitarian jogou aqui?",
+   "options": [
+    "Ne1",
+    "Qxd7",
+    "Qd5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa Ne1 daria vantagem de 3,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "mekhitarian-gonzalez-zamora-2021-1-1",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Mekhitarian jogou aqui?",
+   "options": [
+    "Kf1",
+    "Kh2",
+    "Kxf2"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Kf1 daria vantagem de 5,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "mekhitarian-gonzalez-zamora-2021-1-1",
+   "moveNo": 35,
+   "color": "w",
+   "q": "Qual lance Mekhitarian jogou aqui?",
+   "options": [
+    "Ne5",
+    "Bxb7",
+    "Ne1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa Ne5 daria vantagem de 4,5 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

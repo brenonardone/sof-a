@@ -1,0 +1,160 @@
+{
+ "id": "alekhine-rubinstein-1912-5",
+ "white": "Alexander Alekhine",
+ "black": "Akiba Rubinstein",
+ "year": 1912,
+ "event": "RUS-ch",
+ "site": "Vilnius",
+ "round": "5",
+ "result": "0-1",
+ "why": "Vitória de Akiba Rubinstein com as pretas em 27 lances.",
+ "context": "Partida do evento RUS-ch, rodada 5, em Vilnius, 1912.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 19. Qd2, a avaliação foi de +0,2 para -2,8. Confira as ameaças antes de cada lance.",
+  "Em 20... Nxe5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "classica",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "C83",
+  "name": "Ruy Lopez: Open, Classical Defense",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Aberta",
+  "depth": 16
+ },
+ "masters": [
+  "alekhine",
+  "rubinstein"
+ ],
+ "plies": 54,
+ "key": [
+  34,
+  36,
+  37,
+  39
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 b5 7. Bb3 d5 8. dxe5 Be6 9. c3 Be7 10. Nbd2 Nc5 11. Bc2 Bg4 12. h3 Bh5 13. Qe1 Ne6 14. Nh2 Bg6 15. Bxg6 fxg6 16. Nb3 g5 17. Be3 O-O 18. Nf3 {Erro: a avaliação do motor vai de -0,2 para -2,7. Melhor era h4. [%cal Rh2f3,Gh3h4]} Qd7 19. Qd2 {Erro: a avaliação do motor vai de +0,2 para -2,8. Melhor era Qd1. [%cal Re1d2,Ge1d1]} Rxf3 {Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o cavalo. É o melhor segundo o motor (vantagem de 2,8 para as pretas); a alternativa g4 daria só vantagem de 1,1. [%cal Gf8f3]} 20. gxf3 Nxe5 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 2,9 para as pretas); a alternativa a5 daria só vantagem de 0,4. [%cal Gc6e5]} 21. Qe2 Rf8 22. Nd2 Ng6 23. Rfe1 Bd6 24. f4 Nexf4 25. Qf1 Nxh3+ 26. Kh1 g4 27. Qe2 Qf5 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Be7",
+    "Nge7"
+   ],
+   "9": [
+    "b5",
+    "Be7"
+   ],
+   "11": [
+    "Be7"
+   ],
+   "13": [
+    "Be7",
+    "Bb7"
+   ],
+   "17": [
+    "Bc5",
+    "Qd7"
+   ],
+   "19": [
+    "O-O",
+    "Nxd2"
+   ],
+   "21": [
+    "d4",
+    "O-O",
+    "Qd7"
+   ],
+   "25": [
+    "O-O",
+    "Qd7"
+   ],
+   "27": [
+    "Bg5"
+   ],
+   "29": [
+    "hxg6"
+   ],
+   "31": [
+    "Qd7",
+    "O-O",
+    "a5"
+   ],
+   "33": [
+    "Qd7",
+    "h6"
+   ],
+   "35": [
+    "Rxf3",
+    "h6"
+   ],
+   "41": [
+    "Bd6",
+    "Ng6"
+   ],
+   "43": [
+    "Bd6"
+   ],
+   "45": [
+    "h6"
+   ],
+   "49": [
+    "Qf5",
+    "g4"
+   ],
+   "51": [
+    "Qg4",
+    "Qf5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "alekhine-rubinstein-1912-5",
+   "moveNo": 19,
+   "color": "b",
+   "q": "Qual lance Rubinstein jogou aqui?",
+   "options": [
+    "Rxf3",
+    "g4",
+    "Rf5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — sacrifício: a torre pode ser tomado(a), mas isso custa caro, captura o cavalo. É o melhor segundo o motor (vantagem de 2,8 para as pretas); a alternativa g4 daria só vantagem de 1,1."
+  },
+  {
+   "type": "position",
+   "game": "alekhine-rubinstein-1912-5",
+   "moveNo": 20,
+   "color": "b",
+   "q": "Qual lance Rubinstein jogou aqui?",
+   "options": [
+    "a5",
+    "Nxe5",
+    "Rd8"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 2,9 para as pretas); a alternativa a5 daria só vantagem de 0,4."
+  },
+  {
+   "type": "position",
+   "game": "alekhine-rubinstein-1912-5",
+   "moveNo": 24,
+   "color": "b",
+   "q": "Qual lance Rubinstein jogou aqui?",
+   "options": [
+    "Ngxf4",
+    "Nexf4",
+    "h5"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Rubinstein jogou Nexf4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

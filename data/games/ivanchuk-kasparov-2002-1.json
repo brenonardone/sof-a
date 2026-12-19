@@ -1,0 +1,221 @@
+{
+ "id": "ivanchuk-kasparov-2002-1",
+ "white": "Vassily Ivanchuk",
+ "black": "Garry Kasparov",
+ "year": 2002,
+ "event": "RUS vs. ROW",
+ "site": "Moscow RUS",
+ "round": "1",
+ "result": "1-0",
+ "why": "Vitória de Vassily Ivanchuk com as brancas em 40 lances.",
+ "context": "Partida do evento RUS vs. ROW, rodada 1, em Moscow RUS, 2002.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 27... Qa3, a avaliação foi de +0,1 para +3,0. Confira as ameaças antes de cada lance.",
+  "Em 32. Rxh1, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "B90",
+  "name": "Sicilian Defense: Najdorf Variation, Petronić Attack",
+  "id": "siciliana-najdorf",
+  "family": "Siciliana Najdorf",
+  "line": "6.Be3 e5 (Ataque Inglês)",
+  "depth": 10
+ },
+ "masters": [
+  "ivanchuk",
+  "kasparov"
+ ],
+ "plies": 79,
+ "key": [
+  44,
+  45,
+  53,
+  62,
+  69,
+  72
+ ],
+ "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Rg1 g6 7. g4 Bg7 8. Be3 Nc6 9. f3 e5 10. Nxc6 bxc6 11. Qd2 Be6 12. O-O-O Bf8 13. Na4 h5 14. h3 Nd7 15. Qc3 hxg4 16. hxg4 d5 17. Qxc6 d4 18. Bd2 Rc8 19. Qb7 Rb8 20. Qxa6 Ra8 21. Qb5 Bxa2 22. Bc4 Bxc4 23. Qxc4 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,5 ao adversário); a alternativa Qb7 daria vantagem de 5,8 ao adversário. [%cal Gb5c4]} Qf6 {Erro: a avaliação do motor vai de -0,9 para +0,8. Melhor era Bd6. [%cal Rd8f6,Gf8d6]} 24. g5 Qd6 25. Kb1 Rh3 26. Rgf1 Be7 27. b3 Qa3 {Erro: a avaliação do motor vai de +0,1 para +3,0. Melhor era Qa6. [%cal Rd6a3,Gd6a6]} 28. Bc1 Qb4 29. Qxb4 Bxb4 30. f4 Rh4 31. Rh1 Rxh1 32. Rxh1 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa Nb2 daria vantagem de 5,6 ao adversário. [%cal Gd1h1]} Ke7 33. f5 Ra6 34. Rh7 Nc5 35. Bd2 Rxa4 {Erro: a avaliação do motor vai de +0,2 para +2,2. Melhor era Bxd2 (captura o bispo). [%cal Ra6a4,Gb4d2]} 36. fxg6 Bxd2 37. Rxf7+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,8 para as brancas); a alternativa bxa4 daria só vantagem de 2,4. [%cal Gh7f7]} Ke6 38. Rf6+ Ke7 39. bxa4 Nxe4 40. Rf5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Qxd4",
+    "Bb5+"
+   ],
+   "8": [
+    "Qd3",
+    "Bb5+"
+   ],
+   "10": [
+    "Be3",
+    "Be2",
+    "Bg5"
+   ],
+   "12": [
+    "Be3",
+    "Nb3"
+   ],
+   "14": [
+    "g5",
+    "h3"
+   ],
+   "16": [
+    "h3",
+    "Be2",
+    "Nb3"
+   ],
+   "18": [
+    "Nb3",
+    "Nde2"
+   ],
+   "20": [
+    "g5",
+    "Qd3"
+   ],
+   "22": [
+    "g5"
+   ],
+   "24": [
+    "g5",
+    "Be2"
+   ],
+   "26": [
+    "g5",
+    "Qc3"
+   ],
+   "28": [
+    "f4",
+    "Kb1",
+    "Bg5"
+   ],
+   "30": [
+    "fxg4",
+    "Qxc6"
+   ],
+   "32": [
+    "Nc5",
+    "Bd2"
+   ],
+   "34": [
+    "Nb6"
+   ],
+   "36": [
+    "Qxa6"
+   ],
+   "38": [
+    "Qc6",
+    "Qa7"
+   ],
+   "40": [
+    "Qc6"
+   ],
+   "42": [
+    "Bd3",
+    "Qb7"
+   ],
+   "46": [
+    "Rh1",
+    "Kb1"
+   ],
+   "48": [
+    "Rh1",
+    "b3"
+   ],
+   "50": [
+    "Rh1",
+    "b3"
+   ],
+   "52": [
+    "Rh1",
+    "f4"
+   ],
+   "54": [
+    "Rh1",
+    "Qc6"
+   ],
+   "56": [
+    "Qc6",
+    "Nb2"
+   ],
+   "58": [
+    "Bb2",
+    "Rf2"
+   ],
+   "60": [
+    "fxe5",
+    "Rg1"
+   ],
+   "64": [
+    "fxe5"
+   ],
+   "66": [
+    "f6+",
+    "Rh6"
+   ],
+   "68": [
+    "Nxc5",
+    "fxg6",
+    "f6+"
+   ],
+   "70": [
+    "bxa4"
+   ],
+   "74": [
+    "bxa4"
+   ],
+   "76": [
+    "Rf7+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "ivanchuk-kasparov-2002-1",
+   "moveNo": 23,
+   "color": "w",
+   "q": "Qual lance Ivanchuk jogou aqui?",
+   "options": [
+    "Qb7",
+    "Qc6",
+    "Qxc4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,5 ao adversário); a alternativa Qb7 daria vantagem de 5,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "ivanchuk-kasparov-2002-1",
+   "moveNo": 32,
+   "color": "w",
+   "q": "Qual lance Ivanchuk jogou aqui?",
+   "options": [
+    "Rxh1",
+    "Nb2",
+    "Rd3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa Nb2 daria vantagem de 5,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "ivanchuk-kasparov-2002-1",
+   "moveNo": 37,
+   "color": "w",
+   "q": "Qual lance Ivanchuk jogou aqui?",
+   "options": [
+    "bxa4",
+    "g7",
+    "Rxf7+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,8 para as brancas); a alternativa bxa4 daria só vantagem de 2,4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

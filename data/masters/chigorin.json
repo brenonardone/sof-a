@@ -1,0 +1,87 @@
+{
+ "slug": "chigorin",
+ "name": "Mikhail Chigorin",
+ "born": 1850,
+ "died": 1908,
+ "country": "Rússia",
+ "era": "classicos",
+ "title": "Duas vezes desafiante ao título mundial (1889 e 1892), contra Steinitz.",
+ "summary": [
+  "Considerado o pai da escola russa de xadrez.",
+  "Jogava de forma criativa e concreta, contra os dogmas da época.",
+  "A Defesa Chigorin (1.d4 d5 2.c4 Nc6) leva o seu nome."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Criatividade",
+  "Cavalos ativos",
+  "Jogo concreto"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 1,
+  "dinamico": 3,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "chigorin",
+   "side": "black"
+  },
+  {
+   "id": "gambito-evans",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Cada posição é única",
+  "text": "Regras gerais ajudam, mas não substituem o cálculo. Olhe a posição concreta: às vezes o lance \"contra a regra\" é o melhor."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Contra quem Chigorin disputou o título mundial?",
+   "options": [
+    "Wilhelm Steinitz",
+    "Emanuel Lasker",
+    "José Raúl Capablanca"
+   ],
+   "answer": 0,
+   "explain": "Em 1889 e 1892, em Havana."
+  },
+  {
+   "type": "text",
+   "q": "Chigorin é chamado de pai de qual escola?",
+   "options": [
+    "Escola russa",
+    "Escola hipermoderna",
+    "Escola romântica inglesa"
+   ],
+   "answer": 0,
+   "explain": "Ele formou uma geração de jogadores russos."
+  },
+  {
+   "type": "text",
+   "q": "Na Defesa Chigorin, qual peça sai cedo?",
+   "options": [
+    "O cavalo de b8 (Nc6)",
+    "A dama",
+    "O bispo de f8"
+   ],
+   "answer": 0,
+   "explain": "1.d4 d5 2.c4 Nc6."
+  }
+ ],
+ "themes": [
+  "fork",
+  "sacrifice",
+  "kingsideAttack"
+ ],
+ "verify": [
+  "Datas (1850–1908)",
+  "Matches de 1889 e 1892 em Havana"
+ ],
+ "games": [],
+ "famous": []
+}

@@ -1,0 +1,203 @@
+{
+ "id": "firouzja-rapport-2022-9",
+ "white": "Alireza Firouzja",
+ "black": "R. Rapport",
+ "year": 2022,
+ "event": "FIDE Candidates 2022",
+ "site": "Madrid ESP",
+ "round": "9.1",
+ "result": "1-0",
+ "why": "Vitória de Alireza Firouzja com as brancas em 41 lances.",
+ "context": "Partida do evento FIDE Candidates 2022, rodada 9.1, em Madrid ESP, 2022.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 26... Bc4, a avaliação foi de -0,5 para +1,4. Confira as ameaças antes de cada lance.",
+  "Em 27. Rf5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "avancado",
+ "group": "jovens",
+ "opening": {
+  "eco": "C65",
+  "name": "Ruy Lopez: Berlin Defense, Anti-Berlin Variation",
+  "id": "defesa-berlim",
+  "family": "Defesa Berlim",
+  "line": "Anti-Berlim 4.d3",
+  "depth": 8
+ },
+ "masters": [
+  "firouzja"
+ ],
+ "plies": 81,
+ "key": [
+  51,
+  52,
+  66,
+  80
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. d3 Bc5 5. O-O Nd4 6. Nxd4 Bxd4 7. c3 Bb6 8. Na3 c6 9. Ba4 d6 10. Bb3 Qe7 11. Nc4 Bg4 12. Qe1 Bc5 13. Kh1 a5 14. f4 a4 15. Bc2 b5 16. fxe5 dxe5 17. Nxe5 Qxe5 18. d4 Bxd4 19. cxd4 Qxd4 20. Be3 Qxb2 21. Qf2 Be6 22. Bd4 Qb4 23. Bc5 Qc3 24. Rac1 Rd8 25. Bb1 Qe5 26. Qh4 Bc4 {Erro: a avaliação do motor vai de -0,5 para +1,4. Melhor era Rd7. [%cal Re6c4,Gd8d7]} 27. Rf5 {Lance forte. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa Rxc4 daria vantagem de 2,8 ao adversário. [%cal Gf1f5]} Qb2 28. Rg1 Be6 29. Qg3 Nd7 30. Bd6 Qd4 31. Rff1 h5 32. e5 Qg4 33. Qe3 h4 34. h3 {Lance forte. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Rf4 daria só vantagem de 1,7. [%cal Gh2h3]} Qh5 35. Be4 Qh6 36. Qf3 f6 37. Bxc6 Kf7 38. Bxb5 Qh5 39. Qe4 Nxe5 40. Be2 Qg5 41. Bxe5 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa Qxe5 daria só vantagem de 2,1. [%cal Gd6e5]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "O-O",
+    "Nc3"
+   ],
+   "8": [
+    "Nbd2",
+    "c3"
+   ],
+   "10": [
+    "Ba4",
+    "Be3"
+   ],
+   "12": [
+    "Ba4",
+    "Nd2",
+    "Bc4"
+   ],
+   "14": [
+    "Ba4",
+    "Bc4",
+    "Nd2"
+   ],
+   "16": [
+    "Bc4"
+   ],
+   "18": [
+    "Nc4",
+    "Bc2"
+   ],
+   "20": [
+    "h3",
+    "Bd2"
+   ],
+   "22": [
+    "Qc2",
+    "Qd2"
+   ],
+   "24": [
+    "Bc2",
+    "h3"
+   ],
+   "26": [
+    "a4",
+    "Bg5"
+   ],
+   "28": [
+    "fxe5",
+    "Bd1"
+   ],
+   "30": [
+    "Ne3",
+    "Nd2"
+   ],
+   "32": [
+    "Ne3",
+    "Nd2"
+   ],
+   "38": [
+    "Qg3",
+    "Bg5"
+   ],
+   "40": [
+    "Rc1"
+   ],
+   "42": [
+    "h3",
+    "Bb6"
+   ],
+   "44": [
+    "Bxf6",
+    "Rad1"
+   ],
+   "46": [
+    "Bd4"
+   ],
+   "48": [
+    "h3",
+    "Qg1"
+   ],
+   "50": [
+    "Bb4",
+    "h3"
+   ],
+   "54": [
+    "Re1"
+   ],
+   "60": [
+    "e5",
+    "Rf3"
+   ],
+   "68": [
+    "Rf2"
+   ],
+   "70": [
+    "Qa7",
+    "Qc3",
+    "Qd4"
+   ],
+   "72": [
+    "Qe2",
+    "Re1"
+   ],
+   "74": [
+    "Qe2",
+    "Re1"
+   ],
+   "76": [
+    "Qe3",
+    "Qc3"
+   ],
+   "78": [
+    "Bxe5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "firouzja-rapport-2022-9",
+   "moveNo": 27,
+   "color": "w",
+   "q": "Qual lance Firouzja jogou aqui?",
+   "options": [
+    "Rf5",
+    "Rxc4",
+    "Qf2"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,4 para as brancas); a alternativa Rxc4 daria vantagem de 2,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "firouzja-rapport-2022-9",
+   "moveNo": 34,
+   "color": "w",
+   "q": "Qual lance Firouzja jogou aqui?",
+   "options": [
+    "Rf4",
+    "h3",
+    "Be4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Rf4 daria só vantagem de 1,7."
+  },
+  {
+   "type": "position",
+   "game": "firouzja-rapport-2022-9",
+   "moveNo": 41,
+   "color": "w",
+   "q": "Qual lance Firouzja jogou aqui?",
+   "options": [
+    "Qxe5",
+    "Bxe5",
+    "Rd1"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 4,2 para as brancas); a alternativa Qxe5 daria só vantagem de 2,1."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

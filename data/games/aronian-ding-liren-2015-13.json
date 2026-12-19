@@ -1,0 +1,254 @@
+{
+ "id": "aronian-ding-liren-2015-13",
+ "white": "Levon Aronian",
+ "black": "Ding Liren",
+ "year": 2015,
+ "event": "77th Tata Steel GpA",
+ "site": "Wijk aan Zee NED",
+ "round": "13.6",
+ "result": "0-1",
+ "why": "Vitória de Ding Liren com as pretas em 55 lances.",
+ "context": "Partida do evento 77th Tata Steel GpA, rodada 13.6, em Wijk aan Zee NED, 2015.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 16. g5, a avaliação foi de +0,4 para -1,5. Confira as ameaças antes de cada lance.",
+  "Em 17... Qxe6, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "avancado",
+ "group": "jovens",
+ "opening": {
+  "eco": "E90",
+  "name": "King's Indian Defense: Normal Variation, Rare Defenses",
+  "id": "india-do-rei",
+  "family": "Defesa Índia do Rei",
+  "line": "Clássica (Mar del Plata)",
+  "depth": 10
+ },
+ "masters": [
+  "ding-liren"
+ ],
+ "plies": 110,
+ "key": [
+  30,
+  33,
+  45,
+  107
+ ],
+ "pgn": "1. c4 g6 2. d4 Nf6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. h3 e5 7. d5 Nh5 8. g3 f5 9. exf5 gxf5 10. Ng5 Qe8 11. c5 Nf6 12. Bb5 Qe7 13. g4 Na6 14. Ne6 Bxe6 15. dxe6 Nxc5 16. g5 {Erro: a avaliação do motor vai de +0,4 para -1,5. Melhor era gxf5 (captura o peão). [%cal Rg4g5,Gg4f5]} Ne8 17. Nd5 Qxe6 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,8 para as pretas); a alternativa Qd8 daria vantagem de 4,0 ao adversário. [%cal Ge7e6]} 18. b4 Ne4 19. Bxe8 Qxe8 20. f3 Ng3 21. Rg1 f4 22. Nxc7 Qe7 23. Qb3+ Kh8 {Lance forte. É o melhor segundo o motor (vantagem de 3,3 para as pretas); a alternativa Rf7 daria só vantagem de 1,9. [%cal Gg8h8]} 24. Ne6 Rfe8 25. Nxg7 Kxg7 26. Bb2 Qxg5 27. Rd1 Rad8 28. Rd5 Qf5 29. Kd2 Qxh3 30. Kc1 Qf5 31. Bc3 h5 32. Kb2 h4 33. Qd1 h3 34. Qd2 Kf7 35. Re1 Qf6 36. Qc2 Nf5 37. Rd2 Rg8 38. Qe4 b6 39. Rh1 Rh8 40. Qb7+ Qe7 41. Qa6 Ng3 42. Rhh2 Rd7 43. Rc2 Rc7 44. Qd3 Qe6 45. Ka3 Nf5 46. Bd2 Rxc2 47. Qxc2 Nd4 48. Qd3 Qd5 49. Kb2 b5 50. Bc3 Qxf3 51. Qb1 Qg3 52. Rd2 h2 53. Bxd4 h1=Q 54. Qf5+ Ke7 {Lance forte. É o melhor segundo o motor (vantagem de 4,6 para as pretas); a alternativa Kg8 daria só vantagem de 2,2. [%cal Gf7e7]} 55. Qc2 Qd5 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "O-O",
+    "c5"
+   ],
+   "9": [
+    "Nbd7",
+    "a5"
+   ],
+   "11": [
+    "Na6",
+    "a5"
+   ],
+   "13": [
+    "a5",
+    "Nbd7"
+   ],
+   "15": [
+    "Na6",
+    "a5"
+   ],
+   "19": [
+    "Nf6"
+   ],
+   "21": [
+    "h6",
+    "a6"
+   ],
+   "23": [
+    "c6",
+    "Qd8"
+   ],
+   "25": [
+    "Kh8",
+    "f4"
+   ],
+   "29": [
+    "Qxe6",
+    "f4"
+   ],
+   "35": [
+    "Nd7"
+   ],
+   "39": [
+    "c6"
+   ],
+   "41": [
+    "c6"
+   ],
+   "43": [
+    "Qf7",
+    "Qc6"
+   ],
+   "49": [
+    "Qxg7"
+   ],
+   "51": [
+    "Qf7",
+    "Rac8",
+    "Qe6"
+   ],
+   "53": [
+    "Qe7"
+   ],
+   "55": [
+    "Kh6",
+    "Qh5"
+   ],
+   "57": [
+    "Qg6",
+    "Kh6",
+    "a6"
+   ],
+   "59": [
+    "h5",
+    "Qe6"
+   ],
+   "61": [
+    "Kh8",
+    "Re6"
+   ],
+   "63": [
+    "Re6",
+    "Kh6"
+   ],
+   "65": [
+    "Qf6"
+   ],
+   "67": [
+    "Qf6",
+    "Rd7"
+   ],
+   "69": [
+    "Qg5"
+   ],
+   "71": [
+    "Qg6",
+    "Qf5"
+   ],
+   "73": [
+    "Rh8",
+    "Qe6"
+   ],
+   "75": [
+    "Rg2",
+    "Qe6"
+   ],
+   "77": [
+    "Ne3",
+    "d5"
+   ],
+   "79": [
+    "Ne7",
+    "Ke6"
+   ],
+   "81": [
+    "Rdg8",
+    "Ne3"
+   ],
+   "83": [
+    "Nf5",
+    "d5",
+    "Rh5"
+   ],
+   "85": [
+    "Nf5",
+    "Qe6"
+   ],
+   "87": [
+    "Qf6",
+    "Qd7"
+   ],
+   "89": [
+    "d5"
+   ],
+   "93": [
+    "Kf6"
+   ],
+   "95": [
+    "Qf5",
+    "Qg6"
+   ],
+   "97": [
+    "Kf6",
+    "Qxf3"
+   ],
+   "101": [
+    "Qe3",
+    "Kf6",
+    "Qd5"
+   ],
+   "103": [
+    "Rh5",
+    "Qg6"
+   ],
+   "105": [
+    "Rh5",
+    "Rh3",
+    "Qg4"
+   ],
+   "109": [
+    "exd4",
+    "Qge1",
+    "Qb7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "aronian-ding-liren-2015-13",
+   "moveNo": 17,
+   "color": "b",
+   "q": "Qual lance Liren jogou aqui?",
+   "options": [
+    "Qd8",
+    "Nd3+",
+    "Qxe6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 1,8 para as pretas); a alternativa Qd8 daria vantagem de 4,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "aronian-ding-liren-2015-13",
+   "moveNo": 23,
+   "color": "b",
+   "q": "Qual lance Liren jogou aqui?",
+   "options": [
+    "Kh8",
+    "Rf7",
+    "d5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,3 para as pretas); a alternativa Rf7 daria só vantagem de 1,9."
+  },
+  {
+   "type": "position",
+   "game": "aronian-ding-liren-2015-13",
+   "moveNo": 54,
+   "color": "b",
+   "q": "Qual lance Liren jogou aqui?",
+   "options": [
+    "Kg8",
+    "Ke8",
+    "Ke7"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,6 para as pretas); a alternativa Kg8 daria só vantagem de 2,2."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

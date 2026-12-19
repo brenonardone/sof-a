@@ -1,0 +1,88 @@
+{
+ "slug": "bronstein",
+ "name": "David Bronstein",
+ "born": 1924,
+ "died": 2006,
+ "country": "União Soviética (Ucrânia)",
+ "era": "moderna",
+ "title": "Desafiante ao título mundial em 1951: empatou o match com Botvinnik (12 x 12), que manteve o título.",
+ "summary": [
+  "Um dos jogadores mais criativos do século XX.",
+  "Autor de um livro famoso sobre o Torneio de Candidatos de Zurique 1953.",
+  "Ajudou a popularizar a Índia do Rei."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Criatividade",
+  "Iniciativa",
+  "Ideias novas"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 1
+ },
+ "openings": [
+  {
+   "id": "india-do-rei",
+   "side": "black"
+  },
+  {
+   "id": "gambito-do-rei",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Busque a iniciativa",
+  "text": "Quem faz as ameaças obriga o adversário a responder. Procure lances que criem problemas, mesmo que não sejam os mais \"seguros\"."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Como terminou o match de Bronstein contra Botvinnik em 1951?",
+   "options": [
+    "Empatado (12 x 12)",
+    "Vitória de Bronstein",
+    "Vitória larga de Botvinnik"
+   ],
+   "answer": 0,
+   "explain": "Com o empate, o campeão manteve o título."
+  },
+  {
+   "type": "text",
+   "q": "Bronstein escreveu um livro famoso sobre qual torneio?",
+   "options": [
+    "Zurique 1953",
+    "AVRO 1938",
+    "Hastings 1895"
+   ],
+   "answer": 0,
+   "explain": "É um dos livros de torneio mais elogiados."
+  },
+  {
+   "type": "text",
+   "q": "Qual abertura Bronstein ajudou a popularizar?",
+   "options": [
+    "Índia do Rei",
+    "Defesa Philidor",
+    "Abertura Grob"
+   ],
+   "answer": 0,
+   "explain": "Com as pretas, nos anos 1950."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "kingsideAttack",
+  "intermezzo"
+ ],
+ "verify": [
+  "Datas (1924–2006)",
+  "Match de 1951 (12 x 12)",
+  "Livro sobre Zurique 1953"
+ ],
+ "games": [],
+ "famous": []
+}

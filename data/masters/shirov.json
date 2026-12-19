@@ -1,0 +1,92 @@
+{
+ "slug": "shirov",
+ "name": "Alexei Shirov",
+ "born": 1972,
+ "died": null,
+ "country": "Letônia / Espanha",
+ "era": "contemporaneos",
+ "title": "Sem título mundial; venceu Kramnik num match de candidatos em 1998 e foi finalista do Mundial da FIDE em 2000.",
+ "summary": [
+  "Nascido em Riga, como Tal, e conhecido pelo estilo agressivo.",
+  "Autor do lance Bh3!! contra Topalov em Linares 1998.",
+  "Jogou também pela Espanha."
+ ],
+ "style": "Tático",
+ "traits": [
+  "Ataque",
+  "Complicações",
+  "Sacrifícios"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 1,
+  "dinamico": 3,
+  "pratico": 1
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "siciliana-sveshnikov",
+   "side": "black"
+  },
+  {
+   "id": "grunfeld",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Complicar quando necessário",
+  "text": "Numa posição difícil, criar complicações dá chances práticas. Shirov procurava o fogo no tabuleiro, como Tal."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Em qual cidade Shirov nasceu?",
+   "options": [
+    "Riga",
+    "Moscou",
+    "Madri"
+   ],
+   "answer": 0,
+   "explain": "A mesma cidade de Mikhail Tal."
+  },
+  {
+   "type": "text",
+   "q": "Qual lance famoso Shirov jogou contra Topalov em 1998?",
+   "options": [
+    "Bh3!!, sacrificando o bispo no final",
+    "Qxh7+",
+    "O roque grande"
+   ],
+   "answer": 0,
+   "explain": "Em Linares, num final de bispos de cores opostas."
+  },
+  {
+   "type": "text",
+   "q": "Quem Shirov venceu no match de 1998?",
+   "options": [
+    "Vladimir Kramnik",
+    "Garry Kasparov",
+    "Magnus Carlsen"
+   ],
+   "answer": 0,
+   "explain": "O match contra Kasparov que viria depois não aconteceu."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "kingsideAttack",
+  "clearance"
+ ],
+ "verify": [
+  "Ano de nascimento (1972)",
+  "Match contra Kramnik (1998)",
+  "Final do Mundial FIDE 2000"
+ ],
+ "games": [],
+ "famous": []
+}

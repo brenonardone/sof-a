@@ -1,0 +1,88 @@
+{
+ "slug": "korchnoi",
+ "name": "Viktor Korchnoi",
+ "born": 1931,
+ "died": 2016,
+ "country": "União Soviética / Suíça",
+ "era": "moderna",
+ "title": "Desafiante ao título mundial em 1978 e 1981, contra Karpov.",
+ "summary": [
+  "Deixou a União Soviética em 1976 e passou a jogar pela Suíça.",
+  "Jogou em alto nível até muito idoso.",
+  "Famoso pela defesa tenaz e pelo contra-ataque."
+ ],
+ "style": "Defensivo/Prático",
+ "traits": [
+  "Defesa",
+  "Contra-ataque",
+  "Garra"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 3
+ },
+ "openings": [
+  {
+   "id": "francesa",
+   "side": "black"
+  },
+  {
+   "id": "inglesa",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Material e paciência",
+  "text": "Aceitar material e se defender com precisão é uma estratégia. Se o ataque do adversário não for suficiente, o material extra decide no final."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Contra quem Korchnoi disputou o título mundial?",
+   "options": [
+    "Anatoly Karpov",
+    "Garry Kasparov",
+    "Bobby Fischer"
+   ],
+   "answer": 0,
+   "explain": "Em 1978 (Baguio) e 1981 (Merano)."
+  },
+  {
+   "type": "text",
+   "q": "Por qual país Korchnoi jogou depois de deixar a União Soviética?",
+   "options": [
+    "Suíça",
+    "Estados Unidos",
+    "Israel"
+   ],
+   "answer": 0,
+   "explain": "Ele viveu na Suíça."
+  },
+  {
+   "type": "text",
+   "q": "Qual abertura com as pretas era uma das favoritas de Korchnoi?",
+   "options": [
+    "Francesa",
+    "Escandinava",
+    "Englund"
+   ],
+   "answer": 0,
+   "explain": "1.e4 e6."
+  }
+ ],
+ "themes": [
+  "defensiveMove",
+  "intermezzo",
+  "rookEndgame"
+ ],
+ "verify": [
+  "Datas (1931–2016)",
+  "Matches de 1978 e 1981",
+  "Ano da saída da URSS (1976)"
+ ],
+ "games": [],
+ "famous": []
+}

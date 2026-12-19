@@ -1,6 +1,6 @@
 {
  "id": "geller-euwe-1953",
- "white": "Efim P. Geller",
+ "white": "Efim Geller",
  "black": "Max Euwe",
  "year": 1953,
  "event": "Candidats Tournament",
@@ -25,7 +25,10 @@
   "line": "Sämisch (4.a3)",
   "depth": 11
  },
- "masters": [],
+ "masters": [
+  "euwe",
+  "geller"
+ ],
  "plies": 52,
  "key": [
   33,

@@ -25,7 +25,9 @@
   "line": "Aceito, 5...Ba5",
   "depth": 13
  },
- "masters": [],
+ "masters": [
+  "anderssen"
+ ],
  "plies": 47,
  "key": [
   24,

@@ -1,0 +1,92 @@
+{
+ "slug": "nimzowitsch",
+ "name": "Aron Nimzowitsch",
+ "born": 1886,
+ "died": 1935,
+ "country": "Letônia / Dinamarca",
+ "era": "classicos",
+ "title": "Sem título mundial; um dos melhores do mundo no fim dos anos 1920.",
+ "summary": [
+  "Autor de \"Meu Sistema\" (1925), um dos livros de estratégia mais lidos.",
+  "Explicou ideias como profilaxia, bloqueio e posto avançado.",
+  "A Nimzo-Índia e a Defesa Nimzowitsch levam o seu nome."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Profilaxia",
+  "Bloqueio",
+  "Hipermoderno"
+ ],
+ "profile": {
+  "tatico": 1,
+  "posicional": 3,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "nimzo-india",
+   "side": "black"
+  },
+  {
+   "id": "nimzowitsch",
+   "side": "black"
+  },
+  {
+   "id": "francesa-avanco",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Bloqueie o peão passado",
+  "text": "Um peão passado é perigoso quando avança. Coloque uma peça (de preferência o cavalo) na casa da frente: ela bloqueia o peão e fica num ótimo posto."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual livro de Nimzowitsch é um clássico da estratégia?",
+   "options": [
+    "Meu Sistema",
+    "A Arte do Sacrifício",
+    "Xadrez Básico"
+   ],
+   "answer": 0,
+   "explain": "Publicado em 1925."
+  },
+  {
+   "type": "text",
+   "q": "O que é profilaxia?",
+   "options": [
+    "Impedir o plano do adversário antes que ele aconteça",
+    "Atacar sempre o rei",
+    "Trocar as damas cedo"
+   ],
+   "answer": 0,
+   "explain": "Nimzowitsch foi quem mais explicou essa ideia."
+  },
+  {
+   "type": "text",
+   "q": "Qual peça é a melhor para bloquear um peão passado?",
+   "options": [
+    "O cavalo",
+    "A dama",
+    "O rei no meio-jogo"
+   ],
+   "answer": 0,
+   "explain": "O cavalo bloqueador continua ativo."
+  }
+ ],
+ "themes": [
+  "quietMove",
+  "zugzwang",
+  "trappedPiece"
+ ],
+ "verify": [
+  "Datas (1886–1935)",
+  "Ano de \"Meu Sistema\" (1925)",
+  "Carreira na Dinamarca"
+ ],
+ "games": [],
+ "famous": []
+}

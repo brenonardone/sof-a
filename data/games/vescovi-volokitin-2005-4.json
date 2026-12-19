@@ -1,13 +1,13 @@
 {
  "id": "vescovi-volokitin-2005-4",
- "white": "G. Vescovi",
+ "white": "Giovanni Vescovi",
  "black": "And Volokitin",
  "year": 2005,
  "event": "It",
  "site": "Bermuda BER",
  "round": "4",
  "result": "1-0",
- "why": "Vitória de G. Vescovi com as brancas em 44 lances.",
+ "why": "Vitória de Giovanni Vescovi com as brancas em 44 lances.",
  "context": "Partida do evento It, rodada 4, em Bermuda BER, 2005.",
  "lessons": [
   "Um erro mudou a partida: depois de 29... Rxa7, a avaliação foi de +1,7 para +3,3. Confira as ameaças antes de cada lance.",
@@ -26,7 +26,9 @@
   "line": "Contra a Siciliana",
   "depth": 7
  },
- "masters": [],
+ "masters": [
+  "vescovi"
+ ],
  "plies": 87,
  "key": [
   26,

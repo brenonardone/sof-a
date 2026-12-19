@@ -1,0 +1,88 @@
+{
+ "slug": "geller",
+ "name": "Efim Geller",
+ "born": 1925,
+ "died": 1998,
+ "country": "União Soviética (Ucrânia)",
+ "era": "moderna",
+ "title": "Sem título mundial; participou de vários Torneios de Candidatos e tinha placar positivo contra vários campeões.",
+ "summary": [
+  "Grande especialista na Índia do Rei.",
+  "Atacante perigoso e profundo conhecedor de aberturas.",
+  "Foi treinador de Spassky."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Teoria de aberturas",
+  "Ataque",
+  "Iniciativa"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 1
+ },
+ "openings": [
+  {
+   "id": "india-do-rei",
+   "side": "black"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Conheça as ideias da abertura",
+  "text": "Saber os planos típicos da sua abertura (onde atacar, quais peças trocar) vale mais que decorar lances. Geller conhecia a Índia do Rei por dentro."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Geller foi um grande especialista em qual abertura?",
+   "options": [
+    "Índia do Rei",
+    "Abertura Grob",
+    "Defesa Owen"
+   ],
+   "answer": 0,
+   "explain": "Com as pretas, contra 1.d4."
+  },
+  {
+   "type": "text",
+   "q": "Geller foi treinador de qual campeão?",
+   "options": [
+    "Boris Spassky",
+    "Paul Morphy",
+    "Magnus Carlsen"
+   ],
+   "answer": 0,
+   "explain": "Ele ajudou Spassky nos anos 1960."
+  },
+  {
+   "type": "text",
+   "q": "De onde Geller era?",
+   "options": [
+    "Odessa (Ucrânia)",
+    "Riga (Letônia)",
+    "Baku (Azerbaijão)"
+   ],
+   "answer": 0,
+   "explain": "Nasceu em Odessa."
+  }
+ ],
+ "themes": [
+  "kingsideAttack",
+  "sacrifice",
+  "opening"
+ ],
+ "verify": [
+  "Datas (1925–1998)",
+  "Trabalho como treinador de Spassky",
+  "Cidade natal (Odessa)"
+ ],
+ "games": [],
+ "famous": []
+}

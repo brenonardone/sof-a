@@ -1,0 +1,156 @@
+{
+ "id": "blackburne-zukertort-1876",
+ "white": "Joseph Henry Blackburne",
+ "black": "Johannes Zukertort",
+ "year": 1876,
+ "event": "London m2",
+ "site": "London",
+ "round": null,
+ "result": "0-1",
+ "why": "Vitória de Johannes Zukertort com as pretas em 34 lances.",
+ "context": "Partida do evento London m2, em London, 1876.",
+ "lessons": [
+  "Em 33... Rxe5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "romantica",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "C45",
+  "name": "Scotch Game: Schmidt Variation",
+  "id": "escocesa",
+  "family": "Abertura Escocesa",
+  "line": "Mieses (4...Nf6)",
+  "depth": 10
+ },
+ "masters": [
+  "zukertort"
+ ],
+ "plies": 68,
+ "key": [
+  59,
+  63,
+  65
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. Bd3 d5 7. Qe2 Be7 8. Nc3 O-O 9. O-O Re8 10. e5 Bg4 11. Qd2 Nd7 12. f4 Nc5 13. f5 Nxd3 14. cxd3 g6 15. f6 Bf8 16. Qg5 Qd7 17. Rf4 Bf5 18. d4 c5 19. Rh4 Bd3 20. Qg3 cxd4 21. Rxd4 Bc4 22. Rh4 Qf5 23. Bf4 d4 24. Na4 Bb5 25. b3 Bxa4 26. bxa4 Rab8 27. Re1 Rb1 28. Bc1 Bb4 29. Rf1 Qxf1+ 30. Kxf1 Rxc1+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,2 para as pretas); a alternativa d3 daria igualdade. [%cal Gb1c1]} 31. Ke2 Rxe5+ 32. Qxe5 Re1+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,2 para as pretas); a alternativa Bf8 daria vantagem de 5,1 ao adversário. [%cal Gc1e1]} 33. Kd3 Rxe5 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 5,2 para as pretas); a alternativa a6 daria vantagem de 5,2 ao adversário. [%cal Ge1e5]} 34. Rxd4 Bd6 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Bc5",
+    "Be7"
+   ],
+   "9": [
+    "dxc6"
+   ],
+   "11": [
+    "d6",
+    "Bd6"
+   ],
+   "13": [
+    "dxe4",
+    "Bb4+"
+   ],
+   "15": [
+    "Rb8",
+    "a5"
+   ],
+   "17": [
+    "Rb8",
+    "Bg4"
+   ],
+   "19": [
+    "Bc5",
+    "Nd7",
+    "Bf8"
+   ],
+   "23": [
+    "f6",
+    "Bc5+"
+   ],
+   "25": [
+    "Nd7",
+    "g6"
+   ],
+   "31": [
+    "d4",
+    "Bc8"
+   ],
+   "37": [
+    "Rab8",
+    "cxd4",
+    "Qe6"
+   ],
+   "41": [
+    "Ba6"
+   ],
+   "43": [
+    "d4"
+   ],
+   "45": [
+    "Rab8"
+   ],
+   "47": [
+    "Rad8"
+   ],
+   "49": [
+    "Rad8",
+    "h5"
+   ],
+   "51": [
+    "c5",
+    "Rad8"
+   ],
+   "61": [
+    "d3+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "blackburne-zukertort-1876",
+   "moveNo": 30,
+   "color": "b",
+   "q": "Qual lance Zukertort jogou aqui?",
+   "options": [
+    "d3",
+    "Rxc1+",
+    "h5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,2 para as pretas); a alternativa d3 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "blackburne-zukertort-1876",
+   "moveNo": 32,
+   "color": "b",
+   "q": "Qual lance Zukertort jogou aqui?",
+   "options": [
+    "Bf8",
+    "Re1+",
+    "d3+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 5,2 para as pretas); a alternativa Bf8 daria vantagem de 5,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "blackburne-zukertort-1876",
+   "moveNo": 33,
+   "color": "b",
+   "q": "Qual lance Zukertort jogou aqui?",
+   "options": [
+    "a6",
+    "Rxe5",
+    "a5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 5,2 para as pretas); a alternativa a6 daria vantagem de 5,2 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

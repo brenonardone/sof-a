@@ -1,0 +1,207 @@
+{
+ "id": "kosteniuk-karpov-2002-2",
+ "white": "Alexandra Kosteniuk",
+ "black": "Anatoly Karpov",
+ "year": 2002,
+ "event": "II Magistral",
+ "site": "Manises ESP",
+ "round": "2",
+ "result": "1-0",
+ "why": "Vitória de Alexandra Kosteniuk com as brancas em 41 lances.",
+ "context": "Partida do evento II Magistral, rodada 2, em Manises ESP, 2002.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 39... g6, a avaliação foi de -1,1 para +4,7. Confira as ameaças antes de cada lance.",
+  "Em 38. Bxe3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "mulheres",
+ "opening": {
+  "eco": "B12",
+  "name": "Caro-Kann Defense: Advance Variation, Van der Wiel Attack",
+  "id": "caro-kann",
+  "family": "Defesa Caro-Kann",
+  "line": "Avanço",
+  "depth": 6
+ },
+ "masters": [
+  "karpov",
+  "kosteniuk"
+ ],
+ "plies": 82,
+ "key": [
+  22,
+  55,
+  62,
+  73,
+  74,
+  77
+ ],
+ "pgn": "1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 a6 5. Nge2 e6 6. Ng3 Bg6 7. Bd3 c5 8. Nce2 Nc6 9. f4 Bxd3 10. Qxd3 cxd4 11. Nxd4 Nxd4 12. Qxd4 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,6 ao adversário); a alternativa O-O daria vantagem de 3,9 ao adversário. [%cal Gd3d4]} Rc8 13. f5 Rc4 14. Qd3 Qb6 15. fxe6 fxe6 16. Rf1 Ne7 17. b3 Rc7 18. Be3 Qb4+ 19. Bd2 Qa3 20. c3 Ng6 21. Qf3 Qb2 22. Ke2 Nxe5 23. Qh5+ Ng6 24. Qg4 Bd6 25. Qa4+ Rc6 26. Rab1 b5 27. Qg4 Qa3 28. Qxe6+ Kd8 {Erro: a avaliação do motor vai de +0,8 para +4,0. Melhor era Ne7. [%cal Re8d8,Gg6e7]} 29. Qxd5 Re8+ 30. Kf2 Qc5+ 31. Qxc5 Bxc5+ 32. Kf3 {Lance forte. É o melhor segundo o motor (igualdade); a alternativa Be3 daria vantagem de 5,2 ao adversário. [%cal Gf2f3]} Ne5+ 33. Ke2 Ng4+ 34. Kd1 Rd6 35. Kc1 Nxh2 36. Bg5+ Kc8 37. b4 Be3+ {Erro: a avaliação do motor vai de -5,4 para -0,2. Melhor era Nxf1 (captura a torre). [%cal Rc5e3,Gh2f1]} 38. Bxe3 {Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Kc2 daria vantagem de 5,3 ao adversário. [%cal Gg5e3]} Rxe3 39. Nf5 g6 {Erro: a avaliação do motor vai de -1,1 para +4,7. Melhor era Nxf1 (captura a torre). [%cal Rg7g6,Gh2f1]} 40. Nxe3 Rd1+ 41. Nxd1 Ng4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "c3",
+    "Nf3"
+   ],
+   "8": [
+    "g4",
+    "Be2",
+    "h4"
+   ],
+   "10": [
+    "h4",
+    "Be3"
+   ],
+   "12": [
+    "h4",
+    "Nce2"
+   ],
+   "14": [
+    "Bxg6",
+    "f4"
+   ],
+   "16": [
+    "Bxg6",
+    "c3"
+   ],
+   "18": [
+    "cxd3"
+   ],
+   "24": [
+    "Qa7",
+    "Qa4+",
+    "c3"
+   ],
+   "26": [
+    "Qf2"
+   ],
+   "28": [
+    "c3",
+    "Rf1"
+   ],
+   "30": [
+    "c3",
+    "a3"
+   ],
+   "32": [
+    "a3"
+   ],
+   "34": [
+    "Bd2",
+    "Bb2"
+   ],
+   "36": [
+    "Qd2"
+   ],
+   "38": [
+    "Ne2",
+    "c4"
+   ],
+   "40": [
+    "Ne2",
+    "Qd4",
+    "Nh5"
+   ],
+   "42": [
+    "Rd1",
+    "Rc1"
+   ],
+   "48": [
+    "Nh5",
+    "Rfb1"
+   ],
+   "52": [
+    "Rxb2",
+    "Qd4"
+   ],
+   "56": [
+    "Rf7",
+    "Rbd1"
+   ],
+   "58": [
+    "Kd1",
+    "Ne4",
+    "Kd3"
+   ],
+   "60": [
+    "Qd4"
+   ],
+   "66": [
+    "Kd3"
+   ],
+   "68": [
+    "Kc2",
+    "Nf5"
+   ],
+   "70": [
+    "Rf5",
+    "Rf7",
+    "Rd1"
+   ],
+   "72": [
+    "Rf5",
+    "Rf7",
+    "Rh1"
+   ],
+   "76": [
+    "Rf8+"
+   ],
+   "78": [
+    "Nxd6+"
+   ],
+   "80": [
+    "Rxd1",
+    "Kxd1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kosteniuk-karpov-2002-2",
+   "moveNo": 12,
+   "color": "w",
+   "q": "Qual lance Kosteniuk jogou aqui?",
+   "options": [
+    "O-O",
+    "Bd2",
+    "Qxd4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,6 ao adversário); a alternativa O-O daria vantagem de 3,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kosteniuk-karpov-2002-2",
+   "moveNo": 38,
+   "color": "w",
+   "q": "Qual lance Kosteniuk jogou aqui?",
+   "options": [
+    "Kc2",
+    "Bxe3",
+    "Kb2"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (igualdade); a alternativa Kc2 daria vantagem de 5,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kosteniuk-karpov-2002-2",
+   "moveNo": 33,
+   "color": "w",
+   "q": "Qual lance Kosteniuk jogou aqui?",
+   "options": [
+    "Ke2",
+    "Kf4",
+    "Ke4"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Kosteniuk jogou Ke2."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

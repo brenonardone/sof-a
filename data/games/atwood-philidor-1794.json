@@ -1,0 +1,191 @@
+{
+ "id": "atwood-philidor-1794",
+ "white": "George Atwood",
+ "black": "François-André Philidor",
+ "year": 1794,
+ "event": "London",
+ "site": "London",
+ "round": null,
+ "result": "0-1",
+ "why": "Vitória de François-André Philidor com as pretas em 40 lances.",
+ "context": "Partida do evento London, em London, 1794.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 30. Kd3, a avaliação foi de 0,0 para -1,8. Confira as ameaças antes de cada lance.",
+  "Em 18... Qxe5+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "romantica",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "B21",
+  "name": "Sicilian Defense: McDonnell Attack"
+ },
+ "masters": [
+  "philidor"
+ ],
+ "plies": 80,
+ "key": [
+  30,
+  35,
+  55,
+  58,
+  71
+ ],
+ "pgn": "1. e4 c5 2. f4 e6 3. Nf3 Nc6 4. c3 d5 5. e5 f5 6. d4 Nh6 7. a3 Nf7 8. Be3 Qb6 9. Qd2 Bd7 10. Qf2 c4 11. Bxc4 dxc4 12. d5 Qc7 13. dxc6 Bxc6 14. Bxa7 Bxf3 15. gxf3 g5 16. Be3 {Erro: a avaliação do motor vai de +0,1 para -1,6. Melhor era Bb6. [%cal Ra7e3,Ga7b6]} gxf4 17. Bxf4 Nxe5 18. Bxe5 Qxe5+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,9 para as pretas); a alternativa Rxa3 daria vantagem de 5,6 ao adversário. [%cal Gc7e5]} 19. Qe2 Qxe2+ 20. Kxe2 h5 21. Nd2 Rc8 22. Rhg1 Kf7 23. Rg2 Be7 24. Rag1 Bf6 25. Nf1 e5 26. Ne3 Ke6 27. Rd1 Rhg8 28. Rxg8 Rxg8 {Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa Rc5 daria vantagem de 5,5 ao adversário. [%cal Gc8g8]} 29. Nxc4 Rg2+ 30. Kd3 {Erro: a avaliação do motor vai de 0,0 para -1,8. Melhor era Kf1. [%cal Re2d3,Ge2f1]} Rxh2 31. Rd2 Rh3 32. Ke2 b5 33. Ne3 Rh2+ 34. Ke1 Rxd2 35. Kxd2 Bg5 36. Ke2 Bxe3 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 4,3 para as pretas); a alternativa h4 daria só vantagem de 1,2. [%cal Gg5e3]} 37. Kxe3 h4 38. Kf2 e4 39. Kg2 e3 40. Kh3 e2 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nh6",
+    "Be7"
+   ],
+   "9": [
+    "d4",
+    "Bd7",
+    "Nge7"
+   ],
+   "11": [
+    "c4",
+    "a6"
+   ],
+   "13": [
+    "c4",
+    "Bd7",
+    "a6"
+   ],
+   "15": [
+    "c4",
+    "b6"
+   ],
+   "17": [
+    "cxd4",
+    "c4"
+   ],
+   "19": [
+    "cxd4"
+   ],
+   "21": [
+    "Nh6"
+   ],
+   "23": [
+    "Qa5",
+    "Qa6",
+    "Ncxe5"
+   ],
+   "25": [
+    "Qxc6"
+   ],
+   "29": [
+    "b5",
+    "Be7",
+    "Qc6"
+   ],
+   "39": [
+    "Rg8",
+    "b5",
+    "Bc5"
+   ],
+   "41": [
+    "Ra4",
+    "Bc5"
+   ],
+   "43": [
+    "Bh6",
+    "Bd6"
+   ],
+   "45": [
+    "Bh6",
+    "h4",
+    "Ke7"
+   ],
+   "47": [
+    "Rh7",
+    "Rh6"
+   ],
+   "49": [
+    "Be5",
+    "h4",
+    "Rhd8"
+   ],
+   "51": [
+    "f4"
+   ],
+   "53": [
+    "f4",
+    "Rcg8"
+   ],
+   "57": [
+    "b5",
+    "Be7"
+   ],
+   "61": [
+    "Rxd2+",
+    "Rh1"
+   ],
+   "65": [
+    "Bg5"
+   ],
+   "67": [
+    "Bh4+"
+   ],
+   "75": [
+    "Kd5",
+    "Kd6"
+   ],
+   "77": [
+    "Kd5",
+    "Kd6"
+   ],
+   "79": [
+    "Ke5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "atwood-philidor-1794",
+   "moveNo": 18,
+   "color": "b",
+   "q": "Qual lance Philidor jogou aqui?",
+   "options": [
+    "Rxa3",
+    "Qc6",
+    "Qxe5+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,9 para as pretas); a alternativa Rxa3 daria vantagem de 5,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "atwood-philidor-1794",
+   "moveNo": 28,
+   "color": "b",
+   "q": "Qual lance Philidor jogou aqui?",
+   "options": [
+    "Rc5",
+    "Rxg8",
+    "Rc7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa Rc5 daria vantagem de 5,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "atwood-philidor-1794",
+   "moveNo": 36,
+   "color": "b",
+   "q": "Qual lance Philidor jogou aqui?",
+   "options": [
+    "h4",
+    "Bxe3",
+    "Bf4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 4,3 para as pretas); a alternativa h4 daria só vantagem de 1,2."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

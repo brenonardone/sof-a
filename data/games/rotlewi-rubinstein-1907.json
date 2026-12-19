@@ -25,7 +25,9 @@
   "line": "5.e3",
   "depth": 15
  },
- "masters": [],
+ "masters": [
+  "rubinstein"
+ ],
  "plies": 50,
  "key": [
   31,

@@ -1,6 +1,6 @@
 {
  "id": "reti-alekhine-1925",
- "white": "Richard Reti",
+ "white": "Richard Réti",
  "black": "Alexander Alekhine",
  "year": 1925,
  "event": "Baden-Baden",
@@ -22,7 +22,8 @@
   "name": "Hungarian Opening: Reversed Alekhine"
  },
  "masters": [
-  "alekhine"
+  "alekhine",
+  "reti"
  ],
  "plies": 84,
  "key": [

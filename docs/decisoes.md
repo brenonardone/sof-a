@@ -160,3 +160,30 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
   itens; a entrada fica na tela Mestres (cartões "Partidas comentadas" e "Finais essenciais").
 - O aviso "ResizeObserver loop" do navegador deixou de disparar o aviso de erro inesperado (é benigno); o
   tabuleiro agora redesenha no quadro seguinte.
+
+## Conteúdo — Fase 4 (mestres)
+
+- **32 mestres novos (62 no total)**: precursores (Philidor, La Bourdonnais, Staunton, Anderssen), clássicos
+  (Zukertort, Chigorin, Tarrasch, Pillsbury, Rubinstein, Marshall), hipermodernos (Réti, Nimzowitsch), Euwe, a
+  escola soviética (Keres, Bronstein, Korchnoi, Geller, Stein, Nezhmetdinov) e Larsen, a era atual (Ivanchuk,
+  Shirov, Topalov), campeãs mundiais (Chiburdanidze, Xie Jun, Ju Wenjun, Kosteniuk), a nova geração
+  (Praggnanandhaa, Erigaisi, Abdusattorov, Firouzja) e Giovanni Vescovi. Nova época na lista: "Precursores".
+- **Textos**: próprios, curtos e só com fatos amplamente conhecidos. Cada data, título e fato citado está no campo
+  `verify` e em `docs/fontes.md` (seção gerada a partir dos JSON). Quando não há registro claro das aberturas
+  preferidas, elas aparecem como "sugestões no estilo" (`openingsNote: "estilo"`), não como favoritas.
+- **Fotos**: nenhuma. Sem conferir a licença de cada imagem, todos continuam com o avatar de iniciais.
+- **Partidas**: cada mestre tem de 3 a 5 partidas comentadas, somando as da própria página e as da coleção
+  (`data/games`). Para quem tinha menos de 3, o gerador (`scripts/games-src/extract2.py`) escolheu vitórias em
+  ritmo clássico contra os adversários mais fortes (rating; sem rating, o adversário com mais partidas na base).
+  Essas partidas entram na coleção no grupo novo `mestres` ("Partidas dos mestres") ou no grupo já existente
+  (mulheres, brasileiros, nova geração). Os comentários são os automáticos do Stockfish, como nas outras.
+- **Exceções**: Luís Paulo Supi não tem vitória em ritmo clássico na base (só partidas online), por isso continua
+  sem partidas. Arjun Erigaisi ficou com 2 (a base vai até 2022) e Krikor Mekhitarian também (as outras vitórias dele na
+  base são online ou de desempate rápido). As partidas de Philidor são registros do
+  século XVIII (Londres, 1783–1794), sem confirmação do ritmo e das condições: estão em `docs/fontes.md`.
+- **Apelidos nos PGN**: o gerador liga a partida ao mestre pelo sobrenome; para os sobrenomes que aparecem dentro
+  de outros (Stein em Steinitz e Bronstein, Tal, Réti, Jun em Wenjun) a ligação usa o nome completo.
+- **Quiz "Descubra seu estilo"**: de 10 para 15 perguntas (centro fechado, troca de damas, partida preferida,
+  escolha de aberturas, combinação incerta). O resultado compara o perfil com os 62 mestres e sugere uma trilha
+  pelo estilo e nível: iniciante → "Iniciante 30 dias"; posicional ou prático → "Finais essenciais"; os demais →
+  "Repertório de 1.e4".

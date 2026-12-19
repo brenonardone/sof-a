@@ -25,7 +25,10 @@
   "line": "Trocas",
   "depth": 12
  },
- "masters": [],
+ "masters": [
+  "shirov",
+  "topalov"
+ ],
  "plies": 106,
  "key": [
   50,

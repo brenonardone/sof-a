@@ -1,0 +1,166 @@
+{
+ "id": "hou-yifan-ju-wenjun-2017-8",
+ "white": "Hou Yifan",
+ "black": "Ju Wenjun",
+ "year": 2017,
+ "event": "Gibraltar Masters 2017",
+ "site": "Caleta ENG",
+ "round": "8.15",
+ "result": "0-1",
+ "why": "Vitória de Ju Wenjun com as pretas em 36 lances.",
+ "context": "Partida do evento Gibraltar Masters 2017, rodada 8.15, em Caleta ENG, 2017.",
+ "lessons": [
+  "Em 20... Qxe7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "mulheres",
+ "opening": {
+  "eco": "C11",
+  "name": "French Defense: Steinitz Variation, Boleslavsky Variation",
+  "id": "francesa",
+  "family": "Defesa Francesa",
+  "line": "Steinitz (4.e5)",
+  "depth": 13
+ },
+ "masters": [
+  "hou-yifan",
+  "ju-wenjun"
+ ],
+ "plies": 72,
+ "key": [
+  31,
+  39,
+  57
+ ],
+ "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. f4 c5 6. Nf3 Nc6 7. Be3 Be7 8. Qd2 O-O 9. dxc5 Nxc5 10. O-O-O a6 11. Qf2 b6 12. Nd4 Qc7 13. g3 Bb7 14. Bg2 Na5 15. f5 Qxe5 16. Bf4 Qf6 {Lance forte. É o melhor segundo o motor (vantagem de 0,6 ao adversário); a alternativa Bg5 daria vantagem de 3,6 ao adversário. [%cal Ge5f6]} 17. h4 e5 18. Nxd5 Bxd5 19. Bg5 Qd6 20. Bxe7 Qxe7 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,4 para as pretas); a alternativa Qh6+ daria vantagem de 2,9 ao adversário. [%cal Gd6e7]} 21. Bxd5 exd4 22. Bxa8 Rxa8 23. Rhe1 Qc7 24. b4 Nc6 25. bxc5 bxc5 26. Qf4 Qb6 27. Qd6 h5 28. Re5 c4 29. Rde1 c3 {Lance forte. É o melhor segundo o motor (vantagem de 0,4 para as pretas); a alternativa d3 daria vantagem de 1,9 ao adversário. [%cal Gc4c3]} 30. Re8+ Rxe8 31. Rxe8+ Kh7 32. Qd5 d3 33. Qxd3 Nb4 34. Qe4 Qg1+ 35. Qe1 Qg2 36. Qe4 Qd2+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Ne4",
+    "Ng8"
+   ],
+   "9": [
+    "Be7",
+    "a6"
+   ],
+   "11": [
+    "Be7",
+    "a6"
+   ],
+   "13": [
+    "cxd4",
+    "Qb6",
+    "a6"
+   ],
+   "15": [
+    "a6",
+    "Rb8"
+   ],
+   "17": [
+    "Rb8",
+    "Qa5"
+   ],
+   "19": [
+    "Bd7",
+    "Qa5",
+    "Qc7"
+   ],
+   "21": [
+    "Nd7",
+    "Qa5"
+   ],
+   "23": [
+    "Bb7",
+    "Bd7"
+   ],
+   "25": [
+    "Nxd4",
+    "Bd7"
+   ],
+   "27": [
+    "Nxd4",
+    "Rac8",
+    "Rfc8"
+   ],
+   "29": [
+    "Nc4",
+    "Rac8"
+   ],
+   "37": [
+    "Bxg2",
+    "Qxg5+"
+   ],
+   "47": [
+    "Nc4",
+    "Rc8"
+   ],
+   "51": [
+    "Qd8",
+    "Qb7"
+   ],
+   "53": [
+    "Rb8",
+    "Rd8"
+   ],
+   "55": [
+    "Qb7",
+    "Rb8"
+   ],
+   "59": [
+    "Kh7"
+   ],
+   "63": [
+    "Qb2+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "hou-yifan-ju-wenjun-2017-8",
+   "moveNo": 16,
+   "color": "b",
+   "q": "Qual lance Wenjun jogou aqui?",
+   "options": [
+    "Bg5",
+    "Qf6",
+    "Qxd4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,6 ao adversário); a alternativa Bg5 daria vantagem de 3,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "hou-yifan-ju-wenjun-2017-8",
+   "moveNo": 20,
+   "color": "b",
+   "q": "Qual lance Wenjun jogou aqui?",
+   "options": [
+    "Qxe7",
+    "Qh6+",
+    "Qc7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,4 para as pretas); a alternativa Qh6+ daria vantagem de 2,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "hou-yifan-ju-wenjun-2017-8",
+   "moveNo": 29,
+   "color": "b",
+   "q": "Qual lance Wenjun jogou aqui?",
+   "options": [
+    "d3",
+    "Kh7",
+    "c3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,4 para as pretas); a alternativa d3 daria vantagem de 1,9 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

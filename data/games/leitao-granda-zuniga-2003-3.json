@@ -1,0 +1,184 @@
+{
+ "id": "leitao-granda-zuniga-2003-3",
+ "white": "Rafael Leitão",
+ "black": "J. Granda Zuniga",
+ "year": 2003,
+ "event": "zt 2.4",
+ "site": "Sao Paulo BRA",
+ "round": "3",
+ "result": "1-0",
+ "why": "Vitória de Rafael Leitão com as brancas em 40 lances.",
+ "context": "Partida do evento zt 2.4, rodada 3, em Sao Paulo BRA, 2003.",
+ "lessons": [
+  "Em 37. Kxf1, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "intermediario",
+ "group": "brasileiros",
+ "opening": {
+  "eco": "C16",
+  "name": "French Defense: Winawer Variation, Advance Variation",
+  "id": "francesa",
+  "family": "Defesa Francesa",
+  "line": "Winawer",
+  "depth": 7
+ },
+ "masters": [
+  "rafael-leitao"
+ ],
+ "plies": 79,
+ "key": [
+  10,
+  72,
+  78
+ ],
+ "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 Ne7 5. a3 Bxc3+ 6. bxc3 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Ke2 daria vantagem de 4,3 ao adversário. [%cal Gb2c3]} b6 7. Qg4 Ng6 8. h4 h5 9. Qg3 Ba6 10. Bxa6 Nxa6 11. Ne2 Qd7 12. Nf4 Nxf4 13. Bxf4 Rg8 14. Qg5 Qa4 15. Qxh5 Qxc2 16. O-O Qxc3 17. Be3 Qc6 18. Rac1 Qd7 19. Bg5 Qa4 20. Rfd1 c5 21. Rd3 Rc8 22. Rf3 Rf8 23. Qh7 Qxd4 24. Qxg7 Nc7 25. h5 Kd7 26. h6 Kc6 27. h7 Qb2 28. Rh3 Rh8 29. Rf1 c4 30. Bf6 c3 31. Qg5 d4 32. Bxh8 Rxh8 33. Qf6 c2 34. Qxh8 c1=Q 35. Qf6 Nd5 36. h8=Q Qxf1+ 37. Kxf1 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 3,9 para as brancas); a alternativa Kh2 daria vantagem de 5,3 ao adversário. [%cal Gg1f1]} Qb1+ 38. Ke2 d3+ 39. Rxd3 Qc2+ 40. Ke1 {Lance forte. É o melhor segundo o motor (vantagem de 5,6 para as brancas); a alternativa Kf3 daria igualdade. [%cal Ge2e1]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "a3",
+    "exd5"
+   ],
+   "8": [
+    "Bd2",
+    "Nf3"
+   ],
+   "12": [
+    "a4",
+    "Nh3"
+   ],
+   "14": [
+    "a4",
+    "Qg3"
+   ],
+   "16": [
+    "Qf3",
+    "Qd1"
+   ],
+   "18": [
+    "Ne2",
+    "Bg5"
+   ],
+   "20": [
+    "Bg5",
+    "a4"
+   ],
+   "22": [
+    "O-O",
+    "a4",
+    "Bg5"
+   ],
+   "26": [
+    "a4",
+    "Qf3"
+   ],
+   "28": [
+    "O-O",
+    "Rh3"
+   ],
+   "30": [
+    "Rh3",
+    "Qf3"
+   ],
+   "32": [
+    "Rfd1",
+    "Rad1"
+   ],
+   "34": [
+    "Bg5",
+    "a4"
+   ],
+   "36": [
+    "Qe2"
+   ],
+   "38": [
+    "Rcd1"
+   ],
+   "40": [
+    "f4"
+   ],
+   "42": [
+    "Qh7",
+    "g3"
+   ],
+   "44": [
+    "Be3"
+   ],
+   "52": [
+    "Rxf7",
+    "Rf4"
+   ],
+   "54": [
+    "Rxf7",
+    "a4",
+    "g3"
+   ],
+   "56": [
+    "Re1"
+   ],
+   "58": [
+    "Rf3",
+    "Qxf7"
+   ],
+   "60": [
+    "Qh6"
+   ],
+   "68": [
+    "Qg7",
+    "Qg8"
+   ],
+   "70": [
+    "Qxf7",
+    "Qh6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "leitao-granda-zuniga-2003-3",
+   "moveNo": 6,
+   "color": "w",
+   "q": "Qual lance Leitão jogou aqui?",
+   "options": [
+    "Ke2",
+    "Bd2",
+    "bxc3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Ke2 daria vantagem de 4,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "leitao-granda-zuniga-2003-3",
+   "moveNo": 40,
+   "color": "w",
+   "q": "Qual lance Leitão jogou aqui?",
+   "options": [
+    "Kf3",
+    "Ke1",
+    "Rd2"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 5,6 para as brancas); a alternativa Kf3 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "leitao-granda-zuniga-2003-3",
+   "moveNo": 39,
+   "color": "w",
+   "q": "Qual lance Leitão jogou aqui?",
+   "options": [
+    "Rxd3",
+    "Kf3",
+    "Kd2"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Leitão jogou Rxd3."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

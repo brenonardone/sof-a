@@ -1,0 +1,203 @@
+{
+ "id": "short-xie-jun-2002-1",
+ "white": "Nigel D Short",
+ "black": "Xie Jun",
+ "year": 2002,
+ "event": "Queens v Kings",
+ "site": "Jinan CHN",
+ "round": "1",
+ "result": "0-1",
+ "why": "Vitória de Xie Jun com as pretas em 43 lances.",
+ "context": "Partida do evento Queens v Kings, rodada 1, em Jinan CHN, 2002.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 12. Qd3, a avaliação foi de -0,6 para -2,5. Confira as ameaças antes de cada lance.",
+  "Em 12... a6, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "mulheres",
+ "opening": {
+  "eco": "C58",
+  "name": "Italian Game: Two Knights Defense, Polerio Defense, Bishop Check Line",
+  "id": "dois-cavalos",
+  "family": "Defesa dos Dois Cavalos",
+  "line": "4.Ng5 d5 5.exd5 Na5 (principal)",
+  "depth": 11
+ },
+ "masters": [
+  "xie-jun"
+ ],
+ "plies": 86,
+ "key": [
+  7,
+  20,
+  22,
+  23,
+  53
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 {Lance forte. É o melhor segundo o motor (igualdade); a alternativa Bc5 daria vantagem de 1,1 ao adversário. [%cal Gd7d5]} 5. exd5 Na5 6. Bb5+ Bd7 7. Qe2 Be7 8. Nc3 O-O 9. O-O Bg4 10. Qxe5 Bd6 11. Qd4 {Erro: a avaliação do motor vai de +0,4 para -1,2. Melhor era Qe1. [%cal Re5d4,Ge5e1]} c5 12. Qd3 {Erro: a avaliação do motor vai de -0,6 para -2,5. Melhor era Qa4. [%cal Rd4d3,Gd4a4]} a6 {Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as pretas); a alternativa h6 daria igualdade. [%cal Ga7a6]} 13. h3 Bc8 14. Ba4 b5 15. Nxb5 axb5 16. Bxb5 c4 17. Qd4 Bb7 18. d3 Bxd5 19. Be3 Qc7 20. Rad1 Bh2+ 21. Kh1 Be5 22. Qc5 Qb7 23. f3 Rfc8 24. Qb6 Qxb6 25. Bxb6 Rcb8 26. Bxa5 Rxb5 27. Bc3 Bxc3 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 4,0 para as pretas); a alternativa Bc7 daria só vantagem de 2,5. [%cal Ge5c3]} 28. bxc3 h6 29. Ne4 Bxe4 30. dxe4 Rxa2 31. Rd4 Rxc2 32. Rxc4 Rbb2 33. Rg1 Nh5 34. e5 Ng3+ 35. Kh2 Ne2 36. Re1 g5 37. Rg4 Kg7 38. h4 Kg6 39. hxg5 hxg5 40. Ra1 Nf4 41. Ra6+ Kh5 42. Rf6 Nxg2 43. Kg3 Ne3 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "9": [
+    "b5",
+    "Nd4"
+   ],
+   "11": [
+    "c6"
+   ],
+   "13": [
+    "Bd6",
+    "a6"
+   ],
+   "15": [
+    "Bxb5",
+    "c6"
+   ],
+   "17": [
+    "Bxb5",
+    "Bc8"
+   ],
+   "19": [
+    "a6",
+    "c6"
+   ],
+   "21": [
+    "a6"
+   ],
+   "25": [
+    "Bh5"
+   ],
+   "29": [
+    "c4"
+   ],
+   "31": [
+    "h6",
+    "Bf4"
+   ],
+   "33": [
+    "h6",
+    "Nxd5"
+   ],
+   "37": [
+    "Bb8",
+    "Nc6"
+   ],
+   "39": [
+    "Rfb8"
+   ],
+   "43": [
+    "Qxc5"
+   ],
+   "45": [
+    "Rac8"
+   ],
+   "47": [
+    "cxd3",
+    "Bxb2"
+   ],
+   "49": [
+    "cxd3",
+    "Rab8"
+   ],
+   "55": [
+    "Rb2",
+    "Rba5"
+   ],
+   "57": [
+    "Rxa2",
+    "Rb2",
+    "Rba5"
+   ],
+   "59": [
+    "g5",
+    "g6"
+   ],
+   "61": [
+    "Nh5"
+   ],
+   "63": [
+    "Nh5",
+    "Kh7"
+   ],
+   "65": [
+    "Rb8",
+    "g6"
+   ],
+   "67": [
+    "Re2",
+    "g5",
+    "Ra2"
+   ],
+   "69": [
+    "Nf5",
+    "Nf1+",
+    "Nh5"
+   ],
+   "71": [
+    "Nxc3",
+    "Kh7"
+   ],
+   "73": [
+    "Nf4",
+    "Kh7"
+   ],
+   "75": [
+    "Nf4"
+   ],
+   "83": [
+    "Rxg2+"
+   ],
+   "85": [
+    "Nf4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "short-xie-jun-2002-1",
+   "moveNo": 12,
+   "color": "b",
+   "q": "Qual lance Jun jogou aqui?",
+   "options": [
+    "h6",
+    "Rc8",
+    "a6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,5 para as pretas); a alternativa h6 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "short-xie-jun-2002-1",
+   "moveNo": 27,
+   "color": "b",
+   "q": "Qual lance Jun jogou aqui?",
+   "options": [
+    "Bc7",
+    "Bxc3",
+    "Bg3"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 4,0 para as pretas); a alternativa Bc7 daria só vantagem de 2,5."
+  },
+  {
+   "type": "position",
+   "game": "short-xie-jun-2002-1",
+   "moveNo": 31,
+   "color": "b",
+   "q": "Qual lance Jun jogou aqui?",
+   "options": [
+    "Nh5",
+    "Rxc2",
+    "g5"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Jun jogou Rxc2."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

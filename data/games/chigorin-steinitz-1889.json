@@ -25,6 +25,7 @@
   "depth": 10
  },
  "masters": [
+  "chigorin",
   "steinitz"
  ],
  "plies": 115,

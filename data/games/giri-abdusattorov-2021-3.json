@@ -21,7 +21,9 @@
   "eco": "C09",
   "name": "French Defense: Tarrasch Variation, Open System, Main Line"
  },
- "masters": [],
+ "masters": [
+  "abdusattorov"
+ ],
  "plies": 82,
  "key": [
   27,

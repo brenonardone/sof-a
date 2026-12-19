@@ -25,7 +25,9 @@
   "line": "Rubinstein (4.e3)",
   "depth": 6
  },
- "masters": [],
+ "masters": [
+  "erigaisi"
+ ],
  "plies": 97,
  "key": [
   40,

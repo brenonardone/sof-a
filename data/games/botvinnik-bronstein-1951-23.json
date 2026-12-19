@@ -1,7 +1,7 @@
 {
  "id": "botvinnik-bronstein-1951-23",
  "white": "Mikhail Botvinnik",
- "black": "David I. Bronstein",
+ "black": "David Bronstein",
  "year": 1951,
  "event": "World Championship 19th",
  "site": "Moscow",
@@ -22,7 +22,8 @@
   "name": "King's Indian Defense: Fianchetto Variation, Immediate Fianchetto"
  },
  "masters": [
-  "botvinnik"
+  "botvinnik",
+  "bronstein"
  ],
  "plies": 113,
  "key": [

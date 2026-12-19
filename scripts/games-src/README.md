@@ -15,6 +15,9 @@ python3 index.py ChessData/PgnMentor
 PGNMENTOR=ChessData/PgnMentor python3 extract.py        # → raw1.json
 # 4. Análise com o Stockfish (profundidade 13, 3 linhas) em 4 processos (~25 min)
 for i in 0 1 2 3; do python3 analyze.py $i 4 & done; wait   # → an.0.json … an.3.json
+# 4b. Fase 4: completa cada mestre com vitórias clássicas até ter 3 partidas, e analisa só as novas
+PGNMENTOR=ChessData/PgnMentor python3 extract2.py /caminho/do/repositorio/data/games/index.json
+for i in 0 1 2 3; do python3 analyze_new.py $i 4 & done; wait   # → an.p40.json … an.p43.json
 # 5. Geração dos JSON do app
 ECO_TSV=eco python3 build.py /caminho/do/repositorio
 ```

@@ -24,7 +24,10 @@
   "line": "Ortodoxa (Tartakower)",
   "depth": 8
  },
- "masters": [],
+ "masters": [
+  "pillsbury",
+  "tarrasch"
+ ],
  "plies": 103,
  "key": [
   79,

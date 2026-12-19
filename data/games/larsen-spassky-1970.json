@@ -22,6 +22,7 @@
   "name": "Nimzo-Larsen Attack: Modern Variation"
  },
  "masters": [
+  "larsen",
   "spassky"
  ],
  "plies": 34,

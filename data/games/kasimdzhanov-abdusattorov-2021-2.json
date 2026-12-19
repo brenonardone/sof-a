@@ -1,0 +1,184 @@
+{
+ "id": "kasimdzhanov-abdusattorov-2021-2",
+ "white": "R. Kasimdzhanov",
+ "black": "Nodirbek Abdusattorov",
+ "year": 2021,
+ "event": "Zakovat-Gambit A Final",
+ "site": "chess.com INT",
+ "round": "2.5",
+ "result": "0-1",
+ "why": "Vitória de Nodirbek Abdusattorov com as pretas em 35 lances.",
+ "context": "Partida do evento Zakovat-Gambit A Final, rodada 2.5, em chess.com INT, 2021.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 34. c7, a avaliação foi de -0,1 para -7,0. Confira as ameaças antes de cada lance.",
+  "Em 18... bxc3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "jovens",
+ "opening": {
+  "eco": "A37",
+  "name": "English Opening: Symmetrical Variation, Three Knights, Fianchetto Variation"
+ },
+ "masters": [
+  "abdusattorov"
+ ],
+ "plies": 70,
+ "key": [
+  35,
+  41,
+  61,
+  66
+ ],
+ "pgn": "1. Nf3 c5 2. g3 Nc6 3. Bg2 g6 4. O-O Bg7 5. c4 d6 6. Nc3 Rb8 7. d3 a6 8. Rb1 Nf6 9. Qd2 O-O 10. b3 b5 11. Bb2 b4 12. Nd5 Nxd5 13. Bxg7 Kxg7 14. cxd5 Na7 15. d4 Nb5 16. dxc5 dxc5 17. Rbc1 Nc3 18. Rxc3 bxc3 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 0,7 ao adversário); a alternativa Rb5 daria vantagem de 5,8 ao adversário. [%cal Gb4c3]} 19. Qxc3+ Kg8 20. Ne5 Bb7 21. Nc6 Bxc6 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,8 ao adversário); a alternativa Qd6 daria vantagem de 2,8 ao adversário. [%cal Gb7c6]} 22. dxc6 Rb5 23. Bf3 Qd4 24. Qc2 c4 25. bxc4 Rc5 26. Rd1 Qxc4 27. Qd2 e5 28. Qd6 Qc2 29. Rd2 Qb1+ 30. Kg2 Rc1 31. Qxe5 Rg1+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (igualdade); a alternativa Qb4 daria vantagem de 1,2 ao adversário. [%cal Gc1g1]} 32. Kh3 Qf1+ 33. Kh4 Qxf2 34. c7 {Erro: a avaliação do motor vai de -0,1 para -7,0. Melhor era Kh3. [%cal Rc6c7,Gh4h3]} Qxh2+ 35. Kg4 f5+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "e5",
+    "d5"
+   ],
+   "9": [
+    "e6",
+    "Rb8"
+   ],
+   "11": [
+    "Bg4",
+    "Be6",
+    "h6"
+   ],
+   "13": [
+    "Bd7",
+    "Nh6"
+   ],
+   "15": [
+    "b5",
+    "Bd7"
+   ],
+   "17": [
+    "b5",
+    "Bd7"
+   ],
+   "19": [
+    "Bd7",
+    "e6"
+   ],
+   "21": [
+    "Qa5",
+    "Bd7"
+   ],
+   "23": [
+    "e5",
+    "Re8"
+   ],
+   "25": [
+    "Ne3"
+   ],
+   "27": [
+    "Ne5",
+    "Nd4"
+   ],
+   "29": [
+    "Qc7",
+    "Bb7"
+   ],
+   "31": [
+    "Nc3"
+   ],
+   "33": [
+    "Qd6",
+    "Qc7"
+   ],
+   "37": [
+    "f6"
+   ],
+   "39": [
+    "Qd6",
+    "Bd7"
+   ],
+   "43": [
+    "Qd6",
+    "Qd4",
+    "e6"
+   ],
+   "45": [
+    "Qd6",
+    "e6"
+   ],
+   "47": [
+    "Qb4"
+   ],
+   "49": [
+    "Rb2",
+    "Rb4"
+   ],
+   "51": [
+    "Rxc4"
+   ],
+   "53": [
+    "Rc8",
+    "Qc2",
+    "h5"
+   ],
+   "55": [
+    "Re8",
+    "a5",
+    "Kg7"
+   ],
+   "57": [
+    "Qc1+",
+    "Qc3"
+   ],
+   "65": [
+    "Qc1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kasimdzhanov-abdusattorov-2021-2",
+   "moveNo": 18,
+   "color": "b",
+   "q": "Qual lance Abdusattorov jogou aqui?",
+   "options": [
+    "Rb5",
+    "Qb6",
+    "bxc3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 0,7 ao adversário); a alternativa Rb5 daria vantagem de 5,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasimdzhanov-abdusattorov-2021-2",
+   "moveNo": 21,
+   "color": "b",
+   "q": "Qual lance Abdusattorov jogou aqui?",
+   "options": [
+    "Qd6",
+    "Bxc6",
+    "Qc7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,8 ao adversário); a alternativa Qd6 daria vantagem de 2,8 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasimdzhanov-abdusattorov-2021-2",
+   "moveNo": 31,
+   "color": "b",
+   "q": "Qual lance Abdusattorov jogou aqui?",
+   "options": [
+    "Rg1+",
+    "Qb4",
+    "h5"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (igualdade); a alternativa Qb4 daria vantagem de 1,2 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "chiburdanidze",
+ "name": "Maia Chiburdanidze",
+ "born": 1961,
+ "died": null,
+ "country": "Geórgia",
+ "era": "mulheres",
+ "title": "Campeã mundial feminina: 1978–1991.",
+ "summary": [
+  "Conquistou o título aos 17 anos, vencendo Nona Gaprindashvili.",
+  "Manteve o título por 13 anos.",
+  "Liderou a Geórgia e a União Soviética em várias Olimpíadas."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Técnica",
+  "Solidez",
+  "Ataque"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Vença as posições simples",
+  "text": "Uma vantagem pequena, bem conduzida, vira vitória. Muitas partidas se decidem na técnica, não nas combinações."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Quem Chiburdanidze venceu para ser campeã em 1978?",
+   "options": [
+    "Nona Gaprindashvili",
+    "Xie Jun",
+    "Judit Polgár"
+   ],
+   "answer": 0,
+   "explain": "Ela tinha 17 anos."
+  },
+  {
+   "type": "text",
+   "q": "Por quanto tempo Chiburdanidze foi campeã mundial?",
+   "options": [
+    "13 anos (1978–1991)",
+    "Um ano",
+    "30 anos"
+   ],
+   "answer": 0,
+   "explain": "Perdeu o título para Xie Jun."
+  },
+  {
+   "type": "text",
+   "q": "De que país é Chiburdanidze?",
+   "options": [
+    "Geórgia",
+    "Armênia",
+    "Ucrânia"
+   ],
+   "answer": 0,
+   "explain": "A mesma terra de Gaprindashvili."
+  }
+ ],
+ "themes": [
+  "fork",
+  "rookEndgame",
+  "pin"
+ ],
+ "verify": [
+  "Ano de nascimento (1961)",
+  "Título 1978–1991"
+ ],
+ "games": [],
+ "famous": []
+}

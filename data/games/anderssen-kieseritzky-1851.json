@@ -21,7 +21,9 @@
   "eco": "C33",
   "name": "King's Gambit Accepted: Bishop's Gambit, Bryan Countergambit"
  },
- "masters": [],
+ "masters": [
+  "anderssen"
+ ],
  "plies": 45,
  "key": [
   24,

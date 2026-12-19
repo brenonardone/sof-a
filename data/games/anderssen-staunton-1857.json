@@ -1,0 +1,242 @@
+{
+ "id": "anderssen-staunton-1857",
+ "white": "Adolf Anderssen",
+ "black": "Howard Staunton",
+ "year": 1857,
+ "event": "London",
+ "site": "London",
+ "round": null,
+ "result": "0-1",
+ "why": "Vitória de Howard Staunton com as pretas em 53 lances.",
+ "context": "Partida do evento London, em London, 1857.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 26. Bg5, a avaliação foi de +1,3 para -1,7. Confira as ameaças antes de cada lance.",
+  "Em 27... Rxf3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "romantica",
+ "level": "avancado",
+ "group": "mestres",
+ "opening": {
+  "eco": "C00",
+  "name": "French Defense: Normal Variation"
+ },
+ "masters": [
+  "anderssen",
+  "staunton"
+ ],
+ "plies": 106,
+ "key": [
+  50,
+  53,
+  70,
+  75,
+  99
+ ],
+ "pgn": "1. e4 e6 2. d4 g6 3. Be3 Bg7 4. Nd2 Ne7 5. Bd3 b6 6. Ne2 Bb7 7. O-O d6 8. c3 Nd7 9. Qb3 O-O 10. f4 d5 11. e5 Rb8 12. Rac1 c5 13. Qa3 c4 14. Bc2 a6 15. g4 b5 16. Ng3 Re8 17. b4 cxb3 18. axb3 Rc8 19. Bd3 Qb6 20. Qb2 f6 21. Rce1 Qc6 22. Nb1 fxe5 23. fxe5 Bxe5 24. dxe5 Nxe5 25. Bc2 Rf8 26. Bg5 {Erro: a avaliação do motor vai de +1,3 para -1,7. Melhor era Bd4. [%cal Re3g5,Ge3d4]} Nf3+ 27. Rxf3 Rxf3 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,6 para as pretas); a alternativa h5 daria vantagem de 4,6 ao adversário. [%cal Gf8f3]} 28. Bd1 Qc5+ 29. Kg2 Rf7 30. Kh3 Qd6 31. Qe2 Rc6 32. Qe3 Bc8 33. Kg2 Rc7 34. b4 Nc6 35. Qd2 Rcd7 36. Bb3 {Erro: a avaliação do motor vai de +0,5 para -1,1. Melhor era Qe3. [%cal Rd1b3,Gd2e3]} Ne5 37. Bf4 Rxf4 38. Qxf4 Nd3 {Lance forte — ataque duplo. É o melhor segundo o motor (vantagem de 1,2 para as pretas); a alternativa Nc6 daria vantagem de 2,2 ao adversário. [%cal Ge5d3]} 39. Qe3 Nxe1+ 40. Qxe1 Rc7 41. Qe3 Kg7 42. Nd2 e5 43. Qg5 Qe7 44. Nh5+ Kh8 45. Nf6 Bb7 46. Kg1 Rxc3 47. h4 Kg7 48. Nh5+ Kf7 49. Qh6 Ke8 50. Ng7+ Kd7 {Lance forte. É o melhor segundo o motor (vantagem de 4,5 para as pretas); a alternativa Kd8 daria só vantagem de 2,2. [%cal Ge8d7]} 51. Qxh7 Rg3+ 52. Kf2 Rxg4 53. Ke2 Rg2+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "d6",
+    "Nc6",
+    "Nf6"
+   ],
+   "9": [
+    "d5",
+    "d6"
+   ],
+   "11": [
+    "d6",
+    "Ba6"
+   ],
+   "13": [
+    "O-O",
+    "f5"
+   ],
+   "15": [
+    "O-O",
+    "c5"
+   ],
+   "17": [
+    "c5",
+    "a5"
+   ],
+   "19": [
+    "c5",
+    "a5",
+    "Nf6"
+   ],
+   "21": [
+    "c5",
+    "Qc8",
+    "a5"
+   ],
+   "23": [
+    "Nf5",
+    "f6"
+   ],
+   "25": [
+    "a5",
+    "f6"
+   ],
+   "27": [
+    "b5",
+    "a5",
+    "Bc6"
+   ],
+   "29": [
+    "Nc6",
+    "a5"
+   ],
+   "31": [
+    "Nc6",
+    "a5"
+   ],
+   "33": [
+    "f5",
+    "a5"
+   ],
+   "35": [
+    "Nc6",
+    "a5",
+    "Bf8"
+   ],
+   "37": [
+    "Bf8",
+    "f5",
+    "Nc6"
+   ],
+   "39": [
+    "a5",
+    "f5"
+   ],
+   "41": [
+    "Rf8",
+    "Qc7"
+   ],
+   "45": [
+    "b4",
+    "Rf8"
+   ],
+   "49": [
+    "Nxg4",
+    "Qd6"
+   ],
+   "51": [
+    "Nxg4",
+    "Qb6+"
+   ],
+   "57": [
+    "Rd3",
+    "Rff8"
+   ],
+   "59": [
+    "d4",
+    "Rf2",
+    "e5"
+   ],
+   "61": [
+    "d4",
+    "h6",
+    "b4"
+   ],
+   "63": [
+    "b4",
+    "a5",
+    "d4"
+   ],
+   "65": [
+    "b4",
+    "Bb7",
+    "e5"
+   ],
+   "67": [
+    "Bb7",
+    "d4"
+   ],
+   "69": [
+    "Qd7",
+    "Qf8"
+   ],
+   "71": [
+    "Bb7"
+   ],
+   "79": [
+    "Bb7",
+    "Rf7"
+   ],
+   "81": [
+    "Rf7",
+    "Bb7"
+   ],
+   "83": [
+    "Rf7"
+   ],
+   "85": [
+    "Rxc3",
+    "Kf8",
+    "Rc6"
+   ],
+   "87": [
+    "Kf8"
+   ],
+   "91": [
+    "Kg7"
+   ],
+   "95": [
+    "Kf8"
+   ],
+   "101": [
+    "Qf7",
+    "Qxb4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "anderssen-staunton-1857",
+   "moveNo": 27,
+   "color": "b",
+   "q": "Qual lance Staunton jogou aqui?",
+   "options": [
+    "h5",
+    "Rxf3",
+    "b4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 1,6 para as pretas); a alternativa h5 daria vantagem de 4,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "anderssen-staunton-1857",
+   "moveNo": 38,
+   "color": "b",
+   "q": "Qual lance Staunton jogou aqui?",
+   "options": [
+    "Nd3",
+    "Nc6",
+    "Nf7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — ataque duplo. É o melhor segundo o motor (vantagem de 1,2 para as pretas); a alternativa Nc6 daria vantagem de 2,2 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "anderssen-staunton-1857",
+   "moveNo": 50,
+   "color": "b",
+   "q": "Qual lance Staunton jogou aqui?",
+   "options": [
+    "Kd8",
+    "Kd7",
+    "Kf7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,5 para as pretas); a alternativa Kd8 daria só vantagem de 2,2."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

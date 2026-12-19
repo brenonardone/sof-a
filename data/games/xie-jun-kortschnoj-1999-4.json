@@ -1,0 +1,220 @@
+{
+ "id": "xie-jun-kortschnoj-1999-4",
+ "white": "Xie Jun",
+ "black": "Viktor Korchnoi",
+ "year": 1999,
+ "event": "Flamenco Veterans-Women",
+ "site": "Marbella",
+ "round": "4",
+ "result": "1-0",
+ "why": "Vitória de Xie Jun com as brancas em 45 lances.",
+ "context": "Partida do evento Flamenco Veterans-Women, rodada 4, em Marbella, 1999.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 33... a6, a avaliação foi de +0,5 para +2,2. Confira as ameaças antes de cada lance.",
+  "Em 37. Qxe5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "mulheres",
+ "opening": {
+  "eco": "C08",
+  "name": "French Defense: Tarrasch Variation, Open System"
+ },
+ "masters": [
+  "korchnoi",
+  "xie-jun"
+ ],
+ "plies": 89,
+ "key": [
+  65,
+  72,
+  74,
+  76
+ ],
+ "pgn": "1. e4 e6 2. d4 d5 3. Nd2 c5 4. exd5 exd5 5. Bb5+ Bd7 6. Bxd7+ Qxd7 7. Qe2+ Be7 8. dxc5 Nf6 9. Ngf3 O-O 10. Nb3 Re8 11. O-O Na6 12. c6 Qxc6 13. Nfd4 Qc7 14. Qf3 Bd6 15. h3 Bh2+ 16. Kh1 Be5 17. c3 Nc5 18. Nxc5 Qxc5 19. Be3 Qb6 20. Nb3 Qb5 21. Qd1 Ne4 22. a4 Qd7 23. Nc5 Qc6 24. Nd3 Bc7 25. Kg1 Rad8 26. Qb3 g5 27. Rfe1 Qd6 28. f4 Ng3 29. Bc5 Qg6 30. Qxb7 Qxd3 31. Qxc7 Ne2+ 32. Rxe2 Qxe2 33. fxg5 a6 {Erro: a avaliação do motor vai de +0,5 para +2,2. Melhor era Qc4. [%cal Ra7a6,Ge2c4]} 34. Rf1 Qe6 35. Rf6 Qe1+ 36. Kh2 Qe5+ 37. Qxe5 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa g3 daria vantagem de 5,7 ao adversário. [%cal Gc7e5]} Rxe5 38. Rxa6 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa g6 daria só vantagem de 1,9. [%cal Gf6a6]} Rc8 39. b4 {Lance forte. É o melhor segundo o motor (vantagem de 3,9 para as brancas); a alternativa Bd4 daria só vantagem de 2,6. [%cal Gb2b4]} Rxg5 40. a5 f5 41. Re6 f4 42. a6 Kf7 43. Re7+ Kf6 44. a7 d4 45. Rc7 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Ngf3",
+    "dxc5"
+   ],
+   "8": [
+    "Ngf3",
+    "dxc5"
+   ],
+   "10": [
+    "Qe2+",
+    "a4"
+   ],
+   "12": [
+    "Ne2",
+    "Ndf3",
+    "Ngf3"
+   ],
+   "14": [
+    "Ngf3",
+    "h3"
+   ],
+   "16": [
+    "Nb3",
+    "Qf3"
+   ],
+   "18": [
+    "O-O",
+    "a4"
+   ],
+   "20": [
+    "Be3"
+   ],
+   "22": [
+    "Be3",
+    "Re1"
+   ],
+   "24": [
+    "Be3",
+    "h3",
+    "Qd1"
+   ],
+   "26": [
+    "h3",
+    "Be3"
+   ],
+   "28": [
+    "g3",
+    "Qh3"
+   ],
+   "32": [
+    "Be3",
+    "Qd1"
+   ],
+   "34": [
+    "Be3",
+    "Rd1"
+   ],
+   "36": [
+    "Nf5",
+    "Bg5"
+   ],
+   "38": [
+    "Rab1",
+    "Rfb1"
+   ],
+   "40": [
+    "Rfb1",
+    "Rab1"
+   ],
+   "42": [
+    "Re1",
+    "Kg1"
+   ],
+   "44": [
+    "Re1",
+    "Nd4"
+   ],
+   "46": [
+    "Nxe4",
+    "Nb3"
+   ],
+   "48": [
+    "a5",
+    "Bf4"
+   ],
+   "50": [
+    "a5",
+    "Re1",
+    "Qg4"
+   ],
+   "52": [
+    "Rae1",
+    "a5"
+   ],
+   "54": [
+    "g3"
+   ],
+   "56": [
+    "a5"
+   ],
+   "58": [
+    "Rxe8+"
+   ],
+   "62": [
+    "Kh1"
+   ],
+   "64": [
+    "Rf1"
+   ],
+   "66": [
+    "Bd4"
+   ],
+   "70": [
+    "Rf1"
+   ],
+   "80": [
+    "Rf6"
+   ],
+   "82": [
+    "Rf6",
+    "Bd4"
+   ],
+   "84": [
+    "Re2",
+    "Re1"
+   ],
+   "86": [
+    "Re2",
+    "Re1"
+   ],
+   "88": [
+    "Rb7"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "xie-jun-kortschnoj-1999-4",
+   "moveNo": 37,
+   "color": "w",
+   "q": "Qual lance Jun jogou aqui?",
+   "options": [
+    "g3",
+    "Kg1",
+    "Qxe5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa g3 daria vantagem de 5,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "xie-jun-kortschnoj-1999-4",
+   "moveNo": 38,
+   "color": "w",
+   "q": "Qual lance Jun jogou aqui?",
+   "options": [
+    "g6",
+    "b4",
+    "Rxa6"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 3,3 para as brancas); a alternativa g6 daria só vantagem de 1,9."
+  },
+  {
+   "type": "position",
+   "game": "xie-jun-kortschnoj-1999-4",
+   "moveNo": 39,
+   "color": "w",
+   "q": "Qual lance Jun jogou aqui?",
+   "options": [
+    "Bd4",
+    "b4",
+    "Bb6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,9 para as brancas); a alternativa Bd4 daria só vantagem de 2,6."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

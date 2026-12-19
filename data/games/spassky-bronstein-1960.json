@@ -1,7 +1,7 @@
 {
  "id": "spassky-bronstein-1960",
  "white": "Boris Spassky",
- "black": "David I. Bronstein",
+ "black": "David Bronstein",
  "year": 1960,
  "event": "URS-ch27",
  "site": "Leningrad",
@@ -26,6 +26,7 @@
   "depth": 7
  },
  "masters": [
+  "bronstein",
   "spassky"
  ],
  "plies": 45,

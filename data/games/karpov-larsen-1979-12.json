@@ -1,0 +1,273 @@
+{
+ "id": "karpov-larsen-1979-12",
+ "white": "Anatoly Karpov",
+ "black": "Bent Larsen",
+ "year": 1979,
+ "event": "Montreal",
+ "site": "Montreal",
+ "round": "12",
+ "result": "0-1",
+ "why": "Vitória de Bent Larsen com as pretas em 55 lances.",
+ "context": "Partida do evento Montreal, rodada 12, em Montreal, 1979.",
+ "lessons": [
+  "Em 39... Rxf3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mestres",
+ "opening": {
+  "eco": "B01",
+  "name": "Scandinavian Defense: Main Line, Mieses Variation",
+  "id": "escandinava",
+  "family": "Defesa Escandinava",
+  "line": "Principal (3...Qa5)",
+  "depth": 8
+ },
+ "masters": [
+  "karpov",
+  "larsen"
+ ],
+ "plies": 110,
+ "key": [
+  77,
+  83,
+  101
+ ],
+ "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Bd2 Bg4 6. Be2 Bxe2 7. Ncxe2 Qb6 8. Nf3 Nbd7 9. O-O e6 10. c4 Be7 11. b4 O-O 12. a4 c6 13. Qc2 Qc7 14. Rfe1 b6 15. a5 Rfb8 16. a6 b5 17. c5 Nd5 18. Nc1 Re8 19. Nd3 Rad8 20. g3 Bf6 21. Re4 Nf8 22. h4 Rd7 23. Kg2 Red8 24. g4 Re8 25. g5 Bd8 26. Nfe5 Rde7 27. Bf4 Qc8 28. Bg3 f6 29. Nf3 Rf7 30. Qd2 fxg5 31. Nxg5 Rf5 32. Ra3 Ng6 33. Nf3 Ref8 34. Nfe5 Nxe5 35. Rxe5 Rf3 36. Ra1 Bxh4 37. Qe2 Bxg3 38. fxg3 Qd7 39. Qxf3 Rxf3 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 1,9 para as pretas); a alternativa Nc3 daria vantagem de 3,5 ao adversário. [%cal Gf8f3]} 40. Kxf3 Nxb4 41. Rd1 Qxd4 42. Re4 Qd5 {Lance forte. É o melhor segundo o motor (vantagem de 2,4 para as pretas); a alternativa Qc3 daria vantagem de 1,1 ao adversário. [%cal Gd4d5]} 43. Nf2 Qh5+ 44. Kg2 Nd5 45. Rxe6 h6 46. Rd3 Kh7 47. Rf3 b4 48. g4 Qg5 49. Kg3 Qc1 50. Nh3 Qc4 51. g5 h5 {Lance forte. É o melhor segundo o motor (vantagem de 4,5 para as pretas); a alternativa Kg8 daria só vantagem de 1,4. [%cal Gh6h5]} 52. Re8 h4+ 53. Kg2 b3 54. Rb8 Qe2+ 55. Nf2 Ne3+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "c6",
+    "g6"
+   ],
+   "9": [
+    "Qb6",
+    "c6"
+   ],
+   "11": [
+    "h5"
+   ],
+   "13": [
+    "Qa6",
+    "Qd5"
+   ],
+   "15": [
+    "e6",
+    "c5",
+    "a5"
+   ],
+   "17": [
+    "Qa6",
+    "a5"
+   ],
+   "19": [
+    "Qxb2",
+    "a5"
+   ],
+   "21": [
+    "a5",
+    "c6"
+   ],
+   "23": [
+    "Qc6",
+    "Rfe8"
+   ],
+   "25": [
+    "Rfe8",
+    "a5"
+   ],
+   "27": [
+    "a5",
+    "Rfe8"
+   ],
+   "29": [
+    "Rfe8",
+    "h6",
+    "Rfd8"
+   ],
+   "31": [
+    "Re8",
+    "Rd8",
+    "Nf8"
+   ],
+   "33": [
+    "Rd8",
+    "Re8"
+   ],
+   "35": [
+    "Nf8",
+    "Bd8"
+   ],
+   "37": [
+    "Nf8",
+    "Bd8",
+    "Qc8"
+   ],
+   "39": [
+    "Qc8",
+    "Nf8",
+    "h6"
+   ],
+   "41": [
+    "Qc8",
+    "g6",
+    "Be7"
+   ],
+   "43": [
+    "h5",
+    "Be7",
+    "Qc8"
+   ],
+   "45": [
+    "Be7",
+    "Qc8",
+    "Bd8"
+   ],
+   "47": [
+    "g6",
+    "Be7",
+    "Qc8"
+   ],
+   "49": [
+    "Be7"
+   ],
+   "51": [
+    "f5",
+    "f6"
+   ],
+   "53": [
+    "f6",
+    "Nxf4+"
+   ],
+   "55": [
+    "Nd7",
+    "h5"
+   ],
+   "57": [
+    "Bc7",
+    "Rd7"
+   ],
+   "59": [
+    "Bc7",
+    "Be7"
+   ],
+   "61": [
+    "Bxg5"
+   ],
+   "63": [
+    "Bxg5",
+    "Bc7"
+   ],
+   "65": [
+    "Nf6",
+    "Bc7"
+   ],
+   "67": [
+    "Nge7",
+    "Nf6"
+   ],
+   "69": [
+    "R5f7",
+    "R5f6"
+   ],
+   "73": [
+    "Qd7",
+    "Qd8",
+    "Nc3"
+   ],
+   "75": [
+    "Qe8",
+    "Qc7"
+   ],
+   "79": [
+    "Nf6",
+    "Qf7+"
+   ],
+   "81": [
+    "Nxa6",
+    "Nd5"
+   ],
+   "85": [
+    "Qxc5"
+   ],
+   "89": [
+    "Qf7",
+    "b4"
+   ],
+   "91": [
+    "b4",
+    "Qf7"
+   ],
+   "93": [
+    "Qg5"
+   ],
+   "97": [
+    "Qd8",
+    "Qd2"
+   ],
+   "99": [
+    "Qxc5",
+    "Qd1"
+   ],
+   "103": [
+    "b3",
+    "Qg4+"
+   ],
+   "107": [
+    "Qg4+",
+    "b2"
+   ],
+   "109": [
+    "b2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "karpov-larsen-1979-12",
+   "moveNo": 39,
+   "color": "b",
+   "q": "Qual lance Larsen jogou aqui?",
+   "options": [
+    "Rxf3",
+    "Nc3",
+    "Ne7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 1,9 para as pretas); a alternativa Nc3 daria vantagem de 3,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "karpov-larsen-1979-12",
+   "moveNo": 42,
+   "color": "b",
+   "q": "Qual lance Larsen jogou aqui?",
+   "options": [
+    "Qc3",
+    "Qf6+",
+    "Qd5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 2,4 para as pretas); a alternativa Qc3 daria vantagem de 1,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "karpov-larsen-1979-12",
+   "moveNo": 51,
+   "color": "b",
+   "q": "Qual lance Larsen jogou aqui?",
+   "options": [
+    "Kg8",
+    "g6",
+    "h5"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,5 para as pretas); a alternativa Kg8 daria só vantagem de 1,4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -26,7 +26,8 @@
   "depth": 10
  },
  "masters": [
-  "lasker"
+  "lasker",
+  "pillsbury"
  ],
  "plies": 64,
  "key": [

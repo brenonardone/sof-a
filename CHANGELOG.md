@@ -4,6 +4,19 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### Conteúdo: mestres (fase 4)
+- **62 mestres** (antes 30): precursores (Philidor, La Bourdonnais, Staunton, Anderssen), Zukertort, Chigorin,
+  Tarrasch, Pillsbury, Rubinstein, Marshall, os hipermodernos Réti e Nimzowitsch, Euwe, Keres, Bronstein,
+  Korchnoi, Geller, Stein, Nezhmetdinov, Larsen, Ivanchuk, Shirov, Topalov, as campeãs Chiburdanidze, Xie Jun,
+  Ju Wenjun e Kosteniuk, Praggnanandhaa, Erigaisi, Abdusattorov, Firouzja e Giovanni Vescovi.
+- Cada mestre com resumo, estilo, pontos fortes, aberturas (com link), lição, mini-quiz, "Treinar no estilo de…"
+  e de 3 a 5 partidas comentadas: a página agora mostra também as partidas da coleção, com as vitórias primeiro,
+  e leva à lista filtrada (`#/partidas?mestre=…`).
+- **223 partidas** na coleção (antes 175), com o grupo novo "Partidas dos mestres".
+- **Descubra seu estilo**: 15 perguntas (antes 10), comparação com os 62 mestres e trilha sugerida pelo estilo e
+  nível.
+- Nova época "Precursores" na lista de mestres. Fatos novos a conferir em `docs/fontes.md`.
+
 ### Conteúdo: partidas e finais (fase 3)
 - **Seção Partidas**: 175 partidas comentadas (Imortal, Sempre-Viva, Ópera, Partida do Século,
   Kasparov x Topalov, Deep Blue, matches pelo título mundial de 1886 a 2021, jogadoras, brasileiros e a nova

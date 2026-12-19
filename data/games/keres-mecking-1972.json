@@ -1,0 +1,168 @@
+{
+ "id": "keres-mecking-1972",
+ "white": "Paul Keres",
+ "black": "Henrique Mecking (Mequinho)",
+ "year": 1972,
+ "event": "San Antonio",
+ "site": "San Antonio",
+ "round": null,
+ "result": "1-0",
+ "why": "Vitória de Paul Keres com as brancas em 28 lances.",
+ "context": "Partida do evento San Antonio, em San Antonio, 1972.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 24... Na4, a avaliação foi de +0,5 para +4,0. Confira as ameaças antes de cada lance.",
+  "Em 25. Re1, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "D32",
+  "name": "Tarrasch Defense: Symmetrical Variation",
+  "id": "semi-tarrasch",
+  "family": "Defesa Semi-Tarrasch",
+  "line": "5.e3",
+  "depth": 11
+ },
+ "masters": [
+  "keres",
+  "mequinho"
+ ],
+ "plies": 55,
+ "key": [
+  32,
+  46,
+  47,
+  48
+ ],
+ "pgn": "1. d4 Nf6 2. c4 c5 3. e3 e6 4. Nf3 d5 5. Nc3 Nc6 6. a3 dxc4 7. Bxc4 cxd4 8. exd4 Be7 9. O-O O-O 10. Bf4 b6 11. Qd3 Bb7 12. Rad1 Rc8 13. Ba2 Nb8 14. Rfe1 Nd5 15. Bb1 g6 16. Bh6 Nxc3 17. bxc3 {Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Bxf8 daria vantagem de 2,6 ao adversário. [%cal Gb2c3]} Re8 18. c4 Qd6 19. Re3 Bf6 20. d5 exd5 21. cxd5 Nd7 22. Ba2 Nc5 23. Qd2 Rxe3 24. Qxe3 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 0,7 para as brancas); a alternativa fxe3 daria vantagem de 1,5 ao adversário. [%cal Gd2e3]} Na4 {Erro: a avaliação do motor vai de +0,5 para +4,0. Melhor era Bg7. [%cal Rc5a4,Gf6g7]} 25. Re1 {Lance forte. É o melhor segundo o motor (vantagem de 4,0 para as brancas); a alternativa Bc4 daria só vantagem de 0,5. [%cal Gd1e1]} Qd8 26. d6 Nc3 27. Bxf7+ Kh8 28. d7 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Nc3",
+    "Bd3"
+   ],
+   "8": [
+    "cxd5",
+    "a3"
+   ],
+   "10": [
+    "cxd5",
+    "dxc5"
+   ],
+   "12": [
+    "Qa4",
+    "dxc5"
+   ],
+   "14": [
+    "Nxd4",
+    "Nb5"
+   ],
+   "16": [
+    "Ba2",
+    "Bf4"
+   ],
+   "18": [
+    "Re1",
+    "Ba2",
+    "h3"
+   ],
+   "20": [
+    "d5",
+    "Ba2"
+   ],
+   "22": [
+    "Ba2",
+    "Rac1"
+   ],
+   "24": [
+    "Ng5",
+    "Bg3"
+   ],
+   "26": [
+    "Ng5",
+    "Qe3"
+   ],
+   "28": [
+    "Bg3",
+    "Bd2"
+   ],
+   "30": [
+    "Nxd5",
+    "Bd2"
+   ],
+   "34": [
+    "Ba2",
+    "Bc2"
+   ],
+   "36": [
+    "Ne5",
+    "Ba2",
+    "Bc2"
+   ],
+   "38": [
+    "Ng5",
+    "Ba2"
+   ],
+   "40": [
+    "Rxe8+"
+   ],
+   "42": [
+    "Ng5",
+    "h4"
+   ],
+   "44": [
+    "Rde1",
+    "Qe2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "keres-mecking-1972",
+   "moveNo": 17,
+   "color": "w",
+   "q": "Qual lance Keres jogou aqui?",
+   "options": [
+    "bxc3",
+    "Bxf8",
+    "Rc1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (igualdade); a alternativa Bxf8 daria vantagem de 2,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "keres-mecking-1972",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Keres jogou aqui?",
+   "options": [
+    "fxe3",
+    "Bxe3",
+    "Qxe3"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 0,7 para as brancas); a alternativa fxe3 daria vantagem de 1,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "keres-mecking-1972",
+   "moveNo": 25,
+   "color": "w",
+   "q": "Qual lance Keres jogou aqui?",
+   "options": [
+    "Bc4",
+    "Bb3",
+    "Re1"
+   ],
+   "answer": 2,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 4,0 para as brancas); a alternativa Bc4 daria só vantagem de 0,5."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

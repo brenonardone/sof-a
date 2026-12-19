@@ -1,0 +1,197 @@
+{
+ "id": "kasparov-ivanchuk-2002-3",
+ "white": "Garry Kasparov",
+ "black": "Vassily Ivanchuk",
+ "year": 2002,
+ "event": "Eurotel Trophy",
+ "site": "Prague CZE",
+ "round": "3.5",
+ "result": "0-1",
+ "why": "Vitória de Vassily Ivanchuk com as pretas em 36 lances.",
+ "context": "Partida do evento Eurotel Trophy, rodada 3.5, em Prague CZE, 2002.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 36. Ra3, a avaliação foi de -1,4 para -3,1. Confira as ameaças antes de cada lance.",
+  "Em 34... Kg7, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "C88",
+  "name": "Ruy Lopez: Closed",
+  "id": "ruy-lopez",
+  "family": "Ruy López (Espanhola)",
+  "line": "Fechada",
+  "depth": 14
+ },
+ "masters": [
+  "ivanchuk",
+  "kasparov"
+ ],
+ "plies": 72,
+ "key": [
+  41,
+  49,
+  67,
+  70
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. a4 Bg4 9. c3 O-O 10. h3 Bxf3 11. Qxf3 Na5 12. Bc2 b4 13. d4 c5 14. dxe5 dxe5 15. Nd2 Nd7 16. Bd3 Nb6 17. Bf1 c4 18. Qg3 Qc7 19. Nf3 Rfe8 20. Bh6 Bf8 21. cxb4 Nb3 {Lance forte. É o melhor segundo o motor (vantagem de 0,7 ao adversário); a alternativa Nb7 daria vantagem de 2,6 ao adversário. [%cal Ga5b3]} 22. Ra3 a5 23. bxa5 Rxa5 24. Ra2 Rxa4 25. Rxa4 Nxa4 {Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa Re6 daria vantagem de 3,7 ao adversário. [%cal Gb6a4]} 26. Nh4 g6 27. Bxf8 Rxf8 28. Nf5 Nxb2 29. Rb1 Na4 30. Bxc4 Qxc4 31. Rxb3 Qxe4 32. Rf3 Nc5 33. Qg5 f6 34. Ne7+ Kg7 {Lance forte. É o melhor segundo o motor (vantagem de 0,9 para as pretas); a alternativa Kh8 daria vantagem de 4,2 ao adversário. [%cal Gg8g7]} 35. Qc1 Ne6 36. Ra3 {Erro: a avaliação do motor vai de -1,4 para -3,1. Melhor era Re3. [%cal Rf3a3,Gf3e3]} Nf4 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "Nge7",
+    "b5"
+   ],
+   "9": [
+    "b5",
+    "Nxe4"
+   ],
+   "11": [
+    "d6",
+    "Bc5"
+   ],
+   "13": [
+    "O-O",
+    "Bb7"
+   ],
+   "15": [
+    "b4",
+    "Na5"
+   ],
+   "17": [
+    "Na5",
+    "Bh5"
+   ],
+   "19": [
+    "Bh5",
+    "Be6"
+   ],
+   "21": [
+    "Rb8",
+    "Qd7"
+   ],
+   "23": [
+    "c5",
+    "Nd7"
+   ],
+   "25": [
+    "Nd7",
+    "Rb8"
+   ],
+   "27": [
+    "Nd7"
+   ],
+   "29": [
+    "c4",
+    "Qc7",
+    "Qb6"
+   ],
+   "31": [
+    "bxc3",
+    "Bg5"
+   ],
+   "33": [
+    "b3",
+    "Qc7"
+   ],
+   "35": [
+    "f6",
+    "bxc3"
+   ],
+   "37": [
+    "bxc3",
+    "Rfd8"
+   ],
+   "43": [
+    "Re6",
+    "Qc6"
+   ],
+   "45": [
+    "Nxa5"
+   ],
+   "47": [
+    "Nxa4",
+    "Re6"
+   ],
+   "51": [
+    "Re6",
+    "Kh8"
+   ],
+   "53": [
+    "Kxf8"
+   ],
+   "55": [
+    "Nd2",
+    "Rd8"
+   ],
+   "57": [
+    "c3",
+    "Nd3"
+   ],
+   "59": [
+    "Nd2",
+    "Nd4"
+   ],
+   "61": [
+    "Qc1+",
+    "Qe6"
+   ],
+   "63": [
+    "f6",
+    "Nb6"
+   ],
+   "65": [
+    "Qb1+",
+    "Qe1+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "kasparov-ivanchuk-2002-3",
+   "moveNo": 21,
+   "color": "b",
+   "q": "Qual lance Ivanchuk jogou aqui?",
+   "options": [
+    "Nb7",
+    "Nb3",
+    "Nc6"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,7 ao adversário); a alternativa Nb7 daria vantagem de 2,6 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-ivanchuk-2002-3",
+   "moveNo": 25,
+   "color": "b",
+   "q": "Qual lance Ivanchuk jogou aqui?",
+   "options": [
+    "Re6",
+    "Qc6",
+    "Nxa4"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (igualdade); a alternativa Re6 daria vantagem de 3,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "kasparov-ivanchuk-2002-3",
+   "moveNo": 34,
+   "color": "b",
+   "q": "Qual lance Ivanchuk jogou aqui?",
+   "options": [
+    "Kh8",
+    "Kg7",
+    "Kf7"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 0,9 para as pretas); a alternativa Kh8 daria vantagem de 4,2 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

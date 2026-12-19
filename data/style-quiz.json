@@ -1,57 +1,435 @@
 {
-  "dimensions": ["tatico", "posicional", "dinamico", "pratico"],
+  "dimensions": [
+    "tatico",
+    "posicional",
+    "dinamico",
+    "pratico"
+  ],
   "questions": [
-    { "q": "Você está com um peão a menos, mas com peças muito ativas. O que prefere?", "options": [
-      { "text": "Atacar o rei, mesmo entregando mais material.", "score": { "tatico": 2, "dinamico": 2 } },
-      { "text": "Recuperar o peão com calma.", "score": { "posicional": 2, "pratico": 1 } },
-      { "text": "Manter a pressão e esperar um erro.", "score": { "pratico": 2, "dinamico": 1 } }
-    ]},
-    { "q": "Que tipo de posição você gosta mais?", "options": [
-      { "text": "Aberta, com peças trocando golpes.", "score": { "tatico": 2, "dinamico": 1 } },
-      { "text": "Fechada, com planos longos.", "score": { "posicional": 3 } },
-      { "text": "Tanto faz: me adapto.", "score": { "pratico": 1, "posicional": 1, "tatico": 1 } }
-    ]},
-    { "q": "Com vantagem de uma peça, o que você faz?", "options": [
-      { "text": "Troco peças e vou para o final.", "score": { "posicional": 2, "pratico": 2 } },
-      { "text": "Continuo atacando para dar mate.", "score": { "tatico": 2, "dinamico": 1 } },
-      { "text": "Primeiro protejo tudo, depois avanço.", "score": { "pratico": 2, "posicional": 1 } }
-    ]},
-    { "q": "Qual destas frases combina com você?", "options": [
-      { "text": "\"Um sacrifício bonito vale o risco.\"", "score": { "tatico": 3 } },
-      { "text": "\"Pequenas vantagens somadas vencem.\"", "score": { "posicional": 3 } },
-      { "text": "\"Quem tem a iniciativa manda no jogo.\"", "score": { "dinamico": 3 } },
-      { "text": "\"O importante é não perder.\"", "score": { "pratico": 3 } }
-    ]},
-    { "q": "Contra 1.e4, você prefere responder com:", "options": [
-      { "text": "Siciliana: desequilíbrio e luta.", "score": { "dinamico": 2, "tatico": 1 } },
-      { "text": "Caro-Kann ou Francesa: solidez.", "score": { "posicional": 2, "pratico": 1 } },
-      { "text": "1...e5: clássico e equilibrado.", "score": { "posicional": 1, "pratico": 1, "tatico": 1 } }
-    ]},
-    { "q": "Seu adversário ataca seu rei. Sua reação:", "options": [
-      { "text": "Contra-ataco do outro lado.", "score": { "dinamico": 3 } },
-      { "text": "Defendo com cuidado e troco as peças de ataque.", "score": { "pratico": 2, "posicional": 1 } },
-      { "text": "Procuro uma combinação para virar o jogo.", "score": { "tatico": 2, "dinamico": 1 } }
-    ]},
-    { "q": "Qual parte do xadrez você mais gosta de estudar?", "options": [
-      { "text": "Táticas e combinações.", "score": { "tatico": 3 } },
-      { "text": "Estruturas de peões e planos.", "score": { "posicional": 3 } },
-      { "text": "Aberturas afiadas e novidades.", "score": { "dinamico": 2, "tatico": 1 } },
-      { "text": "Finais e técnica.", "score": { "pratico": 2, "posicional": 1 } }
-    ]},
-    { "q": "Em partidas rápidas (blitz), você:", "options": [
-      { "text": "Joga rápido e cria complicações.", "score": { "dinamico": 2, "tatico": 1, "pratico": 1 } },
-      { "text": "Joga seguro e deixa o adversário errar.", "score": { "pratico": 3 } },
-      { "text": "Prefere partidas longas para pensar.", "score": { "posicional": 2 } }
-    ]},
-    { "q": "O que mais incomoda você numa partida?", "options": [
-      { "text": "Uma posição parada, sem ação.", "score": { "tatico": 1, "dinamico": 2 } },
-      { "text": "Uma posição caótica e imprevisível.", "score": { "posicional": 2, "pratico": 1 } },
-      { "text": "Ficar com pouco tempo no relógio.", "score": { "pratico": 2 } }
-    ]},
-    { "q": "Um lance bonito, mas arriscado, ou um lance simples e bom?", "options": [
-      { "text": "O bonito: o xadrez é arte.", "score": { "tatico": 2, "dinamico": 1 } },
-      { "text": "O simples: o resultado importa.", "score": { "pratico": 2, "posicional": 1 } },
-      { "text": "Depende do cálculo: escolho o mais forte.", "score": { "posicional": 1, "tatico": 1, "dinamico": 1, "pratico": 1 } }
-    ]}
+    {
+      "q": "Você está com um peão a menos, mas com peças muito ativas. O que prefere?",
+      "options": [
+        {
+          "text": "Atacar o rei, mesmo entregando mais material.",
+          "score": {
+            "tatico": 2,
+            "dinamico": 2
+          }
+        },
+        {
+          "text": "Recuperar o peão com calma.",
+          "score": {
+            "posicional": 2,
+            "pratico": 1
+          }
+        },
+        {
+          "text": "Manter a pressão e esperar um erro.",
+          "score": {
+            "pratico": 2,
+            "dinamico": 1
+          }
+        }
+      ]
+    },
+    {
+      "q": "Que tipo de posição você gosta mais?",
+      "options": [
+        {
+          "text": "Aberta, com peças trocando golpes.",
+          "score": {
+            "tatico": 2,
+            "dinamico": 1
+          }
+        },
+        {
+          "text": "Fechada, com planos longos.",
+          "score": {
+            "posicional": 3
+          }
+        },
+        {
+          "text": "Tanto faz: me adapto.",
+          "score": {
+            "pratico": 1,
+            "posicional": 1,
+            "tatico": 1
+          }
+        }
+      ]
+    },
+    {
+      "q": "Com vantagem de uma peça, o que você faz?",
+      "options": [
+        {
+          "text": "Troco peças e vou para o final.",
+          "score": {
+            "posicional": 2,
+            "pratico": 2
+          }
+        },
+        {
+          "text": "Continuo atacando para dar mate.",
+          "score": {
+            "tatico": 2,
+            "dinamico": 1
+          }
+        },
+        {
+          "text": "Primeiro protejo tudo, depois avanço.",
+          "score": {
+            "pratico": 2,
+            "posicional": 1
+          }
+        }
+      ]
+    },
+    {
+      "q": "Qual destas frases combina com você?",
+      "options": [
+        {
+          "text": "\"Um sacrifício bonito vale o risco.\"",
+          "score": {
+            "tatico": 3
+          }
+        },
+        {
+          "text": "\"Pequenas vantagens somadas vencem.\"",
+          "score": {
+            "posicional": 3
+          }
+        },
+        {
+          "text": "\"Quem tem a iniciativa manda no jogo.\"",
+          "score": {
+            "dinamico": 3
+          }
+        },
+        {
+          "text": "\"O importante é não perder.\"",
+          "score": {
+            "pratico": 3
+          }
+        }
+      ]
+    },
+    {
+      "q": "Contra 1.e4, você prefere responder com:",
+      "options": [
+        {
+          "text": "Siciliana: desequilíbrio e luta.",
+          "score": {
+            "dinamico": 2,
+            "tatico": 1
+          }
+        },
+        {
+          "text": "Caro-Kann ou Francesa: solidez.",
+          "score": {
+            "posicional": 2,
+            "pratico": 1
+          }
+        },
+        {
+          "text": "1...e5: clássico e equilibrado.",
+          "score": {
+            "posicional": 1,
+            "pratico": 1,
+            "tatico": 1
+          }
+        }
+      ]
+    },
+    {
+      "q": "Seu adversário ataca seu rei. Sua reação:",
+      "options": [
+        {
+          "text": "Contra-ataco do outro lado.",
+          "score": {
+            "dinamico": 3
+          }
+        },
+        {
+          "text": "Defendo com cuidado e troco as peças de ataque.",
+          "score": {
+            "pratico": 2,
+            "posicional": 1
+          }
+        },
+        {
+          "text": "Procuro uma combinação para virar o jogo.",
+          "score": {
+            "tatico": 2,
+            "dinamico": 1
+          }
+        }
+      ]
+    },
+    {
+      "q": "Qual parte do xadrez você mais gosta de estudar?",
+      "options": [
+        {
+          "text": "Táticas e combinações.",
+          "score": {
+            "tatico": 3
+          }
+        },
+        {
+          "text": "Estruturas de peões e planos.",
+          "score": {
+            "posicional": 3
+          }
+        },
+        {
+          "text": "Aberturas afiadas e novidades.",
+          "score": {
+            "dinamico": 2,
+            "tatico": 1
+          }
+        },
+        {
+          "text": "Finais e técnica.",
+          "score": {
+            "pratico": 2,
+            "posicional": 1
+          }
+        }
+      ]
+    },
+    {
+      "q": "Em partidas rápidas (blitz), você:",
+      "options": [
+        {
+          "text": "Joga rápido e cria complicações.",
+          "score": {
+            "dinamico": 2,
+            "tatico": 1,
+            "pratico": 1
+          }
+        },
+        {
+          "text": "Joga seguro e deixa o adversário errar.",
+          "score": {
+            "pratico": 3
+          }
+        },
+        {
+          "text": "Prefere partidas longas para pensar.",
+          "score": {
+            "posicional": 2
+          }
+        }
+      ]
+    },
+    {
+      "q": "O que mais incomoda você numa partida?",
+      "options": [
+        {
+          "text": "Uma posição parada, sem ação.",
+          "score": {
+            "tatico": 1,
+            "dinamico": 2
+          }
+        },
+        {
+          "text": "Uma posição caótica e imprevisível.",
+          "score": {
+            "posicional": 2,
+            "pratico": 1
+          }
+        },
+        {
+          "text": "Ficar com pouco tempo no relógio.",
+          "score": {
+            "pratico": 2
+          }
+        }
+      ]
+    },
+    {
+      "q": "Um lance bonito, mas arriscado, ou um lance simples e bom?",
+      "options": [
+        {
+          "text": "O bonito: o xadrez é arte.",
+          "score": {
+            "tatico": 2,
+            "dinamico": 1
+          }
+        },
+        {
+          "text": "O simples: o resultado importa.",
+          "score": {
+            "pratico": 2,
+            "posicional": 1
+          }
+        },
+        {
+          "text": "Depende do cálculo: escolho o mais forte.",
+          "score": {
+            "posicional": 1,
+            "tatico": 1,
+            "dinamico": 1,
+            "pratico": 1
+          }
+        }
+      ]
+    },
+    {
+      "q": "O centro está fechado e nada acontece. O que você faz?",
+      "options": [
+        {
+          "text": "Preparo uma ruptura de peões para abrir linhas.",
+          "score": {
+            "dinamico": 2,
+            "tatico": 1
+          }
+        },
+        {
+          "text": "Melhoro a pior peça e espero o momento certo.",
+          "score": {
+            "posicional": 2,
+            "pratico": 1
+          }
+        },
+        {
+          "text": "Levo as peças para perto do rei e procuro um sacrifício.",
+          "score": {
+            "tatico": 2,
+            "dinamico": 1
+          }
+        },
+        {
+          "text": "Fico sólido: se ninguém abrir, o empate é aceitável.",
+          "score": {
+            "pratico": 2
+          }
+        }
+      ]
+    },
+    {
+      "q": "Você pode trocar as damas e entrar num final um pouco melhor. Você troca?",
+      "options": [
+        {
+          "text": "Sim, gosto de converter vantagens no final.",
+          "score": {
+            "posicional": 2,
+            "pratico": 1
+          }
+        },
+        {
+          "text": "Não, prefiro manter as damas e atacar.",
+          "score": {
+            "tatico": 2,
+            "dinamico": 1
+          }
+        },
+        {
+          "text": "Depende do relógio: com pouco tempo, simplifico.",
+          "score": {
+            "pratico": 2
+          }
+        },
+        {
+          "text": "Só se o final tiver ideias ativas, como um peão passado.",
+          "score": {
+            "dinamico": 1,
+            "posicional": 1
+          }
+        }
+      ]
+    },
+    {
+      "q": "Qual destas partidas você gostaria de ter jogado?",
+      "options": [
+        {
+          "text": "Uma vitória com sacrifício de dama e mate.",
+          "score": {
+            "tatico": 3
+          }
+        },
+        {
+          "text": "Uma vitória lenta, apertando o adversário lance a lance.",
+          "score": {
+            "posicional": 3
+          }
+        },
+        {
+          "text": "Uma luta caótica com roques opostos.",
+          "score": {
+            "dinamico": 3
+          }
+        },
+        {
+          "text": "Uma defesa difícil que virou vitória no fim.",
+          "score": {
+            "pratico": 3
+          }
+        }
+      ]
+    },
+    {
+      "q": "Como você escolhe suas aberturas?",
+      "options": [
+        {
+          "text": "Gambitos e linhas agudas: quero a iniciativa desde cedo.",
+          "score": {
+            "tatico": 2,
+            "dinamico": 1
+          }
+        },
+        {
+          "text": "Sistemas sólidos, com planos que eu entendo bem.",
+          "score": {
+            "posicional": 2,
+            "pratico": 1
+          }
+        },
+        {
+          "text": "Linhas desequilibradas, com chances para os dois lados.",
+          "score": {
+            "dinamico": 2
+          }
+        },
+        {
+          "text": "Algo pouco conhecido, para tirar o adversário da teoria.",
+          "score": {
+            "pratico": 2,
+            "dinamico": 1
+          }
+        }
+      ]
+    },
+    {
+      "q": "Você calculou uma combinação, mas não tem certeza se ela funciona. O que faz?",
+      "options": [
+        {
+          "text": "Jogo: se der errado, pelo menos o adversário terá de achar a defesa.",
+          "score": {
+            "tatico": 2,
+            "dinamico": 1
+          }
+        },
+        {
+          "text": "Procuro um lance mais simples que mantenha a vantagem.",
+          "score": {
+            "posicional": 2,
+            "pratico": 1
+          }
+        },
+        {
+          "text": "Calculo de novo, com calma, até ter certeza.",
+          "score": {
+            "posicional": 1,
+            "tatico": 1
+          }
+        },
+        {
+          "text": "Faço um lance útil e deixo a combinação para depois.",
+          "score": {
+            "pratico": 2
+          }
+        }
+      ]
+    }
   ]
 }

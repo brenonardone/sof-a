@@ -1,0 +1,88 @@
+{
+ "slug": "reti",
+ "name": "Richard Réti",
+ "born": 1889,
+ "died": 1929,
+ "country": "Tchecoslováquia",
+ "era": "classicos",
+ "title": "Sem título mundial; um dos líderes da escola hipermoderna.",
+ "summary": [
+  "Defendia controlar o centro de longe, com peças e fianquetos.",
+  "A Abertura Réti (1.Nf3 e 2.c4) leva o seu nome.",
+  "Também compôs estudos de final famosos."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Hipermoderno",
+  "Fianqueto",
+  "Estudos de final"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 3,
+  "dinamico": 2,
+  "pratico": 1
+ },
+ "openings": [
+  {
+   "id": "reti",
+   "side": "white"
+  },
+  {
+   "id": "inglesa",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Controle o centro de longe",
+  "text": "Não é obrigatório colocar peões no centro. Bispos em fianqueto e cavalos podem controlá-lo à distância, e os peões centrais do adversário viram alvos."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual escola Réti ajudou a criar?",
+   "options": [
+    "Hipermoderna",
+    "Romântica",
+    "Soviética"
+   ],
+   "answer": 0,
+   "explain": "Junto com Nimzowitsch e outros."
+  },
+  {
+   "type": "text",
+   "q": "Qual é o primeiro lance da Abertura Réti?",
+   "options": [
+    "1.Nf3",
+    "1.e4",
+    "1.f4"
+   ],
+   "answer": 0,
+   "explain": "Seguido normalmente de c4 e g3."
+  },
+  {
+   "type": "text",
+   "q": "O famoso estudo de Réti mostra o quê?",
+   "options": [
+    "Um rei que persegue dois alvos ao mesmo tempo",
+    "Um mate com dois cavalos",
+    "Uma promoção a bispo"
+   ],
+   "answer": 0,
+   "explain": "O rei branco ameaça o peão e apoia o seu próprio peão."
+  }
+ ],
+ "themes": [
+  "quietMove",
+  "pawnEndgame",
+  "xRayAttack"
+ ],
+ "verify": [
+  "Datas (1889–1929)",
+  "Estudo de final de 1921",
+  "Nacionalidade (nasceu na Áustria-Hungria)"
+ ],
+ "games": [],
+ "famous": []
+}

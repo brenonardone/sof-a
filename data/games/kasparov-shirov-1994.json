@@ -25,7 +25,8 @@
   "depth": 23
  },
  "masters": [
-  "kasparov"
+  "kasparov",
+  "shirov"
  ],
  "plies": 75,
  "key": [

@@ -1,0 +1,201 @@
+{
+ "id": "stein-polugaevsky-1971",
+ "white": "Leonid Stein",
+ "black": "Lev Polugaevsky",
+ "year": 1971,
+ "event": "URS-ch39",
+ "site": "Leningrad",
+ "round": null,
+ "result": "1-0",
+ "why": "Vitória de Leonid Stein com as brancas em 36 lances.",
+ "context": "Partida do evento URS-ch39, em Leningrad, 1971.",
+ "lessons": [
+  "Em 22. Rxc5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "A05",
+  "name": "King's Indian Attack: Symmetrical Defense"
+ },
+ "masters": [
+  "stein"
+ ],
+ "plies": 72,
+ "key": [
+  42
+ ],
+ "pgn": "1. Nf3 Nf6 2. g3 g6 3. Bg2 Bg7 4. c4 O-O 5. Nc3 d5 6. cxd5 Nxd5 7. O-O Nxc3 8. bxc3 c5 9. Rb1 Nc6 10. Qa4 Qc7 11. d4 Bd7 12. Bf4 Qc8 13. Qa3 cxd4 14. cxd4 Bf5 15. Rbd1 e6 16. Ne5 Nxe5 17. dxe5 h6 18. h4 Qc4 19. Rfe1 Rfd8 20. Rc1 Qb5 21. Qc5 Qxc5 22. Rxc5 {Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 1,2 para as brancas); a alternativa Bxb7 daria vantagem de 5,7 ao adversário. [%cal Gc1c5]} Bf8 23. Rc7 Bb4 24. Rec1 Ba3 25. Rf1 Rac8 26. Rxb7 Bc5 27. Bxh6 Bg4 28. Re1 Rb8 29. Rxb8 Rxb8 30. Rc1 Bd4 31. e3 Bb2 32. Rb1 Be2 33. Bf4 Bc4 34. a4 Rb4 35. Bc6 Bd3 36. Rd1 Bc4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d4",
+    "O-O"
+   ],
+   "8": [
+    "d4",
+    "O-O"
+   ],
+   "10": [
+    "d4",
+    "Nxd5"
+   ],
+   "12": [
+    "d4",
+    "Qb3"
+   ],
+   "14": [
+    "dxc3"
+   ],
+   "16": [
+    "d4",
+    "Qa4"
+   ],
+   "18": [
+    "d4",
+    "Ng5"
+   ],
+   "20": [
+    "d3",
+    "Qh4"
+   ],
+   "22": [
+    "dxc5",
+    "Qa3"
+   ],
+   "24": [
+    "Qb3",
+    "dxc5"
+   ],
+   "26": [
+    "Nxd4"
+   ],
+   "28": [
+    "Rb5",
+    "Rbc1"
+   ],
+   "30": [
+    "Bd6",
+    "Rc1"
+   ],
+   "32": [
+    "Bxe5"
+   ],
+   "34": [
+    "Rc1",
+    "Be3"
+   ],
+   "36": [
+    "Bxb7",
+    "Rd2",
+    "Bf3"
+   ],
+   "38": [
+    "Bxb7",
+    "Rxd8+"
+   ],
+   "40": [
+    "Qf3",
+    "Qb3",
+    "Rc7"
+   ],
+   "44": [
+    "Rcc1",
+    "Rb5"
+   ],
+   "46": [
+    "Ra1"
+   ],
+   "48": [
+    "R1c3",
+    "Re1"
+   ],
+   "52": [
+    "Kh2",
+    "Kh1"
+   ],
+   "54": [
+    "Bf3"
+   ],
+   "56": [
+    "Bg5"
+   ],
+   "58": [
+    "Bg5"
+   ],
+   "60": [
+    "Rc4",
+    "Rd1"
+   ],
+   "62": [
+    "Rc5",
+    "Rc4",
+    "Rc6"
+   ],
+   "64": [
+    "Bg5",
+    "Bf1"
+   ],
+   "66": [
+    "a3",
+    "Rd1"
+   ],
+   "68": [
+    "a5",
+    "Bg5"
+   ],
+   "70": [
+    "Re1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "stein-polugaevsky-1971",
+   "moveNo": 22,
+   "color": "w",
+   "q": "Qual lance Stein jogou aqui?",
+   "options": [
+    "Bxb7",
+    "Rxc5",
+    "e4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a dama. É o melhor segundo o motor (vantagem de 1,2 para as brancas); a alternativa Bxb7 daria vantagem de 5,7 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "stein-polugaevsky-1971",
+   "moveNo": 15,
+   "color": "w",
+   "q": "Qual lance Stein jogou aqui?",
+   "options": [
+    "Rbd1",
+    "Rb5",
+    "Rbc1"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Stein jogou Rbd1."
+  },
+  {
+   "type": "position",
+   "game": "stein-polugaevsky-1971",
+   "moveNo": 12,
+   "color": "w",
+   "q": "Qual lance Stein jogou aqui?",
+   "options": [
+    "Bf4",
+    "dxc5",
+    "Qa3"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Stein jogou Bf4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

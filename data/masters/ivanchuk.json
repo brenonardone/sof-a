@@ -1,0 +1,92 @@
+{
+ "slug": "ivanchuk",
+ "name": "Vassily Ivanchuk",
+ "born": 1969,
+ "died": null,
+ "country": "Ucrânia",
+ "era": "contemporaneos",
+ "title": "Sem título mundial clássico; vice-campeão mundial da FIDE em 2002 e campeão mundial de xadrez rápido em 2016.",
+ "summary": [
+  "Um dos jogadores mais talentosos e imprevisíveis das últimas décadas.",
+  "Conhece uma variedade enorme de aberturas.",
+  "Esteve entre os primeiros do ranking mundial por muitos anos."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Versatilidade",
+  "Criatividade",
+  "Conhecimento"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "inglesa",
+   "side": "white"
+  },
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "caro-kann",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Conheça vários tipos de posição",
+  "text": "Jogar aberturas diferentes amplia o seu entendimento: cada estrutura ensina planos novos. Varie sem perder a qualidade."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "De que país é Ivanchuk?",
+   "options": [
+    "Ucrânia",
+    "Rússia",
+    "Polônia"
+   ],
+   "answer": 0,
+   "explain": "Nasceu em 1969."
+  },
+  {
+   "type": "text",
+   "q": "Qual título mundial Ivanchuk conquistou em 2016?",
+   "options": [
+    "Xadrez rápido",
+    "Clássico",
+    "Xadrez por correspondência"
+   ],
+   "answer": 0,
+   "explain": "Em Doha."
+  },
+  {
+   "type": "text",
+   "q": "Ivanchuk é conhecido por jogar...",
+   "options": [
+    "Muitas aberturas diferentes",
+    "Só 1.e4",
+    "Só gambitos"
+   ],
+   "answer": 0,
+   "explain": "Ele é um dos mais versáteis."
+  }
+ ],
+ "themes": [
+  "quietMove",
+  "intermezzo",
+  "kingsideAttack"
+ ],
+ "verify": [
+  "Ano de nascimento (1969)",
+  "Final da FIDE 2002",
+  "Mundial de rápidas 2016"
+ ],
+ "games": [],
+ "famous": []
+}

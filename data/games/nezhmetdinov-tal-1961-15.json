@@ -1,0 +1,150 @@
+{
+ "id": "nezhmetdinov-tal-1961-15",
+ "white": "Rashid Nezhmetdinov",
+ "black": "Mikhail Tal",
+ "year": 1961,
+ "event": "URS-ch29",
+ "site": "Baku",
+ "round": "15",
+ "result": "1-0",
+ "why": "Vitória de Rashid Nezhmetdinov com as brancas em 29 lances.",
+ "context": "Partida do evento URS-ch29, rodada 15, em Baku, 1961.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 22... f6, a avaliação foi de +1,6 para +4,6. Confira as ameaças antes de cada lance.",
+  "Em 25. Rxe5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "B84",
+  "name": "Sicilian Defense: Scheveningen Variation, Classical Variation",
+  "id": "siciliana-scheveningen",
+  "family": "Siciliana Scheveningen",
+  "line": "6.f4",
+  "depth": 15
+ },
+ "masters": [
+  "nezhmetdinov",
+  "tal"
+ ],
+ "plies": 57,
+ "key": [
+  43,
+  44,
+  46,
+  48
+ ],
+ "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e6 6. Be2 a6 7. O-O Qc7 8. f4 Nbd7 9. g4 b5 10. a3 Bb7 11. Bf3 Nc5 12. Qe2 e5 13. Nf5 g6 14. fxe5 dxe5 15. Nh6 Ne6 16. Bg2 Bg7 17. Rxf6 Bxf6 18. Nd5 Qd8 19. Qf2 Nf4 20. Bxf4 exf4 21. e5 Bxe5 22. Re1 f6 {Erro: a avaliação do motor vai de +1,6 para +4,6. Melhor era Bxd5 (captura o cavalo). [%cal Rf7f6,Gb7d5]} 23. Nxf6+ {Lance forte — sacrifício: o cavalo pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,6 para as brancas); a alternativa Qc5 daria só vantagem de 1,2. [%cal Gd5f6]} Qxf6 24. Qd4 {Lance forte — sacrifício: a dama pode ser tomado(a), mas isso custa caro. É o melhor segundo o motor (vantagem de 4,7 para as brancas); a alternativa Qc5 daria igualdade. [%cal Gf2d4]} Kf8 25. Rxe5 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 5,4 para as brancas); a alternativa Qxe5 daria vantagem de 4,1 ao adversário. [%cal Ge1e5]} Qd8 26. Rf5+ gxf5 27. Qxh8+ Ke7 28. Qg7+ Ke6 29. gxf5+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Bc4",
+    "Qxd4"
+   ],
+   "8": [
+    "Bb5+",
+    "Bd3"
+   ],
+   "10": [
+    "Be3",
+    "Qf3",
+    "g4"
+   ],
+   "12": [
+    "Be3",
+    "f4",
+    "a3"
+   ],
+   "14": [
+    "a4",
+    "Be3"
+   ],
+   "16": [
+    "a4",
+    "Kh1",
+    "Bf3"
+   ],
+   "18": [
+    "g5",
+    "Bf3"
+   ],
+   "22": [
+    "Re1",
+    "f5"
+   ],
+   "24": [
+    "Nd5",
+    "fxe5"
+   ],
+   "26": [
+    "Ng3",
+    "Ne3"
+   ],
+   "32": [
+    "g5",
+    "Nd5"
+   ],
+   "36": [
+    "Qf1"
+   ],
+   "40": [
+    "Qxf4"
+   ],
+   "50": [
+    "Qc5+"
+   ],
+   "54": [
+    "Qxh7+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "nezhmetdinov-tal-1961-15",
+   "moveNo": 23,
+   "color": "w",
+   "q": "Qual lance Nezhmetdinov jogou aqui?",
+   "options": [
+    "Qc5",
+    "Nxf4",
+    "Nxf6+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — sacrifício: o cavalo pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,6 para as brancas); a alternativa Qc5 daria só vantagem de 1,2."
+  },
+  {
+   "type": "position",
+   "game": "nezhmetdinov-tal-1961-15",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Nezhmetdinov jogou aqui?",
+   "options": [
+    "Qd4",
+    "Qc5",
+    "Bxb7"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — sacrifício: a dama pode ser tomado(a), mas isso custa caro. É o melhor segundo o motor (vantagem de 4,7 para as brancas); a alternativa Qc5 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "nezhmetdinov-tal-1961-15",
+   "moveNo": 25,
+   "color": "w",
+   "q": "Qual lance Nezhmetdinov jogou aqui?",
+   "options": [
+    "Qxe5",
+    "Rxe5",
+    "Qb4+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 5,4 para as brancas); a alternativa Qxe5 daria vantagem de 4,1 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

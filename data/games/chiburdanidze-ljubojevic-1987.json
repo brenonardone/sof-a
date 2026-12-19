@@ -25,7 +25,9 @@
   "line": "Moscou (3.Bb5+)",
   "depth": 12
  },
- "masters": [],
+ "masters": [
+  "chiburdanidze"
+ ],
  "plies": 83,
  "key": [
   56,

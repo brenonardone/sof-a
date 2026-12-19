@@ -1,0 +1,92 @@
+{
+ "slug": "larsen",
+ "name": "Bent Larsen",
+ "born": 1935,
+ "died": 2010,
+ "country": "Dinamarca",
+ "era": "moderna",
+ "title": "Sem título mundial; semifinalista dos Candidatos várias vezes.",
+ "summary": [
+  "O jogador ocidental mais forte dos anos 1960, antes de Fischer.",
+  "Jogava aberturas pouco comuns, como 1.b3, que leva o seu nome.",
+  "Venceu muitos torneios internacionais."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Aberturas originais",
+  "Otimismo",
+  "Luta"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "larsen",
+   "side": "white"
+  },
+  {
+   "id": "bird",
+   "side": "white"
+  },
+  {
+   "id": "alekhine",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Tire o adversário da teoria",
+  "text": "Uma abertura menos comum, mas sólida, leva o adversário a pensar por conta própria desde cedo. Conheça bem as ideias dela."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual abertura leva o nome de Larsen?",
+   "options": [
+    "1.b3",
+    "1.e4 e5 2.f4",
+    "1.d4 d5 2.c4"
+   ],
+   "answer": 0,
+   "explain": "Abertura Larsen (ou Nimzowitsch-Larsen)."
+  },
+  {
+   "type": "text",
+   "q": "De que país era Larsen?",
+   "options": [
+    "Dinamarca",
+    "Suécia",
+    "Noruega"
+   ],
+   "answer": 0,
+   "explain": "Ele também viveu muitos anos na Argentina."
+  },
+  {
+   "type": "text",
+   "q": "Qual partida famosa Larsen perdeu em 1970, em 17 lances?",
+   "options": [
+    "Contra Spassky, URSS x Resto do Mundo",
+    "Contra Morphy",
+    "Contra Carlsen"
+   ],
+   "answer": 0,
+   "explain": "Spassky sacrificou a torre em h1."
+  }
+ ],
+ "themes": [
+  "quietMove",
+  "middlegame",
+  "kingsideAttack"
+ ],
+ "verify": [
+  "Datas (1935–2010)",
+  "Candidatos (semifinais)",
+  "Anos na Argentina"
+ ],
+ "games": [],
+ "famous": []
+}

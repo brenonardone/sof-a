@@ -1,0 +1,92 @@
+{
+ "slug": "rubinstein",
+ "name": "Akiba Rubinstein",
+ "born": 1880,
+ "died": 1961,
+ "country": "Polônia",
+ "era": "classicos",
+ "title": "Sem título mundial; um dos melhores do mundo por volta de 1912.",
+ "summary": [
+  "Em 1912 venceu vários grandes torneios seguidos.",
+  "Mestre dos finais de torres e da técnica.",
+  "Deixou contribuições na Nimzo-Índia, no Gambito da Dama e em finais."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Finais de torres",
+  "Técnica",
+  "Harmonia das peças"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 3,
+  "dinamico": 1,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "white"
+  },
+  {
+   "id": "nimzo-india",
+   "side": "white"
+  },
+  {
+   "id": "tarrasch",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Torre ativa no final",
+  "text": "No final de torres, uma torre ativa (atacando peões, cortando o rei) vale mais que um peão. Antes de defender passivamente, procure atividade."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Rubinstein é famoso por qual tipo de final?",
+   "options": [
+    "Finais de torres",
+    "Finais de dama",
+    "Finais de cavalos"
+   ],
+   "answer": 0,
+   "explain": "Seus finais de torres ainda são estudados."
+  },
+  {
+   "type": "text",
+   "q": "Qual partida é chamada de \"Imortal de Rubinstein\"?",
+   "options": [
+    "Rotlewi x Rubinstein, 1907",
+    "Lasker x Bauer, 1889",
+    "Morphy na Ópera"
+   ],
+   "answer": 0,
+   "explain": "Ele sacrificou a dama e as torres."
+  },
+  {
+   "type": "text",
+   "q": "Rubinstein chegou a disputar o título mundial?",
+   "options": [
+    "Não, o match contra Lasker não aconteceu",
+    "Sim, e venceu",
+    "Sim, contra Alekhine"
+   ],
+   "answer": 0,
+   "explain": "A Primeira Guerra Mundial impediu o match planejado."
+  }
+ ],
+ "themes": [
+  "rookEndgame",
+  "pawnEndgame",
+  "quietMove"
+ ],
+ "verify": [
+  "Datas (1880–1961)",
+  "Torneios vencidos em 1912",
+  "Match contra Lasker que não aconteceu"
+ ],
+ "games": [],
+ "famous": []
+}

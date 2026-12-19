@@ -1,6 +1,6 @@
 {
  "id": "bronstein-ljubojevic-1973",
- "white": "David I. Bronstein",
+ "white": "David Bronstein",
  "black": "Ljubomir Ljubojevic",
  "year": 1973,
  "event": "Petropolis Interzonal",
@@ -24,7 +24,9 @@
   "line": "Quatro Peões",
   "depth": 11
  },
- "masters": [],
+ "masters": [
+  "bronstein"
+ ],
  "plies": 81,
  "key": [
   37,

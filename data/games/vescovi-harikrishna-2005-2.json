@@ -1,13 +1,13 @@
 {
  "id": "vescovi-harikrishna-2005-2",
- "white": "G. Vescovi",
+ "white": "Giovanni Vescovi",
  "black": "P. Harikrishna",
  "year": 2005,
  "event": "WCC",
  "site": "Khanty Mansyisk RUS",
  "round": "2.1",
  "result": "1-0",
- "why": "Vitória de G. Vescovi com as brancas em 44 lances.",
+ "why": "Vitória de Giovanni Vescovi com as brancas em 44 lances.",
  "context": "Partida do evento WCC, rodada 2.1, em Khanty Mansyisk RUS, 2005.",
  "lessons": [
   "Em 27. Kxf3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
@@ -25,7 +25,9 @@
   "line": "Defesa Berlinense",
   "depth": 17
  },
- "masters": [],
+ "masters": [
+  "vescovi"
+ ],
  "plies": 88,
  "key": [
   52,

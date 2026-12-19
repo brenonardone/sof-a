@@ -29,7 +29,7 @@ Você também pode editar o JSON à mão: o app só lê `data/masters/*.json`.
 | `name` | texto | Nome como aparece no app. |
 | `born`, `died` | número / `null` | Anos de nascimento e morte (`null` se vivo). |
 | `country` | texto | País ou países (`"União Soviética (Letônia)"`). |
-| `era` | `classicos` \| `moderna` \| `contemporaneos` \| `mulheres` \| `brasileiros` | Grupo na lista. |
+| `era` | `precursores` \| `classicos` \| `moderna` \| `contemporaneos` \| `mulheres` \| `brasileiros` | Grupo na lista. |
 | `title` | texto | Título mundial com anos, ou a principal conquista. |
 | `summary` | 3 textos | Resumo em 3 linhas curtas. |
 | `style` | `Tático` \| `Posicional` \| `Universal` \| `Dinâmico` \| `Defensivo/Prático` | Selo de estilo. |

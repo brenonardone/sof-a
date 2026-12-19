@@ -1,0 +1,269 @@
+{
+ "id": "xie-jun-short-2002-2",
+ "white": "Xie Jun",
+ "black": "Nigel D Short",
+ "year": 2002,
+ "event": "Queens v Kings",
+ "site": "Jinan CHN",
+ "round": "2",
+ "result": "1-0",
+ "why": "Vitória de Xie Jun com as brancas em 53 lances.",
+ "context": "Partida do evento Queens v Kings, rodada 2, em Jinan CHN, 2002.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 51... g4, a avaliação foi de -0,2 para +2,7. Confira as ameaças antes de cada lance.",
+  "Em 53. Qxg7+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "moderna",
+ "level": "avancado",
+ "group": "mulheres",
+ "opening": {
+  "eco": "C09",
+  "name": "French Defense: Tarrasch Variation, Open System, Main Line"
+ },
+ "masters": [
+  "xie-jun"
+ ],
+ "plies": 105,
+ "key": [
+  61,
+  101,
+  102,
+  104
+ ],
+ "pgn": "1. e4 e6 2. d4 d5 3. Nd2 c5 4. exd5 exd5 5. Ngf3 Nc6 6. Bb5 cxd4 7. O-O Bd6 8. Nb3 Ne7 9. Nbxd4 O-O 10. Bg5 Qb6 11. c3 a6 12. Bxc6 bxc6 13. Re1 Ng6 14. Qc2 Bd7 15. b3 Rfe8 16. Rxe8+ Rxe8 17. Re1 Rxe1+ 18. Nxe1 c5 19. Ndf3 h6 20. Be3 Qc7 21. Qd2 Ne7 22. h3 Bf5 23. Nd3 Be4 24. Nfe1 g5 25. b4 cxb4 26. cxb4 Qc4 27. Bc5 Bxc5 28. Nxc5 Nc6 29. Nxe4 dxe4 30. a3 Nd4 31. h4 f6 {Erro: a avaliação do motor vai de -2,6 para -0,1. Melhor era Ne2+ (xeque, que tira a escolha do adversário). [%cal Rf7f6,Gd4e2]} 32. hxg5 hxg5 33. Qe3 Kf7 34. Kh2 Ne6 35. Qa7+ Kg6 36. Qe7 Ng7 37. f3 exf3 38. Nxf3 Qf4+ 39. Kg1 Qc1+ 40. Kh2 Qxa3 41. Qe4+ Kh6 42. Qd4 Nh5 43. Qd8 Qb3 44. Qh8+ Kg6 45. Qe8+ Qf7 46. Qc6 Qe7 47. Qxa6 Qxb4 48. Qd3+ Kh6 49. Qd8 Qf4+ 50. Kg1 Ng7 51. Nd4 g4 {Erro: a avaliação do motor vai de -0,2 para +2,7. Melhor era Qe3+ (xeque, que tira a escolha do adversário). [%cal Rg5g4,Gf4e3]} 52. Qh8+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,7 para as brancas); a alternativa Ne2 daria igualdade. [%cal Gd8h8]} Kg6 53. Qxg7+ {Lance forte — sacrifício: a dama pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Ne2 daria vantagem de 1,1 ao adversário. [%cal Gh8g7]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "Ngf3",
+    "dxc5"
+   ],
+   "8": [
+    "Bb5+",
+    "Be2"
+   ],
+   "10": [
+    "h3",
+    "dxc5"
+   ],
+   "12": [
+    "Nxd4",
+    "Qe2+"
+   ],
+   "14": [
+    "Re1+",
+    "Nxd4"
+   ],
+   "16": [
+    "Re1",
+    "h3"
+   ],
+   "18": [
+    "h3",
+    "Re1",
+    "Be3"
+   ],
+   "20": [
+    "Be3",
+    "Ba4"
+   ],
+   "22": [
+    "Ba4",
+    "Nxc6"
+   ],
+   "24": [
+    "b4",
+    "Bxe7"
+   ],
+   "26": [
+    "b4",
+    "Nh4",
+    "Be3"
+   ],
+   "28": [
+    "b4",
+    "Be3",
+    "h4"
+   ],
+   "30": [
+    "Nf5",
+    "b4"
+   ],
+   "32": [
+    "b4",
+    "Nf5"
+   ],
+   "36": [
+    "Nf5",
+    "Ne2"
+   ],
+   "38": [
+    "Bd2",
+    "Bh4"
+   ],
+   "40": [
+    "h3",
+    "Qd3"
+   ],
+   "42": [
+    "g3",
+    "Nd3"
+   ],
+   "44": [
+    "b4",
+    "a3"
+   ],
+   "46": [
+    "c4",
+    "Nf4"
+   ],
+   "48": [
+    "h4",
+    "f3"
+   ],
+   "52": [
+    "Bb6"
+   ],
+   "56": [
+    "a3",
+    "h4"
+   ],
+   "58": [
+    "Nc2",
+    "h4"
+   ],
+   "60": [
+    "f3",
+    "Kh2",
+    "Qe3"
+   ],
+   "62": [
+    "f3",
+    "Kh2"
+   ],
+   "64": [
+    "f3",
+    "Kh2"
+   ],
+   "66": [
+    "g3",
+    "f3",
+    "Qh3"
+   ],
+   "68": [
+    "f3",
+    "g3"
+   ],
+   "70": [
+    "Qe3",
+    "Qb8",
+    "g3"
+   ],
+   "72": [
+    "g3",
+    "Qa7"
+   ],
+   "74": [
+    "gxf3"
+   ],
+   "76": [
+    "Kh1"
+   ],
+   "78": [
+    "Kf2",
+    "Qe1"
+   ],
+   "80": [
+    "Qd6",
+    "Qe2"
+   ],
+   "82": [
+    "Nd4",
+    "Qc6"
+   ],
+   "84": [
+    "Qc5",
+    "Qe4",
+    "Qd2"
+   ],
+   "86": [
+    "Qf8+",
+    "Qe7"
+   ],
+   "88": [
+    "Qb8"
+   ],
+   "90": [
+    "Qxf7+",
+    "Qc8"
+   ],
+   "92": [
+    "Qc4"
+   ],
+   "94": [
+    "Qe6",
+    "Qc8"
+   ],
+   "96": [
+    "Nd4",
+    "g3",
+    "Kg1"
+   ],
+   "98": [
+    "Kh1"
+   ],
+   "100": [
+    "Kf2",
+    "Qd2",
+    "Qd5"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "xie-jun-short-2002-2",
+   "moveNo": 52,
+   "color": "w",
+   "q": "Qual lance Jun jogou aqui?",
+   "options": [
+    "Ne2",
+    "Qd7",
+    "Qh8+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 2,7 para as brancas); a alternativa Ne2 daria igualdade."
+  },
+  {
+   "type": "position",
+   "game": "xie-jun-short-2002-2",
+   "moveNo": 53,
+   "color": "w",
+   "q": "Qual lance Jun jogou aqui?",
+   "options": [
+    "Qxg7+",
+    "Ne2",
+    "Kh1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — sacrifício: a dama pode ser tomado(a), mas isso custa caro, xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Ne2 daria vantagem de 1,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "xie-jun-short-2002-2",
+   "moveNo": 41,
+   "color": "w",
+   "q": "Qual lance Jun jogou aqui?",
+   "options": [
+    "Qe4+",
+    "Qd6",
+    "Qe2"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Jun jogou Qe4+."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -1,6 +1,6 @@
 {
  "id": "marshall-capablanca-1909",
- "white": "Frank James Marshall",
+ "white": "Frank Marshall",
  "black": "José Raúl Capablanca",
  "year": 1909,
  "event": "USA m",
@@ -25,7 +25,8 @@
   "depth": 9
  },
  "masters": [
-  "capablanca"
+  "capablanca",
+  "marshall"
  ],
  "plies": 104,
  "key": [

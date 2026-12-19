@@ -1,0 +1,88 @@
+{
+ "slug": "erigaisi",
+ "name": "Arjun Erigaisi",
+ "born": 2003,
+ "died": null,
+ "country": "Índia",
+ "era": "contemporaneos",
+ "title": "Sem título mundial; chegou ao top 5 do ranking mundial.",
+ "summary": [
+  "Um dos grandes mestres indianos mais fortes da nova geração.",
+  "Conhecido pelo estilo combativo e por jogar muitas partidas.",
+  "Passou dos 2.800 pontos de rating."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Combatividade",
+  "Iniciativa",
+  "Ritmo"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "siciliana",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Jogue para vencer",
+  "text": "Evitar empates rápidos e manter a tensão dá ao adversário mais chances de errar. É preciso energia para jogar assim."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "De que país é Arjun Erigaisi?",
+   "options": [
+    "Índia",
+    "Nepal",
+    "Paquistão"
+   ],
+   "answer": 0,
+   "explain": "Ele é de Telangana."
+  },
+  {
+   "type": "text",
+   "q": "Qual marca de rating Erigaisi ultrapassou?",
+   "options": [
+    "2.800",
+    "1.500",
+    "3.500"
+   ],
+   "answer": 0,
+   "explain": "Poucos jogadores na história passaram de 2.800."
+  },
+  {
+   "type": "text",
+   "q": "O estilo de Erigaisi é descrito como...",
+   "options": [
+    "Combativo",
+    "Muito passivo",
+    "Só de finais"
+   ],
+   "answer": 0,
+   "explain": "Ele joga para vencer."
+  }
+ ],
+ "themes": [
+  "kingsideAttack",
+  "fork",
+  "sacrifice"
+ ],
+ "verify": [
+  "Ano de nascimento (2003)",
+  "Rating acima de 2.800 (2024)",
+  "Melhor posição no ranking"
+ ],
+ "games": [],
+ "famous": []
+}

@@ -1,0 +1,89 @@
+{
+ "slug": "kosteniuk",
+ "name": "Alexandra Kosteniuk",
+ "born": 1984,
+ "died": null,
+ "country": "Rússia / Suíça",
+ "era": "mulheres",
+ "title": "Campeã mundial feminina: 2008–2010.",
+ "summary": [
+  "Grande mestre (título absoluto) desde 2004.",
+  "Conquistou o Mundial feminino em 2008.",
+  "Muito ativa na divulgação do xadrez para crianças."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Ataque",
+  "Iniciativa",
+  "Divulgação"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Divulgue o que você ama",
+  "text": "Ensinar ajuda a aprender. Explicar uma ideia para alguém obriga você a entendê-la melhor."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Em que ano Kosteniuk foi campeã mundial feminina?",
+   "options": [
+    "2008",
+    "1978",
+    "2018"
+   ],
+   "answer": 0,
+   "explain": "O título durou até 2010."
+  },
+  {
+   "type": "text",
+   "q": "Kosteniuk tem o título de grande mestre absoluto?",
+   "options": [
+    "Sim, desde 2004",
+    "Não",
+    "Só o título feminino"
+   ],
+   "answer": 0,
+   "explain": "O título de GM vale para homens e mulheres."
+  },
+  {
+   "type": "text",
+   "q": "Além de jogar, Kosteniuk é conhecida por quê?",
+   "options": [
+    "Divulgar o xadrez",
+    "Criar motores de xadrez",
+    "Ser árbitra"
+   ],
+   "answer": 0,
+   "explain": "Especialmente para crianças."
+  }
+ ],
+ "themes": [
+  "fork",
+  "sacrifice",
+  "mateIn2"
+ ],
+ "verify": [
+  "Ano de nascimento (1984)",
+  "Título 2008–2010",
+  "GM em 2004",
+  "Federação atual (Suíça desde 2023)"
+ ],
+ "games": [],
+ "famous": []
+}

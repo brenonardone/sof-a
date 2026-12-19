@@ -1,0 +1,88 @@
+{
+ "slug": "euwe",
+ "name": "Max Euwe",
+ "born": 1901,
+ "died": 1981,
+ "country": "Países Baixos",
+ "era": "classicos",
+ "title": "Campeão mundial: 1935–1937. Presidente da FIDE de 1970 a 1978.",
+ "summary": [
+  "Professor de matemática que venceu Alekhine em 1935.",
+  "Perdeu a revanche em 1937.",
+  "Como presidente da FIDE, conduziu a época do match Fischer x Spassky."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Teoria",
+  "Lógica",
+  "Didática"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "white"
+  },
+  {
+   "id": "eslava",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Estude com método",
+  "text": "Um plano de estudo organizado (aberturas, finais, partidas comentadas) rende mais do que estudar sem ordem. Euwe era conhecido pela abordagem metódica."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Quem Euwe venceu para ser campeão mundial?",
+   "options": [
+    "Alexander Alekhine",
+    "José Raúl Capablanca",
+    "Mikhail Botvinnik"
+   ],
+   "answer": 0,
+   "explain": "Em 1935, nos Países Baixos."
+  },
+  {
+   "type": "text",
+   "q": "Que cargo Euwe ocupou depois da carreira?",
+   "options": [
+    "Presidente da FIDE",
+    "Árbitro de futebol",
+    "Prefeito de Amsterdã"
+   ],
+   "answer": 0,
+   "explain": "De 1970 a 1978."
+  },
+  {
+   "type": "text",
+   "q": "Qual era a profissão de Euwe?",
+   "options": [
+    "Professor de matemática",
+    "Médico",
+    "Advogado"
+   ],
+   "answer": 0,
+   "explain": "Ele foi amador por boa parte da carreira."
+  }
+ ],
+ "themes": [
+  "middlegame",
+  "fork",
+  "pin"
+ ],
+ "verify": [
+  "Datas (1901–1981)",
+  "Título 1935–1937",
+  "Presidência da FIDE (1970–1978)"
+ ],
+ "games": [],
+ "famous": []
+}

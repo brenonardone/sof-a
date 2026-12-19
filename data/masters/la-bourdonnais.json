@@ -1,0 +1,88 @@
+{
+ "slug": "la-bourdonnais",
+ "name": "Louis-Charles de La Bourdonnais",
+ "born": 1795,
+ "died": 1840,
+ "country": "França",
+ "era": "precursores",
+ "title": "Sem título oficial; considerado o melhor jogador do mundo nos anos 1820–1830.",
+ "summary": [
+  "Principal jogador do Café de la Régence, em Paris.",
+  "Disputou em 1834 uma longa série de matches contra o irlandês Alexander McDonnell.",
+  "Seu jogo valorizava o centro de peões móvel e a iniciativa."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Centro de peões",
+  "Iniciativa",
+  "Peões passados"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 1
+ },
+ "openings": [
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "gambito-da-dama-aceito",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Peões unidos avançam juntos",
+  "text": "Dois ou três peões centrais lado a lado são uma força: eles empurram as peças adversárias e abrem caminho para as suas. Avance-os juntos, com apoio das peças."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Contra quem La Bourdonnais jogou a famosa série de matches de 1834?",
+   "options": [
+    "Alexander McDonnell",
+    "Paul Morphy",
+    "Wilhelm Steinitz"
+   ],
+   "answer": 0,
+   "explain": "Foram dezenas de partidas, em Londres."
+  },
+  {
+   "type": "text",
+   "q": "Onde La Bourdonnais jogava em Paris?",
+   "options": [
+    "Café de la Régence",
+    "Clube de Xadrez de Londres",
+    "Torre Eiffel"
+   ],
+   "answer": 0,
+   "explain": "O café era o centro do xadrez francês."
+  },
+  {
+   "type": "text",
+   "q": "Qual ideia marcou suas partidas contra McDonnell?",
+   "options": [
+    "Massa de peões centrais avançando",
+    "Fianqueto duplo",
+    "Roque grande sempre"
+   ],
+   "answer": 0,
+   "explain": "Os peões centrais avançados prendiam as peças adversárias."
+  }
+ ],
+ "themes": [
+  "promotion",
+  "pawnEndgame",
+  "attraction"
+ ],
+ "verify": [
+  "Ano de nascimento (1795 ou 1797, conforme a fonte)",
+  "Ano da morte (1840)",
+  "Ano e local dos matches (Londres, 1834)"
+ ],
+ "games": [],
+ "famous": []
+}

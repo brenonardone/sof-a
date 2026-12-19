@@ -1,0 +1,89 @@
+{
+ "slug": "vescovi",
+ "name": "Giovanni Vescovi",
+ "born": 1978,
+ "died": null,
+ "country": "Brasil",
+ "era": "brasileiros",
+ "title": "Sem título mundial; grande mestre e várias vezes campeão brasileiro.",
+ "summary": [
+  "Um dos grandes mestres mais fortes da história do Brasil.",
+  "Representou o país em várias Olimpíadas de Xadrez.",
+  "Conhecido pela preparação de aberturas e pelo jogo agudo."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Preparação",
+  "Iniciativa",
+  "Jogo agudo"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Prepare-se para o adversário",
+  "text": "Antes de uma partida importante, veja como o adversário costuma jogar. Ir para posições que você conhece melhor do que ele é uma vantagem real."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "De que país é Giovanni Vescovi?",
+   "options": [
+    "Brasil",
+    "Itália",
+    "Uruguai"
+   ],
+   "answer": 0,
+   "explain": "Nasceu em Porto Alegre."
+  },
+  {
+   "type": "text",
+   "q": "Vescovi representou o Brasil em qual competição?",
+   "options": [
+    "Olimpíadas de Xadrez",
+    "Copa América de futebol",
+    "Jogos Pan-Americanos de vôlei"
+   ],
+   "answer": 0,
+   "explain": "Várias vezes."
+  },
+  {
+   "type": "text",
+   "q": "Qual título Vescovi tem?",
+   "options": [
+    "Grande mestre",
+    "Campeão mundial",
+    "Árbitro internacional"
+   ],
+   "answer": 0,
+   "explain": "Um dos GMs brasileiros mais fortes."
+  }
+ ],
+ "themes": [
+  "fork",
+  "sacrifice",
+  "kingsideAttack"
+ ],
+ "verify": [
+  "Ano de nascimento (1978)",
+  "Cidade natal (Porto Alegre)",
+  "Títulos brasileiros (quantidade e anos)",
+  "Ano do título de GM"
+ ],
+ "games": [],
+ "famous": []
+}

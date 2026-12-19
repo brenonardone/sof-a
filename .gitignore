@@ -11,3 +11,4 @@ test-results/
 playwright-report/
 .lighthouseci/
 .lighthouseci-reports/
+__pycache__/

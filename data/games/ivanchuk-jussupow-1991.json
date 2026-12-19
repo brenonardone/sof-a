@@ -21,7 +21,9 @@
   "eco": "A21",
   "name": "English Opening: King's English Variation, Reversed Sicilian"
  },
- "masters": [],
+ "masters": [
+  "ivanchuk"
+ ],
  "plies": 55,
  "key": [
   51,

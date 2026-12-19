@@ -25,7 +25,9 @@
   "line": "3...e5 4.Nf3",
   "depth": 6
  },
- "masters": [],
+ "masters": [
+  "nezhmetdinov"
+ ],
  "plies": 66,
  "key": [
   20,

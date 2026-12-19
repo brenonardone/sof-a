@@ -1,13 +1,13 @@
 {
  "id": "praggnanandhaa-topalov-2020-6",
- "white": "Viswanathan Anand",
+ "white": "Praggnanandhaa Rameshbabu",
  "black": "Veselin Topalov",
  "year": 2020,
  "event": "Gibraltar Masters 2020",
  "site": "Caleta ENG",
  "round": "6.3",
  "result": "1-0",
- "why": "Vitória de Viswanathan Anand com as brancas em 33 lances.",
+ "why": "Vitória de Praggnanandhaa Rameshbabu com as brancas em 33 lances.",
  "context": "Partida do evento Gibraltar Masters 2020, rodada 6.3, em Caleta ENG, 2020.",
  "lessons": [
   "Um erro mudou a partida: depois de 22... Qd8, a avaliação foi de +0,6 para +2,9. Confira as ameaças antes de cada lance.",
@@ -27,7 +27,9 @@
   "depth": 11
  },
  "masters": [
-  "anand"
+  "anand",
+  "praggnanandhaa",
+  "topalov"
  ],
  "plies": 65,
  "key": [
@@ -131,7 +133,7 @@
    "game": "praggnanandhaa-topalov-2020-6",
    "moveNo": 24,
    "color": "w",
-   "q": "Qual lance Anand jogou aqui?",
+   "q": "Qual lance Rameshbabu jogou aqui?",
    "options": [
     "Red1",
     "Rad1",
@@ -145,7 +147,7 @@
    "game": "praggnanandhaa-topalov-2020-6",
    "moveNo": 25,
    "color": "w",
-   "q": "Qual lance Anand jogou aqui?",
+   "q": "Qual lance Rameshbabu jogou aqui?",
    "options": [
     "Qg3+",
     "Qh5",
@@ -159,7 +161,7 @@
    "game": "praggnanandhaa-topalov-2020-6",
    "moveNo": 30,
    "color": "w",
-   "q": "Qual lance Anand jogou aqui?",
+   "q": "Qual lance Rameshbabu jogou aqui?",
    "options": [
     "Rf2",
     "Rxf4",

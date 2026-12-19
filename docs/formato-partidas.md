@@ -16,7 +16,7 @@ Gerado por `scripts/games-src/build.py` (veja o README da pasta). Pode ser edita
 | `theme` | texto | `ataque`, `sacrificio`, `combinacao`, `posicional`, `final`, `defesa`, `miniatura` ou `maquina`. |
 | `era` | texto | `romantica` (até 1885), `classica` (1886–1945), `posguerra` (1946–1990), `moderna` (1991–2009), `atual`. |
 | `level` | texto | `iniciante`, `intermediario` ou `avancado`. |
-| `group` | texto | Coleção: `famosa`, `mundial`, `mulheres`, `brasileiros` ou `jovens`. |
+| `group` | texto | Coleção: `famosa`, `mundial`, `mulheres`, `brasileiros`, `jovens` ou `mestres` (partidas que completam a página de cada mestre). |
 | `opening` | objeto | `eco` e `name` (catálogo do Lichess) e, se a partida passa por uma linha do repertório, `id` (família), `family`, `line` e `depth`. |
 | `masters` | lista | Slugs de `data/masters` dos jogadores que têm página no app. |
 | `plies` | número | Quantidade de meios-lances. |

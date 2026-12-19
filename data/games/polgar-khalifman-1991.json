@@ -1,0 +1,159 @@
+{
+ "id": "polgar-khalifman-1991",
+ "white": "Susan Polgar",
+ "black": "Alexander Khalifman",
+ "year": 1991,
+ "event": "Portoroz/Nova Gorica",
+ "site": "Portoroz",
+ "round": null,
+ "result": "1-0",
+ "why": "Vitória de Susan Polgar com as brancas em 22 lances.",
+ "context": "Partida do evento Portoroz/Nova Gorica, em Portoroz, 1991.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 22... b5, a avaliação foi de +1,1 para +4,9. Confira as ameaças antes de cada lance.",
+  "Em 13. dxe5, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "moderna",
+ "level": "intermediario",
+ "group": "mulheres",
+ "opening": {
+  "eco": "E14",
+  "name": "Queen's Indian Defense: Spassky System",
+  "id": "india-da-dama",
+  "family": "Defesa Índia da Dama",
+  "line": "4.e3",
+  "depth": 15
+ },
+ "masters": [
+  "susan-polgar"
+ ],
+ "plies": 44,
+ "key": [
+  24,
+  43
+ ],
+ "pgn": "1. d4 e6 2. c4 Nf6 3. Nf3 b6 4. e3 Bb7 5. Bd3 d5 6. O-O Bd6 7. b3 O-O 8. Bb2 Nbd7 9. Nc3 a6 10. Rc1 Ne4 11. Ne2 f5 12. Ne5 Bxe5 13. dxe5 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa c5 daria vantagem de 1,0 ao adversário. [%cal Gd4e5]} Ndc5 14. Nf4 Qe8 15. cxd5 exd5 16. Bxe4 dxe4 17. b4 Rd8 18. Bd4 g5 19. bxc5 gxf4 20. cxb6 cxb6 21. Rc7 Rf7 22. Qb3 b5 {Erro: a avaliação do motor vai de +1,1 para +4,9. Melhor era Bd5. [%cal Rb6b5,Gb7d5]} 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "a3",
+    "g3",
+    "Bf4"
+   ],
+   "8": [
+    "Be2",
+    "a3"
+   ],
+   "10": [
+    "Nc3",
+    "Qe2",
+    "cxd5"
+   ],
+   "12": [
+    "Qc2",
+    "Nc3"
+   ],
+   "14": [
+    "Nbd2",
+    "cxd5"
+   ],
+   "16": [
+    "Qe2",
+    "Nbd2",
+    "Ne5"
+   ],
+   "18": [
+    "Re1",
+    "cxd5",
+    "h3"
+   ],
+   "20": [
+    "Qc2",
+    "a4"
+   ],
+   "22": [
+    "Nf4",
+    "cxd5"
+   ],
+   "26": [
+    "cxd5",
+    "Ba3"
+   ],
+   "28": [
+    "f3",
+    "Be2"
+   ],
+   "30": [
+    "e6",
+    "Be2",
+    "b4"
+   ],
+   "32": [
+    "Bd4",
+    "e6"
+   ],
+   "36": [
+    "Nh5"
+   ],
+   "38": [
+    "e6"
+   ],
+   "40": [
+    "exf4",
+    "e6"
+   ],
+   "42": [
+    "Rxf7",
+    "Qc2"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "polgar-khalifman-1991",
+   "moveNo": 13,
+   "color": "w",
+   "q": "Qual lance Polgar jogou aqui?",
+   "options": [
+    "c5",
+    "dxe5",
+    "Bxe4"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa c5 daria vantagem de 1,0 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "polgar-khalifman-1991",
+   "moveNo": 8,
+   "color": "w",
+   "q": "Qual lance Polgar jogou aqui?",
+   "options": [
+    "Nbd2",
+    "Bb2",
+    "cxd5"
+   ],
+   "answer": 1,
+   "explain": "Na partida, Polgar jogou Bb2."
+  },
+  {
+   "type": "position",
+   "game": "polgar-khalifman-1991",
+   "moveNo": 6,
+   "color": "w",
+   "q": "Qual lance Polgar jogou aqui?",
+   "options": [
+    "O-O",
+    "Nc3",
+    "Qe2"
+   ],
+   "answer": 0,
+   "explain": "Na partida, Polgar jogou O-O."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

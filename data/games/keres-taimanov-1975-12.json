@@ -1,0 +1,253 @@
+{
+ "id": "keres-taimanov-1975-12",
+ "white": "Paul Keres",
+ "black": "Mark E. Taimanov",
+ "year": 1975,
+ "event": "Tallinn",
+ "site": "Tallinn",
+ "round": "12",
+ "result": "1-0",
+ "why": "Vitória de Paul Keres com as brancas em 54 lances.",
+ "context": "Partida do evento Tallinn, rodada 12, em Tallinn, 1975.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 36... Qf8, a avaliação foi de +0,1 para +2,4. Confira as ameaças antes de cada lance.",
+  "Em 33. Qxd3, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "posguerra",
+ "level": "avancado",
+ "group": "mestres",
+ "opening": {
+  "eco": "E14",
+  "name": "Queen's Indian Defense: Spassky System",
+  "id": "india-da-dama",
+  "family": "Defesa Índia da Dama",
+  "line": "4.e3",
+  "depth": 9
+ },
+ "masters": [
+  "keres"
+ ],
+ "plies": 107,
+ "key": [
+  38,
+  64,
+  71,
+  90
+ ],
+ "pgn": "1. d4 Nf6 2. Nf3 e6 3. c4 b6 4. e3 Bb7 5. Bd3 Be7 6. O-O O-O 7. b3 c5 8. Bb2 cxd4 9. exd4 d5 10. Nbd2 Nc6 11. Rc1 Rc8 12. Qe2 Re8 13. Rfd1 Bf8 14. Qe3 g6 15. h3 Nh5 16. Nf1 Qd6 17. N1h2 Bg7 18. Ne5 dxc4 19. bxc4 Nxe5 20. dxe5 {Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa c5 daria vantagem de 3,3 ao adversário. [%cal Gd4e5]} Qc5 21. Bd4 Qc6 22. Bf1 Red8 23. Ng4 Rd7 24. Rd2 Rcd8 25. Rcd1 Qe4 26. Qc3 Qc6 27. Be3 Bf8 28. Bg5 Rxd2 29. Rxd2 Rd7 30. Nh6+ Kg7 31. Ng4 Kg8 32. Rd3 Rxd3 33. Qxd3 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa Qa1 daria vantagem de 4,3 ao adversário. [%cal Gc3d3]} Qc7 34. Be2 Be7 35. Bxe7 Qxe7 36. Qd6 Qf8 {Erro: a avaliação do motor vai de +0,1 para +2,4. Melhor era Qxd6 (captura a dama). [%cal Re7f8,Ge7d6]} 37. Qc7 Be4 38. Qxa7 Qa8 39. Qe7 Kg7 40. Qg5 Qxa2 41. Kh2 Qb2 42. Qh6+ Kg8 43. Qe3 Bb1 44. Nh6+ Kf8 45. g4 Ng7 46. c5 {Lance forte. É o melhor segundo o motor (vantagem de 3,4 para as brancas); a alternativa Qf4 daria só vantagem de 1,4. [%cal Gc4c5]} b5 47. c6 Ne8 48. Qf4 Bf5 49. gxf5 gxf5 50. Qe3 Nc7 51. Bf3 b4 52. Kg2 Qc3 53. Qa7 Qxe5 54. Qb8+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "g3",
+    "a3",
+    "Nc3"
+   ],
+   "8": [
+    "Nc3",
+    "Be2"
+   ],
+   "10": [
+    "Qe2",
+    "Nc3"
+   ],
+   "12": [
+    "Nc3",
+    "Qe2"
+   ],
+   "14": [
+    "Qe2",
+    "dxc5"
+   ],
+   "16": [
+    "Nxd4",
+    "Bxd4"
+   ],
+   "18": [
+    "Nc3",
+    "Re1"
+   ],
+   "20": [
+    "Re1",
+    "a3"
+   ],
+   "22": [
+    "Re1",
+    "a3",
+    "h3"
+   ],
+   "24": [
+    "Rfe1",
+    "a3"
+   ],
+   "26": [
+    "h4",
+    "Nf1",
+    "a3"
+   ],
+   "28": [
+    "Ne5",
+    "Re1"
+   ],
+   "30": [
+    "Bf1",
+    "Be2",
+    "Re1"
+   ],
+   "32": [
+    "c5",
+    "Ne5"
+   ],
+   "34": [
+    "c5",
+    "Bf1"
+   ],
+   "36": [
+    "Be4",
+    "Nxc4"
+   ],
+   "40": [
+    "Ng4",
+    "Qxc5"
+   ],
+   "42": [
+    "f3"
+   ],
+   "44": [
+    "Rc2",
+    "Qg5"
+   ],
+   "46": [
+    "Bb2",
+    "Bc3"
+   ],
+   "48": [
+    "Bc3",
+    "Re1"
+   ],
+   "52": [
+    "Qb2",
+    "Qc2"
+   ],
+   "54": [
+    "Nh6+",
+    "h4"
+   ],
+   "58": [
+    "Rxd7",
+    "Rd3"
+   ],
+   "60": [
+    "Rxd7",
+    "Be3"
+   ],
+   "62": [
+    "Rxd7",
+    "Nh6+"
+   ],
+   "66": [
+    "Qd1",
+    "Qc3"
+   ],
+   "68": [
+    "Qd2",
+    "h4",
+    "Qe3"
+   ],
+   "70": [
+    "Qe3",
+    "Qd4",
+    "Qd2"
+   ],
+   "72": [
+    "Qd7"
+   ],
+   "74": [
+    "Bf1"
+   ],
+   "76": [
+    "Qxa8+",
+    "Nf6+",
+    "Qxb6"
+   ],
+   "78": [
+    "Bf1",
+    "Nf6"
+   ],
+   "80": [
+    "Bf1",
+    "Qh6+",
+    "Qe3"
+   ],
+   "88": [
+    "c5"
+   ],
+   "92": [
+    "Qf4"
+   ],
+   "94": [
+    "Bf3"
+   ],
+   "98": [
+    "Bh5",
+    "Qg3"
+   ],
+   "100": [
+    "Qg3",
+    "Bh5"
+   ],
+   "104": [
+    "Qg5",
+    "Qf4",
+    "Qb6"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "keres-taimanov-1975-12",
+   "moveNo": 20,
+   "color": "w",
+   "q": "Qual lance Keres jogou aqui?",
+   "options": [
+    "c5",
+    "dxe5",
+    "Be2"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura o cavalo. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa c5 daria vantagem de 3,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "keres-taimanov-1975-12",
+   "moveNo": 33,
+   "color": "w",
+   "q": "Qual lance Keres jogou aqui?",
+   "options": [
+    "Qxd3",
+    "Qa1",
+    "Qc1"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 0,8 para as brancas); a alternativa Qa1 daria vantagem de 4,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "keres-taimanov-1975-12",
+   "moveNo": 46,
+   "color": "w",
+   "q": "Qual lance Keres jogou aqui?",
+   "options": [
+    "c5",
+    "Qf4",
+    "Bf3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 3,4 para as brancas); a alternativa Qf4 daria só vantagem de 1,4."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

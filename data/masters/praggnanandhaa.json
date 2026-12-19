@@ -1,0 +1,88 @@
+{
+ "slug": "praggnanandhaa",
+ "name": "Praggnanandhaa Rameshbabu",
+ "born": 2005,
+ "died": null,
+ "country": "Índia",
+ "era": "contemporaneos",
+ "title": "Sem título mundial; vice-campeão da Copa do Mundo de 2023.",
+ "summary": [
+  "Tornou-se grande mestre aos 12 anos.",
+  "Venceu Magnus Carlsen em partidas rápidas ainda adolescente.",
+  "Parte da geração que tornou a Índia uma potência do xadrez."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Cálculo",
+  "Calma",
+  "Preparação"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "catala",
+   "side": "white"
+  },
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Comece cedo, estude sempre",
+  "text": "Os grandes talentos treinam todos os dias. Resolver táticas e analisar as próprias partidas é o caminho mais curto para melhorar."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Com que idade Praggnanandhaa virou grande mestre?",
+   "options": [
+    "12 anos",
+    "25 anos",
+    "40 anos"
+   ],
+   "answer": 0,
+   "explain": "Em 2018."
+  },
+  {
+   "type": "text",
+   "q": "Em qual competição Praggnanandhaa foi vice-campeão em 2023?",
+   "options": [
+    "Copa do Mundo da FIDE",
+    "Olimpíada",
+    "Mundial júnior"
+   ],
+   "answer": 0,
+   "explain": "Perdeu a final para Carlsen."
+  },
+  {
+   "type": "text",
+   "q": "De que país é Praggnanandhaa?",
+   "options": [
+    "Índia",
+    "Sri Lanka",
+    "Bangladesh"
+   ],
+   "answer": 0,
+   "explain": "Nasceu em Chennai."
+  }
+ ],
+ "themes": [
+  "fork",
+  "middlegame",
+  "intermezzo"
+ ],
+ "verify": [
+  "Ano de nascimento (2005)",
+  "GM em 2018, aos 12 anos",
+  "Final da Copa do Mundo 2023"
+ ],
+ "games": [],
+ "famous": []
+}

@@ -1,0 +1,92 @@
+{
+ "slug": "keres",
+ "name": "Paul Keres",
+ "born": 1916,
+ "died": 1975,
+ "country": "Estônia",
+ "era": "moderna",
+ "title": "Sem título mundial; segundo lugar em vários Torneios de Candidatos.",
+ "summary": [
+  "Venceu o torneio AVRO de 1938, empatado em pontos com Fine.",
+  "Chamado de \"o eterno segundo\" por terminar em segundo lugar nos Candidatos várias vezes.",
+  "Herói nacional na Estônia."
+ ],
+ "style": "Universal",
+ "traits": [
+  "Ataque e técnica",
+  "Teoria de aberturas",
+  "Constância"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 2,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "black"
+  },
+  {
+   "id": "inglesa",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Seja completo",
+  "text": "Atacar bem não basta: é preciso saber defender e conduzir finais. Jogadores universais aproveitam qualquer tipo de posição."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual torneio Keres venceu em 1938?",
+   "options": [
+    "AVRO",
+    "Hastings",
+    "Zurique"
+   ],
+   "answer": 0,
+   "explain": "Junto com Reuben Fine, à frente de Botvinnik, Alekhine e Capablanca."
+  },
+  {
+   "type": "text",
+   "q": "Por que Keres era chamado de \"o eterno segundo\"?",
+   "options": [
+    "Terminou em segundo nos Candidatos várias vezes",
+    "Sempre jogava com as pretas",
+    "Era o segundo filho da família"
+   ],
+   "answer": 0,
+   "explain": "Ele nunca disputou um match pelo título."
+  },
+  {
+   "type": "text",
+   "q": "De que país era Keres?",
+   "options": [
+    "Estônia",
+    "Letônia",
+    "Finlândia"
+   ],
+   "answer": 0,
+   "explain": "Nasceu em Narva."
+  }
+ ],
+ "themes": [
+  "kingsideAttack",
+  "rookEndgame",
+  "fork"
+ ],
+ "verify": [
+  "Datas (1916–1975)",
+  "AVRO 1938 (empate com Fine)",
+  "Segundos lugares nos Candidatos"
+ ],
+ "games": [],
+ "famous": []
+}

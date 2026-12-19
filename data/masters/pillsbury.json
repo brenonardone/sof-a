@@ -1,0 +1,88 @@
+{
+ "slug": "pillsbury",
+ "name": "Harry Nelson Pillsbury",
+ "born": 1872,
+ "died": 1906,
+ "country": "Estados Unidos",
+ "era": "classicos",
+ "title": "Sem título mundial; venceu o torneio de Hastings 1895 na sua estreia internacional.",
+ "summary": [
+  "Venceu Hastings 1895 à frente de Lasker, Steinitz, Tarrasch e Chigorin.",
+  "Ficou famoso por exibições de partidas simultâneas às cegas.",
+  "Morreu jovem, aos 33 anos."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Ataque",
+  "Memória",
+  "Energia"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 1
+ },
+ "openings": [
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "white"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Ataque com o centro fechado",
+  "text": "Quando o centro está fechado, ataque na ala onde você tem mais espaço. No Gambito da Dama, Pillsbury atacava o roque preto com peças e o peão f."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual torneio Pillsbury venceu em 1895?",
+   "options": [
+    "Hastings",
+    "Londres",
+    "Nova York"
+   ],
+   "answer": 0,
+   "explain": "Foi a sua estreia num grande torneio internacional."
+  },
+  {
+   "type": "text",
+   "q": "Pillsbury era famoso por exibições de quê?",
+   "options": [
+    "Simultâneas às cegas",
+    "Xadrez por correspondência",
+    "Problemas de xadrez"
+   ],
+   "answer": 0,
+   "explain": "Ele jogava muitas partidas ao mesmo tempo sem ver os tabuleiros."
+  },
+  {
+   "type": "text",
+   "q": "De que país era Pillsbury?",
+   "options": [
+    "Estados Unidos",
+    "Inglaterra",
+    "Alemanha"
+   ],
+   "answer": 0,
+   "explain": "Nasceu em Massachusetts."
+  }
+ ],
+ "themes": [
+  "kingsideAttack",
+  "sacrifice",
+  "mateIn2"
+ ],
+ "verify": [
+  "Datas (1872–1906)",
+  "Vitória em Hastings 1895",
+  "Exibições às cegas"
+ ],
+ "games": [],
+ "famous": []
+}

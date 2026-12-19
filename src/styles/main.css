@@ -1833,3 +1833,8 @@ h2 {
     display: none;
   }
 }
+
+.small-h {
+  font-size: var(--fs-md);
+  margin: var(--s-5) 0 var(--s-2);
+}

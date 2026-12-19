@@ -1,0 +1,156 @@
+{
+ "id": "bacrot-fier-2012-2",
+ "white": "E. Bacrot",
+ "black": "Alexandr Fier",
+ "year": 2012,
+ "event": "Grand Prix Pyramides FFE KO",
+ "site": "Le Port-Marly FRA",
+ "round": "2.1",
+ "result": "0-1",
+ "why": "Vitória de Alexandr Fier com as pretas em 34 lances.",
+ "context": "Partida do evento Grand Prix Pyramides FFE KO, rodada 2.1, em Le Port-Marly FRA, 2012.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 28. Kg2, a avaliação foi de -2,3 para -4,6. Confira as ameaças antes de cada lance.",
+  "Em 31... Rh2+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Pequenas vantagens (casas fortes, peças melhores, fraquezas fixas) somadas vencem partidas."
+ ],
+ "theme": "posicional",
+ "era": "atual",
+ "level": "intermediario",
+ "group": "brasileiros",
+ "opening": {
+  "eco": "D44",
+  "name": "Semi-Slav Defense: Botvinnik Variation, Lilienthal Variation",
+  "id": "semi-eslava",
+  "family": "Defesa Semi-Eslava",
+  "line": "Botvinnik",
+  "depth": 20
+ },
+ "masters": [
+  "alexandr-fier"
+ ],
+ "plies": 68,
+ "key": [
+  39,
+  48,
+  54,
+  55,
+  61
+ ],
+ "pgn": "1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c6 5. Bg5 dxc4 6. e4 b5 7. e5 h6 8. Bh4 g5 9. Nxg5 hxg5 10. Bxg5 Nbd7 11. g3 Bb7 12. Bg2 Qb6 13. exf6 c5 14. d5 O-O-O 15. O-O b4 16. Na4 Qb5 17. a3 Nb8 18. axb4 cxb4 19. Qg4 Bxd5 20. Bxd5 Rxd5 {Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,8 para as pretas); a alternativa Qxd5 daria vantagem de 2,1 ao adversário. [%cal Gd8d5]} 21. Bf4 Nc6 22. Rfc1 Rd4 23. Qe2 Qd5 24. Be3 Kb7 25. Rd1 {Erro: a avaliação do motor vai de +0,4 para -1,3. Melhor era b3. [%cal Rc1d1,Gb2b3]} Rd3 26. f4 Nd4 27. Bxd4 Qxd4+ 28. Kg2 {Erro: a avaliação do motor vai de -2,3 para -4,6. Melhor era Kh1. [%cal Rg1g2,Gg1h1]} Qd5+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,6 para as pretas); a alternativa Bd6 daria só vantagem de 1,4. [%cal Gd4d5]} 29. Kg1 Rxg3+ 30. hxg3 Rh1+ 31. Kf2 Rh2+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,8 para as pretas); a alternativa Bc5+ daria vantagem de 2,1 ao adversário. [%cal Gh1h2]} 32. Ke3 Bc5+ 33. Nxc5+ Qxc5+ 34. Kf3 Qh5+ 0-1",
+ "guess": {
+  "side": "b",
+  "alts": {
+   "7": [
+    "c5",
+    "Bb4",
+    "dxc4"
+   ],
+   "9": [
+    "h6",
+    "Nbd7",
+    "Bb4"
+   ],
+   "11": [
+    "h6",
+    "c5"
+   ],
+   "19": [
+    "Be7"
+   ],
+   "21": [
+    "Rg8",
+    "Qa5",
+    "Qb6"
+   ],
+   "23": [
+    "Rg8",
+    "Rh5"
+   ],
+   "25": [
+    "O-O-O",
+    "Rd8"
+   ],
+   "27": [
+    "Bh6",
+    "b4"
+   ],
+   "29": [
+    "Bh6"
+   ],
+   "31": [
+    "Qa6",
+    "Qc7"
+   ],
+   "33": [
+    "Bh6",
+    "exd5"
+   ],
+   "43": [
+    "Rd3",
+    "Kb7"
+   ],
+   "45": [
+    "Bh6",
+    "Rd3"
+   ],
+   "47": [
+    "Rd3",
+    "Re4",
+    "Qe4"
+   ],
+   "51": [
+    "e5",
+    "Rh5"
+   ],
+   "59": [
+    "Qh1+"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "bacrot-fier-2012-2",
+   "moveNo": 20,
+   "color": "b",
+   "q": "Qual lance Fier jogou aqui?",
+   "options": [
+    "Rxd5",
+    "Qxd5",
+    "Bh6"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o bispo. É o melhor segundo o motor (vantagem de 0,8 para as pretas); a alternativa Qxd5 daria vantagem de 2,1 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "bacrot-fier-2012-2",
+   "moveNo": 28,
+   "color": "b",
+   "q": "Qual lance Fier jogou aqui?",
+   "options": [
+    "Bd6",
+    "Kc7",
+    "Qd5+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,6 para as pretas); a alternativa Bd6 daria só vantagem de 1,4."
+  },
+  {
+   "type": "position",
+   "game": "bacrot-fier-2012-2",
+   "moveNo": 31,
+   "color": "b",
+   "q": "Qual lance Fier jogou aqui?",
+   "options": [
+    "Bc5+",
+    "Rxd1",
+    "Rh2+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,8 para as pretas); a alternativa Bc5+ daria vantagem de 2,1 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

@@ -7,8 +7,9 @@ export type Dimension = 'tatico' | 'posicional' | 'dinamico' | 'pratico';
 export type Profile = Record<Dimension, number>;
 export type StyleLabel = 'Tático' | 'Posicional' | 'Universal' | 'Dinâmico' | 'Defensivo/Prático';
 export const STYLES: StyleLabel[] = ['Tático', 'Posicional', 'Universal', 'Dinâmico', 'Defensivo/Prático'];
-export type Era = 'classicos' | 'moderna' | 'contemporaneos' | 'mulheres' | 'brasileiros';
+export type Era = 'precursores' | 'classicos' | 'moderna' | 'contemporaneos' | 'mulheres' | 'brasileiros';
 export const ERAS: [Era, string][] = [
+  ['precursores', 'Precursores'],
   ['classicos', 'Clássicos'],
   ['moderna', 'Era moderna'],
   ['contemporaneos', 'Contemporâneos'],
@@ -146,4 +147,11 @@ function cosine(a: Profile, b: Profile): number {
 /** Mestres mais parecidos com o perfil (similaridade de cosseno). */
 export function closestMasters(p: Profile, masters: Master[], n = 3): Master[] {
   return [...masters].sort((a, b) => cosine(p, b.profile) - cosine(p, a.profile) || a.born - b.born).slice(0, n);
+}
+
+/** Trilha sugerida no fim do quiz "Descubra seu estilo". */
+export function suggestTrail(style: StyleLabel, level: string): { id: string; name: string } {
+  if (level === 'iniciante') return { id: 'iniciante-30', name: 'Iniciante 30 dias' };
+  if (style === 'Posicional' || style === 'Defensivo/Prático') return { id: 'finais-essenciais', name: 'Finais essenciais' };
+  return { id: 'repertorio-e4', name: 'Repertório de 1.e4' };
 }

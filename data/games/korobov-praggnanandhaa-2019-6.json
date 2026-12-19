@@ -1,13 +1,13 @@
 {
  "id": "korobov-praggnanandhaa-2019-6",
  "white": "A. Korobov",
- "black": "Viswanathan Anand",
+ "black": "Praggnanandhaa Rameshbabu",
  "year": 2019,
  "event": "Xtracon Chess Open 2019",
  "site": "Helsingor DEN",
  "round": "6.3",
  "result": "0-1",
- "why": "Vitória de Viswanathan Anand com as pretas em 51 lances.",
+ "why": "Vitória de Praggnanandhaa Rameshbabu com as pretas em 51 lances.",
  "context": "Partida do evento Xtracon Chess Open 2019, rodada 6.3, em Helsingor DEN, 2019.",
  "lessons": [
   "Um erro mudou a partida: depois de 49. Ke3, a avaliação foi de -1,6 para -4,0. Confira as ameaças antes de cada lance.",
@@ -27,7 +27,8 @@
   "depth": 15
  },
  "masters": [
-  "anand"
+  "anand",
+  "praggnanandhaa"
  ],
  "plies": 102,
  "key": [
@@ -211,7 +212,7 @@
    "game": "korobov-praggnanandhaa-2019-6",
    "moveNo": 17,
    "color": "b",
-   "q": "Qual lance Anand jogou aqui?",
+   "q": "Qual lance Rameshbabu jogou aqui?",
    "options": [
     "g6",
     "Nxf6",
@@ -225,7 +226,7 @@
    "game": "korobov-praggnanandhaa-2019-6",
    "moveNo": 27,
    "color": "b",
-   "q": "Qual lance Anand jogou aqui?",
+   "q": "Qual lance Rameshbabu jogou aqui?",
    "options": [
     "Rxd3",
     "Rd7",
@@ -239,7 +240,7 @@
    "game": "korobov-praggnanandhaa-2019-6",
    "moveNo": 36,
    "color": "b",
-   "q": "Qual lance Anand jogou aqui?",
+   "q": "Qual lance Rameshbabu jogou aqui?",
    "options": [
     "Kxc8",
     "b4",

@@ -26,7 +26,9 @@
   "line": "2.d4 e6 3.c4",
   "depth": 6
  },
- "masters": [],
+ "masters": [
+  "ju-wenjun"
+ ],
  "plies": 59,
  "key": [
   44,

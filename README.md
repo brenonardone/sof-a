@@ -65,7 +65,8 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
 - **Sequência diária** (10 puzzles) e **Revisar erros**.
 
 ### Grandes Mestres
-- **30 mestres**, de Morphy a Gukesh, incluindo mulheres pioneiras e brasileiros.
+- **62 mestres**, de Philidor a Gukesh: precursores, campeões e campeãs mundiais, a escola soviética,
+  a nova geração e brasileiros, cada um com 3 a 5 partidas comentadas.
 - Estilo, características, aberturas favoritas (com link para o repertório), *Lição do mestre*,
   partidas famosas comentadas com tabuleiro para reproduzir, mini-quiz e
   *Treinar no estilo de…* (puzzles dos temas que o mestre mais usava).
@@ -73,7 +74,7 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
   aberturas e uma trilha de estudo.
 
 ### Partidas comentadas e finais
-- **175 partidas**: Imortal, Sempre-Viva, Ópera, Partida do Século, Kasparov x Topalov, Deep Blue,
+- **223 partidas**: Imortal, Sempre-Viva, Ópera, Partida do Século, Kasparov x Topalov, Deep Blue,
   matches pelo título mundial, jogadoras, brasileiros e a nova geração.
 - Contexto, abertura (com link), momentos-chave com setas, comentários nos lances críticos, lições e mini-quiz.
 - **Adivinhe o lance**: jogue pelo vencedor e ganhe pontos por lance.
@@ -239,8 +240,8 @@ O que vem por aí (a ordem pode mudar):
 
 - [x] **Mais aberturas**: 92 famílias e 455 variantes, com estruturas de peões e planos para os dois lados.
 - [x] **Mais puzzles**: 15.113 puzzles em 44 temas, separados em 4 faixas de rating.
-- [x] **Partidas comentadas**: 175 partidas, modo *Adivinhe o lance* e trilha *Finais essenciais*.
-- [ ] **Mais mestres**: mais de 60, com campeões e campeãs mundiais e brasileiros com fonte verificável.
+- [x] **Partidas comentadas**: 223 partidas, modo *Adivinhe o lance* e trilha *Finais essenciais*.
+- [x] **Mais mestres**: 62, com campeões e campeãs mundiais, precursores, a nova geração e brasileiros.
 - [ ] **Busca global** e ligações entre aberturas, partidas, mestres e temas.
 - [ ] Testes com leitores de tela reais (NVDA, VoiceOver, TalkBack) e ajustes a partir deles.
 - [ ] Tradução para espanhol e inglês (a estrutura de i18n já existe).

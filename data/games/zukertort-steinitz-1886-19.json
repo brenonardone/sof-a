@@ -1,6 +1,6 @@
 {
  "id": "zukertort-steinitz-1886-19",
- "white": "Johannes Hermann Zukertort",
+ "white": "Johannes Zukertort",
  "black": "Wilhelm Steinitz",
  "year": 1886,
  "event": "World Championship 1st",
@@ -27,7 +27,8 @@
   "depth": 8
  },
  "masters": [
-  "steinitz"
+  "steinitz",
+  "zukertort"
  ],
  "plies": 58,
  "key": [

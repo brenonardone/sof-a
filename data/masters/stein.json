@@ -1,0 +1,87 @@
+{
+ "slug": "stein",
+ "name": "Leonid Stein",
+ "born": 1934,
+ "died": 1973,
+ "country": "União Soviética (Ucrânia)",
+ "era": "moderna",
+ "title": "Sem título mundial; três vezes campeão soviético.",
+ "summary": [
+  "Venceu o fortíssimo campeonato soviético três vezes.",
+  "Jogador de ataque, com cálculo rápido.",
+  "Morreu jovem, aos 38 anos."
+ ],
+ "style": "Tático",
+ "traits": [
+  "Ataque",
+  "Cálculo",
+  "Iniciativa"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 1,
+  "dinamico": 3,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "siciliana",
+   "side": "white"
+  },
+  {
+   "id": "india-do-rei",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Cavalo em f5",
+  "text": "Contra o roque pequeno, um cavalo em f5 (ou f4 para as pretas) pressiona g7 e h6 e prepara sacrifícios. Leve as peças para perto do rei antes de atacar."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Quantas vezes Stein foi campeão soviético?",
+   "options": [
+    "Três",
+    "Nenhuma",
+    "Dez"
+   ],
+   "answer": 0,
+   "explain": "Nos anos 1960."
+  },
+  {
+   "type": "text",
+   "q": "Qual era o ponto forte de Stein?",
+   "options": [
+    "Ataque e cálculo",
+    "Finais de bispos",
+    "Aberturas fechadas"
+   ],
+   "answer": 0,
+   "explain": "Ele era um atacante perigoso."
+  },
+  {
+   "type": "text",
+   "q": "Na partida Stein x Portisch (1962), onde foi o sacrifício decisivo?",
+   "options": [
+    "Em g7",
+    "Em a7",
+    "Em e1"
+   ],
+   "answer": 0,
+   "explain": "O cavalo de f5 tomou g7."
+  }
+ ],
+ "themes": [
+  "kingsideAttack",
+  "sacrifice",
+  "mateIn2"
+ ],
+ "verify": [
+  "Datas (1934–1973)",
+  "Títulos soviéticos (1963, 1965, 1966)"
+ ],
+ "games": [],
+ "famous": []
+}

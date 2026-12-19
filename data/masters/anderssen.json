@@ -1,0 +1,89 @@
+{
+ "slug": "anderssen",
+ "name": "Adolf Anderssen",
+ "born": 1818,
+ "died": 1879,
+ "country": "Alemanha (Prússia)",
+ "era": "precursores",
+ "title": "Sem título oficial; venceu o torneio de Londres de 1851 e foi considerado o melhor do mundo antes e depois de Morphy.",
+ "summary": [
+  "Professor de matemática em Breslau (hoje Wrocław).",
+  "Autor da \"Imortal\" (1851) e da \"Sempre-Viva\" (1852).",
+  "O maior representante do estilo romântico: ataque e sacrifícios."
+ ],
+ "style": "Tático",
+ "traits": [
+  "Combinações",
+  "Sacrifícios",
+  "Ataque ao rei"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 1,
+  "dinamico": 3,
+  "pratico": 1
+ },
+ "openings": [
+  {
+   "id": "gambito-do-rei",
+   "side": "white"
+  },
+  {
+   "id": "gambito-evans",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Peças ativas contra o rei",
+  "text": "Quando as suas peças estão desenvolvidas e o rei adversário está no centro, procure sacrifícios: o material importa menos que o tempo e as linhas abertas."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual partida famosa Anderssen jogou em 1851?",
+   "options": [
+    "A Imortal",
+    "A Partida do Século",
+    "A Pérola de Zandvoort"
+   ],
+   "answer": 0,
+   "explain": "Contra Kieseritzky, em Londres."
+  },
+  {
+   "type": "text",
+   "q": "Qual era a profissão de Anderssen?",
+   "options": [
+    "Professor de matemática",
+    "Músico",
+    "Advogado"
+   ],
+   "answer": 0,
+   "explain": "Ele lecionava em Breslau."
+  },
+  {
+   "type": "text",
+   "q": "Quem Anderssen venceu na \"Sempre-Viva\"?",
+   "options": [
+    "Jean Dufresne",
+    "Paul Morphy",
+    "Howard Staunton"
+   ],
+   "answer": 0,
+   "explain": "Em Berlim, 1852."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "mateIn3",
+  "attraction",
+  "exposedKing"
+ ],
+ "verify": [
+  "Datas (1818–1879)",
+  "Vitória em Londres 1851",
+  "Profissão (professor de matemática)"
+ ],
+ "games": [],
+ "famous": []
+}

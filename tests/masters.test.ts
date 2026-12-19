@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { Chess } from 'chess.js';
-import { closestMasters, initials, quizPosition, scoreAnswers, STYLES, styleOf, type Master, type StyleQuestion } from '../src/core/masters';
+import { closestMasters, ERAS, initials, suggestTrail, quizPosition, scoreAnswers, STYLES, styleOf, type Master, type StyleQuestion } from '../src/core/masters';
 import { parsePgn } from '../src/core/openings';
 import { THEMES } from '../src/core/puzzles';
 
@@ -12,10 +12,11 @@ const masters = readdirSync(dir)
 const quiz = JSON.parse(readFileSync(new URL('../data/style-quiz.json', import.meta.url), 'utf8')) as { questions: StyleQuestion[] };
 
 describe('dados dos mestres', () => {
-  it('tem 20+ mestres, incluindo os pedidos', () => {
-    expect(masters.length).toBeGreaterThanOrEqual(20);
+  it('tem 60+ mestres, incluindo os pedidos', () => {
+    expect(masters.length).toBeGreaterThanOrEqual(60);
+    expect(new Set(masters.map((x) => x.m.slug)).size).toBe(masters.length);
     const slugs = masters.map((x) => x.m.slug);
-    for (const s of ['morphy', 'steinitz', 'capablanca', 'tal', 'fischer', 'kasparov', 'carlsen', 'gukesh', 'judit-polgar', 'vera-menchik', 'mequinho', 'rafael-leitao', 'supi']) expect(slugs).toContain(s);
+    for (const s of ['morphy', 'steinitz', 'capablanca', 'tal', 'fischer', 'kasparov', 'carlsen', 'gukesh', 'judit-polgar', 'vera-menchik', 'mequinho', 'rafael-leitao', 'supi', 'philidor', 'staunton', 'anderssen', 'reti', 'nimzowitsch', 'euwe', 'ju-wenjun', 'chiburdanidze', 'xie-jun', 'praggnanandhaa', 'erigaisi', 'abdusattorov', 'vescovi']) expect(slugs).toContain(s);
   });
 
   for (const { f, m } of masters) {
@@ -25,7 +26,8 @@ describe('dados dos mestres', () => {
       expect(m.traits).toHaveLength(3);
       expect(m.summary).toHaveLength(3);
       expect(m.lesson.title && m.lesson.text).toBeTruthy();
-      expect(m.born).toBeGreaterThan(1800);
+      expect(m.born).toBeGreaterThan(1700);
+      expect(ERAS.map(([e]) => e)).toContain(m.era);
       if (m.died) expect(m.died).toBeGreaterThan(m.born);
       for (const o of m.openings) expect(existsSync(new URL(`../data/openings/${o.id}.json`, import.meta.url)), o.id).toBe(true);
       expect(m.themes.length).toBeGreaterThan(0);
@@ -50,11 +52,23 @@ describe('dados dos mestres', () => {
   }
 });
 
+describe('mestres e a coleção de partidas', () => {
+  const index = JSON.parse(readFileSync(new URL('../data/games/index.json', import.meta.url), 'utf8')) as { masters: string[] }[];
+  // Sem partida clássica decisiva na base de origem (ver docs/decisoes.md).
+  const POUCAS: Record<string, number> = { supi: 0, erigaisi: 2, mekhitarian: 2 };
+  for (const { m } of masters) {
+    it(`${m.slug}: 3 ou mais partidas comentadas`, () => {
+      const n = m.games.length + index.filter((g) => g.masters.includes(m.slug)).length;
+      expect(n).toBeGreaterThanOrEqual(POUCAS[m.slug] ?? 3);
+    });
+  }
+});
+
 describe('Descubra seu estilo', () => {
   const all = masters.map((x) => x.m);
-  it('tem de 8 a 10 perguntas', () => {
-    expect(quiz.questions.length).toBeGreaterThanOrEqual(8);
-    expect(quiz.questions.length).toBeLessThanOrEqual(10);
+  it('tem de 15 a 20 perguntas', () => {
+    expect(quiz.questions.length).toBeGreaterThanOrEqual(15);
+    expect(quiz.questions.length).toBeLessThanOrEqual(20);
   });
 
   it('respostas táticas levam a um mestre tático', () => {
@@ -87,5 +101,13 @@ describe('Descubra seu estilo', () => {
   it('iniciais para o avatar', () => {
     expect(initials('Henrique Mecking (Mequinho)')).toBe('HM');
     expect(initials('Tal')).toBe('T');
+  });
+
+  it('sugere uma trilha conforme estilo e nível', () => {
+    expect(suggestTrail('Tático', 'iniciante').id).toBe('iniciante-30');
+    expect(suggestTrail('Posicional', 'intermediario').id).toBe('finais-essenciais');
+    expect(suggestTrail('Dinâmico', 'avancado').id).toBe('repertorio-e4');
+    const trails = JSON.parse(readFileSync(new URL('../data/trails.json', import.meta.url), 'utf8')) as { trails: { id: string }[] };
+    for (const st of STYLES) for (const lv of ['iniciante', 'intermediario', 'avancado'] as const) expect(trails.trails.map((t) => t.id)).toContain(suggestTrail(st, lv).id);
   });
 });

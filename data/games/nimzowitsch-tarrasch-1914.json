@@ -1,6 +1,6 @@
 {
  "id": "nimzowitsch-tarrasch-1914",
- "white": "Aaron Nimzowitsch",
+ "white": "Aron Nimzowitsch",
  "black": "Siegbert Tarrasch",
  "year": 1914,
  "event": "St Petersburg prel",
@@ -21,7 +21,10 @@
   "eco": "D30",
   "name": "Queen's Gambit Declined: Tarrasch Defense, Pseudo-Tarrasch"
  },
- "masters": [],
+ "masters": [
+  "nimzowitsch",
+  "tarrasch"
+ ],
  "plies": 64,
  "key": [
   36,

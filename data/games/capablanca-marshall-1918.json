@@ -1,7 +1,7 @@
 {
  "id": "capablanca-marshall-1918",
  "white": "José Raúl Capablanca",
- "black": "Frank James Marshall",
+ "black": "Frank Marshall",
  "year": 1918,
  "event": "New York",
  "site": "New York",
@@ -26,7 +26,8 @@
   "depth": 21
  },
  "masters": [
-  "capablanca"
+  "capablanca",
+  "marshall"
  ],
  "plies": 71,
  "key": [

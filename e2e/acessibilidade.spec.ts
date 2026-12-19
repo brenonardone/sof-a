@@ -2,7 +2,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { seed } from './helpers';
 
-const SCREENS = ['#/', '#/aberturas', '#/aberturas/italiana/aprender', '#/taticas', '#/taticas/fork/iniciante', '#/taticas/aberturas', '#/taticas/abertura/italiana', '#/mestres', '#/mestres/tal', '#/partidas', '#/partidas/morphy-opera-1858', '#/partidas/morphy-opera-1858/adivinhe', '#/finais', '#/finais/lucena', '#/progresso', '#/trilhas', '#/ajustes'];
+const SCREENS = ['#/', '#/aberturas', '#/aberturas/italiana/aprender', '#/taticas', '#/taticas/fork/iniciante', '#/taticas/aberturas', '#/taticas/abertura/italiana', '#/mestres', '#/mestres/tal', '#/mestres/anderssen', '#/estilo', '#/partidas', '#/partidas/morphy-opera-1858', '#/partidas/morphy-opera-1858/adivinhe', '#/finais', '#/finais/lucena', '#/progresso', '#/trilhas', '#/ajustes'];
 const THEMES: { name: string; settings: Record<string, unknown> }[] = [
   { name: 'claro', settings: { theme: 'light' } },
   { name: 'escuro', settings: { theme: 'dark' } },

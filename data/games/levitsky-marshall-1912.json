@@ -1,7 +1,7 @@
 {
  "id": "levitsky-marshall-1912",
  "white": "Stepan M. Levitsky",
- "black": "Frank James Marshall",
+ "black": "Frank Marshall",
  "year": 1912,
  "event": "DSB-18.Kongress",
  "site": "Breslau",
@@ -21,7 +21,9 @@
   "eco": "C10",
   "name": "French Defense: Marshall Gambit"
  },
- "masters": [],
+ "masters": [
+  "marshall"
+ ],
  "plies": 46,
  "key": [
   21,

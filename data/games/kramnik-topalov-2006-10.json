@@ -27,7 +27,8 @@
   "depth": 14
  },
  "masters": [
-  "kramnik"
+  "kramnik",
+  "topalov"
  ],
  "plies": 85,
  "key": [

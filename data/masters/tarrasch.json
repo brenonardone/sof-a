@@ -1,0 +1,88 @@
+{
+ "slug": "tarrasch",
+ "name": "Siegbert Tarrasch",
+ "born": 1862,
+ "died": 1934,
+ "country": "Alemanha",
+ "era": "classicos",
+ "title": "Desafiante ao título mundial em 1908, contra Lasker.",
+ "summary": [
+  "Médico e um dos maiores professores de xadrez da história.",
+  "Organizou as ideias de Steinitz em regras claras sobre espaço e mobilidade.",
+  "Venceu grandes torneios no fim do século XIX."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Espaço",
+  "Mobilidade das peças",
+  "Didática"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 3,
+  "dinamico": 1,
+  "pratico": 1
+ },
+ "openings": [
+  {
+   "id": "tarrasch",
+   "side": "black"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Mobilidade é força",
+  "text": "Peças com muitas casas são peças fortes. Prefira posições em que suas peças se movem com liberdade, mesmo aceitando um peão isolado."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual era a profissão de Tarrasch?",
+   "options": [
+    "Médico",
+    "Engenheiro",
+    "Músico"
+   ],
+   "answer": 0,
+   "explain": "Ele era chamado de \"Praeceptor Germaniae\", o professor da Alemanha."
+  },
+  {
+   "type": "text",
+   "q": "Na Defesa Tarrasch, as pretas aceitam qual estrutura?",
+   "options": [
+    "Peão isolado na dama em troca de peças ativas",
+    "Peões dobrados no roque",
+    "Fianqueto duplo"
+   ],
+   "answer": 0,
+   "explain": "1.d4 d5 2.c4 e6 3.Nc3 c5."
+  },
+  {
+   "type": "text",
+   "q": "Contra quem Tarrasch disputou o título mundial em 1908?",
+   "options": [
+    "Emanuel Lasker",
+    "Wilhelm Steinitz",
+    "Capablanca"
+   ],
+   "answer": 0,
+   "explain": "Lasker venceu o match."
+  }
+ ],
+ "themes": [
+  "middlegame",
+  "pin",
+  "fork"
+ ],
+ "verify": [
+  "Datas (1862–1934)",
+  "Match de 1908 contra Lasker",
+  "Profissão (médico)"
+ ],
+ "games": [],
+ "famous": []
+}

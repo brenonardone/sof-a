@@ -1,0 +1,154 @@
+{
+ "id": "pillsbury-marshall-1902-16",
+ "white": "Harry Nelson Pillsbury",
+ "black": "Frank Marshall",
+ "year": 1902,
+ "event": "DSB-13.Kongress",
+ "site": "Hannover",
+ "round": "16",
+ "result": "1-0",
+ "why": "Vitória de Harry Nelson Pillsbury com as brancas em 29 lances.",
+ "context": "Partida do evento DSB-13.Kongress, rodada 16, em Hannover, 1902.",
+ "lessons": [
+  "Em 26. Qa7+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "Ataques ao rei funcionam quando mais peças atacam do que defendem."
+ ],
+ "theme": "ataque",
+ "era": "classica",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "D32",
+  "name": "Tarrasch Defense",
+  "id": "tarrasch",
+  "family": "Defesa Tarrasch",
+  "line": "Clássica (fianqueto)",
+  "depth": 6
+ },
+ "masters": [
+  "marshall",
+  "pillsbury"
+ ],
+ "plies": 57,
+ "key": [
+  30,
+  46,
+  50
+ ],
+ "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. Nf3 Nc6 5. Bf4 cxd4 6. Nxd4 a6 7. e4 Qb6 8. Nb3 d4 9. Ne2 e5 10. Bd2 Bg4 11. f3 Be6 12. Ng3 d3 13. Bxd3 O-O-O 14. Qe2 Nd4 15. Nxd4 Qxd4 16. O-O-O {Lance forte. É o melhor segundo o motor (vantagem de 1,5 para as brancas); a alternativa Bc2 daria vantagem de 2,5 ao adversário. [%cal Ge1c1]} Qc5 17. Kb1 Ne7 18. Be3 Qa5 19. Qf2 Kc7 20. Ne2 b5 21. Bd2 b4 22. Qa7+ Kc6 23. Nc1 Nc8 24. Qa8+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Qe3 daria só vantagem de 2,2. [%cal Ga7a8]} Kc7 25. Be3 Nd6 26. Qa7+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 6,0 para as brancas); a alternativa Nb3 daria só vantagem de 1,0. [%cal Ga8a7]} Nb7 27. Nb3 Qa4 28. Bb6+ Kc6 29. Na5+ 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "cxd5",
+    "dxc5",
+    "e3"
+   ],
+   "8": [
+    "cxd5",
+    "dxc5"
+   ],
+   "12": [
+    "g3",
+    "cxd5"
+   ],
+   "14": [
+    "Nxc6",
+    "Nf3"
+   ],
+   "16": [
+    "Na4",
+    "c5"
+   ],
+   "18": [
+    "c5",
+    "Bg5"
+   ],
+   "20": [
+    "c5",
+    "h3"
+   ],
+   "22": [
+    "c5",
+    "Nec1",
+    "Rc1"
+   ],
+   "32": [
+    "Nf5",
+    "Nf1"
+   ],
+   "34": [
+    "Nf5",
+    "Nf1"
+   ],
+   "38": [
+    "Bd2",
+    "Bc2"
+   ],
+   "40": [
+    "Nc3",
+    "Bc2"
+   ],
+   "42": [
+    "Nc1",
+    "Bg5"
+   ],
+   "44": [
+    "Be3",
+    "Bc2"
+   ],
+   "48": [
+    "Bg5"
+   ],
+   "56": [
+    "Bc2",
+    "Bxd8"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "pillsbury-marshall-1902-16",
+   "moveNo": 16,
+   "color": "w",
+   "q": "Qual lance Pillsbury jogou aqui?",
+   "options": [
+    "Bc2",
+    "O-O-O",
+    "Ba5"
+   ],
+   "answer": 1,
+   "explain": "Lance forte. É o melhor segundo o motor (vantagem de 1,5 para as brancas); a alternativa Bc2 daria vantagem de 2,5 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "pillsbury-marshall-1902-16",
+   "moveNo": 24,
+   "color": "w",
+   "q": "Qual lance Pillsbury jogou aqui?",
+   "options": [
+    "Qe3",
+    "Qf2",
+    "Qa8+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,5 para as brancas); a alternativa Qe3 daria só vantagem de 2,2."
+  },
+  {
+   "type": "position",
+   "game": "pillsbury-marshall-1902-16",
+   "moveNo": 26,
+   "color": "w",
+   "q": "Qual lance Pillsbury jogou aqui?",
+   "options": [
+    "Nb3",
+    "Qxd8+",
+    "Qa7+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 6,0 para as brancas); a alternativa Nb3 daria só vantagem de 1,0."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

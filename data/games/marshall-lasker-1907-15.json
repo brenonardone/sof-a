@@ -1,6 +1,6 @@
 {
  "id": "marshall-lasker-1907-15",
- "white": "Frank James Marshall",
+ "white": "Frank Marshall",
  "black": "Emanuel Lasker",
  "year": 1907,
  "event": "World Championship 7th",
@@ -27,7 +27,8 @@
   "depth": 9
  },
  "masters": [
-  "lasker"
+  "lasker",
+  "marshall"
  ],
  "plies": 74,
  "key": [

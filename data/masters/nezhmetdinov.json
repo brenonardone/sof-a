@@ -1,0 +1,88 @@
+{
+ "slug": "nezhmetdinov",
+ "name": "Rashid Nezhmetdinov",
+ "born": 1912,
+ "died": 1974,
+ "country": "União Soviética (Tartaristão)",
+ "era": "moderna",
+ "title": "Sem título mundial; mestre internacional famoso pelas combinações.",
+ "summary": [
+  "Cinco vezes campeão da República Russa (RSFSR).",
+  "Conhecido por sacrifícios espetaculares, como contra Polugaevsky em 1958.",
+  "Tinha placar positivo contra Mikhail Tal."
+ ],
+ "style": "Tático",
+ "traits": [
+  "Sacrifícios",
+  "Imaginação",
+  "Ataque ao rei"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 1,
+  "dinamico": 3,
+  "pratico": 1
+ },
+ "openings": [
+  {
+   "id": "india-do-rei",
+   "side": "black"
+  },
+  {
+   "id": "siciliana-dragao",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Imaginação no ataque",
+  "text": "Às vezes o lance decisivo é um que ninguém espera. Considere todos os xeques, capturas e ameaças, inclusive sacrifícios de dama."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Contra quem Nezhmetdinov jogou uma de suas partidas mais famosas, em 1958?",
+   "options": [
+    "Lev Polugaevsky",
+    "Garry Kasparov",
+    "Paul Morphy"
+   ],
+   "answer": 0,
+   "explain": "Ele sacrificou a dama e caçou o rei branco."
+  },
+  {
+   "type": "text",
+   "q": "Qual título Nezhmetdinov tinha?",
+   "options": [
+    "Mestre Internacional",
+    "Campeão mundial",
+    "Grande Mestre honorário da FIDE"
+   ],
+   "answer": 0,
+   "explain": "Ele nunca chegou a GM, apesar da força."
+  },
+  {
+   "type": "text",
+   "q": "De qual região Nezhmetdinov era?",
+   "options": [
+    "Tartaristão (Kazan)",
+    "Geórgia",
+    "Sibéria"
+   ],
+   "answer": 0,
+   "explain": "Ele viveu em Kazan."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "exposedKing",
+  "mateIn3"
+ ],
+ "verify": [
+  "Datas (1912–1974)",
+  "Títulos da RSFSR (cinco)",
+  "Placar contra Tal"
+ ],
+ "games": [],
+ "famous": []
+}

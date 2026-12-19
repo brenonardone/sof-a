@@ -25,7 +25,9 @@
   "line": "5.Bd3",
   "depth": 9
  },
- "masters": [],
+ "masters": [
+  "stein"
+ ],
  "plies": 41,
  "key": [
   18,

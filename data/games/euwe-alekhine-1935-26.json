@@ -22,7 +22,8 @@
   "name": "Dutch Defense: Nimzo-Dutch Variation, Alekhine Variation"
  },
  "masters": [
-  "alekhine"
+  "alekhine",
+  "euwe"
  ],
  "plies": 93,
  "key": [

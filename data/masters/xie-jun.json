@@ -1,0 +1,87 @@
+{
+ "slug": "xie-jun",
+ "name": "Xie Jun",
+ "born": 1970,
+ "died": null,
+ "country": "China",
+ "era": "mulheres",
+ "title": "Campeã mundial feminina: 1991–1996 e 1999–2001.",
+ "summary": [
+  "A primeira campeã mundial da China.",
+  "Venceu Maia Chiburdanidze em 1991.",
+  "Depois da carreira, trabalhou na organização do esporte."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Iniciativa",
+  "Ataque",
+  "Preparação"
+ ],
+ "profile": {
+  "tatico": 2,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "siciliana",
+   "side": "black"
+  },
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Abrir caminho para outros",
+  "text": "Cada vitória importante inspira quem vem depois. O sucesso de Xie Jun ajudou a criar a forte escola chinesa de xadrez feminino."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Xie Jun foi a primeira campeã mundial de qual país?",
+   "options": [
+    "China",
+    "Índia",
+    "Japão"
+   ],
+   "answer": 0,
+   "explain": "Em 1991."
+  },
+  {
+   "type": "text",
+   "q": "Quem Xie Jun venceu em 1991?",
+   "options": [
+    "Maia Chiburdanidze",
+    "Hou Yifan",
+    "Susan Polgar"
+   ],
+   "answer": 0,
+   "explain": "Encerrando 13 anos de reinado."
+  },
+  {
+   "type": "text",
+   "q": "Quantas vezes Xie Jun conquistou o título?",
+   "options": [
+    "Duas",
+    "Uma",
+    "Cinco"
+   ],
+   "answer": 0,
+   "explain": "Em 1991 e de novo em 1999."
+  }
+ ],
+ "themes": [
+  "fork",
+  "kingsideAttack",
+  "sacrifice"
+ ],
+ "verify": [
+  "Ano de nascimento (1970)",
+  "Períodos de título (1991–1996, 1999–2001)"
+ ],
+ "games": [],
+ "famous": []
+}

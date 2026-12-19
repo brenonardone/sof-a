@@ -23,6 +23,7 @@
   "name": "King's Gambit Accepted: Schallopp Defense"
  },
  "masters": [
+  "chigorin",
   "steinitz"
  ],
  "plies": 64,

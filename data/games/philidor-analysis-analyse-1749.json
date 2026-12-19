@@ -1,0 +1,205 @@
+{
+ "id": "philidor-analysis-analyse-1749",
+ "white": "François-André Philidor",
+ "black": "Analysis\\ Analyse",
+ "year": 1749,
+ "event": "Game one",
+ "site": "?",
+ "round": null,
+ "result": "1-0",
+ "why": "Vitória de François-André Philidor com as brancas em 40 lances.",
+ "context": "Partida do evento Game one, em ?, 1749.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 36... Nd2, a avaliação foi de -0,0 para +3,7. Confira as ameaças antes de cada lance.",
+  "Em 37. e6+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "romantica",
+ "level": "intermediario",
+ "group": "mestres",
+ "opening": {
+  "eco": "C23",
+  "name": "Bishop's Opening: Philidor Variation",
+  "id": "abertura-do-bispo",
+  "family": "Abertura do Bispo",
+  "line": "2...Bc5",
+  "depth": 8
+ },
+ "masters": [
+  "philidor"
+ ],
+ "plies": 79,
+ "key": [
+  22,
+  37,
+  65,
+  71,
+  72,
+  76
+ ],
+ "pgn": "1. e4 e5 2. Bc4 Bc5 3. c3 Nf6 4. d4 exd4 5. cxd4 Bb6 6. Nc3 O-O 7. Nge2 c6 8. Bd3 d5 9. e5 Ne8 10. Be3 f6 11. Qd2 fxe5 12. dxe5 {Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 0,4 para as brancas); a alternativa Bc2 daria vantagem de 1,4 ao adversário. [%cal Gd4e5]} Be6 13. Nf4 Qe7 14. Bxb6 axb6 15. O-O Nd7 16. Nxe6 Qxe6 17. f4 Nc7 18. Rae1 g6 19. h3 d4 {Erro: a avaliação do motor vai de +1,1 para +2,6. Melhor era Qe7. [%cal Rd5d4,Ge6e7]} 20. Ne4 h6 21. b3 b5 22. g4 Nd5 23. Ng3 Ne3 24. Rxe3 dxe3 25. Qxe3 Rxa2 26. Re1 Qxb3 27. Qe4 Qe6 28. f5 gxf5 29. gxf5 Qd5 30. Qxd5+ cxd5 31. Bxb5 Nb6 32. f6 Rb2 33. Bd3 Kf7 {Erro: a avaliação do motor vai de -0,0 para +3,0. Melhor era Rb3. [%cal Rg8f7,Gb2b3]} 34. Bf5 Nc4 35. Nh5 Rg8+ 36. Bg4 Nd2 {Erro: a avaliação do motor vai de -0,0 para +3,7. Melhor era Rb6. [%cal Rc4d2,Gb2b6]} 37. e6+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,7 para as brancas); a alternativa Kh1 daria só vantagem de 1,6. [%cal Ge5e6]} Kg6 38. f7 Rf8 39. Nf4+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,5 para as brancas); a alternativa Kh1 daria só vantagem de 3,0. [%cal Gh5f4]} Kg7 40. Bh5 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "d3"
+   ],
+   "8": [
+    "e5",
+    "Ne2"
+   ],
+   "10": [
+    "e5",
+    "a4"
+   ],
+   "12": [
+    "e5",
+    "Bg5",
+    "f3"
+   ],
+   "14": [
+    "e5",
+    "Bb3"
+   ],
+   "16": [
+    "Bg5"
+   ],
+   "18": [
+    "Qc2",
+    "O-O",
+    "Na4"
+   ],
+   "20": [
+    "f4",
+    "Na4"
+   ],
+   "24": [
+    "Bxb6",
+    "O-O",
+    "f4"
+   ],
+   "26": [
+    "Nxe6"
+   ],
+   "28": [
+    "Nxe6",
+    "Qe3"
+   ],
+   "32": [
+    "Rae1"
+   ],
+   "34": [
+    "Qe3",
+    "Ne2"
+   ],
+   "36": [
+    "f5",
+    "Bb1",
+    "g3"
+   ],
+   "40": [
+    "Nd6",
+    "Ng3",
+    "Bc2"
+   ],
+   "42": [
+    "Nd6",
+    "Ng3",
+    "Bb1"
+   ],
+   "44": [
+    "Bb1",
+    "Rf2"
+   ],
+   "46": [
+    "Rf2",
+    "Rc1"
+   ],
+   "48": [
+    "Qe2"
+   ],
+   "50": [
+    "Ne2",
+    "Qd4",
+    "Be4"
+   ],
+   "52": [
+    "e6"
+   ],
+   "54": [
+    "Qxg6+",
+    "Bb1",
+    "Nh5"
+   ],
+   "60": [
+    "Nh5"
+   ],
+   "62": [
+    "e6"
+   ],
+   "64": [
+    "e6",
+    "Nf5",
+    "Bf1"
+   ],
+   "66": [
+    "Nh5",
+    "Nf5"
+   ],
+   "68": [
+    "Bg4",
+    "Bd7"
+   ],
+   "70": [
+    "Kh1",
+    "Kf1"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "philidor-analysis-analyse-1749",
+   "moveNo": 12,
+   "color": "w",
+   "q": "Qual lance Philidor jogou aqui?",
+   "options": [
+    "dxe5",
+    "Bc2",
+    "O-O"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — captura o peão. É o melhor segundo o motor (vantagem de 0,4 para as brancas); a alternativa Bc2 daria vantagem de 1,4 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "philidor-analysis-analyse-1749",
+   "moveNo": 37,
+   "color": "w",
+   "q": "Qual lance Philidor jogou aqui?",
+   "options": [
+    "e6+",
+    "Kh1",
+    "Re3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 3,7 para as brancas); a alternativa Kh1 daria só vantagem de 1,6."
+  },
+  {
+   "type": "position",
+   "game": "philidor-analysis-analyse-1749",
+   "moveNo": 39,
+   "color": "w",
+   "q": "Qual lance Philidor jogou aqui?",
+   "options": [
+    "Kh1",
+    "Re2",
+    "Nf4+"
+   ],
+   "answer": 2,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 4,5 para as brancas); a alternativa Kh1 daria só vantagem de 3,0."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

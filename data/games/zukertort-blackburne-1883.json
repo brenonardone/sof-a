@@ -1,6 +1,6 @@
 {
  "id": "zukertort-blackburne-1883",
- "white": "Johannes Hermann Zukertort",
+ "white": "Johannes Zukertort",
  "black": "Joseph Henry Blackburne",
  "year": 1883,
  "event": "London",
@@ -21,7 +21,9 @@
   "eco": "A13",
   "name": "English Opening: Agincourt Defense"
  },
- "masters": [],
+ "masters": [
+  "zukertort"
+ ],
  "plies": 65,
  "key": [
   26,

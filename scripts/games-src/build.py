@@ -47,7 +47,11 @@ for f in glob.glob(os.path.join(REPO, 'data', 'masters', '*.json')):
 ALIAS = {'judit-polgar': ['judit polgar'], 'susan-polgar': ['susan polgar', 'zsuzsa polgar'], 'mequinho': ['mecking'],
          'hou-yifan': ['hou yifan'], 'ding-liren': ['ding liren'], 'gukesh': ['gukesh'], 'rafael-leitao': ['leitao'],
          'alexandr-fier': ['fier'], 'supi': ['supi'], 'mekhitarian': ['mekhitarian'], 'vera-menchik': ['menchik'],
-         'gaprindashvili': ['gaprindashvili']}
+         'gaprindashvili': ['gaprindashvili'], 'stein': ['stein, leonid', 'leonid stein', 'stein,l', 'stein, l'],
+         'xie-jun': ['xie jun', 'xie, jun'], 'ju-wenjun': ['ju wenjun', 'ju, wenjun'], 'praggnanandhaa': ['praggnanandhaa'],
+         'nimzowitsch': ['nimzowitsch', 'nimzovich', 'nimzowitch'], 'korchnoi': ['korchnoi', 'kortschnoj'],
+         'la-bourdonnais': ['bourdonnais'], 'reti': ['reti, r', 'richard reti', 'reti,r'], 'euwe': ['euwe'],
+         'tal': ['tal, m', 'mikhail tal', 'tal,m']}
 def master_name(raw):
     for slug, name in MASTERS.items():
         keys = ALIAS.get(slug) or [n(re.sub(r'\(.*\)', '', name).split()[-1])]

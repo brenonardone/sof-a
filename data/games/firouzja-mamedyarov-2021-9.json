@@ -1,0 +1,252 @@
+{
+ "id": "firouzja-mamedyarov-2021-9",
+ "white": "Alireza Firouzja",
+ "black": "S. Mamedyarov",
+ "year": 2021,
+ "event": "23rd European Teams",
+ "site": "Terme Catez SLO",
+ "round": "9.1",
+ "result": "1-0",
+ "why": "Vitória de Alireza Firouzja com as brancas em 51 lances.",
+ "context": "Partida do evento 23rd European Teams, rodada 9.1, em Terme Catez SLO, 2021.",
+ "lessons": [
+  "Um erro mudou a partida: depois de 48... Kd4, a avaliação foi de +0,1 para +3,1. Confira as ameaças antes de cada lance.",
+  "Em 30. Qxf7+, só um lance mantinha a vantagem: procure os lances forçantes (xeques, capturas e ameaças).",
+  "No final, o rei ativo e os peões passados decidem."
+ ],
+ "theme": "final",
+ "era": "atual",
+ "level": "avancado",
+ "group": "jovens",
+ "opening": {
+  "eco": "C54",
+  "name": "Italian Game: Classical Variation, Giuoco Pianissimo",
+  "id": "gambito-evans",
+  "family": "Gambito Evans",
+  "line": "Aceito, 5...Ba5",
+  "depth": 6
+ },
+ "masters": [
+  "firouzja"
+ ],
+ "plies": 101,
+ "key": [
+  54,
+  56,
+  58,
+  95
+ ],
+ "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d3 h6 6. c3 d6 7. Re1 O-O 8. h3 a5 9. Nbd2 Be6 10. Bxe6 fxe6 11. Nb3 Ba7 12. Be3 Bxe3 13. Rxe3 a4 14. Nbd2 d5 15. Re2 b5 16. exd5 Nxd5 17. a3 Nf4 18. Re3 Qe8 19. g3 Nxh3+ 20. Kg2 Ng5 21. Nxg5 hxg5 22. Qg4 Rf5 23. Nf3 Qf7 24. Qe4 Rf8 25. Rh1 g6 26. Qxc6 g4 27. Kg1 Rxf3 28. Rxf3 {Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 0,9 para as brancas); a alternativa Qxf3 daria vantagem de 4,3 ao adversário. [%cal Ge3f3]} Qxf3 29. Qxe6+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa Qc5 daria vantagem de 0,9 ao adversário. [%cal Gc6e6]} Qf7 30. Qxf7+ {Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Rh8+ daria vantagem de 5,5 ao adversário. [%cal Ge6f7]} Rxf7 31. Rh4 Rd7 32. Rxg4 Rxd3 33. Rxg6+ Kf7 34. Rc6 Rd2 35. c4 Rxb2 36. Rxc7+ Ke6 37. Rc6+ Kf5 38. cxb5 Rb3 39. b6 Rxa3 40. b7 Rb3 41. Ra6 Rxb7 42. Rxa4 e4 43. Ra5+ Kf6 44. Kf1 Rb3 45. Ke2 Rc3 46. Ra8 Rb3 47. Rf8+ Ke5 48. Kf1 Kd4 {Erro: a avaliação do motor vai de +0,1 para +3,1. Melhor era Rf3. [%cal Re5d4,Gb3f3]} 49. Kg2 Rb7 50. Kh3 Ke5 51. g4 1-0",
+ "guess": {
+  "side": "w",
+  "alts": {
+   "6": [
+    "c3",
+    "d3"
+   ],
+   "8": [
+    "Re1",
+    "Nc3"
+   ],
+   "10": [
+    "a4",
+    "Re1"
+   ],
+   "12": [
+    "b4",
+    "a4"
+   ],
+   "14": [
+    "b4",
+    "Nbd2"
+   ],
+   "16": [
+    "Bb5",
+    "d4"
+   ],
+   "18": [
+    "Bb5",
+    "a4",
+    "b3"
+   ],
+   "20": [
+    "Nc4",
+    "Nf1",
+    "a4"
+   ],
+   "22": [
+    "a4",
+    "Nbd2"
+   ],
+   "24": [
+    "fxe3"
+   ],
+   "28": [
+    "d4",
+    "Rc1",
+    "Qc2"
+   ],
+   "30": [
+    "Qc2",
+    "Rc1",
+    "a3"
+   ],
+   "32": [
+    "Qc2",
+    "Nxe5"
+   ],
+   "36": [
+    "Ne1",
+    "Kh2"
+   ],
+   "42": [
+    "Qe2",
+    "Ne4"
+   ],
+   "44": [
+    "Rh1",
+    "Ne4",
+    "Qe2"
+   ],
+   "46": [
+    "Nxg5",
+    "Rh1"
+   ],
+   "48": [
+    "Qxc6"
+   ],
+   "52": [
+    "Kf1"
+   ],
+   "60": [
+    "Kf1",
+    "Kg2"
+   ],
+   "62": [
+    "Kf1",
+    "Kg2"
+   ],
+   "64": [
+    "Kf1",
+    "Kg2"
+   ],
+   "66": [
+    "Ra6",
+    "Rg4"
+   ],
+   "68": [
+    "Rxc7+",
+    "g4"
+   ],
+   "70": [
+    "cxb5",
+    "Kg2"
+   ],
+   "72": [
+    "cxb5",
+    "Kg2"
+   ],
+   "74": [
+    "Kg2",
+    "Rc5"
+   ],
+   "76": [
+    "Kg2",
+    "Ra6",
+    "Rc4"
+   ],
+   "78": [
+    "Rc4",
+    "Kg2",
+    "Rc5"
+   ],
+   "80": [
+    "Rc4",
+    "Rc7"
+   ],
+   "82": [
+    "Kg2",
+    "Kh2"
+   ],
+   "84": [
+    "Kg2",
+    "Ra3"
+   ],
+   "86": [
+    "Ra8",
+    "Ra3",
+    "Kg2"
+   ],
+   "88": [
+    "Ra8",
+    "Ra2",
+    "Ra4"
+   ],
+   "90": [
+    "Ra4",
+    "Ra6+"
+   ],
+   "92": [
+    "Kf1",
+    "Re8"
+   ],
+   "94": [
+    "Ra8",
+    "Re8+"
+   ],
+   "98": [
+    "Rf4",
+    "Rd8+"
+   ],
+   "100": [
+    "Kg4",
+    "Kh4"
+   ]
+  }
+ },
+ "quiz": [
+  {
+   "type": "position",
+   "game": "firouzja-mamedyarov-2021-9",
+   "moveNo": 28,
+   "color": "w",
+   "q": "Qual lance Firouzja jogou aqui?",
+   "options": [
+    "Qxf3",
+    "Rxf3",
+    "Rh8+"
+   ],
+   "answer": 1,
+   "explain": "Lance forte — captura a torre. É o melhor segundo o motor (vantagem de 0,9 para as brancas); a alternativa Qxf3 daria vantagem de 4,3 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "firouzja-mamedyarov-2021-9",
+   "moveNo": 29,
+   "color": "w",
+   "q": "Qual lance Firouzja jogou aqui?",
+   "options": [
+    "Qxe6+",
+    "Qc5",
+    "Qxf3"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 1,1 para as brancas); a alternativa Qc5 daria vantagem de 0,9 ao adversário."
+  },
+  {
+   "type": "position",
+   "game": "firouzja-mamedyarov-2021-9",
+   "moveNo": 30,
+   "color": "w",
+   "q": "Qual lance Firouzja jogou aqui?",
+   "options": [
+    "Qxf7+",
+    "Rh8+",
+    "Kg2"
+   ],
+   "answer": 0,
+   "explain": "Lance forte — xeque, que tira a escolha do adversário. É o melhor segundo o motor (vantagem de 0,6 para as brancas); a alternativa Rh8+ daria vantagem de 5,5 ao adversário."
+  }
+ ],
+ "source": "PgnMentor (espelho em github.com/rozim/ChessData)"
+}

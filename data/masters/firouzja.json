@@ -1,0 +1,89 @@
+{
+ "slug": "firouzja",
+ "name": "Alireza Firouzja",
+ "born": 2003,
+ "died": null,
+ "country": "Irã / França",
+ "era": "contemporaneos",
+ "title": "Sem título mundial; chegou ao 2º lugar do ranking mundial ainda adolescente.",
+ "summary": [
+  "Passou dos 2.800 pontos aos 18 anos, o mais jovem a conseguir isso até então.",
+  "Nasceu no Irã e passou a jogar pela França em 2019.",
+  "Venceu o Grand Swiss da FIDE em 2021."
+ ],
+ "style": "Dinâmico",
+ "traits": [
+  "Ataque",
+  "Velocidade",
+  "Ousadia"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 2,
+  "dinamico": 3,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "white"
+  },
+  {
+   "id": "siciliana",
+   "side": "black"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Ousadia com cálculo",
+  "text": "Jogar de forma ousada funciona quando o cálculo acompanha. Verifique as respostas do adversário antes de arriscar."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Por qual país Firouzja joga desde 2019?",
+   "options": [
+    "França",
+    "Estados Unidos",
+    "Alemanha"
+   ],
+   "answer": 0,
+   "explain": "Ele nasceu no Irã."
+  },
+  {
+   "type": "text",
+   "q": "Qual torneio Firouzja venceu em 2021?",
+   "options": [
+    "O Grand Swiss da FIDE",
+    "O Mundial clássico",
+    "A Olimpíada"
+   ],
+   "answer": 0,
+   "explain": "Isso o classificou para os Candidatos de 2022."
+  },
+  {
+   "type": "text",
+   "q": "Qual marca Firouzja ultrapassou aos 18 anos?",
+   "options": [
+    "2.800 pontos de rating",
+    "1.000 partidas online",
+    "3.000 pontos"
+   ],
+   "answer": 0,
+   "explain": "O mais jovem até então."
+  }
+ ],
+ "themes": [
+  "kingsideAttack",
+  "sacrifice",
+  "fork"
+ ],
+ "verify": [
+  "Ano de nascimento (2003)",
+  "Mudança para a federação francesa (2019)",
+  "Grand Swiss 2021",
+  "2.800 aos 18 anos (2021)"
+ ],
+ "games": [],
+ "famous": []
+}

@@ -56,6 +56,8 @@ function progressLine(id: string): HTMLElement | null {
 
 export const gamesListView: View = (root) => {
   const index = gameIndex();
+  const fromMaster = new URLSearchParams(location.hash.split('?')[1] ?? '').get('mestre');
+  if (fromMaster) filter.master = fromMaster;
   const masters = allMasters().filter((m) => index.some((g) => g.masters.includes(m.slug)));
   const openings = [...new Map(index.filter((g) => g.opening.id).map((g) => [g.opening.id!, g.opening.family!])).entries()].sort((a, b) => a[1].localeCompare(b[1]));
   const results = h('ul', { class: 'grid game-grid', role: 'list' });

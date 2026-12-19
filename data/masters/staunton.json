@@ -1,0 +1,89 @@
+{
+ "slug": "staunton",
+ "name": "Howard Staunton",
+ "born": 1810,
+ "died": 1874,
+ "country": "Inglaterra",
+ "era": "precursores",
+ "title": "Sem título oficial; considerado o melhor jogador do mundo em meados da década de 1840.",
+ "summary": [
+  "Venceu o francês Saint-Amant em 1843, num match que marcou a época.",
+  "Organizou o torneio de Londres de 1851, o primeiro grande torneio internacional.",
+  "As peças \"Staunton\", padrão até hoje, levam o seu nome."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Jogo sólido",
+  "Fianqueto",
+  "Organização"
+ ],
+ "profile": {
+  "tatico": 1,
+  "posicional": 3,
+  "dinamico": 1,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "inglesa",
+   "side": "white"
+  },
+  {
+   "id": "gambito-staunton",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "estilo",
+ "lesson": {
+  "title": "Solidez primeiro",
+  "text": "Uma posição sem fraquezas é difícil de atacar. Desenvolva as peças com calma, proteja o rei e espere o momento certo para agir."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "O que leva o nome de Staunton até hoje?",
+   "options": [
+    "O modelo padrão das peças",
+    "Uma regra do roque",
+    "Um relógio de xadrez"
+   ],
+   "answer": 0,
+   "explain": "O desenho \"Staunton\" é o usado em torneios."
+  },
+  {
+   "type": "text",
+   "q": "Que torneio Staunton organizou em 1851?",
+   "options": [
+    "O torneio de Londres",
+    "O de Hastings",
+    "A primeira Olimpíada"
+   ],
+   "answer": 0,
+   "explain": "Foi o primeiro grande torneio internacional; Anderssen venceu."
+  },
+  {
+   "type": "text",
+   "q": "Quem Staunton venceu no match de 1843?",
+   "options": [
+    "Pierre de Saint-Amant",
+    "Paul Morphy",
+    "Adolf Anderssen"
+   ],
+   "answer": 0,
+   "explain": "O match foi jogado em Paris."
+  }
+ ],
+ "themes": [
+  "middlegame",
+  "quietMove",
+  "pin"
+ ],
+ "verify": [
+  "Datas (1810–1874)",
+  "Match contra Saint-Amant (Paris, 1843)",
+  "Organização de Londres 1851",
+  "Peças Staunton (lançadas em 1849)"
+ ],
+ "games": [],
+ "famous": []
+}

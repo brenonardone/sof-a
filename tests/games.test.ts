@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { Chess } from 'chess.js';
 import { parsePgn } from '../src/core/openings';
-import { filterGames, guessPercent, guessPlies, guessPoints, matchesGame, type GameSummary, type StudyGame } from '../src/core/games';
+import { filterGames, gamesOfMaster, guessPercent, guessPlies, guessPoints, matchesGame, type GameSummary, type StudyGame } from '../src/core/games';
 import { allEndgames, outcome, userEval, userSide, type Endgame } from '../src/core/endgames';
 
 const dir = new URL('../data/games/', import.meta.url);
@@ -89,7 +89,19 @@ describe('lógica das partidas', () => {
     const ids = new Set(index.map((x) => x.id));
     for (const id of ['anderssen-kieseritzky-1851', 'anderssen-dufresne-1852', 'morphy-opera-1858', 'byrne-fischer-1956', 'kasparov-topalov-1999', 'deepblue-kasparov-1997-6', 'mecking-tan-1973'])
       expect(ids.has(id), id).toBe(true);
-    for (const grp of ['famosa', 'mundial', 'mulheres', 'brasileiros', 'jovens']) expect(index.some((x) => x.group === grp), grp).toBe(true);
+    for (const grp of ['famosa', 'mundial', 'mulheres', 'brasileiros', 'jovens', 'mestres']) expect(index.some((x) => x.group === grp), grp).toBe(true);
+  });
+});
+
+describe('partidas de um mestre', () => {
+  it('lista as vitórias do mestre primeiro e respeita o limite', () => {
+    const list = gamesOfMaster('anderssen', 5, 'Anderssen');
+    expect(list.length).toBeGreaterThanOrEqual(3);
+    expect(list.length).toBeLessThanOrEqual(5);
+    expect(list.every((g) => g.masters.includes('anderssen'))).toBe(true);
+    const won = list.map((g) => (g.result === '1-0' && g.white.includes('Anderssen')) || (g.result === '0-1' && g.black.includes('Anderssen')));
+    expect(won.indexOf(false) === -1 || won.slice(won.indexOf(false)).every((w) => !w)).toBe(true);
+    expect(won[0]).toBe(true);
   });
 });
 

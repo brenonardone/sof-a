@@ -25,7 +25,9 @@
   "line": "Sistema Kalashnikov (4...e5)",
   "depth": 8
  },
- "masters": [],
+ "masters": [
+  "la-bourdonnais"
+ ],
  "plies": 74,
  "key": [
   43,

@@ -1,0 +1,88 @@
+{
+ "slug": "marshall",
+ "name": "Frank Marshall",
+ "born": 1877,
+ "died": 1944,
+ "country": "Estados Unidos",
+ "era": "classicos",
+ "title": "Desafiante ao título mundial em 1907 (perdeu para Lasker); campeão dos Estados Unidos por muitos anos.",
+ "summary": [
+  "Campeão dos Estados Unidos de 1909 a 1936.",
+  "O Ataque Marshall na Ruy López leva o seu nome.",
+  "Fundou o Marshall Chess Club, em Nova York."
+ ],
+ "style": "Tático",
+ "traits": [
+  "Gambitos",
+  "Golpes táticos",
+  "Criatividade"
+ ],
+ "profile": {
+  "tatico": 3,
+  "posicional": 1,
+  "dinamico": 3,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "ruy-lopez",
+   "side": "black"
+  },
+  {
+   "id": "gambito-da-dama-recusado",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Procure o golpe escondido",
+  "text": "Às vezes o lance mais forte coloca uma peça numa casa atacada. Antes de descartar um lance \"impossível\", veja se o adversário pode mesmo capturar."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Qual ataque na Ruy López leva o nome de Marshall?",
+   "options": [
+    "Ataque Marshall (8...d5)",
+    "Ataque Fried Liver",
+    "Ataque Grand Prix"
+   ],
+   "answer": 0,
+   "explain": "As pretas sacrificam um peão por iniciativa."
+  },
+  {
+   "type": "text",
+   "q": "Por quanto tempo Marshall foi campeão dos Estados Unidos?",
+   "options": [
+    "De 1909 a 1936",
+    "Um ano",
+    "Nunca foi"
+   ],
+   "answer": 0,
+   "explain": "Ele defendeu o título poucas vezes ao longo desse período."
+  },
+  {
+   "type": "text",
+   "q": "Qual lance de Marshall ficou famoso em Breslau 1912?",
+   "options": [
+    "Qg3, deixando a dama ser tomada",
+    "O roque grande",
+    "Um peão em a4"
+   ],
+   "answer": 0,
+   "explain": "Contra Levitsky: qualquer captura da dama perdia."
+  }
+ ],
+ "themes": [
+  "sacrifice",
+  "deflection",
+  "attraction"
+ ],
+ "verify": [
+  "Datas (1877–1944)",
+  "Período como campeão dos EUA",
+  "Match de 1907 contra Lasker"
+ ],
+ "games": [],
+ "famous": []
+}

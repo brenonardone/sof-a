@@ -1,0 +1,88 @@
+{
+ "slug": "philidor",
+ "name": "François-André Philidor",
+ "born": 1726,
+ "died": 1795,
+ "country": "França",
+ "era": "precursores",
+ "title": "Sem título oficial; considerado o melhor jogador do seu tempo.",
+ "summary": [
+  "Músico e compositor de óperas, além de enxadrista.",
+  "Escreveu \"L'Analyse des échecs\" (1749), um dos livros mais influentes da história do xadrez.",
+  "Foi o primeiro a explicar o papel dos peões no plano de jogo."
+ ],
+ "style": "Posicional",
+ "traits": [
+  "Estrutura de peões",
+  "Planejamento",
+  "Jogo às cegas"
+ ],
+ "profile": {
+  "tatico": 1,
+  "posicional": 3,
+  "dinamico": 1,
+  "pratico": 2
+ },
+ "openings": [
+  {
+   "id": "philidor",
+   "side": "black"
+  },
+  {
+   "id": "abertura-do-bispo",
+   "side": "white"
+  }
+ ],
+ "openingsNote": "favoritas",
+ "lesson": {
+  "title": "Os peões dão o plano",
+  "text": "Antes de mover as peças, pense nos peões: eles não voltam atrás e decidem quais casas serão fortes e quais serão fracas. Uma boa estrutura de peões é a base de um bom plano."
+ },
+ "quiz": [
+  {
+   "type": "text",
+   "q": "Philidor também ficou famoso em qual outra área?",
+   "options": [
+    "Música",
+    "Pintura",
+    "Medicina"
+   ],
+   "answer": 0,
+   "explain": "Ele compôs óperas e foi um músico respeitado na França."
+  },
+  {
+   "type": "text",
+   "q": "Qual abertura leva o nome de Philidor?",
+   "options": [
+    "1.e4 e5 2.Nf3 d6",
+    "1.d4 Nf6 2.c4 e6",
+    "1.e4 c5"
+   ],
+   "answer": 0,
+   "explain": "A Defesa Philidor protege e5 com o peão de d6."
+  },
+  {
+   "type": "text",
+   "q": "Qual era a grande ideia do livro de Philidor?",
+   "options": [
+    "O papel dos peões no plano",
+    "Atacar sempre o rei",
+    "Trocar todas as peças"
+   ],
+   "answer": 0,
+   "explain": "Ele mostrou que a estrutura de peões guia o jogo."
+  }
+ ],
+ "themes": [
+  "pawnEndgame",
+  "promotion",
+  "quietMove"
+ ],
+ "verify": [
+  "Datas de nascimento e morte (1726–1795)",
+  "Ano do livro \"L'Analyse des échecs\" (1749)",
+  "Carreira musical (óperas)"
+ ],
+ "games": [],
+ "famous": []
+}
