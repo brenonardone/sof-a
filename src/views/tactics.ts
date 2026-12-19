@@ -400,7 +400,12 @@ export function puzzleTrainer(root: HTMLElement, queue: Puzzle[], opts: TrainerO
         h('p', {}, h('strong', {}, `${t(`theme.${themeOf}`)}: `), lesson?.pattern ?? ''),
         lesson ? h('p', { class: 'muted' }, h('strong', {}, 'Regra de ouro: '), lesson.rule) : null,
         ratingText ? h('p', { class: 'small' }, ratingText, ok ? '' : ' · este puzzle volta para revisão.') : null,
-        h('button', { type: 'button', class: 'btn btn-ghost btn-sm', onclick: () => replay() }, icon('play', 18), 'Ver o lance vencedor de novo'),
+        h(
+          'div',
+          { class: 'btn-row' },
+          h('button', { type: 'button', class: 'btn btn-ghost btn-sm', onclick: () => replay() }, icon('play', 18), 'Ver o lance vencedor de novo'),
+          lesson && !opts.guided ? h('a', { class: 'btn btn-quiet btn-sm', href: `#/taticas/${themeOf}/aula` }, icon('glossary', 18), `Mini-aula: ${t(`theme.${themeOf}`)}`) : null,
+        ),
       ]);
     }
 

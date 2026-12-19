@@ -1838,3 +1838,47 @@ h2 {
   font-size: var(--fs-md);
   margin: var(--s-5) 0 var(--s-2);
 }
+
+/* Busca global */
+.search-results {
+  list-style: none;
+  margin: var(--s-3) 0 0;
+  padding: 0;
+  max-height: min(60vh, 520px);
+  overflow-y: auto;
+}
+.search-hit {
+  display: flex;
+  gap: var(--s-3);
+  align-items: flex-start;
+  min-height: var(--tap);
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--radius-sm);
+  color: inherit;
+  text-decoration: none;
+}
+.search-hit:hover,
+.search-hit:focus-visible {
+  background: var(--accent-soft);
+}
+.search-hit .tag {
+  flex: none;
+  min-width: 6.5em;
+  text-align: center;
+}
+.hit-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.hit-text .small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 1023px) {
+  .header-tools .kbd-only {
+    display: none;
+  }
+}

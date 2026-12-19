@@ -185,5 +185,23 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
   de outros (Stein em Steinitz e Bronstein, Tal, Réti, Jun em Wenjun) a ligação usa o nome completo.
 - **Quiz "Descubra seu estilo"**: de 10 para 15 perguntas (centro fechado, troca de damas, partida preferida,
   escolha de aberturas, combinação incerta). O resultado compara o perfil com os 62 mestres e sugere uma trilha
-  pelo estilo e nível: iniciante → "Iniciante 30 dias"; posicional ou prático → "Finais essenciais"; os demais →
-  "Repertório de 1.e4".
+  pelo estilo e nível (na fase 5, com as trilhas novas): iniciante → "Iniciante 30 dias"; tático → "Táticas por
+  tema"; posicional → "Repertório de 1.d4"; prático → "Finais essenciais"; dinâmico ou universal → "Intermediário
+  60 dias".
+
+## Conteúdo — Fase 5 (integração)
+
+- **Busca global**: índice próprio, sem biblioteca (`src/core/search.ts`). Pontua o título (igual, começa com,
+  palavra que começa com, contém) e exige que todas as palavras apareçam em algum campo. As variantes ficam abaixo
+  da abertura de mesmo nome, porque são muitas. O índice é montado na primeira busca, com import dinâmico: o
+  carregamento inicial não cresce (29,2 kB gzip).
+- **Atalho `/`** (como em muitos sites). `Ctrl+K` ficou de fora porque os atalhos do app ignoram teclas com Ctrl,
+  para não brigar com o navegador.
+- **Ligações**: "Quem joga esta abertura" é carregado à parte na tela Aprender (abertura própria importada não tem
+  esse bloco). Os filtros `?mestre=` e `?abertura=` na lista de partidas vêm dos links das outras telas.
+- **Trilhas novas**: o Repertório de 1.d4 treina as brancas contra defesas cujo arquivo é das pretas; por isso as
+  tarefas `train` ganharam o campo opcional `side`, que vira `?lado=brancas` no link. É um campo a mais no formato
+  existente (as trilhas antigas não mudam).
+- **Glossário**: 103 termos novos, com definições próprias e curtas (regras, estratégia, táticas, finais e títulos).
+- **Tablet (768–1023 px)**: o botão de atalhos de teclado sai do topo para caber a busca; os atalhos continuam
+  pela tecla `?`.

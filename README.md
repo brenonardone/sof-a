@@ -86,7 +86,8 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
 - **Início** com o **próximo passo recomendado** (revisões, erros, sequência diária ou ponto fraco)
   e o motivo, *Continuar de onde parei*, **meta do dia** e **meta da semana**.
 - **Conquistas** simples ligadas a hábitos de estudo (sem pontos nem ranking).
-- **Trilhas**: *Iniciante 30 dias*, *Repertório de 1.e4* e *Finais essenciais*, com meta diária de 5, 10 ou 20 minutos.
+- **7 trilhas**: *Iniciante 30 dias*, *Intermediário 60 dias*, *Táticas por tema*, *Repertório de 1.e4*,
+  *Repertório de 1.d4*, *Repertório contra 1.e4 com as pretas* e *Finais essenciais*, com meta diária de 5, 10 ou 20 minutos.
 - Painel com sequência, acertos, rating, minutos da semana, **heatmap** de dias estudados,
   evolução semanal e acertos por tema e por abertura (SVG puro, sem biblioteca).
 - **Pontos fracos**: os 3 temas ou aberturas com mais erros, com *Treinar agora*.
@@ -97,7 +98,11 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
 - **Sons** opcionais (lance, captura, xeque, acerto, erro) com volume.
 - **Funciona offline** depois do primeiro acesso e **instala** no celular e no computador, com
   atalhos no ícone. Avisa quando há versão nova, sem interromper o treino.
-- **Glossário** (cravada, garfo, zugzwang…) acessível de qualquer tela.
+- **Busca global** (tecla `/` ou a lupa no topo): aberturas, variantes, mestres, partidas, temas táticos,
+  finais, trilhas e glossário num só lugar.
+- **Tudo ligado**: a abertura mostra as partidas e os mestres que a jogam; o mestre leva às aberturas, às
+  partidas e aos puzzles do estilo dele; cada puzzle resolvido leva à mini-aula do tema.
+- **Glossário** com 135 termos (cravada, garfo, zugzwang, oposição…) acessível de qualquer tela.
 
 ### Visual e acessibilidade
 - Visual calmo e minimalista: o tabuleiro em destaque, tema **claro, escuro ou automático**, alto contraste opcional.
@@ -107,7 +112,7 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
   (`e4`, `Cf3`, `O-O`, `e2e4`; aceita letras em português e inglês).
 - Lances e feedback anunciados para **leitores de tela** (`aria-live`).
 - Alvos de toque de pelo menos 44 px, foco visível só na navegação por teclado.
-- Lighthouse: **Acessibilidade 100** em todas as telas e **Desempenho 94–100**
+- Lighthouse: **Acessibilidade 100** em todas as telas e **Desempenho 95–100**
   (medições em [docs/desempenho.md](docs/desempenho.md)). O CI roda Lighthouse e axe a cada mudança.
 
 Mais detalhes em [docs/ACESSIBILIDADE.md](docs/ACESSIBILIDADE.md).
@@ -122,6 +127,7 @@ Mais detalhes em [docs/ACESSIBILIDADE.md](docs/ACESSIBILIDADE.md).
 | `F` | Virar o tabuleiro |
 | `A` | Analisar a posição com o motor |
 | `N` | Próximo puzzle / próxima linha |
+| `/` | Buscar no app |
 | `G` | Abrir o glossário |
 | `?` | Mostrar os atalhos |
 | Setas + `Enter` | No tabuleiro: mover o cursor e selecionar a casa |
@@ -242,7 +248,7 @@ O que vem por aí (a ordem pode mudar):
 - [x] **Mais puzzles**: 15.113 puzzles em 44 temas, separados em 4 faixas de rating.
 - [x] **Partidas comentadas**: 223 partidas, modo *Adivinhe o lance* e trilha *Finais essenciais*.
 - [x] **Mais mestres**: 62, com campeões e campeãs mundiais, precursores, a nova geração e brasileiros.
-- [ ] **Busca global** e ligações entre aberturas, partidas, mestres e temas.
+- [x] **Busca global** e ligações entre aberturas, partidas, mestres e temas; 7 trilhas e glossário com 135 termos.
 - [ ] Testes com leitores de tela reais (NVDA, VoiceOver, TalkBack) e ajustes a partir deles.
 - [ ] Tradução para espanhol e inglês (a estrutura de i18n já existe).
 

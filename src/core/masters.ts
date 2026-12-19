@@ -152,6 +152,13 @@ export function closestMasters(p: Profile, masters: Master[], n = 3): Master[] {
 /** Trilha sugerida no fim do quiz "Descubra seu estilo". */
 export function suggestTrail(style: StyleLabel, level: string): { id: string; name: string } {
   if (level === 'iniciante') return { id: 'iniciante-30', name: 'Iniciante 30 dias' };
-  if (style === 'Posicional' || style === 'Defensivo/Prático') return { id: 'finais-essenciais', name: 'Finais essenciais' };
-  return { id: 'repertorio-e4', name: 'Repertório de 1.e4' };
+  if (style === 'Tático') return { id: 'taticas-por-tema', name: 'Táticas por tema' };
+  if (style === 'Posicional') return { id: 'repertorio-d4', name: 'Repertório de 1.d4' };
+  if (style === 'Defensivo/Prático') return { id: 'finais-essenciais', name: 'Finais essenciais' };
+  return { id: 'intermediario-60', name: 'Intermediário 60 dias' };
+}
+
+/** Mestres que têm a abertura entre as favoritas ou sugeridas. */
+export function mastersOfOpening(openingId: string): Master[] {
+  return allMasters().filter((m) => m.openings.some((o) => o.id === openingId));
 }

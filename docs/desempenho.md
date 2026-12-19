@@ -63,3 +63,26 @@ arquivo fica com cerca de um terço do tamanho.
 - **Rodapé abaixo da dobra** enquanto a tela carrega: CLS de 0,125 para 0.
 - **Conquistas** carregadas depois da primeira tela.
 - Telas, temas de puzzle, Stockfish e catálogo já eram carregados sob demanda; continuam assim.
+
+## Depois da ampliação de conteúdo (fases 1 a 5)
+
+Medido com Lighthouse CI (`npm run lhci`), celular simulado, build de produção:
+
+| Tela | Acessibilidade | Desempenho |
+|---|---|---|
+| Início | 100 | 98 |
+| Aberturas | 100 | 99 |
+| Aprender (Italiana) | 100 | 95 |
+| Táticas | 100 | 98 |
+| Puzzle (garfo) | 100 | 98 |
+| Sequência diária | 100 | 95 |
+| Mestres | 100 | 97 |
+| Mestre (Tal) | 100 | 97 |
+| Mestre (Anderssen) | 100 | 97 |
+| Partidas | 100 | 96 |
+| Trilhas | 100 | 98 |
+| Progresso | 100 | 99 |
+| Ajustes | 100 | 100 |
+
+Carregamento inicial: 29,2 kB gzip (orçamento 32 kB). Os dados novos (partidas, mestres, busca, glossário)
+entram só quando a tela ou a busca são abertas, e todos ficam no precache do PWA para uso offline.

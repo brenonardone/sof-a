@@ -52,6 +52,7 @@ describe('data/glossary.json', () => {
     const list = z.array(z.object({ term: text, def: text }).strict()).parse(read('glossary.json'));
     const terms = list.map((x) => x.term.toLowerCase());
     expect(new Set(terms).size).toBe(terms.length);
+    expect(list.length).toBeGreaterThanOrEqual(120);
   });
 });
 
@@ -63,7 +64,7 @@ describe('data/lessons.json', () => {
 });
 
 describe('data/trails.json', () => {
-  const task = z.object({ kind: z.enum(['lesson', 'tactics', 'learn', 'train', 'daily', 'adaptive', 'review', 'endgame', 'game']), ref: z.optional(z.string()) }).strict();
+  const task = z.object({ kind: z.enum(['lesson', 'tactics', 'learn', 'train', 'daily', 'adaptive', 'review', 'endgame', 'game']), ref: z.optional(z.string()), side: z.optional(z.enum(['white', 'black'])) }).strict();
   const schema = z.object({
     trails: z.array(
       z.object({ id: slug, name: text, description: text, level, days: z.array(z.object({ title: text, tasks: z.array(task).min(1) }).strict()).min(1) }).strict(),

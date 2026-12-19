@@ -117,4 +117,34 @@ test.describe('fluxos principais', () => {
     await expect(page.getByRole('heading', { name: 'Algo deu errado' })).toBeVisible();
     await expect(page.getByRole('button', { name: 'Recarregar o app' })).toBeVisible();
   });
+
+  test('busca global: atalho /, resultado e navegação', async ({ page }) => {
+    await page.goto('#/');
+    await page.locator('main h1').waitFor();
+    await page.keyboard.press('/');
+    const box = page.getByRole('searchbox', { name: /Buscar aberturas/ });
+    await expect(box).toBeFocused();
+    await box.fill('najdorf');
+    await expect(page.locator('.search-hit').first()).toContainText('Najdorf');
+    await box.press('Enter');
+    await expect(page).toHaveURL(/#\/aberturas\/siciliana-najdorf\/aprender/);
+    await expect(page.locator('dialog[open]')).toHaveCount(0);
+  });
+
+  test('busca global: termo do glossário abre o glossário', async ({ page }) => {
+    await page.goto('#/');
+    await page.getByRole('button', { name: /Buscar/ }).first().click();
+    await page.getByRole('searchbox', { name: /Buscar aberturas/ }).fill('zugzwang');
+    await page.locator('.search-hit', { hasText: 'Glossário' }).first().click();
+    await expect(page.getByRole('dialog', { name: 'Glossário' })).toBeVisible();
+  });
+
+  test('abertura mostra partidas e mestres que a jogam', async ({ page }) => {
+    await page.goto('#/aberturas/caro-kann/aprender');
+    const rel = page.locator('.related');
+    await expect(rel).toContainText('Quem joga esta abertura');
+    await rel.getByRole('link', { name: 'Ver partidas desta abertura' }).click();
+    await expect(page.locator('#g-opening')).toHaveValue('caro-kann');
+  });
 });
+

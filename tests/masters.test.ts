@@ -105,8 +105,10 @@ describe('Descubra seu estilo', () => {
 
   it('sugere uma trilha conforme estilo e nível', () => {
     expect(suggestTrail('Tático', 'iniciante').id).toBe('iniciante-30');
-    expect(suggestTrail('Posicional', 'intermediario').id).toBe('finais-essenciais');
-    expect(suggestTrail('Dinâmico', 'avancado').id).toBe('repertorio-e4');
+    expect(suggestTrail('Tático', 'intermediario').id).toBe('taticas-por-tema');
+    expect(suggestTrail('Posicional', 'intermediario').id).toBe('repertorio-d4');
+    expect(suggestTrail('Defensivo/Prático', 'avancado').id).toBe('finais-essenciais');
+    expect(suggestTrail('Dinâmico', 'avancado').id).toBe('intermediario-60');
     const trails = JSON.parse(readFileSync(new URL('../data/trails.json', import.meta.url), 'utf8')) as { trails: { id: string }[] };
     for (const st of STYLES) for (const lv of ['iniciante', 'intermediario', 'avancado'] as const) expect(trails.trails.map((t) => t.id)).toContain(suggestTrail(st, lv).id);
   });

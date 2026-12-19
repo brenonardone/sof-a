@@ -9,7 +9,8 @@ const lessons = JSON.parse(readFileSync(new URL('../data/lessons.json', import.m
 describe('trilhas', () => {
   it('tem as trilhas pedidas, com 30 e 20 dias', () => {
     const ids = data.trails.map((t) => t.id);
-    expect(ids).toEqual(['iniciante-30', 'repertorio-e4', 'finais-essenciais']);
+    expect(ids).toEqual(['iniciante-30', 'repertorio-e4', 'finais-essenciais', 'intermediario-60', 'repertorio-d4', 'contra-e4-pretas', 'taticas-por-tema']);
+    expect(data.trails.find((t) => t.id === 'intermediario-60')!.days).toHaveLength(60);
     expect(data.trails[0].days).toHaveLength(30);
   });
 
@@ -23,6 +24,13 @@ describe('trilhas', () => {
           if (task.kind === 'game') expect(existsSync(new URL(`../data/games/${task.ref}.json`, import.meta.url)), task.ref).toBe(true);
           expect(taskHref(task)).toMatch(/^#\//);
         }
+  });
+
+  it('treino com a outra cor leva o lado no link', () => {
+    expect(taskHref({ kind: 'train', ref: 'eslava', side: 'white' })).toBe('#/aberturas/eslava/treinar?lado=brancas');
+    expect(taskHref({ kind: 'train', ref: 'eslava' })).toBe('#/aberturas/eslava/treinar');
+    const d4 = data.trails.find((t) => t.id === 'repertorio-d4')!;
+    for (const d of d4.days) for (const task of d.tasks) if (task.kind === 'train') expect(taskHref(task)).toMatch(/lado=brancas$/);
   });
 
   it('dia atual, percentual e ritmo', () => {

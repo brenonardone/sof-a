@@ -775,6 +775,1790 @@
           ]
         }
       ]
+    },
+    {
+      "id": "intermediario-60",
+      "name": "Intermediário 60 dias",
+      "description": "Dois meses para subir de nível: táticas avançadas, doze aberturas, finais essenciais e partidas de mestres, num ciclo de seis dias.",
+      "level": "intermediario",
+      "days": [
+        {
+          "title": "Tema: Garfo",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "fork"
+            },
+            {
+              "kind": "tactics",
+              "ref": "fork"
+            }
+          ]
+        },
+        {
+          "title": "Abertura Italiana: ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "italiana"
+            },
+            {
+              "kind": "daily"
+            }
+          ]
+        },
+        {
+          "title": "Abertura Italiana: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "italiana"
+            },
+            {
+              "kind": "adaptive"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Cravada",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "pin"
+            },
+            {
+              "kind": "tactics",
+              "ref": "pin"
+            }
+          ]
+        },
+        {
+          "title": "Final essencial",
+          "tasks": [
+            {
+              "kind": "endgame",
+              "ref": "oposicao"
+            },
+            {
+              "kind": "tactics",
+              "ref": "pawnEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Partida de mestre e revisão",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "steinitz-bardeleben-1895"
+            },
+            {
+              "kind": "review"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Espeto",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "skewer"
+            },
+            {
+              "kind": "tactics",
+              "ref": "skewer"
+            }
+          ]
+        },
+        {
+          "title": "Ruy López (Espanhola): ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "ruy-lopez"
+            },
+            {
+              "kind": "daily"
+            }
+          ]
+        },
+        {
+          "title": "Ruy López (Espanhola): treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "ruy-lopez"
+            },
+            {
+              "kind": "adaptive"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Ataque descoberto",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "discoveredAttack"
+            },
+            {
+              "kind": "tactics",
+              "ref": "discoveredAttack"
+            }
+          ]
+        },
+        {
+          "title": "Final essencial",
+          "tasks": [
+            {
+              "kind": "endgame",
+              "ref": "regra-do-quadrado"
+            },
+            {
+              "kind": "tactics",
+              "ref": "rookEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Partida de mestre e revisão",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "lasker-bauer-1889"
+            },
+            {
+              "kind": "review"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Desvio",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "deflection"
+            },
+            {
+              "kind": "tactics",
+              "ref": "deflection"
+            }
+          ]
+        },
+        {
+          "title": "Gambito da Dama Recusado: ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "gambito-da-dama-recusado"
+            },
+            {
+              "kind": "daily"
+            }
+          ]
+        },
+        {
+          "title": "Gambito da Dama Recusado: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "gambito-da-dama-recusado"
+            },
+            {
+              "kind": "adaptive"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Atração",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "attraction"
+            },
+            {
+              "kind": "tactics",
+              "ref": "attraction"
+            }
+          ]
+        },
+        {
+          "title": "Final essencial",
+          "tasks": [
+            {
+              "kind": "endgame",
+              "ref": "lucena"
+            },
+            {
+              "kind": "tactics",
+              "ref": "pawnEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Partida de mestre e revisão",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "rotlewi-rubinstein-1907"
+            },
+            {
+              "kind": "review"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Remoção do defensor",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "capturingDefender"
+            },
+            {
+              "kind": "tactics",
+              "ref": "capturingDefender"
+            }
+          ]
+        },
+        {
+          "title": "Sistema Londres: ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "londres"
+            },
+            {
+              "kind": "daily"
+            }
+          ]
+        },
+        {
+          "title": "Sistema Londres: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "londres"
+            },
+            {
+              "kind": "adaptive"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Lance intermediário",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "intermezzo"
+            },
+            {
+              "kind": "tactics",
+              "ref": "intermezzo"
+            }
+          ]
+        },
+        {
+          "title": "Final essencial",
+          "tasks": [
+            {
+              "kind": "endgame",
+              "ref": "philidor"
+            },
+            {
+              "kind": "tactics",
+              "ref": "rookEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Partida de mestre e revisão",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "byrne-fischer-1956"
+            },
+            {
+              "kind": "review"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Desobstrução",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "clearance"
+            },
+            {
+              "kind": "tactics",
+              "ref": "clearance"
+            }
+          ]
+        },
+        {
+          "title": "Defesa Siciliana: ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "siciliana"
+            },
+            {
+              "kind": "daily"
+            }
+          ]
+        },
+        {
+          "title": "Defesa Siciliana: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "siciliana"
+            },
+            {
+              "kind": "adaptive"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Interferência",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "interference"
+            },
+            {
+              "kind": "tactics",
+              "ref": "interference"
+            }
+          ]
+        },
+        {
+          "title": "Final essencial",
+          "tasks": [
+            {
+              "kind": "endgame",
+              "ref": "torre-contra-peao"
+            },
+            {
+              "kind": "tactics",
+              "ref": "pawnEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Partida de mestre e revisão",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "petrosian-pachman-1961"
+            },
+            {
+              "kind": "review"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Raio X",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "xRayAttack"
+            },
+            {
+              "kind": "tactics",
+              "ref": "xRayAttack"
+            }
+          ]
+        },
+        {
+          "title": "Defesa Caro-Kann: ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "caro-kann"
+            },
+            {
+              "kind": "daily"
+            }
+          ]
+        },
+        {
+          "title": "Defesa Caro-Kann: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "caro-kann"
+            },
+            {
+              "kind": "adaptive"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Lance silencioso",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "quietMove"
+            },
+            {
+              "kind": "tactics",
+              "ref": "quietMove"
+            }
+          ]
+        },
+        {
+          "title": "Final essencial",
+          "tasks": [
+            {
+              "kind": "endgame",
+              "ref": "bispos-cores-opostas"
+            },
+            {
+              "kind": "tactics",
+              "ref": "rookEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Partida de mestre e revisão",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "botvinnik-portisch-1968"
+            },
+            {
+              "kind": "review"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Zugzwang",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "zugzwang"
+            },
+            {
+              "kind": "tactics",
+              "ref": "zugzwang"
+            }
+          ]
+        },
+        {
+          "title": "Defesa Francesa: ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "francesa"
+            },
+            {
+              "kind": "daily"
+            }
+          ]
+        },
+        {
+          "title": "Defesa Francesa: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "francesa"
+            },
+            {
+              "kind": "adaptive"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Sacrifício",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "sacrifice"
+            },
+            {
+              "kind": "tactics",
+              "ref": "sacrifice"
+            }
+          ]
+        },
+        {
+          "title": "Final essencial",
+          "tasks": [
+            {
+              "kind": "endgame",
+              "ref": "dama-contra-peao"
+            },
+            {
+              "kind": "tactics",
+              "ref": "pawnEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Partida de mestre e revisão",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "fischer-benko-1963"
+            },
+            {
+              "kind": "review"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Ataque ao rei",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "kingsideAttack"
+            },
+            {
+              "kind": "tactics",
+              "ref": "kingsideAttack"
+            }
+          ]
+        },
+        {
+          "title": "Defesa Índia do Rei: ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "india-do-rei"
+            },
+            {
+              "kind": "daily"
+            }
+          ]
+        },
+        {
+          "title": "Defesa Índia do Rei: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "india-do-rei"
+            },
+            {
+              "kind": "adaptive"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Rei exposto",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "exposedKing"
+            },
+            {
+              "kind": "tactics",
+              "ref": "exposedKing"
+            }
+          ]
+        },
+        {
+          "title": "Final essencial",
+          "tasks": [
+            {
+              "kind": "endgame",
+              "ref": "mate-torre"
+            },
+            {
+              "kind": "tactics",
+              "ref": "rookEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Partida de mestre e revisão",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "spassky-bronstein-1960"
+            },
+            {
+              "kind": "review"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Peça presa",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "trappedPiece"
+            },
+            {
+              "kind": "tactics",
+              "ref": "trappedPiece"
+            }
+          ]
+        },
+        {
+          "title": "Defesa Nimzo-Índia: ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "nimzo-india"
+            },
+            {
+              "kind": "daily"
+            }
+          ]
+        },
+        {
+          "title": "Defesa Nimzo-Índia: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "nimzo-india"
+            },
+            {
+              "kind": "adaptive"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Mate em 3",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "mateIn3"
+            },
+            {
+              "kind": "tactics",
+              "ref": "mateIn3"
+            }
+          ]
+        },
+        {
+          "title": "Final essencial",
+          "tasks": [
+            {
+              "kind": "endgame",
+              "ref": "mate-dama"
+            },
+            {
+              "kind": "tactics",
+              "ref": "pawnEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Partida de mestre e revisão",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "larsen-spassky-1970"
+            },
+            {
+              "kind": "review"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Final de torres",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "rookEndgame"
+            },
+            {
+              "kind": "tactics",
+              "ref": "rookEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Abertura Inglesa: ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "inglesa"
+            },
+            {
+              "kind": "daily"
+            }
+          ]
+        },
+        {
+          "title": "Abertura Inglesa: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "inglesa"
+            },
+            {
+              "kind": "adaptive"
+            }
+          ]
+        },
+        {
+          "title": "Tema: Final de peões",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "pawnEndgame"
+            },
+            {
+              "kind": "tactics",
+              "ref": "pawnEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Final essencial",
+          "tasks": [
+            {
+              "kind": "endgame",
+              "ref": "oposicao"
+            },
+            {
+              "kind": "tactics",
+              "ref": "rookEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Partida de mestre e revisão",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "short-timman-1991"
+            },
+            {
+              "kind": "review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repertorio-d4",
+      "name": "Repertório de 1.d4",
+      "description": "Um repertório com as brancas baseado no Gambito da Dama, com respostas para as principais defesas: Eslava, Nimzo-Índia, Índia do Rei, Grünfeld e outras.",
+      "level": "intermediario",
+      "days": [
+        {
+          "title": "Gambito da Dama: ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "gambito-da-dama-recusado"
+            }
+          ]
+        },
+        {
+          "title": "Gambito da Dama Recusado: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "gambito-da-dama-recusado",
+              "side": "white"
+            },
+            {
+              "kind": "tactics",
+              "ref": "pin"
+            }
+          ]
+        },
+        {
+          "title": "Contra o Gambito Aceito",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "gambito-da-dama-aceito"
+            },
+            {
+              "kind": "train",
+              "ref": "gambito-da-dama-aceito",
+              "side": "white"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Eslava",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "eslava"
+            }
+          ]
+        },
+        {
+          "title": "Eslava: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "eslava",
+              "side": "white"
+            },
+            {
+              "kind": "tactics",
+              "ref": "fork"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Semi-Eslava",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "semi-eslava"
+            },
+            {
+              "kind": "train",
+              "ref": "semi-eslava",
+              "side": "white"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Tarrasch",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "tarrasch"
+            },
+            {
+              "kind": "tactics",
+              "ref": "middlegame"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Nimzo-Índia",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "nimzo-india"
+            }
+          ]
+        },
+        {
+          "title": "Nimzo-Índia: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "nimzo-india",
+              "side": "white"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Índia da Dama",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "india-da-dama"
+            },
+            {
+              "kind": "train",
+              "ref": "india-da-dama",
+              "side": "white"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Índia do Rei",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "india-do-rei"
+            }
+          ]
+        },
+        {
+          "title": "Índia do Rei: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "india-do-rei",
+              "side": "white"
+            },
+            {
+              "kind": "tactics",
+              "ref": "kingsideAttack"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Grünfeld",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "grunfeld"
+            },
+            {
+              "kind": "train",
+              "ref": "grunfeld",
+              "side": "white"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Benoni",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "benoni"
+            },
+            {
+              "kind": "train",
+              "ref": "benoni",
+              "side": "white"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Holandesa",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "holandesa"
+            },
+            {
+              "kind": "train",
+              "ref": "holandesa",
+              "side": "white"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Budapeste e a Albin",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "budapeste"
+            },
+            {
+              "kind": "learn",
+              "ref": "albin"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Bogo-Índia e a Velha Índia",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "bogo-india"
+            },
+            {
+              "kind": "learn",
+              "ref": "velha-india"
+            }
+          ]
+        },
+        {
+          "title": "Uma partida de mestre",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "marshall-capablanca-1909"
+            }
+          ]
+        },
+        {
+          "title": "Revisão do repertório",
+          "tasks": [
+            {
+              "kind": "review"
+            },
+            {
+              "kind": "tactics",
+              "ref": "pin"
+            }
+          ]
+        },
+        {
+          "title": "Revisão final",
+          "tasks": [
+            {
+              "kind": "review"
+            },
+            {
+              "kind": "adaptive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contra-e4-pretas",
+      "name": "Repertório contra 1.e4 com as pretas",
+      "description": "A Caro-Kann como defesa sólida, a Siciliana para jogar pela vitória e a Francesa como alternativa, com as respostas às linhas anti-Siciliana.",
+      "level": "intermediario",
+      "days": [
+        {
+          "title": "Caro-Kann: ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "caro-kann"
+            }
+          ]
+        },
+        {
+          "title": "Caro-Kann: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "caro-kann"
+            },
+            {
+              "kind": "tactics",
+              "ref": "fork"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Fantasia",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "caro-kann-fantasia"
+            },
+            {
+              "kind": "train",
+              "ref": "caro-kann-fantasia",
+              "side": "black"
+            }
+          ]
+        },
+        {
+          "title": "Uma Caro-Kann famosa",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "carlsen-ernst-2004"
+            }
+          ]
+        },
+        {
+          "title": "Siciliana: ideias",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "siciliana"
+            }
+          ]
+        },
+        {
+          "title": "Siciliana: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "siciliana"
+            },
+            {
+              "kind": "tactics",
+              "ref": "discoveredAttack"
+            }
+          ]
+        },
+        {
+          "title": "Siciliana Najdorf",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "siciliana-najdorf"
+            }
+          ]
+        },
+        {
+          "title": "Najdorf: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "siciliana-najdorf"
+            },
+            {
+              "kind": "tactics",
+              "ref": "sacrifice"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Alapin",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "siciliana-alapin"
+            },
+            {
+              "kind": "train",
+              "ref": "siciliana-alapin",
+              "side": "black"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Siciliana Fechada",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "siciliana-fechada"
+            },
+            {
+              "kind": "train",
+              "ref": "siciliana-fechada",
+              "side": "black"
+            }
+          ]
+        },
+        {
+          "title": "Contra a Rossolimo",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "siciliana-rossolimo"
+            },
+            {
+              "kind": "train",
+              "ref": "siciliana-rossolimo",
+              "side": "black"
+            }
+          ]
+        },
+        {
+          "title": "Contra o Gambito Smith-Morra",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "smith-morra"
+            },
+            {
+              "kind": "train",
+              "ref": "smith-morra",
+              "side": "black"
+            }
+          ]
+        },
+        {
+          "title": "Contra o Grand Prix",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "grand-prix"
+            },
+            {
+              "kind": "tactics",
+              "ref": "kingsideAttack"
+            }
+          ]
+        },
+        {
+          "title": "Francesa como alternativa",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "francesa"
+            }
+          ]
+        },
+        {
+          "title": "Francesa: treino",
+          "tasks": [
+            {
+              "kind": "train",
+              "ref": "francesa"
+            },
+            {
+              "kind": "tactics",
+              "ref": "pin"
+            }
+          ]
+        },
+        {
+          "title": "Avanço da Francesa",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "francesa-avanco"
+            },
+            {
+              "kind": "train",
+              "ref": "francesa-avanco",
+              "side": "black"
+            }
+          ]
+        },
+        {
+          "title": "Uma Francesa de mestre",
+          "tasks": [
+            {
+              "kind": "game",
+              "ref": "alekhine-nimzowitsch-1930"
+            }
+          ]
+        },
+        {
+          "title": "Escandinava, para variar",
+          "tasks": [
+            {
+              "kind": "learn",
+              "ref": "escandinava"
+            },
+            {
+              "kind": "train",
+              "ref": "escandinava"
+            }
+          ]
+        },
+        {
+          "title": "Revisão do repertório",
+          "tasks": [
+            {
+              "kind": "review"
+            },
+            {
+              "kind": "tactics",
+              "ref": "defensiveMove"
+            }
+          ]
+        },
+        {
+          "title": "Revisão final",
+          "tasks": [
+            {
+              "kind": "review"
+            },
+            {
+              "kind": "adaptive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taticas-por-tema",
+      "name": "Táticas por tema",
+      "description": "Um tema tático por dia, do mais simples ao mais difícil: primeiro a mini-aula, depois os puzzles.",
+      "level": "iniciante",
+      "days": [
+        {
+          "title": "Peça solta",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "hangingPiece"
+            },
+            {
+              "kind": "tactics",
+              "ref": "hangingPiece"
+            }
+          ]
+        },
+        {
+          "title": "Mate em 1",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "mateIn1"
+            },
+            {
+              "kind": "tactics",
+              "ref": "mateIn1"
+            }
+          ]
+        },
+        {
+          "title": "Garfo",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "fork"
+            },
+            {
+              "kind": "tactics",
+              "ref": "fork"
+            }
+          ]
+        },
+        {
+          "title": "Cravada",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "pin"
+            },
+            {
+              "kind": "tactics",
+              "ref": "pin"
+            }
+          ]
+        },
+        {
+          "title": "Espeto",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "skewer"
+            },
+            {
+              "kind": "tactics",
+              "ref": "skewer"
+            }
+          ]
+        },
+        {
+          "title": "Ataque descoberto",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "discoveredAttack"
+            },
+            {
+              "kind": "tactics",
+              "ref": "discoveredAttack"
+            }
+          ]
+        },
+        {
+          "title": "Mate no corredor",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "backRankMate"
+            },
+            {
+              "kind": "tactics",
+              "ref": "backRankMate"
+            }
+          ]
+        },
+        {
+          "title": "Xeque duplo",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "doubleCheck"
+            },
+            {
+              "kind": "tactics",
+              "ref": "doubleCheck"
+            }
+          ]
+        },
+        {
+          "title": "Xeque descoberto",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "discoveredCheck"
+            },
+            {
+              "kind": "tactics",
+              "ref": "discoveredCheck"
+            }
+          ]
+        },
+        {
+          "title": "Mate em 2",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "mateIn2"
+            },
+            {
+              "kind": "tactics",
+              "ref": "mateIn2"
+            }
+          ]
+        },
+        {
+          "title": "Atração",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "attraction"
+            },
+            {
+              "kind": "tactics",
+              "ref": "attraction"
+            }
+          ]
+        },
+        {
+          "title": "Desvio",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "deflection"
+            },
+            {
+              "kind": "tactics",
+              "ref": "deflection"
+            }
+          ]
+        },
+        {
+          "title": "Remoção do defensor",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "capturingDefender"
+            },
+            {
+              "kind": "tactics",
+              "ref": "capturingDefender"
+            }
+          ]
+        },
+        {
+          "title": "Peça presa",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "trappedPiece"
+            },
+            {
+              "kind": "tactics",
+              "ref": "trappedPiece"
+            }
+          ]
+        },
+        {
+          "title": "Promoção",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "promotion"
+            },
+            {
+              "kind": "tactics",
+              "ref": "promotion"
+            }
+          ]
+        },
+        {
+          "title": "Ataque a f2/f7",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "attackingF2F7"
+            },
+            {
+              "kind": "tactics",
+              "ref": "attackingF2F7"
+            }
+          ]
+        },
+        {
+          "title": "Mate sufocado",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "smotheredMate"
+            },
+            {
+              "kind": "tactics",
+              "ref": "smotheredMate"
+            }
+          ]
+        },
+        {
+          "title": "Mate de Anastasia",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "anastasiaMate"
+            },
+            {
+              "kind": "tactics",
+              "ref": "anastasiaMate"
+            }
+          ]
+        },
+        {
+          "title": "Mate árabe",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "arabianMate"
+            },
+            {
+              "kind": "tactics",
+              "ref": "arabianMate"
+            }
+          ]
+        },
+        {
+          "title": "Mate de Boden",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "bodenMate"
+            },
+            {
+              "kind": "tactics",
+              "ref": "bodenMate"
+            }
+          ]
+        },
+        {
+          "title": "Mate do gancho",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "hookMate"
+            },
+            {
+              "kind": "tactics",
+              "ref": "hookMate"
+            }
+          ]
+        },
+        {
+          "title": "Mate da cauda de andorinha",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "dovetailMate"
+            },
+            {
+              "kind": "tactics",
+              "ref": "dovetailMate"
+            }
+          ]
+        },
+        {
+          "title": "Mate dos dois bispos",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "doubleBishopMate"
+            },
+            {
+              "kind": "tactics",
+              "ref": "doubleBishopMate"
+            }
+          ]
+        },
+        {
+          "title": "Interferência",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "interference"
+            },
+            {
+              "kind": "tactics",
+              "ref": "interference"
+            }
+          ]
+        },
+        {
+          "title": "Desobstrução",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "clearance"
+            },
+            {
+              "kind": "tactics",
+              "ref": "clearance"
+            }
+          ]
+        },
+        {
+          "title": "Raio X",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "xRayAttack"
+            },
+            {
+              "kind": "tactics",
+              "ref": "xRayAttack"
+            }
+          ]
+        },
+        {
+          "title": "Lance intermediário",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "intermezzo"
+            },
+            {
+              "kind": "tactics",
+              "ref": "intermezzo"
+            }
+          ]
+        },
+        {
+          "title": "Lance silencioso",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "quietMove"
+            },
+            {
+              "kind": "tactics",
+              "ref": "quietMove"
+            }
+          ]
+        },
+        {
+          "title": "Defesa",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "defensiveMove"
+            },
+            {
+              "kind": "tactics",
+              "ref": "defensiveMove"
+            }
+          ]
+        },
+        {
+          "title": "Sacrifício",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "sacrifice"
+            },
+            {
+              "kind": "tactics",
+              "ref": "sacrifice"
+            }
+          ]
+        },
+        {
+          "title": "Ataque ao rei",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "kingsideAttack"
+            },
+            {
+              "kind": "tactics",
+              "ref": "kingsideAttack"
+            }
+          ]
+        },
+        {
+          "title": "Rei exposto",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "exposedKing"
+            },
+            {
+              "kind": "tactics",
+              "ref": "exposedKing"
+            }
+          ]
+        },
+        {
+          "title": "Mate em 3",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "mateIn3"
+            },
+            {
+              "kind": "tactics",
+              "ref": "mateIn3"
+            }
+          ]
+        },
+        {
+          "title": "Mate em 4 ou mais",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "mateIn4"
+            },
+            {
+              "kind": "tactics",
+              "ref": "mateIn4"
+            }
+          ]
+        },
+        {
+          "title": "Zugzwang",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "zugzwang"
+            },
+            {
+              "kind": "tactics",
+              "ref": "zugzwang"
+            }
+          ]
+        },
+        {
+          "title": "Final de peões",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "pawnEndgame"
+            },
+            {
+              "kind": "tactics",
+              "ref": "pawnEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Final de torres",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "rookEndgame"
+            },
+            {
+              "kind": "tactics",
+              "ref": "rookEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Final de bispos",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "bishopEndgame"
+            },
+            {
+              "kind": "tactics",
+              "ref": "bishopEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Final de cavalos",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "knightEndgame"
+            },
+            {
+              "kind": "tactics",
+              "ref": "knightEndgame"
+            }
+          ]
+        },
+        {
+          "title": "Final de dama",
+          "tasks": [
+            {
+              "kind": "lesson",
+              "ref": "queenEndgame"
+            },
+            {
+              "kind": "tactics",
+              "ref": "queenEndgame"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

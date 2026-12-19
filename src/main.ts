@@ -21,6 +21,9 @@ const NAV: [string, string, string, IconName, boolean?][] = [
   ['#/progresso', 'progress', t('nav.progress'), 'progress'],
 ];
 
+async function globalSearch(): Promise<void> {
+  (await import('./ui/search')).openSearch();
+}
 async function glossary(): Promise<void> {
   (await import('./ui/glossary')).openGlossary();
 }
@@ -44,8 +47,9 @@ function shell(): void {
         h(
           'div',
           { class: 'header-tools' },
+          h('button', { type: 'button', class: 'icon-btn', 'aria-label': t('nav.search'), title: t('nav.search'), onclick: () => void globalSearch() }, icon('search')),
           h('button', { type: 'button', class: 'icon-btn', 'aria-label': t('nav.glossary'), title: t('nav.glossary'), onclick: () => void glossary() }, icon('glossary')),
-          h('button', { type: 'button', class: 'icon-btn', 'aria-label': t('nav.shortcuts'), title: t('nav.shortcuts'), onclick: openShortcuts }, icon('keyboard')),
+          h('button', { type: 'button', class: 'icon-btn kbd-only', 'aria-label': t('nav.shortcuts'), title: t('nav.shortcuts'), onclick: openShortcuts }, icon('keyboard')),
           h('a', { class: 'icon-btn', href: '#/ajustes', 'data-nav': 'settings', 'aria-label': t('nav.settings'), title: t('nav.settings') }, icon('settings')),
         ),
       ),
@@ -146,7 +150,7 @@ window.setTimeout(() => {
   void checkAchievements(false).then(() => store.subscribe(() => check(true)));
 }, 1500);
 shell();
-installGlobalKeys({ '?': openShortcuts, g: () => void glossary() });
+installGlobalKeys({ '?': openShortcuts, g: () => void glossary(), '/': () => void globalSearch() });
 startRouter();
 if (import.meta.env.PROD) setupPwa();
 export { go };

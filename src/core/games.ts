@@ -101,6 +101,14 @@ export function gamesOfMaster(slug: string, limit = 5, surname?: string): GameSu
     .slice(0, limit);
 }
 
+/** Partidas da coleção que chegaram a uma abertura do repertório (as famosas primeiro). */
+export function gamesOfOpening(openingId: string, limit = 6): GameSummary[] {
+  return gameIndex()
+    .filter((g) => g.opening.id === openingId)
+    .sort((a, b) => GROUP_RANK[a.group] - GROUP_RANK[b.group] || a.year - b.year)
+    .slice(0, limit);
+}
+
 export async function loadGame(id: string): Promise<StudyGame | undefined> {
   const hit = cache.get(id);
   if (hit) return hit;

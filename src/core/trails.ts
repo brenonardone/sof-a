@@ -5,6 +5,8 @@ export type TaskKind = 'lesson' | 'tactics' | 'learn' | 'train' | 'daily' | 'rev
 export interface TrailTask {
   kind: TaskKind;
   ref?: string;
+  /** Só em "train": a cor do usuário, quando não é a do repertório da abertura. */
+  side?: 'white' | 'black';
 }
 export interface TrailDay {
   title: string;
@@ -32,7 +34,7 @@ export function taskHref(task: TrailTask, level = 'iniciante'): string {
     case 'learn':
       return `#/aberturas/${task.ref}/aprender`;
     case 'train':
-      return `#/aberturas/${task.ref}/treinar`;
+      return `#/aberturas/${task.ref}/treinar${task.side ? `?lado=${task.side === 'white' ? 'brancas' : 'pretas'}` : ''}`;
     case 'daily':
       return '#/taticas/diaria';
     case 'review':

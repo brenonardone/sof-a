@@ -1,34 +1,542 @@
 [
-  { "term": "Abertura", "def": "A fase inicial da partida, em que os dois lados desenvolvem as peças, disputam o centro e colocam o rei em segurança." },
-  { "term": "Ala do rei / ala da dama", "def": "As metades do tabuleiro: colunas e–h (ala do rei) e a–d (ala da dama)." },
-  { "term": "Ataque descoberto", "def": "Uma peça sai do caminho e revela o ataque de outra peça que estava atrás dela." },
-  { "term": "Atração", "def": "Sacrifício que obriga uma peça adversária (muitas vezes o rei) a ir para uma casa ruim." },
-  { "term": "Bispo bom / bispo mau", "def": "Bispo mau é o que fica preso atrás dos próprios peões, que estão em casas da mesma cor. Bispo bom tem diagonais livres." },
-  { "term": "Casa fraca", "def": "Casa que não pode mais ser protegida por peões e onde o adversário pode instalar uma peça (um posto avançado)." },
-  { "term": "Cravada", "def": "Uma peça não pode (ou não deve) se mover porque exporia uma peça mais valiosa atrás dela. Se a peça de trás é o rei, a cravada é absoluta." },
-  { "term": "Centro", "def": "As casas d4, e4, d5 e e5. Quem controla o centro tem mais espaço e mobilidade." },
-  { "term": "Coluna aberta / semiaberta", "def": "Coluna sem peões (aberta) ou sem peões de um dos lados (semiaberta). As torres ficam fortes nelas." },
-  { "term": "Desenvolvimento", "def": "Tirar as peças das casas iniciais e colocá-las em casas ativas, de preferência rumo ao centro." },
-  { "term": "Desvio", "def": "Forçar uma peça defensora a sair da casa ou da linha que ela protege." },
-  { "term": "Espeto", "def": "Ataque a uma peça valiosa que, ao sair, deixa capturar a peça menos valiosa atrás dela. É o contrário da cravada." },
-  { "term": "Estrutura de peões", "def": "A disposição dos peões. Ela muda pouco e por isso define os planos de cada lado (onde atacar, que casas são fracas)." },
-  { "term": "Fianqueto", "def": "Desenvolver o bispo em g2/b2 (ou g7/b7) depois de avançar o peão g ou b uma casa. O bispo controla a grande diagonal." },
-  { "term": "Final", "def": "A fase com poucas peças. O rei vira uma peça ativa e os peões passados ganham importância." },
-  { "term": "Gambito", "def": "Entregar material (normalmente um peão) na abertura em troca de desenvolvimento, centro ou ataque." },
-  { "term": "Garfo", "def": "Uma peça ataca duas ou mais peças ao mesmo tempo. O cavalo é especialista em garfos." },
-  { "term": "Iniciativa", "def": "Poder fazer ameaças seguidas, obrigando o adversário a reagir em vez de executar os próprios planos." },
-  { "term": "Lance intermediário", "def": "Em vez de responder ao óbvio (por exemplo, recapturar), jogar antes outra ameaça mais forte." },
-  { "term": "Mate do corredor", "def": "Mate com torre ou dama na última fileira, quando o rei está preso pelos próprios peões." },
-  { "term": "Par de bispos", "def": "Ter os dois bispos contra bispo e cavalo, ou dois cavalos. Em posições abertas costuma ser uma vantagem." },
-  { "term": "Peão isolado", "def": "Peão sem peões da mesma cor nas colunas vizinhas. Dá atividade, mas pode virar alvo." },
-  { "term": "Peão passado", "def": "Peão sem peões adversários à frente nem nas colunas vizinhas. Pode virar dama." },
-  { "term": "Profilaxia", "def": "Jogar para impedir o plano do adversário antes que ele aconteça." },
-  { "term": "Remoção do defensor", "def": "Capturar ou desviar a peça que defende algo importante, para depois ganhar o que ela protegia." },
-  { "term": "Roque", "def": "Lance especial de rei e torre que coloca o rei em segurança e ativa a torre. Pequeno (O-O) ou grande (O-O-O)." },
-  { "term": "Sacrifício", "def": "Entregar material de propósito para obter algo maior: mate, ataque, posição ou mais material depois." },
-  { "term": "Tempo", "def": "Um lance. Ganhar tempo é fazer um lance útil que também obriga o adversário a gastar um lance (por exemplo, atacando a dama)." },
-  { "term": "Troca", "def": "Capturar e ser capturado em seguida. 'Ganhar a qualidade' é trocar um bispo ou cavalo por uma torre." },
-  { "term": "Xeque descoberto", "def": "Ataque descoberto em que a peça revelada dá xeque. A peça que se moveu fica livre para atacar outra coisa." },
-  { "term": "Xeque duplo", "def": "Duas peças dão xeque ao mesmo tempo. A única defesa é mover o rei." },
-  { "term": "Zugzwang", "def": "Situação em que qualquer lance piora a própria posição, mas é obrigatório jogar." }
+  {
+    "term": "Abertura",
+    "def": "A fase inicial da partida, em que os dois lados desenvolvem as peças, disputam o centro e colocam o rei em segurança."
+  },
+  {
+    "term": "Ala do rei / ala da dama",
+    "def": "As metades do tabuleiro: colunas e–h (ala do rei) e a–d (ala da dama)."
+  },
+  {
+    "term": "Ataque descoberto",
+    "def": "Uma peça sai do caminho e revela o ataque de outra peça que estava atrás dela."
+  },
+  {
+    "term": "Atração",
+    "def": "Sacrifício que obriga uma peça adversária (muitas vezes o rei) a ir para uma casa ruim."
+  },
+  {
+    "term": "Bispo bom / bispo mau",
+    "def": "Bispo mau é o que fica preso atrás dos próprios peões, que estão em casas da mesma cor. Bispo bom tem diagonais livres."
+  },
+  {
+    "term": "Casa fraca",
+    "def": "Casa que não pode mais ser protegida por peões e onde o adversário pode instalar uma peça (um posto avançado)."
+  },
+  {
+    "term": "Cravada",
+    "def": "Uma peça não pode (ou não deve) se mover porque exporia uma peça mais valiosa atrás dela. Se a peça de trás é o rei, a cravada é absoluta."
+  },
+  {
+    "term": "Centro",
+    "def": "As casas d4, e4, d5 e e5. Quem controla o centro tem mais espaço e mobilidade."
+  },
+  {
+    "term": "Coluna aberta / semiaberta",
+    "def": "Coluna sem peões (aberta) ou sem peões de um dos lados (semiaberta). As torres ficam fortes nelas."
+  },
+  {
+    "term": "Desenvolvimento",
+    "def": "Tirar as peças das casas iniciais e colocá-las em casas ativas, de preferência rumo ao centro."
+  },
+  {
+    "term": "Desvio",
+    "def": "Forçar uma peça defensora a sair da casa ou da linha que ela protege."
+  },
+  {
+    "term": "Espeto",
+    "def": "Ataque a uma peça valiosa que, ao sair, deixa capturar a peça menos valiosa atrás dela. É o contrário da cravada."
+  },
+  {
+    "term": "Estrutura de peões",
+    "def": "A disposição dos peões. Ela muda pouco e por isso define os planos de cada lado (onde atacar, que casas são fracas)."
+  },
+  {
+    "term": "Fianqueto",
+    "def": "Desenvolver o bispo em g2/b2 (ou g7/b7) depois de avançar o peão g ou b uma casa. O bispo controla a grande diagonal."
+  },
+  {
+    "term": "Final",
+    "def": "A fase com poucas peças. O rei vira uma peça ativa e os peões passados ganham importância."
+  },
+  {
+    "term": "Gambito",
+    "def": "Entregar material (normalmente um peão) na abertura em troca de desenvolvimento, centro ou ataque."
+  },
+  {
+    "term": "Garfo",
+    "def": "Uma peça ataca duas ou mais peças ao mesmo tempo. O cavalo é especialista em garfos."
+  },
+  {
+    "term": "Iniciativa",
+    "def": "Poder fazer ameaças seguidas, obrigando o adversário a reagir em vez de executar os próprios planos."
+  },
+  {
+    "term": "Lance intermediário",
+    "def": "Em vez de responder ao óbvio (por exemplo, recapturar), jogar antes outra ameaça mais forte."
+  },
+  {
+    "term": "Mate do corredor",
+    "def": "Mate com torre ou dama na última fileira, quando o rei está preso pelos próprios peões."
+  },
+  {
+    "term": "Par de bispos",
+    "def": "Ter os dois bispos contra bispo e cavalo, ou dois cavalos. Em posições abertas costuma ser uma vantagem."
+  },
+  {
+    "term": "Peão isolado",
+    "def": "Peão sem peões da mesma cor nas colunas vizinhas. Dá atividade, mas pode virar alvo."
+  },
+  {
+    "term": "Peão passado",
+    "def": "Peão sem peões adversários à frente nem nas colunas vizinhas. Pode virar dama."
+  },
+  {
+    "term": "Profilaxia",
+    "def": "Jogar para impedir o plano do adversário antes que ele aconteça."
+  },
+  {
+    "term": "Remoção do defensor",
+    "def": "Capturar ou desviar a peça que defende algo importante, para depois ganhar o que ela protegia."
+  },
+  {
+    "term": "Roque",
+    "def": "Lance especial de rei e torre que coloca o rei em segurança e ativa a torre. Pequeno (O-O) ou grande (O-O-O)."
+  },
+  {
+    "term": "Sacrifício",
+    "def": "Entregar material de propósito para obter algo maior: mate, ataque, posição ou mais material depois."
+  },
+  {
+    "term": "Tempo",
+    "def": "Um lance. Ganhar tempo é fazer um lance útil que também obriga o adversário a gastar um lance (por exemplo, atacando a dama)."
+  },
+  {
+    "term": "Troca",
+    "def": "Capturar e ser capturado em seguida. 'Ganhar a qualidade' é trocar um bispo ou cavalo por uma torre."
+  },
+  {
+    "term": "Xeque descoberto",
+    "def": "Ataque descoberto em que a peça revelada dá xeque. A peça que se moveu fica livre para atacar outra coisa."
+  },
+  {
+    "term": "Xeque duplo",
+    "def": "Duas peças dão xeque ao mesmo tempo. A única defesa é mover o rei."
+  },
+  {
+    "term": "Zugzwang",
+    "def": "Situação em que qualquer lance piora a própria posição, mas é obrigatório jogar."
+  },
+  {
+    "term": "Afogamento (rei afogado)",
+    "def": "O jogador da vez não está em xeque e não tem nenhum lance legal. A partida termina empatada."
+  },
+  {
+    "term": "Ala de peões",
+    "def": "Grupo de peões vizinhos num dos lados do tabuleiro. Ter mais peões numa ala (maioria) ajuda a criar um peão passado."
+  },
+  {
+    "term": "Análise",
+    "def": "Estudo de uma posição ou partida para achar os melhores lances e entender os erros. Pode ser feita sozinho ou com um motor."
+  },
+  {
+    "term": "Armadilha",
+    "def": "Sequência que parece natural para o adversário, mas que o leva a perder material ou a levar mate."
+  },
+  {
+    "term": "Ataque duplo",
+    "def": "Um lance que cria duas ameaças ao mesmo tempo. O garfo é o exemplo mais comum."
+  },
+  {
+    "term": "Ataque minoritário",
+    "def": "Avanço de poucos peões contra uma maioria adversária para criar fraquezas nela, como no Gambito da Dama."
+  },
+  {
+    "term": "Avaliação",
+    "def": "Julgamento de quem está melhor numa posição. Os motores dão a avaliação em peões: +1,0 é como ter um peão a mais."
+  },
+  {
+    "term": "Bateria",
+    "def": "Duas peças de longo alcance na mesma linha, como dama e bispo na diagonal ou duas torres na coluna, somando forças."
+  },
+  {
+    "term": "Bloqueio",
+    "def": "Colocar uma peça na frente de um peão adversário, geralmente passado, para impedir o avanço dele."
+  },
+  {
+    "term": "Blitz",
+    "def": "Partida rápida, normalmente com 3 a 5 minutos para cada jogador."
+  },
+  {
+    "term": "Cadeia de peões",
+    "def": "Peões ligados em diagonal, cada um protegendo o da frente. A base da cadeia é o ponto mais fraco."
+  },
+  {
+    "term": "Casa de fuga (luft)",
+    "def": "Casa aberta perto do rei, geralmente avançando um peão do roque, para evitar o mate do corredor."
+  },
+  {
+    "term": "Casa forte",
+    "def": "Casa que o adversário não pode mais atacar com peões. É um ótimo lugar para uma peça, principalmente um cavalo."
+  },
+  {
+    "term": "Captura en passant",
+    "def": "Captura especial: quando um peão avança duas casas e para ao lado de um peão adversário, este pode capturá-lo como se tivesse avançado só uma, no lance seguinte."
+  },
+  {
+    "term": "Cálculo",
+    "def": "Prever mentalmente uma sequência de lances e as respostas do adversário antes de jogar."
+  },
+  {
+    "term": "Candidatos (lances)",
+    "def": "Os poucos lances que merecem ser calculados numa posição: xeques, capturas, ameaças e lances de plano."
+  },
+  {
+    "term": "Cavalo no aro",
+    "def": "Cavalo na borda do tabuleiro. Controla menos casas, por isso o ditado \"cavalo no aro, desastre claro\"."
+  },
+  {
+    "term": "Centro fechado",
+    "def": "Centro bloqueado por peões que não podem avançar. O jogo vai para as alas e é mais lento."
+  },
+  {
+    "term": "Centro aberto",
+    "def": "Centro sem peões ou com poucos peões. Favorece as peças ativas, principalmente os bispos, e o rei precisa estar seguro."
+  },
+  {
+    "term": "Roques opostos",
+    "def": "Quando um lado roca pequeno e o outro grande. Os dois costumam atacar o rei adversário com os peões."
+  },
+  {
+    "term": "Compensação",
+    "def": "Vantagens (desenvolvimento, iniciativa, ataque) que equilibram o material entregue num gambito ou sacrifício."
+  },
+  {
+    "term": "Contra-ataque",
+    "def": "Responder a um ataque criando ameaças em outro lugar, em vez de só defender."
+  },
+  {
+    "term": "Contrajogo",
+    "def": "Possibilidades ativas para o lado que está pior. Sem contrajogo, a defesa costuma ser difícil."
+  },
+  {
+    "term": "Coordenação",
+    "def": "Peças que trabalham juntas, protegendo-se e atacando os mesmos alvos."
+  },
+  {
+    "term": "Cravada absoluta",
+    "def": "Cravada contra o rei: a peça cravada não pode se mover, porque deixaria o rei em xeque."
+  },
+  {
+    "term": "Cravada relativa",
+    "def": "Cravada contra uma peça valiosa, como a dama. Mover a peça cravada é permitido, mas perde material."
+  },
+  {
+    "term": "Defesa",
+    "def": "Abertura escolhida pelas pretas, como a Defesa Siciliana ou a Defesa Francesa."
+  },
+  {
+    "term": "Desobstrução",
+    "def": "Tirar uma peça do caminho, muitas vezes com ganho de tempo, para abrir uma linha ou casa para outra peça."
+  },
+  {
+    "term": "Diagonal longa",
+    "def": "A diagonal a1–h8 ou h1–a8. Um bispo em fianqueto controla uma delas."
+  },
+  {
+    "term": "Dominação",
+    "def": "Quando uma peça adversária não tem casas seguras e pode ser capturada ou fica inútil."
+  },
+  {
+    "term": "Elo (rating)",
+    "def": "Número que mede a força de um jogador, calculado pelos resultados contra outros jogadores."
+  },
+  {
+    "term": "Empate por acordo",
+    "def": "Os dois jogadores combinam o empate antes do fim da partida."
+  },
+  {
+    "term": "Escala de valores",
+    "def": "Valor aproximado das peças: peão 1, cavalo 3, bispo 3, torre 5 e dama 9. O rei não tem preço."
+  },
+  {
+    "term": "Espaço",
+    "def": "Quantidade de casas controladas, principalmente no campo do adversário. Mais espaço dá mais liberdade às peças."
+  },
+  {
+    "term": "Estudo (de final)",
+    "def": "Posição composta, com solução única e surpreendente, criada para mostrar uma ideia."
+  },
+  {
+    "term": "Expansão",
+    "def": "Avanço de peões para ganhar espaço numa ala ou no centro."
+  },
+  {
+    "term": "Final de torres",
+    "def": "Final com torres e peões. É o tipo de final mais comum, e a torre ativa vale muito."
+  },
+  {
+    "term": "Final teórico",
+    "def": "Posição de final com resultado conhecido, como as posições de Lucena e de Philidor."
+  },
+  {
+    "term": "Fortaleza",
+    "def": "Posição defensiva que o lado com vantagem material não consegue romper. Leva ao empate."
+  },
+  {
+    "term": "Ganho de tempo",
+    "def": "Lance que desenvolve ou melhora uma peça e, ao mesmo tempo, obriga o adversário a responder, como atacar uma peça."
+  },
+  {
+    "term": "Grande mestre (GM)",
+    "def": "O maior título vitalício da FIDE, conquistado com resultados em torneios fortes e rating mínimo."
+  },
+  {
+    "term": "Hipermoderno",
+    "def": "Escola dos anos 1920 que controla o centro de longe, com peças e fianquetos, em vez de ocupá-lo com peões."
+  },
+  {
+    "term": "Iniciativa (perder a)",
+    "def": "Quando você para de criar ameaças e o adversário passa a ditar o jogo."
+  },
+  {
+    "term": "Jogo posicional",
+    "def": "Estilo baseado em planos, estrutura e pequenas vantagens, mais do que em combinações."
+  },
+  {
+    "term": "Jogo tático",
+    "def": "Estilo baseado em cálculo, ameaças concretas e combinações."
+  },
+  {
+    "term": "Lance forçado",
+    "def": "Lance que é a única forma de evitar perda imediata, como sair de um xeque."
+  },
+  {
+    "term": "Lance silencioso",
+    "def": "Lance sem xeque nem captura que, mesmo assim, cria uma ameaça decisiva."
+  },
+  {
+    "term": "Lance único",
+    "def": "O único lance que mantém o resultado. Qualquer outro piora a posição."
+  },
+  {
+    "term": "Linha",
+    "def": "Sequência de lances. Na abertura, também chamada de variante."
+  },
+  {
+    "term": "Linha principal",
+    "def": "A continuação mais jogada ou considerada melhor numa abertura."
+  },
+  {
+    "term": "Maioria de peões",
+    "def": "Ter mais peões que o adversário numa ala. Bem usada, cria um peão passado."
+  },
+  {
+    "term": "Mate",
+    "def": "Xeque do qual não há como escapar. Termina a partida."
+  },
+  {
+    "term": "Mate de Anastasia",
+    "def": "Mate com cavalo e torre (ou dama) contra o rei preso na borda pelo próprio peão."
+  },
+  {
+    "term": "Mate árabe",
+    "def": "Mate com torre e cavalo: a torre dá o xeque ao lado do rei no canto, protegida pelo cavalo."
+  },
+  {
+    "term": "Mate de Boden",
+    "def": "Mate com dois bispos em diagonais cruzadas contra o rei rocado grande."
+  },
+  {
+    "term": "Mate sufocado",
+    "def": "Mate de cavalo contra o rei cercado pelas próprias peças, que não tem para onde ir."
+  },
+  {
+    "term": "Mate pastor",
+    "def": "Mate rápido em f7 (ou f2) com dama e bispo, comum entre iniciantes."
+  },
+  {
+    "term": "Material",
+    "def": "O conjunto de peças de cada lado. Ganhar material é ficar com mais pontos que o adversário."
+  },
+  {
+    "term": "Meio-jogo",
+    "def": "A fase entre a abertura e o final, com a maior parte das peças ainda no tabuleiro."
+  },
+  {
+    "term": "Mestre FIDE (FM) e Mestre Internacional (MI)",
+    "def": "Títulos da FIDE abaixo de grande mestre. O de mestre internacional é o segundo mais alto."
+  },
+  {
+    "term": "Mobilidade",
+    "def": "Número de lances disponíveis para as peças. Peças com mais mobilidade são mais fortes."
+  },
+  {
+    "term": "Motor (engine)",
+    "def": "Programa que calcula e avalia posições, como o Stockfish."
+  },
+  {
+    "term": "Notação algébrica",
+    "def": "Forma de anotar os lances com a letra da peça e a casa de destino, como Cf3 ou e4."
+  },
+  {
+    "term": "Oposição",
+    "def": "Posição dos reis frente a frente, com uma casa entre eles. Quem não tem a vez \"tem a oposição\" e costuma decidir finais de peões."
+  },
+  {
+    "term": "Peão atrasado",
+    "def": "Peão que ficou para trás dos vizinhos e não pode ser protegido por outro peão."
+  },
+  {
+    "term": "Peões dobrados",
+    "def": "Dois peões da mesma cor na mesma coluna. Costumam ser fracos, porque não se protegem."
+  },
+  {
+    "term": "Peões pendentes",
+    "def": "Dois peões vizinhos no centro (como c4 e d4) sem peões nas colunas ao lado. Dão espaço, mas viram alvos."
+  },
+  {
+    "term": "Peões ligados",
+    "def": "Peões em colunas vizinhas, que podem proteger um ao outro."
+  },
+  {
+    "term": "Peão passado protegido",
+    "def": "Peão passado defendido por outro peão. É muito forte no final."
+  },
+  {
+    "term": "Peças maiores",
+    "def": "Torres e dama."
+  },
+  {
+    "term": "Peças menores",
+    "def": "Bispos e cavalos."
+  },
+  {
+    "term": "Plano",
+    "def": "Objetivo de médio prazo, como atacar o rei, trocar uma peça ruim ou ocupar uma coluna."
+  },
+  {
+    "term": "Posição de Lucena",
+    "def": "Final de torre e peão contra torre em que o lado com o peão vence construindo uma \"ponte\" com a torre."
+  },
+  {
+    "term": "Posição de Philidor",
+    "def": "Final de torre e peão contra torre em que o defensor empata com a torre na terceira fileira."
+  },
+  {
+    "term": "Posto avançado",
+    "def": "Casa forte no campo adversário, protegida por um peão, onde uma peça fica difícil de expulsar."
+  },
+  {
+    "term": "Promoção",
+    "def": "Quando um peão chega à última fileira e vira outra peça, quase sempre uma dama."
+  },
+  {
+    "term": "Qualidade",
+    "def": "Diferença entre uma torre e uma peça menor. Ganhar a qualidade é trocar uma peça menor por uma torre."
+  },
+  {
+    "term": "Raio X",
+    "def": "Ataque ou defesa através de uma peça: a peça de longo alcance age \"atrás\" de outra na mesma linha."
+  },
+  {
+    "term": "Rápidas",
+    "def": "Partidas com 10 a 60 minutos para cada jogador."
+  },
+  {
+    "term": "Regra do quadrado",
+    "def": "Forma de saber se o rei alcança um peão passado: se o rei entra no quadrado do peão, ele o alcança."
+  },
+  {
+    "term": "Regra dos 50 lances",
+    "def": "Se 50 lances seguidos de cada lado forem jogados sem captura e sem mover peão, a partida pode ser declarada empatada."
+  },
+  {
+    "term": "Repertório",
+    "def": "Conjunto de aberturas que um jogador usa de brancas e de pretas."
+  },
+  {
+    "term": "Repetição de posições",
+    "def": "Se a mesma posição aparecer três vezes, com o mesmo jogador da vez, a partida pode ser declarada empatada."
+  },
+  {
+    "term": "Rei ativo",
+    "def": "No final, o rei vira uma peça de ataque e deve ir para o centro ou para perto dos peões."
+  },
+  {
+    "term": "Roque grande / roque pequeno",
+    "def": "Roque para o lado da dama (O-O-O) ou para o lado do rei (O-O)."
+  },
+  {
+    "term": "Ruptura de peões",
+    "def": "Avanço de peão que ataca a cadeia adversária para abrir linhas."
+  },
+  {
+    "term": "Sacrifício de qualidade",
+    "def": "Entregar uma torre por uma peça menor para ganhar atividade, estrutura ou ataque."
+  },
+  {
+    "term": "Sacrifício posicional",
+    "def": "Sacrifício sem ganho imediato, feito por vantagens duradouras como casas fortes ou iniciativa."
+  },
+  {
+    "term": "Simplificação",
+    "def": "Trocar peças para reduzir o risco, normalmente quando se tem vantagem material."
+  },
+  {
+    "term": "Sistema",
+    "def": "Abertura em que se joga a mesma formação contra quase tudo, como o Sistema Londres."
+  },
+  {
+    "term": "Sobrecarga",
+    "def": "Quando uma peça tem defesas demais para fazer ao mesmo tempo e não consegue cumprir todas."
+  },
+  {
+    "term": "Teoria",
+    "def": "Conhecimento acumulado sobre aberturas e finais: as linhas e posições já estudadas."
+  },
+  {
+    "term": "Transposição",
+    "def": "Chegar à mesma posição por outra ordem de lances, às vezes passando de uma abertura para outra."
+  },
+  {
+    "term": "Troca de damas",
+    "def": "Trocar as damas dos dois lados. Costuma reduzir o risco de ataque ao rei."
+  },
+  {
+    "term": "Variante",
+    "def": "Uma linha específica dentro de uma abertura, como a Variante do Dragão da Siciliana."
+  },
+  {
+    "term": "Xeque",
+    "def": "Ataque ao rei. O jogador precisa sair do xeque no lance seguinte."
+  },
+  {
+    "term": "Xeque perpétuo",
+    "def": "Sequência de xeques que não tem fim. A partida termina empatada."
+  },
+  {
+    "term": "Zona do rei",
+    "def": "As casas ao redor do rei. Controlar essa zona é o primeiro passo de um ataque."
+  },
+  {
+    "term": "Zwischenzug",
+    "def": "Palavra alemã para lance intermediário: um lance inesperado no meio de uma sequência, muitas vezes um xeque ou ameaça."
+  },
+  {
+    "term": "Interferência",
+    "def": "Colocar uma peça entre uma peça adversária e a casa ou peça que ela defende, cortando a defesa."
+  },
+  {
+    "term": "Peça presa",
+    "def": "Peça que não tem casas seguras para fugir e pode ser capturada."
+  },
+  {
+    "term": "Equilíbrio",
+    "def": "Posição em que nenhum lado tem vantagem clara."
+  },
+  {
+    "term": "Vantagem decisiva",
+    "def": "Vantagem grande o bastante para vencer com jogo correto, como uma peça a mais."
+  }
 ]

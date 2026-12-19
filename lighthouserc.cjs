@@ -3,7 +3,7 @@
  * Acessibilidade precisa ser 100. Desempenho: falha abaixo de 90 e avisa abaixo de 95
  * (as máquinas do CI variam bastante; a meta do projeto é 95 ou mais, medida em docs/desempenho.md).
  */
-const screens = ['', 'aberturas', 'aberturas/italiana/aprender', 'taticas', 'taticas/fork/iniciante', 'taticas/diaria', 'mestres', 'mestres/tal', 'progresso', 'ajustes'];
+const screens = ['', 'aberturas', 'aberturas/italiana/aprender', 'taticas', 'taticas/fork/iniciante', 'taticas/diaria', 'mestres', 'mestres/tal', 'mestres/anderssen', 'partidas', 'trilhas', 'progresso', 'ajustes'];
 
 module.exports = {
   ci: {

@@ -4,6 +4,21 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### Conteúdo: integração (fase 5)
+- **Busca global** (tecla `/` ou a lupa no topo): aberturas, 455 variantes, 62 mestres, 223 partidas, 44 temas,
+  finais, trilhas e glossário. Os dados da busca são carregados só quando ela é aberta.
+- **Ligações cruzadas**: a página da abertura mostra "Quem joga esta abertura" (mestres e partidas, com link para a
+  lista filtrada `#/partidas?abertura=…`); depois de cada puzzle, um botão leva à mini-aula do tema.
+- **4 trilhas novas**: *Intermediário 60 dias*, *Repertório de 1.d4*, *Repertório contra 1.e4 com as pretas* e
+  *Táticas por tema* (40 temas, um por dia). O treino aceita a cor pelo link (`?lado=brancas`), e as tarefas de
+  trilha podem indicar a cor (`side`).
+- O quiz "Descubra seu estilo" agora sugere as trilhas novas.
+- **Glossário com 135 termos** (antes 32).
+- **Testes de consistência** (`tests/links.test.ts`): ids únicos e ligações entre aberturas, mestres, partidas,
+  temas, mini-aulas, finais e trilhas. Qualquer link quebrado derruba o CI.
+- Lighthouse CI mede também mestres de outra época, partidas e trilhas. No tablet, o botão de atalhos sai do topo
+  para caber a busca (o atalho `?` continua).
+
 ### Conteúdo: mestres (fase 4)
 - **62 mestres** (antes 30): precursores (Philidor, La Bourdonnais, Staunton, Anderssen), Zukertort, Chigorin,
   Tarrasch, Pillsbury, Rubinstein, Marshall, os hipermodernos Réti e Nimzowitsch, Euwe, Keres, Bronstein,

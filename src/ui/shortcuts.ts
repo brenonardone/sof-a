@@ -10,6 +10,7 @@ export const SHORTCUTS: [string[], string][] = [
   [['F'], 'Virar o tabuleiro'],
   [['A'], 'Analisar a posição com o motor'],
   [['N'], 'Próximo puzzle / próxima linha'],
+  [['/'], 'Buscar no app (aberturas, mestres, partidas, temas, glossário)'],
   [['G'], 'Abrir o glossário'],
   [['?'], 'Mostrar estes atalhos'],
   [['Setas', 'Enter'], 'No tabuleiro: mover o cursor e selecionar a casa'],

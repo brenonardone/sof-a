@@ -441,6 +441,8 @@ export const learnView: View = (root, [id]) => {
   });
 
   const initial = queryParam('linha');
+  const related = h('div', { class: 'panel-card related', hidden: true });
+  if (!op.custom) void fillRelated(related, op.id);
   root.append(
     h('p', { class: 'crumbs' }, h('a', { href: '#/aberturas' }, icon('arrowLeft', 16), t('openings.back'))),
     title,
@@ -465,6 +467,7 @@ export const learnView: View = (root, [id]) => {
         ),
         infoBlocks(op),
         trapBox,
+        related,
         h(
           'div',
           { class: 'btn-row' },
@@ -485,6 +488,33 @@ export const learnView: View = (root, [id]) => {
   };
 };
 
+/** Partidas e mestres ligados à abertura (carregados à parte, para não pesar a tela). */
+async function fillRelated(box: HTMLElement, id: string): Promise<void> {
+  try {
+    const [{ gamesOfOpening }, { mastersOfOpening }] = await Promise.all([import('../core/games'), import('../core/masters')]);
+    const games = gamesOfOpening(id);
+    const masters = mastersOfOpening(id);
+    if (!games.length && !masters.length) return;
+    append(box, [
+      h('h2', { class: 'h3' }, 'Quem joga esta abertura'),
+      masters.length
+        ? h('p', {}, h('span', { class: 'muted small' }, 'Mestres: '), ...masters.flatMap((m, k) => [k ? ', ' : '', h('a', { href: `#/mestres/${m.slug}` }, m.name)]))
+        : null,
+      games.length
+        ? h(
+            'ul',
+            { class: 'plain related-games' },
+            ...games.map((g) => h('li', {}, h('a', { href: `#/partidas/${g.id}` }, `${g.white} x ${g.black}`), h('span', { class: 'muted small' }, ` · ${g.year}`))),
+          )
+        : null,
+      games.length ? h('a', { class: 'btn btn-ghost btn-sm', href: `#/partidas?abertura=${id}` }, icon('games', 16), 'Ver partidas desta abertura') : null,
+    ]);
+    box.hidden = false;
+  } catch {
+    // Sem a lista de partidas (ex.: offline antes do primeiro acesso), a tela segue sem este bloco.
+  }
+}
+
 // ——— Treinar ———
 
 const MODE_LABEL: Record<TrainMode, string> = { all: 'Todas as linhas', line: 'Uma linha', errors: 'Relâmpago (só erros)' };
@@ -494,7 +524,8 @@ export const trainView: View = (root, [id]) => {
   const op = findOpening(id, custom());
   if (!op) return notFound(root);
   const timers: number[] = [];
-  let user: Color = op.side;
+  const lado = queryParam('lado');
+  let user: Color = lado === 'brancas' ? 'white' : lado === 'pretas' ? 'black' : op.side;
   let mode: TrainMode = 'all';
   let lineName: string | undefined = queryParam('linha');
   if (lineName && op.lines.some((l) => l.name === lineName)) mode = 'line';
