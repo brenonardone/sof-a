@@ -27,7 +27,7 @@
   "dependencies": {
     "chess.js": "^1.4.0",
     "chessground": "^9.2.1",
-    "lucide": "^1.93.0"
+    "lucide": "^1.94.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
