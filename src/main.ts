@@ -38,7 +38,7 @@ function shell(): void {
       h(
         'div',
         { class: 'inner' },
-        h('a', { class: 'brand', href: '#/' }, h('span', { class: 'brand-mark', 'aria-hidden': 'true' }, '♞'), t('app.name')),
+        h('a', { class: 'brand', href: '#/' }, brandMark(), t('app.name')),
         h(
           'nav',
           { class: 'top-nav', 'aria-label': t('nav.label') },
@@ -154,3 +154,12 @@ installGlobalKeys({ '?': openShortcuts, g: () => void glossary(), '/': () => voi
 startRouter();
 if (import.meta.env.PROD) setupPwa();
 export { go };
+
+/** Marca do Sofía: trecho 3×3 de tabuleiro com a casa central em dourado ("controle o centro"). */
+function brandMark(): HTMLElement {
+  const el = h('span', { class: 'brand-mark', 'aria-hidden': 'true' });
+  const sq = (x: number, y: number, fill: string) => `<rect x="${x}" y="${y}" width="6" height="6" fill="${fill}"/>`;
+  const cells = [0, 1, 2].flatMap((r) => [0, 1, 2].map((c) => sq(5 + c * 6, 5 + r * 6, r === 1 && c === 1 ? '#c9a24b' : (r + c) % 2 ? '#ede6d3' : '#7c8f5a')));
+  el.innerHTML = `<svg viewBox="0 0 28 28" width="28" height="28"><rect width="28" height="28" rx="6" fill="#46542c"/>${cells.join('')}</svg>`;
+  return el;
+}
