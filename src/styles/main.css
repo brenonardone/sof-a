@@ -146,12 +146,11 @@ main:focus-visible {
 .brand-mark {
   width: 28px;
   height: 28px;
-  border-radius: var(--radius-xs);
-  background: var(--accent);
-  color: var(--on-accent);
-  display: grid;
-  place-items: center;
-  font-size: 16px;
+  display: block;
+  flex: none;
+}
+.brand-mark svg {
+  display: block;
 }
 .top-nav {
   flex: 1;
@@ -706,13 +705,46 @@ input[aria-invalid='true'] {
   transition: width var(--dur) var(--ease);
 }
 .move-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--s-1) var(--s-2);
+  /* Notação de livro: número · brancas · pretas */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1px var(--s-2);
   padding: 0;
   margin: var(--s-2) 0;
   list-style: none;
   font-variant-numeric: tabular-nums;
+  font-size: var(--fs-sm);
+}
+.move-list .ply-w {
+  grid-column: 1;
+}
+.move-list .ply-b {
+  grid-column: 2;
+}
+.move-list li > a,
+.move-list li > .mv {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-2);
+  min-height: 32px;
+  align-items: center;
+  padding: 0 var(--s-2);
+  border-radius: var(--radius-xs);
+  color: var(--text);
+  text-decoration: none;
+  transition: background var(--dur-fast) var(--ease);
+}
+.move-list .mv-n {
+  min-width: 2ch;
+  color: var(--muted);
+  font-size: var(--fs-xs);
+}
+.move-list .ply-b > a,
+.move-list .ply-b > .mv {
+  padding-left: var(--s-2);
+}
+.move-list li > a:hover {
+  background: var(--hover);
 }
 .move-list-scroll {
   position: relative;
@@ -721,21 +753,13 @@ input[aria-invalid='true'] {
   overscroll-behavior: contain;
   align-content: flex-start;
 }
-.move-list a,
-.move-list span {
-  display: inline-block;
-  padding: 2px 6px;
-  border-radius: var(--radius-xs);
-  color: var(--text);
-  text-decoration: none;
-}
-.move-list a:hover {
-  background: var(--surface-2);
-}
 .move-list li[aria-current='step'] > * {
   background: var(--accent-soft);
   color: var(--accent-ink);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
+}
+.move-list li[aria-current='step'] .mv-n {
+  color: var(--accent-ink);
 }
 .comment {
   border-left: 3px solid var(--accent);
@@ -1571,8 +1595,17 @@ fieldset.field legend {
 .profile-bars .meter {
   margin: 0;
 }
-.move-list li.has-comment > a {
-  font-weight: 600;
+.move-list li.has-comment > a .mv-san {
+  font-weight: var(--fw-semibold);
+}
+/* Lance comentado: marca discreta, como o sinal de nota nos livros. */
+.move-list li.has-comment > a::after {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--gold);
+  margin-left: auto;
 }
 .choices > * {
   justify-content: flex-start;
@@ -2089,4 +2122,79 @@ fieldset.field legend {
 .person-card {
   content-visibility: auto;
   contain-intrinsic-size: auto 280px;
+}
+
+/* ---------- Voz editorial: serifa nos títulos e nos textos que ensinam ---------- */
+h1,
+.comment,
+.golden p,
+.golden-card h2,
+.golden-card > p,
+.lesson-lead {
+  font-family: var(--font-display);
+}
+h1 {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.comment,
+.golden p,
+.golden-card > p {
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+/* Comentário do lance: a jogada em sans (dado), a explicação em serifa (texto). */
+.comment strong {
+  font-family: var(--font);
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+  margin-right: var(--s-1);
+}
+.golden {
+  border-radius: var(--radius-sm);
+}
+/* Tabuleiro alinhado ao título no desktop (o painel fica à direita). */
+@media (min-width: 900px) {
+  .trainer .board-col {
+    justify-items: start;
+  }
+  .trainer .board {
+    margin: 0;
+  }
+}
+.golden .eyebrow,
+.golden-card .eyebrow {
+  font-family: var(--font);
+}
+/* Aberturas de um mestre: linhas com o lado à direita, como um índice. */
+.op-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.op-rows li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  min-height: var(--tap);
+  border-top: var(--border-w) solid var(--border);
+}
+.op-rows li:first-child {
+  border-top: 0;
+}
+.op-rows a {
+  text-decoration: none;
+  font-weight: var(--fw-medium);
+}
+.op-rows a:hover {
+  text-decoration: underline;
+}
+/* Respiro entre o cartão de contexto e o tabuleiro. */
+.card + .trainer,
+.tags + .trainer {
+  margin-top: var(--s-4);
+}
+.op-rows .muted {
+  white-space: nowrap;
 }

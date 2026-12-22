@@ -236,9 +236,9 @@ export const masterView: View = (root, [slug]) => {
         h('h2', { id: 'ops-h' }, m.openingsNote === 'favoritas' ? 'Aberturas favoritas' : 'Aberturas para treinar neste estilo'),
         h(
           'ul',
-          { class: 'plain' },
+          { class: 'op-rows' },
           ...m.openings.map((o) =>
-            h('li', {}, h('a', { href: `#/aberturas/${o.id}/aprender`, class: 'op-link' }, icon('openings', 18), names.get(o.id) ?? o.id), ' ', h('span', { class: 'tag' }, o.side === 'white' ? 'brancas' : 'pretas')),
+            h('li', {}, h('a', { href: `#/aberturas/${o.id}/aprender` }, names.get(o.id) ?? o.id), h('span', { class: 'muted small' }, o.side === 'white' ? 'Brancas' : 'Pretas')),
           ),
         ),
       ),
@@ -422,7 +422,7 @@ export const styleQuizView: View = (root) => {
           'section',
           { class: 'card' },
           h('h2', {}, 'Aberturas recomendadas'),
-          h('ul', { class: 'plain' }, ...ops.map((o) => h('li', {}, h('a', { href: `#/aberturas/${o.id}/aprender`, class: 'op-link' }, icon('openings', 18), names.get(o.id) ?? o.id), ' ', h('span', { class: 'tag' }, o.side === 'white' ? 'brancas' : 'pretas')))),
+          h('ul', { class: 'op-rows' }, ...ops.map((o) => h('li', {}, h('a', { href: `#/aberturas/${o.id}/aprender` }, names.get(o.id) ?? o.id), h('span', { class: 'muted small' }, o.side === 'white' ? 'Brancas' : 'Pretas')))),
         ),
         h(
           'section',
