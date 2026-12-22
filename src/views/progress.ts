@@ -44,11 +44,11 @@ export const progressView: View = (root) => {
       h('h1', {}, t('progress.title')),
       h(
         'dl',
-        { class: 'stats' },
-        h('div', { class: 'stat' }, h('dt', {}, t('home.streak')), h('dd', {}, streakText(streak(st.activity, today)))),
-        h('div', { class: 'stat' }, h('dt', {}, t('home.accuracy')), h('dd', {}, `${acc ?? 0}%`, h('span', { class: 'note' }, accuracyNote(acc)))),
-        h('div', { class: 'stat' }, h('dt', {}, 'Rating tático'), h('dd', {}, String(st.rating.value), h('span', { class: 'note' }, st.rating.games ? `${st.rating.games} puzzles avaliados` : 'Começa em 1200'))),
-        h('div', { class: 'stat' }, h('dt', {}, 'Esta semana'), h('dd', {}, `${minutesWeek} min`, h('span', { class: 'note' }, `${Object.keys(st.puzzles).length} puzzles · ${learned} posições`))),
+        { class: 'metrics' },
+        h('div', { class: 'metric' }, h('dt', {}, t('home.streak')), h('dd', {}, streakText(streak(st.activity, today)))),
+        h('div', { class: 'metric' }, h('dt', {}, t('home.accuracy')), h('dd', {}, `${acc ?? 0}%`, h('span', { class: 'note' }, accuracyNote(acc)))),
+        h('div', { class: 'metric' }, h('dt', {}, 'Rating tático'), h('dd', {}, String(st.rating.value), h('span', { class: 'note' }, st.rating.games ? `${st.rating.games} puzzles avaliados` : 'Começa em 1200'))),
+        h('div', { class: 'metric' }, h('dt', {}, 'Esta semana'), h('dd', {}, `${minutesWeek} min`, h('span', { class: 'note' }, `${Object.keys(st.puzzles).length} puzzles · ${learned} posições`))),
       ),
       !hasData
         ? h(
@@ -68,7 +68,7 @@ export const progressView: View = (root) => {
         ? h(
             'section',
             { class: 'card', 'aria-labelledby': 'weak-h' },
-            h('h2', { id: 'weak-h' }, icon('target', 20), 'Pontos fracos'),
+            h('h2', { id: 'weak-h' }, 'Pontos fracos'),
             h('p', { class: 'muted small' }, 'Onde você mais erra. Um pouco de treino aqui rende muito.'),
             h(
               'ul',
@@ -149,7 +149,7 @@ export const progressView: View = (root) => {
         h(
           'div',
           { class: 'btn-row' },
-          h('button', { type: 'button', class: 'btn', onclick: exportFile }, icon('download', 18), t('progress.export')),
+          h('button', { type: 'button', class: 'btn btn-ghost', onclick: exportFile }, icon('download', 18), t('progress.export')),
           h('label', { class: 'btn btn-ghost', for: 'import-file' }, icon('upload', 18), t('progress.import')),
           h('input', { id: 'import-file', type: 'file', accept: 'application/json,.json', class: 'sr-only', onchange: (e: Event) => importFile(e, status) }),
           h(

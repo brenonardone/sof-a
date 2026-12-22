@@ -253,6 +253,7 @@ const ptBR = {
   'onboarding.skip': 'Pular',
   'onboarding.start': 'Começar a estudar',
   'onboarding.saved': 'Preferências salvas.',
+  'home.today': 'Hoje',
   'home.more': 'Outras formas de treinar',
   'home.firstPuzzle': 'Resolva seu primeiro puzzle',
   'settings.board': 'Tabuleiro',

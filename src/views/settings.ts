@@ -249,8 +249,8 @@ export const settingsView: View = (root) => {
     h('div', { class: 'search settings-search', role: 'search' }, h('label', { for: 'settings-search', class: 'sr-only' }, t('settings.search')), icon('search', 18), search),
     h(
       'nav',
-      { class: 'chips settings-toc', 'aria-label': t('settings.sections') },
-      ...sections.map((sec) => h('a', { class: 'tag', href: `#sec-${sec.dataset.section}`, onclick: (e: Event) => (e.preventDefault(), sec.scrollIntoView({ block: 'start' }), sec.querySelector<HTMLElement>('input, a, button')?.focus()) }, sec.querySelector('h2')?.textContent ?? '')),
+      { class: 'settings-toc', 'aria-label': t('settings.sections') },
+      ...sections.map((sec) => h('a', { href: `#sec-${sec.dataset.section}`, onclick: (e: Event) => (e.preventDefault(), sec.scrollIntoView({ block: 'start' }), sec.querySelector<HTMLElement>('input, a, button')?.focus()) }, sec.querySelector('h2')?.textContent ?? '')),
     ),
     h('form', { class: 'settings-form', onsubmit: (e: Event) => e.preventDefault() }, ...sections),
     empty,

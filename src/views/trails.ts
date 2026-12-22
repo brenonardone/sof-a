@@ -51,7 +51,7 @@ function goalBox(): HTMLElement {
     const pct = Math.min(100, Math.round((minutes / goal) * 100));
     box.replaceChildren();
     append(box, [
-      h('div', { class: 'progress-line' }, h('h2', { id: 'goal-h', class: 'h3', style: 'margin:0' }, icon('clock', 18), 'Meta de hoje'), h('span', {}, `${Math.min(minutes, goal)} de ${goal} min`)),
+      h('div', { class: 'progress-line' }, h('h2', { id: 'goal-h', class: 'h3', style: 'margin:0' }, 'Meta de hoje'), h('span', {}, `${Math.min(minutes, goal)} de ${goal} min`)),
       h('div', { class: 'meter', role: 'progressbar', 'aria-labelledby': 'goal-h', 'aria-valuemin': 0, 'aria-valuemax': goal, 'aria-valuenow': Math.min(minutes, goal) }, h('span', { style: `width:${pct}%` })),
       h(
         'fieldset',

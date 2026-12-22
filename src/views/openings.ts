@@ -158,8 +158,8 @@ export const openingsListView: View = (root) => {
       h(
         'div',
         { class: 'actions btn-row', role: 'group', 'aria-labelledby': hid },
-        h('a', { class: 'btn btn-ghost', href: `#/aberturas/${op.id}/aprender`, 'aria-label': `${t('openings.learn')}: ${op.name}` }, icon('glossary', 18), t('openings.learn')),
-        h('a', { class: 'btn', href: `#/aberturas/${op.id}/treinar`, 'aria-label': `${t('openings.train')}: ${op.name}` }, icon('target', 18), t('openings.train')),
+        h('a', { class: 'btn btn-ghost btn-sm', href: `#/aberturas/${op.id}/aprender`, 'aria-label': `${t('openings.learn')}: ${op.name}` }, icon('glossary', 18), t('openings.learn')),
+        h('a', { class: 'btn btn-ghost btn-sm', href: `#/aberturas/${op.id}/treinar`, 'aria-label': `${t('openings.train')}: ${op.name}` }, icon('target', 18), t('openings.train')),
       ),
     );
   }
@@ -406,7 +406,7 @@ export const learnView: View = (root, [id]) => {
       ? h(
           'div',
           { class: 'panel-card' },
-          h('h2', { class: 'h3' }, icon('tactics', 18), t('openings.puzzles')),
+          h('h2', { class: 'h3' }, t('openings.puzzles')),
           h('p', { class: 'small' }, t('openings.puzzlesDesc', { n: nPuzzles })),
           h('a', { class: 'btn btn-ghost btn-sm', href: `#/taticas/abertura/${op.id}` }, icon('play', 18), t('openings.puzzlesGo')),
         )
@@ -415,7 +415,7 @@ export const learnView: View = (root, [id]) => {
       ? h(
           'div',
           { class: 'panel-card' },
-          h('h2', { class: 'h3' }, icon('flame', 18), 'Armadilhas famosas'),
+          h('h2', { class: 'h3' }, 'Armadilhas famosas'),
           h(
             'ul',
             { class: 'plain' },

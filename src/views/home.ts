@@ -45,7 +45,7 @@ export const homeView: View = (root) => {
   const nextAch = progress.filter((x) => !done(x)).sort((x, y) => y.p.value / y.p.target - x.p.value / x.p.target)[0];
 
   const stat = (ic: Parameters<typeof icon>[0], label: string, value: string, note?: string) =>
-    h('div', { class: ic === 'flame' ? 'stat stat-streak' : 'stat' }, h('dt', {}, icon(ic, 16), label), h('dd', {}, value, note ? h('span', { class: 'note' }, note) : null));
+    h('div', { class: ic === 'flame' ? 'metric metric-streak' : 'metric' }, h('dt', {}, label), h('dd', {}, h('span', { class: 'num' }, value), note ? h('span', { class: 'note' }, note) : null));
 
   // "Continuar de onde parei" só aparece quando não é já a ação recomendada.
   const cont =
@@ -75,49 +75,52 @@ export const homeView: View = (root) => {
     ),
     h(
       'dl',
-      { class: 'stats' },
+      { class: 'metrics metrics-3' },
       stat('flame', t('home.streak'), streakText(streak(st.activity, today))),
       stat('target', t('home.accuracy'), `${acc ?? 0}%`, accuracyNote(acc)),
       stat('retry', t('home.dueToday'), String(due + errorsDue)),
     ),
     h(
-      'div',
-      { class: 'grid grid-2 goals' },
+      'ul',
+      { class: 'rows today', 'aria-label': t('home.today') },
       h(
-        'section',
-        { class: 'card', 'aria-labelledby': 'goal-h' },
-        h('div', { class: 'progress-line' }, h('h2', { id: 'goal-h', class: 'small' }, t('home.goal')), h('span', {}, t('home.goalText', { done: Math.min(minutes, goal), goal }))),
-        meter('goal-h', minutes, goal),
-        h('p', { class: 'muted small' }, minutes >= goal ? t('home.goalDone') : t('home.goalLeft', { n: goal - minutes })),
+        'li',
+        { class: 'row' },
+        h('div', { class: 'row-main' }, h('h2', { id: 'goal-h', class: 'row-title' }, t('home.goal')), h('p', { class: 'muted small' }, minutes >= goal ? t('home.goalDone') : t('home.goalLeft', { n: goal - minutes }))),
+        h('div', { class: 'row-side' }, h('span', { class: 'num small' }, t('home.goalText', { done: Math.min(minutes, goal), goal })), meter('goal-h', minutes, goal)),
       ),
       h(
-        'section',
-        { class: 'card', 'aria-labelledby': 'week-h' },
-        h('div', { class: 'progress-line' }, h('h2', { id: 'week-h', class: 'small' }, t('home.week')), h('span', {}, t('home.weekText', { done: Math.min(week.days, week.target), goal: week.target }))),
-        meter('week-h', week.days, week.target),
-        h('p', { class: 'muted small' }, week.done ? t('home.weekDone') : t('home.weekLeft', { n: week.target - week.days })),
+        'li',
+        { class: 'row' },
+        h('div', { class: 'row-main' }, h('h2', { id: 'week-h', class: 'row-title' }, t('home.week')), h('p', { class: 'muted small' }, week.done ? t('home.weekDone') : t('home.weekLeft', { n: week.target - week.days }))),
+        h('div', { class: 'row-side' }, h('span', { class: 'num small' }, t('home.weekText', { done: Math.min(week.days, week.target), goal: week.target })), meter('week-h', week.days, week.target)),
       ),
-    ),
-    h(
-      'section',
-      { class: 'card achievements-card', 'aria-labelledby': 'ach-h' },
-      h('div', { class: 'progress-line' }, h('h2', { id: 'ach-h', class: 'small' }, icon('trophy', 16), t('home.achievements')), h('span', {}, t('home.achievementsCount', { n: unlocked.length, total: ACHIEVEMENTS.length }))),
-      nextAch
-        ? h('p', { class: 'small' }, t('home.achievementNext'), ' ', h('strong', {}, nextAch.a.title), ` — ${nextAch.a.description} (${nextAch.p.value}/${nextAch.p.target})`)
-        : h('p', { class: 'small' }, t('home.achievementsAll')),
-      unlocked.length ? h('ul', { class: 'chips', 'aria-label': t('home.achievementsUnlocked') }, ...unlocked.map((a) => h('li', { class: 'tag', title: a.description }, icon('check', 14), a.title))) : null,
+      h(
+        'li',
+        { class: 'row achievements-row' },
+        h(
+          'div',
+          { class: 'row-main' },
+          h('h2', { id: 'ach-h', class: 'row-title' }, t('home.achievements')),
+          nextAch
+            ? h('p', { class: 'muted small' }, t('home.achievementNext'), ' ', h('strong', {}, nextAch.a.title), ` — ${nextAch.a.description} (${nextAch.p.value}/${nextAch.p.target})`)
+            : h('p', { class: 'muted small' }, t('home.achievementsAll')),
+          unlocked.length ? h('ul', { class: 'chips', 'aria-label': t('home.achievementsUnlocked') }, ...unlocked.map((a) => h('li', { class: 'tag tag-gold', title: a.description }, icon('trophy', 14), a.title))) : null,
+        ),
+        h('div', { class: 'row-side' }, h('span', { class: 'num small' }, t('home.achievementsCount', { n: unlocked.length, total: ACHIEVEMENTS.length }))),
+      ),
     ),
     h('h2', { class: 'section-title' }, t('home.more')),
     h(
       'ul',
-      { class: 'grid grid-sm' },
+      { class: 'link-list' },
       ...([
-        ['#/taticas/diaria', 'tactics', t('home.daily'), t('home.dailyDesc')],
-        ['#/aberturas', 'openings', t('nav.openings'), t('openings.intro')],
-        ['#/trilhas', 'trail', t('home.trails'), t('home.trailsDesc')],
-        ['#/estilo', 'sparkles', t('home.style'), t('home.styleDesc')],
-      ] as const).map(([href2, ic, title, desc]) =>
-        h('li', { class: 'card card-link' }, h('span', { class: 'tag tag-accent card-icon' }, icon(ic, 18)), h('h3', {}, h('a', { href: href2 }, title)), h('p', { class: 'muted small' }, desc)),
+        ['#/taticas/diaria', t('home.daily'), t('home.dailyDesc')],
+        ['#/aberturas', t('nav.openings'), t('openings.intro')],
+        ['#/trilhas', t('home.trails'), t('home.trailsDesc')],
+        ['#/estilo', t('home.style'), t('home.styleDesc')],
+      ] as const).map(([href2, title, desc]) =>
+        h('li', {}, h('a', { href: href2 }, h('span', { class: 'link-text' }, h('strong', {}, title), h('span', { class: 'muted small' }, desc)), icon('next', 18))),
       ),
     ),
   ]);

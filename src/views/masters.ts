@@ -75,26 +75,14 @@ export const mastersListView: View = (root) => {
     h('h1', {}, 'Grandes Mestres'),
     h('p', { class: 'lead' }, 'Conheça estilos, aberturas favoritas e partidas famosas. Depois, treine no estilo de quem você admira.'),
     h(
-      'section',
-      { class: 'card hero-card' },
-      h('h2', {}, icon('sparkles', 20), 'Descubra seu estilo'),
-      h('p', {}, saved ? `Seu último resultado: ${saved}. Refaça quando quiser.` : '10 perguntas rápidas para descobrir com qual mestre você mais se parece.'),
-      h('div', { class: 'actions' }, h('a', { class: 'btn', href: '#/estilo' }, icon('play', 18), saved ? 'Refazer o quiz' : 'Fazer o quiz')),
-    ),
-    h(
       'ul',
-      { class: 'grid', role: 'list' },
-      h(
-        'li',
-        { class: 'card card-link' },
-        h('h2', { class: 'h3' }, icon('games', 20), h('a', { href: '#/partidas', class: 'stretched' }, 'Partidas comentadas')),
-        h('p', {}, 'Partidas clássicas com contexto, momentos-chave, quiz e o modo "Adivinhe o lance".'),
-      ),
-      h(
-        'li',
-        { class: 'card card-link' },
-        h('h2', { class: 'h3' }, icon('flag', 20), h('a', { href: '#/finais', class: 'stretched' }, 'Finais essenciais')),
-        h('p', {}, 'Lucena, Philidor, oposição, regra do quadrado e outros finais, jogando contra o motor.'),
+      { class: 'link-list' },
+      ...([
+        ['#/estilo', saved ? 'Refazer o quiz de estilo' : 'Descubra seu estilo', saved ? `Seu último resultado: ${saved}. Refaça quando quiser.` : '15 perguntas rápidas para descobrir com qual mestre você mais se parece.'],
+        ['#/partidas', 'Partidas comentadas', 'Partidas clássicas com contexto, momentos-chave, quiz e o modo "Adivinhe o lance".'],
+        ['#/finais', 'Finais essenciais', 'Lucena, Philidor, oposição, regra do quadrado e outros finais, jogando contra o motor.'],
+      ] as const).map(([href, title, desc]) =>
+        h('li', {}, h('a', { href }, h('span', { class: 'link-text' }, h('strong', {}, title), h('span', { class: 'muted small' }, desc)), icon('next', 18))),
       ),
     ),
     h(
@@ -124,7 +112,7 @@ function quizBlock(m: Master): { el: HTMLElement; destroy: () => void } {
     if (i >= m.quiz.length) {
       store.update((s) => (s.masters.quiz[m.slug] = Math.max(s.masters.quiz[m.slug] ?? 0, right)));
       append(box, [
-        h('h2', { id: 'quiz-h' }, icon('trophy', 20), 'Mini-quiz'),
+        h('h2', { id: 'quiz-h' }, 'Mini-quiz'),
         h('p', { class: 'feedback ok', role: 'status' }, `Você acertou ${right} de ${m.quiz.length}.`),
         h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => ((i = 0), (right = 0), show()) }, icon('retry', 18), 'Refazer'),
       ]);
@@ -165,15 +153,30 @@ function quizBlock(m: Master): { el: HTMLElement; destroy: () => void } {
       ),
     );
     append(box, [
-      h('h2', { id: 'quiz-h' }, icon('trophy', 20), `Mini-quiz · ${i + 1} de ${m.quiz.length}`),
+      h('h2', { id: 'quiz-h' }, `Mini-quiz · ${i + 1} de ${m.quiz.length}`),
       h('p', { class: 'quiz-q' }, q.q),
       board ? h('div', { class: 'quiz-board' }, board.el) : null,
       h('div', { class: 'quiz-options', role: 'group', 'aria-label': 'Opções' }, ...buttons),
       fb,
     ]);
   }
-  show();
-  return { el: box, destroy: () => board?.destroy() };
+  // O tabuleiro do quiz fica abaixo da dobra: só é montado quando o cartão se aproxima da tela
+  // (deixa o carregamento da página mais leve).
+  let io: IntersectionObserver | undefined;
+  if (typeof IntersectionObserver === 'function') {
+    box.append(h('h2', { id: 'quiz-h' }, 'Mini-quiz'), h('div', { class: 'skeleton-block skeleton-board quiz-board', 'aria-hidden': 'true' }));
+    io = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((e) => e.isIntersecting)) return;
+        io?.disconnect();
+        io = undefined;
+        show();
+      },
+      { rootMargin: '300px 0px' },
+    );
+    io.observe(box);
+  } else show();
+  return { el: box, destroy: () => (io?.disconnect(), board?.destroy()) };
 }
 
 export const masterView: View = (root, [slug]) => {

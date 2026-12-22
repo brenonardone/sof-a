@@ -47,11 +47,11 @@ export const tacticsListView: View = (root) => {
     h('p', { class: 'lead' }, t('tactics.intro')),
     h(
       'div',
-      { class: 'grid' },
+      { class: 'grid grid-modes' },
       h(
         'section',
         { class: 'card', 'aria-labelledby': 'adapt-h' },
-        h('h2', { id: 'adapt-h' }, icon('zap', 20), 'Treino adaptativo'),
+        h('h2', { id: 'adapt-h' }, 'Treino adaptativo'),
         h('p', {}, 'Puzzles de todos os temas perto do seu nível. O rating sobe quando você acerta e desce quando erra.'),
         h('p', { class: 'stat-inline' }, h('strong', {}, String(rating.value)), h('span', { class: 'muted' }, rating.games ? ` · ${rating.games} puzzles` : ' · rating inicial')),
         h('div', { class: 'actions' }, h('a', { class: 'btn', href: '#/taticas/adaptativo' }, icon('play', 18), t('home.start'))),
@@ -59,28 +59,28 @@ export const tacticsListView: View = (root) => {
       h(
         'section',
         { class: 'card', 'aria-labelledby': 'daily-h' },
-        h('h2', { id: 'daily-h' }, icon('flame', 20), t('home.daily')),
+        h('h2', { id: 'daily-h' }, t('home.daily')),
         h('p', {}, t('home.dailyDesc')),
         h('p', { class: 'muted' }, dailyDone ? t('home.dailyDone', { done: dailyDone, total: 10 }) : 'Ainda não começou hoje.'),
-        h('div', { class: 'actions' }, h('a', { class: 'btn', href: '#/taticas/diaria' }, icon('play', 18), dailyDone ? 'Continuar' : t('home.start'))),
+        h('div', { class: 'actions' }, h('a', { class: 'btn btn-ghost', href: '#/taticas/diaria' }, icon('play', 18), dailyDone ? 'Continuar' : t('home.start'))),
       ),
       h(
         'section',
         { class: 'card', 'aria-labelledby': 'op-h' },
-        h('h2', { id: 'op-h' }, icon('openings', 20), t('tactics.openingsTitle')),
+        h('h2', { id: 'op-h' }, t('tactics.openingsTitle')),
         h('p', {}, t('tactics.openingsCard', { n: Object.keys(index.openings).length })),
-        h('div', { class: 'actions' }, h('a', { class: 'btn', href: '#/taticas/aberturas' }, icon('play', 18), t('tactics.openingsGo'))),
+        h('div', { class: 'actions' }, h('a', { class: 'btn btn-ghost', href: '#/taticas/aberturas' }, icon('play', 18), t('tactics.openingsGo'))),
       ),
       h(
         'section',
         { class: 'card', 'aria-labelledby': 'errors-h' },
-        h('h2', { id: 'errors-h' }, icon('retry', 20), t('home.reviewErrors')),
+        h('h2', { id: 'errors-h' }, t('home.reviewErrors')),
         h('p', {}, errors ? t('home.reviewErrorsDesc', { n: errors }) : 'Os puzzles que você errar aparecem aqui para revisão espaçada.'),
         h(
           'div',
           { class: 'actions' },
           errors
-            ? h('a', { class: 'btn', href: '#/taticas/erros' }, icon('play', 18), t('home.start'))
+            ? h('a', { class: 'btn btn-ghost', href: '#/taticas/erros' }, icon('play', 18), t('home.start'))
             : h('a', { class: 'btn btn-ghost', href: '#/taticas/mateIn1/aula' }, icon('sparkles', 18), 'Resolva seu primeiro puzzle'),
         ),
       ),
@@ -270,7 +270,7 @@ export const lessonView: View = (root, [theme]) => {
     { class: 'lesson' },
     h('p', { class: 'lead' }, lesson.pattern),
     h('div', { class: 'golden' }, h('p', { class: 'eyebrow' }, icon('trophy', 18), 'Regra de ouro'), h('p', {}, lesson.rule)),
-    h('h2', { class: 'h3' }, icon('search', 18), 'O que procurar'),
+    h('h2', { class: 'h3' }, 'O que procurar'),
     h('ul', {}, ...lesson.lookFor.map((x) => h('li', {}, x))),
     h('p', {}, 'Agora, 3 exemplos guiados: a peça que joga já vem destacada. Depois de cada um, você vê a explicação.'),
   );

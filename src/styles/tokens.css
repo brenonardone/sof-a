@@ -13,23 +13,42 @@
   --s-7: 48px;
   --s-8: 64px;
 
-  --radius: 16px;
-  --radius-sm: 10px;
-  --radius-xs: 6px;
+  /* Raios: discretos. Superfícies 12px, controles 8px, selos 4px. Pílula só em barras e avatares. */
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-xs: 4px;
   --radius-pill: 999px;
-  --tap: 44px;
+
+  /* Alturas e larguras */
+  --tap: 44px; /* alvo de toque mínimo */
+  --control-h: 44px;
   --header-h: 56px;
   --content: 1120px;
+  --measure: 62ch; /* largura máxima de texto corrido */
+  --border-w: 1px;
+
+  /* Pontos de quebra (usados nas media queries de main.css; CSS não aceita variável em @media):
+     480px celular grande · 760px tablet (menu inferior some) · 900px treino em 2 colunas · 1024px desktop */
 
   --font: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --fs-sm: 0.875rem;
-  --fs-md: 1rem;
-  --fs-lg: 1.125rem;
-  --fs-xl: 1.375rem;
-  --fs-2xl: 1.75rem;
-  --fs-3xl: 2.25rem;
+  /* Escala tipográfica (razão ~1,2). Títulos em 600; dados com algarismos tabulares. */
+  --fs-xs: 0.8125rem; /* selos, rótulos de seção */
+  --fs-sm: 0.875rem; /* texto de apoio */
+  --fs-md: 1rem; /* corpo */
+  --fs-lg: 1.125rem; /* subtítulos */
+  --fs-xl: 1.25rem; /* títulos de seção */
+  --fs-2xl: 1.625rem; /* título da página */
+  --fs-3xl: 2rem; /* números de destaque */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --tracking-tight: -0.018em;
+  --tracking-label: 0.06em;
   --lh: 1.55;
+  --lh-tight: 1.25;
 
+  /* Movimento: curto e funcional */
+  --dur-fast: 120ms;
   --dur: 180ms;
   --ease: cubic-bezier(0.2, 0, 0, 1);
 
@@ -40,6 +59,9 @@
   --text: #1f2a24; /* grafite esverdeado */
   --muted: #5f6b61; /* cinza oliva */
   --border: #e3dccb; /* areia */
+  --border-strong: #cfc5ae; /* areia escura: hover e divisórias de ênfase */
+  --hover: rgb(31 42 36 / 4.5%); /* estado hover sobre qualquer superfície */
+  --pressed: rgb(31 42 36 / 8%);
   --accent: #5b6b3a; /* verde musgo: botões e links (use pouco, ~10% da tela) */
   --accent-hover: #46542c; /* musgo escuro */
   --accent-soft: #dde3cb; /* musgo claro: selos e fundos */
@@ -59,8 +81,9 @@
   --chart-1: #5b6b3a;
   --chart-2: #b5533c;
   --chart-empty: #e9e3d6;
-  --shadow: 0 1px 2px rgb(31 42 36 / 4%), 0 6px 20px rgb(70 60 30 / 5%);
-  --shadow-hover: 0 2px 4px rgb(31 42 36 / 5%), 0 12px 32px rgb(70 60 30 / 9%);
+  /* Elevação mínima: a estrutura vem das bordas; sombra só em camadas (menus, diálogos). */
+  --shadow: 0 1px 1px rgb(31 42 36 / 3%);
+  --shadow-hover: 0 1px 2px rgb(31 42 36 / 5%), 0 4px 12px rgb(31 42 36 / 5%);
   --nav-bg: rgb(244 239 230 / 88%);
   color-scheme: light;
 
@@ -88,6 +111,9 @@
   --text: #ede8dc;
   --muted: #a9b0a2;
   --border: #2e372e;
+  --border-strong: #3d483d;
+  --hover: rgb(237 232 220 / 5%);
+  --pressed: rgb(237 232 220 / 9%);
   --accent: #9db06a;
   --accent-hover: #b3c583;
   --accent-soft: #2b3523;
@@ -107,8 +133,8 @@
   --chart-1: #9db06a;
   --chart-2: #d0735c;
   --chart-empty: #2a322a;
-  --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 6px 20px rgb(0 0 0 / 22%);
-  --shadow-hover: 0 2px 4px rgb(0 0 0 / 35%), 0 12px 32px rgb(0 0 0 / 32%);
+  --shadow: 0 1px 1px rgb(0 0 0 / 20%);
+  --shadow-hover: 0 1px 2px rgb(0 0 0 / 30%), 0 4px 12px rgb(0 0 0 / 25%);
   --nav-bg: rgb(22 27 23 / 88%);
   color-scheme: dark;
 }
@@ -120,6 +146,7 @@
   --text: #000000;
   --muted: #000000;
   --border: #000000;
+  --border-strong: #000000;
   --accent: #2f3a17;
   --accent-hover: #1c2409;
   --accent-soft: #ffffff;
@@ -148,6 +175,7 @@
   --text: #ffffff;
   --muted: #ffffff;
   --border: #ffffff;
+  --border-strong: #ffffff;
   --accent: #ffff00;
   --accent-hover: #ffff66;
   --accent-soft: #000000;
