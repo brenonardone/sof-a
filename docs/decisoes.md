@@ -220,3 +220,14 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
   volta ao topo antes de analisar. Analisar com a página rolada gerava falsos "alvo pequeno" sob o cabeçalho fixo.
 - **Lighthouse local**: medições desta máquina variaram de 86 a 92 na mesma tela, antes e depois das mudanças. A
   comparação foi feita sempre com a versão anterior medida nas mesmas condições.
+
+## Identidade própria (segunda rodada de design)
+
+- **Pesquisa de referências**: o Mobbin e o Refero não são acessíveis deste ambiente (rede restrita), então as
+  referências foram os padrões conhecidos de produtos de estudo de xadrez (Lichess, Chessable, livros anotados) e
+  de ferramentas de produtividade. O padrão adotado com mais impacto é a notação em duas colunas.
+- **Serifa só do sistema**: uma fonte web própria pesaria no carregamento e no modo offline. A pilha
+  `--font-display` dá uma serifa de boa qualidade em cada plataforma, e a diferença entre elas é aceitável para
+  títulos e comentários.
+- **Ícones do app** foram regenerados a partir do SVG da marca. Quem já instalou o app pode continuar vendo o ícone
+  antigo até reinstalar (limitação dos sistemas).

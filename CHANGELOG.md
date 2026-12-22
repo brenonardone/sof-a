@@ -4,6 +4,17 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### Design: identidade própria
+- **Marca nova**: um trecho 3×3 de tabuleiro com a casa central em dourado ("controle o centro"), no topo, no
+  favicon e nos ícones do app instalado. Substitui o caractere ♞, que cada sistema desenhava de um jeito.
+- **Voz editorial**: títulos de página e textos que ensinam (comentário do lance, regra de ouro, lição do mestre)
+  usam uma serifa do sistema, na tradição dos livros de xadrez. Interface, números e lances continuam em sans. Sem
+  arquivos de fonte novos.
+- **Notação de livro**: as listas de lances (aprender, treinar, armadilhas e partidas) usam duas colunas, com
+  número, brancas e pretas. Lances comentados têm um ponto dourado. Componente único em `src/ui/moves.ts`.
+- Tabuleiro alinhado ao título no desktop. Aberturas favoritas do mestre viram um índice com o lado à direita, sem
+  ícones decorativos. Mais respiro entre o contexto da partida e o tabuleiro.
+
 ### Design: identidade visual e design system
 - **Design system documentado** em `docs/design-system.md`. Os tokens ganharam escala tipográfica com pesos e
   espaçamento de letras, raios menores (12/8/4px), elevação quase nula (a estrutura vem das bordas), estados de

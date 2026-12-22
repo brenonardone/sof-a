@@ -16,9 +16,20 @@ Todos os valores ficam em [`src/styles/tokens.css`](../src/styles/tokens.css). O
   a de fundo suave (`-soft`). Texto sempre na versão sem sufixo, que passa em contraste AA.
 - **Tabuleiro**: três opções (musgo, areia, grafite), mais o alto contraste e o modo para daltonismo.
 
+## Marca
+
+Um trecho 3×3 de tabuleiro, musgo e marfim, com a casa central em dourado. Remete ao primeiro princípio que o app
+ensina ("controle o centro") e ao destaque dourado do lance estudado no tabuleiro. O mesmo desenho é usado no topo
+(SVG embutido), no favicon e nos ícones do app instalado (`public/icons`).
+
 ## Tipografia
 
-Uma família só: Inter, com as fontes do sistema como reserva.
+Duas vozes, com papéis separados:
+
+- **Interface (Inter, ou a sans do sistema)**: menus, botões, rótulos, números e lances. É a voz do instrumento.
+- **Editorial (`--font-display`, serifa do sistema)**: título da página e os textos que ensinam (comentário do lance,
+  regra de ouro, lição do mestre). Segue a tradição dos livros de xadrez anotados e separa "o que fazer" de "por
+  quê". Não baixa nenhum arquivo: usa Iowan/Charter no Apple, Cambria no Windows e Noto Serif no Android.
 
 | Uso | Token | Peso |
 |---|---|---|
@@ -62,6 +73,14 @@ Nem tudo é cartão. Escolha pelo tipo de informação:
 | Conteúdo que pode ficar recolhido | `.disclosure` |
 | Escolha única curta | `.segmented` |
 | Dados tabulares | `table.data` |
+| Lances de uma partida ou linha | `.move-list` com `moveItem()` (`src/ui/moves.ts`): notação de livro em duas colunas |
+| Aberturas de um mestre | `.op-rows` (índice com o lado à direita) |
+
+### Notação de lances
+
+Como nos livros e nos sites de xadrez: número à esquerda, lance das brancas e lance das pretas na mesma linha. O
+lance atual fica em musgo claro; lances com comentário ficam em negrito, com um ponto dourado (a "nota" do livro).
+Para leitores de tela, o lance das pretas é lido com o número ("1... e5").
 
 ## Botões
 
