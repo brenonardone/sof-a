@@ -13,7 +13,7 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
 **Acesse:** https://brenonardone.github.io/sof-a/
 
 <p align="center">
-  <img src="docs/prints/inicio.png" alt="Tela inicial com o próximo passo recomendado, continuar de onde parei, sequência, acertos e metas do dia e da semana" width="49%">
+  <img src="docs/prints/inicio.png" alt="Tela inicial com o próximo passo recomendado, faixa com sequência, acertos e revisões, e lista de metas e conquistas" width="49%">
   <img src="docs/prints/aberturas-aprender.png" alt="Modo Aprender da Abertura Italiana com seta mostrando a ideia do lance Bc4" width="49%">
 </p>
 <p align="center">
@@ -116,6 +116,7 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
   (medições em [docs/desempenho.md](docs/desempenho.md)). O CI roda Lighthouse e axe a cada mudança.
 
 Mais detalhes em [docs/ACESSIBILIDADE.md](docs/ACESSIBILIDADE.md).
+O visual segue o [design system](docs/design-system.md): tokens, tipografia, componentes e regras de uso.
 
 ### Atalhos de teclado
 

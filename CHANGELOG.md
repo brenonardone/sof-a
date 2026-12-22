@@ -4,6 +4,28 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### Design: identidade visual e design system
+- **Design system documentado** em `docs/design-system.md`. Os tokens ganharam escala tipográfica com pesos e
+  espaçamento de letras, raios menores (12/8/4px), elevação quase nula (a estrutura vem das bordas), estados de
+  hover e pressionado, alturas e pontos de quebra.
+- **Menos cartões, mais estrutura**: no Início, os números viram uma faixa única com divisórias. As metas e as
+  conquistas viram uma lista, e "Outras formas de treinar" vira uma lista de links. O topo de Mestres segue o mesmo
+  padrão. O Progresso usa a mesma faixa de números.
+- **Hierarquia de botões**: um botão principal por bloco. Nas listas de aberturas e partidas, as ações ficam
+  secundárias e menores, e na tela de Táticas só o treino adaptativo é principal.
+- **Menu do topo** com sublinhado no item ativo, no lugar da pílula. Botões, selos e controles deixam o formato de
+  pílula; o índice dos Ajustes vira links de texto, e o controle segmentado ganha trilho.
+- **Ícones só onde ajudam**: saíram os ícones decorativos dos títulos (19 lugares). O degradê do cartão de
+  sequência saiu; o dourado fica só no número.
+- Títulos de página menores e mais firmes; números com algarismos tabulares; rótulos de seção em maiúsculas.
+- Texto corrigido: o quiz "Descubra seu estilo" tem 15 perguntas (a tela de Mestres ainda dizia 10).
+
+### Desempenho
+- O tabuleiro do mini-quiz do mestre só é montado quando o quiz se aproxima da tela. Na página de Mikhail Tal, o
+  desempenho no Lighthouse subiu de 86–92 para 94–96.
+- A lista de 223 partidas entra em lotes: os primeiros 18 cartões na hora e o resto em seguida, sem travar a tela.
+  Cartões fora da tela (partidas, aberturas, mestres) só são desenhados quando aparecem.
+
 ### Correções
 - Reproduzir partida (Mestres e Partidas): a página não rola mais sozinha a cada lance. A lista de lances tem
   rolagem própria e acompanha o lance atual; o foco do teclado fica no botão usado.

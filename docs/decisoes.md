@@ -205,3 +205,18 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
 - **Glossário**: 103 termos novos, com definições próprias e curtas (regras, estratégia, táticas, finais e títulos).
 - **Tablet (768–1023 px)**: o botão de atalhos de teclado sai do topo para caber a busca; os atalhos continuam
   pela tecla `?`.
+
+## Design profissional (identidade visual)
+
+- **Paleta mantida**: a identidade "calma e natural" (branco egípcio + verde musgo) já era própria do produto. O
+  trabalho foi de acabamento: hierarquia, estrutura e consistência, não de trocar cores.
+- **Cartão só para itens comparáveis com ações** (aberturas, partidas, mestres, modos de treino). Números, metas e
+  navegação secundária usam faixa, linhas e lista de links. Regras em `docs/design-system.md`.
+- **Mesmos ids e rótulos**: a reestruturação do Início manteve os ids (`goal-h`, `week-h`, `ach-h`) e os nomes
+  acessíveis das barras de progresso, para não quebrar leitores de tela nem testes.
+- **Celular**: na faixa de 3 números do Início, a frase de apoio de "Acertos" fica escondida abaixo de 480px (o
+  número continua); a mesma frase aparece no Progresso.
+- **Teste de acessibilidade**: o axe agora rola a página até o fim (para montar o que é carregado sob demanda) e
+  volta ao topo antes de analisar. Analisar com a página rolada gerava falsos "alvo pequeno" sob o cabeçalho fixo.
+- **Lighthouse local**: medições desta máquina variaram de 86 a 92 na mesma tela, antes e depois das mudanças. A
+  comparação foi feita sempre com a versão anterior medida nas mesmas condições.
