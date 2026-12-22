@@ -4,6 +4,7 @@ import { Board } from './board';
 import { announce } from './announce';
 import { bindKeys } from './shortcuts';
 import { sanToPt } from '../core/moves';
+import { moveItem } from './moves';
 import type { LineStep } from '../core/openings';
 
 export interface ReplayOptions {
@@ -48,13 +49,7 @@ export function replay(o: ReplayOptions): Replay {
       announce(`${sanToPt(st.san)}. ${st.comment ?? ''}`);
     } else comment.textContent = o.intro;
     moveList.replaceChildren(
-      ...steps.map((s, k) =>
-        h(
-          'li',
-          { 'aria-current': k === i - 1 ? 'step' : null, class: s.comment ? 'has-comment' : null },
-          h('a', { href: '#', onclick: (e: Event) => (e.preventDefault(), go(k + 1)) }, `${s.ply % 2 ? '' : `${Math.floor(s.ply / 2) + 1}.`}${sanToPt(s.san)}`),
-        ),
-      ),
+      ...steps.map((s, k) => moveItem(s.ply, s.san, { current: k === i - 1, commented: !!s.comment, onClick: () => go(k + 1) })),
     );
     keepVisible(moveList.querySelector<HTMLElement>('[aria-current="step"]'));
     paintControls();

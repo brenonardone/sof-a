@@ -13,6 +13,7 @@ import { bindKeys } from '../ui/shortcuts';
 import { enginePanel } from '../ui/engine-panel';
 import { toDateStr } from '../core/dates';
 import { sanToPt } from '../core/moves';
+import { moveItem } from '../ui/moves';
 import { hintSquares, hintText, moveIdea, whyWrong } from '../core/explain';
 import {
   cardKey,
@@ -327,7 +328,7 @@ export const learnView: View = (root, [id]) => {
     ecoName.textContent = hit ? `Catálogo ECO: ${hit.eco} · ${hit.name}` : '';
 
     moveList.replaceChildren(
-      ...path.map((n) => h('li', { 'aria-current': n === node ? 'step' : null }, h('a', { href: '#', onclick: (e: Event) => (e.preventDefault(), goTo(n)) }, moveLabel(n)))),
+      ...path.map((n) => moveItem(n.ply, n.san, { current: n === node, onClick: () => goTo(n) })),
     );
     nav(
       () => node.parent && goTo(node.parent),
@@ -369,7 +370,7 @@ export const learnView: View = (root, [id]) => {
     title.textContent = `${op!.name}: ${tr.data.name}`;
     comment.replaceChildren(h('strong', {}, step ? `${moveLabel(step)} ` : 'Armadilha: '), step ? (step.comment ?? '') : tr.data.summary);
     ecoName.textContent = '';
-    moveList.replaceChildren(...tr.steps.slice(0, tr.i).map((s) => h('li', {}, h('span', {}, moveLabel(s)))));
+    moveList.replaceChildren(...tr.steps.slice(0, tr.i).map((s) => moveItem(s.ply, s.san)));
     const go = (i: number) => {
       const prev = tr.i;
       tr.i = i;
@@ -684,7 +685,7 @@ export const trainView: View = (root, [id]) => {
   }
 
   function refreshMoves(): void {
-    moveList.replaceChildren(...pathTo(node).map((n) => h('li', {}, h('span', {}, moveLabel(n)))));
+    moveList.replaceChildren(...pathTo(node).map((n) => moveItem(n.ply, n.san)));
   }
 
   function restart(): void {
