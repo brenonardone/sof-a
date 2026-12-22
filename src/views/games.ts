@@ -92,17 +92,29 @@ export const gamesListView: View = (root) => {
       h(
         'div',
         { class: 'actions btn-row', role: 'group', 'aria-labelledby': hid },
-        h('a', { class: 'btn', href: `#/partidas/${g.id}`, 'aria-label': `Estudar: ${g.white} x ${g.black}` }, icon('play', 18), 'Estudar'),
-        h('a', { class: 'btn btn-ghost', href: `#/partidas/${g.id}/adivinhe`, 'aria-label': `Adivinhe o lance: ${g.white} x ${g.black}` }, icon('target', 18), 'Adivinhe o lance'),
+        h('a', { class: 'btn btn-ghost btn-sm', href: `#/partidas/${g.id}`, 'aria-label': `Estudar: ${g.white} x ${g.black}` }, icon('play', 18), 'Estudar'),
+        h('a', { class: 'btn btn-quiet btn-sm', href: `#/partidas/${g.id}/adivinhe`, 'aria-label': `Adivinhe o lance: ${g.white} x ${g.black}` }, icon('target', 18), 'Adivinhe o lance'),
       ),
     );
   }
 
+  // Lista longa: os primeiros cartões entram já; o resto, em lotes curtos, sem travar a tela.
+  let chunkTimer: number | undefined;
   function render(): void {
     const list = filterGames(index, { ...filter, favorites: store.state.games.favorites });
     status.textContent = list.length ? `${list.length} de ${index.length} partidas` : 'Nenhuma partida com esses filtros.';
-    results.replaceChildren(...list.map(card));
+    window.clearTimeout(chunkTimer);
+    let at = Math.min(list.length, 18);
+    results.replaceChildren(...list.slice(0, at).map(card));
+    const more = (): void => {
+      if (at >= list.length) return;
+      results.append(...list.slice(at, at + 24).map(card));
+      at += 24;
+      chunkTimer = window.setTimeout(more, 16);
+    };
+    chunkTimer = window.setTimeout(more, 0);
   }
+
 
   const studied = Object.values(store.state.games.progress).filter((p) => p.seen).length;
   root.append(
@@ -131,6 +143,7 @@ export const gamesListView: View = (root) => {
     results,
   );
   render();
+  return () => window.clearTimeout(chunkTimer);
 };
 
 /** Carrega a partida (arquivo sob demanda) mostrando um esqueleto; depois desenha a tela. */
@@ -190,7 +203,7 @@ function quizCard(g: StudyGame): { el: HTMLElement; destroy: () => void } {
     if (i >= g.quiz.length) {
       saveProgress(g.id, (p) => (p.quiz = Math.max(p.quiz ?? 0, right)));
       append(box, [
-        h('h2', { id: 'gq-h' }, icon('trophy', 20), 'Mini-quiz'),
+        h('h2', { id: 'gq-h' }, 'Mini-quiz'),
         h('p', { class: 'feedback ok', role: 'status' }, `Você acertou ${right} de ${g.quiz.length}.`),
         h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => ((i = 0), (right = 0), show()) }, icon('retry', 18), 'Refazer'),
       ]);
@@ -229,7 +242,7 @@ function quizCard(g: StudyGame): { el: HTMLElement; destroy: () => void } {
       ),
     );
     append(box, [
-      h('h2', { id: 'gq-h' }, icon('trophy', 20), `Mini-quiz · ${i + 1} de ${g.quiz.length}`),
+      h('h2', { id: 'gq-h' }, `Mini-quiz · ${i + 1} de ${g.quiz.length}`),
       h('p', { class: 'quiz-q' }, q.q),
       h('div', { class: 'quiz-board' }, board.el),
       h('div', { class: 'quiz-options', role: 'group', 'aria-label': 'Opções' }, ...buttons),
@@ -304,8 +317,8 @@ function studyScreen(root: HTMLElement, g: StudyGame): Cleanup {
     ),
     r.el,
     h('p', { class: 'muted small' }, 'Avaliações do motor em peões, do ponto de vista das brancas: positivo favorece as brancas.'),
-    g.key.length ? h('section', { class: 'card', 'aria-labelledby': 'km-h' }, h('h2', { id: 'km-h', class: 'h3' }, icon('flag', 20), 'Momentos-chave'), keyList) : null,
-    h('section', { class: 'card', 'aria-labelledby': 'les-h' }, h('h2', { id: 'les-h', class: 'h3' }, icon('hint', 20), 'Lições'), h('ul', {}, ...g.lessons.map((l) => h('li', {}, l)))),
+    g.key.length ? h('section', { class: 'card', 'aria-labelledby': 'km-h' }, h('h2', { id: 'km-h', class: 'h3' }, 'Momentos-chave'), keyList) : null,
+    h('section', { class: 'card', 'aria-labelledby': 'les-h' }, h('h2', { id: 'les-h', class: 'h3' }, 'Lições'), h('ul', {}, ...g.lessons.map((l) => h('li', {}, l)))),
     g.quiz.length ? quiz.el : null,
     h(
       'div',

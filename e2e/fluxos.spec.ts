@@ -158,5 +158,13 @@ test.describe('fluxos principais', () => {
     expect(await page.evaluate(() => scrollY)).toBe(y);
     await expect(next).toBeFocused();
   });
+  test('mini-quiz do mestre aparece ao rolar até ele e responde', async ({ page }) => {
+    await page.goto('./#/mestres/tal');
+    await expect(page.locator('#quiz-h')).toBeAttached();
+    await page.evaluate(() => document.getElementById('quiz-h')?.scrollIntoView());
+    await expect(page.getByRole('heading', { name: /Mini-quiz · 1 de/ })).toBeVisible();
+    await page.getByRole('group', { name: 'Opções' }).getByRole('button').first().click();
+    await expect(page.locator('.quiz-options .right')).toHaveCount(1);
+  });
 });
 

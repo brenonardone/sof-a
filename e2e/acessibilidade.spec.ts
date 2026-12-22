@@ -18,7 +18,12 @@ for (const theme of THEMES) {
         await seed(page, { settings: theme.settings });
         await page.goto(`./${screen}`);
         await expect(page.locator('h1')).toBeVisible();
+        // Rola até o fim: partes montadas sob demanda (ex.: quiz do mestre) também são verificadas.
+        // Depois volta ao topo, para o cabeçalho fixo não cobrir links (falso alvo pequeno).
+        await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
         await page.waitForTimeout(400);
+        await page.evaluate(() => window.scrollTo(0, 0));
+        await page.waitForTimeout(150);
         const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).exclude('cg-board').analyze();
         const summary = result.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).slice(0, 3).join(' | ')}`);
         expect(summary).toEqual([]);
