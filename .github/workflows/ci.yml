@@ -3,7 +3,8 @@ name: CI
 on:
   pull_request:
   push:
-    branches-ignore: [main]
+    # "dados" guarda o progresso sincronizado pelo app: nada para testar ali.
+    branches-ignore: [main, dados]
 
 permissions:
   contents: read

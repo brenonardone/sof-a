@@ -250,3 +250,5 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
 - **Carregamento**: o módulo de sincronização só é baixado quando está configurado (ou nos Ajustes); o carregamento
   inicial não cresce. O service worker não tem rota para api.github.com, e as chamadas usam `cache: 'no-store'`. A
   versão do app passou para 2.3.0, o que troca a revisão do pré-cache.
+- **Dados no próprio repositório do app**: a dona do app escolheu usar o `sof-a` (público) com a branch `dados`.
+  O CI passou a ignorar a branch `dados`, para não rodar a cada envio de progresso. O deploy só roda em `main`.
