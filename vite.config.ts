@@ -57,6 +57,8 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}'],
         // O Stockfish (1,8 MB) não entra no precache: vai para o cache no primeiro uso.
         globIgnores: ['**/stockfish/**', '**/screenshots/**'],
+        // Só arquivos do próprio site passam pelo service worker. Nenhuma rota cobre api.github.com: a
+        // sincronização (src/core/sync.ts) fala direto com a API, sempre com cache: 'no-store'.
         runtimeCaching: [
           {
             urlPattern: ({ url }) => url.pathname.includes('/stockfish/'),

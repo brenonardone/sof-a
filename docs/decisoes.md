@@ -231,3 +231,22 @@ Em caso de dúvida, foi escolhida a opção mais segura para quem usa o app.
   títulos e comentários.
 - **Ícones do app** foram regenerados a partir do SVG da marca. Quem já instalou o app pode continuar vendo o ícone
   antigo até reinstalar (limitação dos sistemas).
+
+## Sincronização com o GitHub
+
+- **Sem backend**: o app fala direto com a API REST do GitHub (`contents/dados.json`), que aceita chamadas do
+  navegador. O token fine-grained é a única credencial, com acesso a um repositório só e "Contents: Read and write".
+- **Branch própria**: gravar na branch padrão dispararia o deploy do site a cada lance. Por isso ela é recusada, e a
+  branch de dados é criada a partir da padrão. O workflow de deploy só roda em `main`; o de CI ignora `main` mas
+  roda em outras branches: numa branch `dados` dentro do próprio repositório do app, o CI rodaria a cada envio.
+  Por isso o README recomenda um repositório separado e privado só para os dados.
+- **Conflito**: "a alteração mais recente vence" (por `atualizadoEm`), sem mesclar campo a campo. Mesclar progresso
+  (cartões de revisão, rating) pode criar estados que nenhum aparelho viu. A versão perdedora nunca é descartada:
+  vira cópia local, com Restaurar.
+- **Aparelho vazio**: ajustes e a apresentação inicial não contam como progresso, para que um navegador limpo
+  recupere tudo sem perguntar.
+- **Cópias**: até 8; se o armazenamento encher, as mais antigas saem primeiro. Se nem a cópia nova couber, nada é
+  substituído e aparece um erro.
+- **Carregamento**: o módulo de sincronização só é baixado quando está configurado (ou nos Ajustes); o carregamento
+  inicial não cresce. O service worker não tem rota para api.github.com, e as chamadas usam `cache: 'no-store'`. A
+  versão do app passou para 2.3.0, o que troca a revisão do pré-cache.

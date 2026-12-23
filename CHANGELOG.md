@@ -4,6 +4,18 @@ O formato segue a ideia do [Keep a Changelog](https://keepachangelog.com/pt-BR/1
 
 ## [Não lançado]
 
+### Sincronização com o GitHub (2.3.0)
+- **Nova seção "Sincronização" nos Ajustes**: guarda o progresso num `dados.json` num repositório seu do GitHub,
+  numa branch própria (padrão `dados`). Nada se perde ao limpar o navegador ou trocar de aparelho.
+- **Automática**: envia ~4 s depois de cada alteração, busca ao abrir o app, ao voltar para ele e quando a internet
+  volta, e envia o que estiver pendente ao sair.
+- **Segura**: nunca grava na branch que publica o site; ao conectar com dados dos dois lados, pergunta qual manter;
+  em conflito, vence a alteração mais recente; a versão substituída vira uma cópia local (as últimas 8, com
+  Restaurar); um arquivo inválido no GitHub não altera nada; sem internet, a alteração fica pendente.
+- **Token só no aparelho**, numa chave separada: não entra no backup, nas cópias nem no arquivo do GitHub.
+- Aviso quando o repositório é público e faixa discreta no Início quando a sincronização falha.
+- Testes: 25 unitários do motor e 11 no navegador com a API do GitHub simulada.
+
 ### Design: identidade própria
 - **Marca nova**: um trecho 3×3 de tabuleiro com a casa central em dourado ("controle o centro"), no topo, no
   favicon e nos ícones do app instalado. Substitui o caractere ♞, que cada sistema desenhava de um jeito.

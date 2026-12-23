@@ -104,6 +104,36 @@ sem anúncios, sem servidor: seu progresso fica no seu aparelho.
   partidas e aos puzzles do estilo dele; cada puzzle resolvido leva à mini-aula do tema.
 - **Glossário** com 135 termos (cravada, garfo, zugzwang, oposição…) acessível de qualquer tela.
 
+### Sincronização com o GitHub (opcional)
+
+O progresso fica no navegador. Para não perder nada ao limpar o navegador ou trocar de aparelho, o Sofía pode
+guardar uma cópia num arquivo `dados.json` num repositório seu do GitHub. Não há servidor: o app fala direto com a
+API do GitHub.
+
+1. Crie um repositório **privado**, por exemplo `sofia-dados` (pode ser vazio, com um README).
+2. Crie um token em **github.com › Settings › Developer settings › Fine-grained tokens**:
+   - em *Repository access*, escolha **Only select repositories** e marque só esse repositório;
+   - em *Repository permissions*, dê **Contents: Read and write**. Nada mais é necessário.
+3. No Sofía, abra **Ajustes › Sincronização**, preencha o repositório (`usuario/repositorio`), a branch (padrão
+   `dados`) e o token, e toque em **Conectar**. Repita nos outros aparelhos com o mesmo repositório.
+
+Como funciona:
+- O arquivo tem o mesmo formato da exportação do Progresso, mais o campo `atualizadoEm`.
+- Envia uns 4 s depois de cada alteração; busca ao abrir o app, ao voltar para ele e quando a internet volta.
+- **Nunca grava na branch padrão** do repositório (a que publicaria o site). Se a branch de dados não existir, ela é
+  criada.
+- Ao conectar, se este aparelho estiver vazio, recupera tudo do GitHub. Se os dois lados tiverem dados diferentes, o
+  app pergunta qual manter. Em conflito depois disso, vence a alteração mais recente.
+- A versão substituída nunca some: as últimas 8 ficam em **Ajustes › Sincronização › Cópias de segurança**, com o
+  botão Restaurar.
+- Sem internet, a alteração fica pendente e é enviada depois.
+- O **token fica só neste aparelho**. Ele não entra no backup, nas cópias nem no arquivo do GitHub. "Desconectar"
+  apaga o token e mantém o progresso.
+
+> **Atenção: repositório público.** Num repositório público, qualquer pessoa pode ver o `dados.json` no github.com
+> (o histórico de estudo, não o token). O app avisa quando o repositório é público. Prefira um repositório privado
+> e separado do código do app: assim os envios também não disparam o CI.
+
 ### Visual e acessibilidade
 - Visual calmo e minimalista: o tabuleiro em destaque, tema **claro, escuro ou automático**, alto contraste opcional.
 - Paleta "calma e natural" (branco egípcio e verde musgo). Três tabuleiros (musgo, areia e grafite),
