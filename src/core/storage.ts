@@ -377,8 +377,19 @@ export class Store {
     return () => this.listeners.delete(fn);
   }
 
+  /** Conteúdo da exportação (o mesmo formato do arquivo de backup). */
+  exportObject(): Record<string, unknown> {
+    return { app: 'sofia', format: CURRENT_VERSION, exportedAt: new Date().toISOString(), ...this.state };
+  }
+
   exportJson(): string {
-    return JSON.stringify({ app: 'sofia', format: CURRENT_VERSION, exportedAt: new Date().toISOString(), ...this.state }, null, 2);
+    return JSON.stringify(this.exportObject(), null, 2);
+  }
+
+  /** Troca o progresso inteiro (versão sincronizada ou cópia restaurada). */
+  replace(next: AppState): void {
+    this.state = next;
+    this.save();
   }
 
   /** Lê e valida um arquivo exportado, sem aplicar nada (para conferir antes de sobrescrever). */
