@@ -58,7 +58,9 @@ export const homeView: View = (root) => {
         )
       : null;
 
+  const banner = syncBanner();
   append(root, [
+    banner.el,
     h(
       'section',
       { class: 'hero' },
@@ -126,7 +128,33 @@ export const homeView: View = (root) => {
   ]);
 
   if (!st.profile) void import('./onboarding').then((m) => m.showOnboarding(() => void render()));
+  return banner.destroy;
 };
+
+/**
+ * Faixa discreta quando a sincronização com o GitHub falha. Lê o estado salvo (sem carregar o
+ * módulo de sincronização) e acompanha as mudanças pelo evento "sofia-sync".
+ */
+function syncBanner(): { el: HTMLElement; destroy: () => void } {
+  const text = h('span', {});
+  const el = h('p', { class: 'sync-banner', role: 'status', hidden: true }, icon('retry', 16), text, ' ', h('a', { href: '#/ajustes' }, 'Ver nos Ajustes'));
+  const show = (message?: string) => {
+    el.hidden = !message;
+    text.textContent = message ? `Sincronização com o GitHub: ${message}` : '';
+  };
+  try {
+    if (localStorage.getItem('sofia:sync:config')) show((JSON.parse(localStorage.getItem('sofia:sync:meta') ?? '{}') as { lastError?: string }).lastError);
+  } catch {
+    /* sem armazenamento: sem faixa */
+  }
+  const onSync = (e: Event) => {
+    const s = (e as CustomEvent<{ kind: string; message?: string }>).detail;
+    if (s.kind === 'error') show(s.message);
+    else if (s.kind === 'idle' || s.kind === 'off') show(undefined);
+  };
+  window.addEventListener('sofia-sync', onSync);
+  return { el, destroy: () => window.removeEventListener('sofia-sync', onSync) };
+}
 
 /** "1 dia" ou "N dias". */
 export function streakText(n: number): string {

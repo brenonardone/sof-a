@@ -616,6 +616,7 @@ legend + * {
 select,
 input[type='text'],
 input[type='search'],
+input[type='password'],
 textarea {
   font: inherit;
   min-height: var(--tap);
@@ -635,6 +636,7 @@ textarea {
 [data-contrast='high'] select,
 [data-contrast='high'] input[type='text'],
 [data-contrast='high'] input[type='search'],
+[data-contrast='high'] input[type='password'],
 [data-contrast='high'] textarea {
   border-color: var(--text);
 }
@@ -2197,4 +2199,74 @@ h1 {
 }
 .op-rows .muted {
   white-space: nowrap;
+}
+
+/* ---------- Sincronização com o GitHub ---------- */
+.sync-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2);
+  margin: 0 0 var(--s-4);
+  padding: var(--s-2) var(--s-3);
+  border: var(--border-w) solid var(--border);
+  border-left: 3px solid var(--bad-fill);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  font-size: var(--fs-sm);
+}
+.sync-banner .icon {
+  color: var(--bad);
+}
+.sync-fields {
+  display: grid;
+  gap: 0 var(--s-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+.sync .field small {
+  font-size: var(--fs-xs);
+}
+.sync-help {
+  margin: var(--s-3) 0;
+}
+.sync-help ol {
+  margin: 0 0 var(--s-2);
+  padding-left: var(--s-5);
+}
+.sync-status {
+  font-weight: var(--fw-medium);
+  margin: var(--s-3) 0;
+}
+.sync-public {
+  border-left: 3px solid var(--gold);
+}
+.sync-status.sync-error {
+  color: var(--bad);
+}
+.sync-choice {
+  border: var(--border-w) solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: var(--s-4);
+  margin: var(--s-3) 0;
+  background: var(--surface-2);
+}
+.sync-compare {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--s-1) var(--s-3);
+  margin: 0 0 var(--s-2);
+}
+.sync-compare dt {
+  font-weight: var(--fw-semibold);
+}
+.sync-compare dd {
+  margin: 0;
+}
+.sync-copies {
+  margin-top: var(--s-5);
+  padding-top: var(--s-4);
+  border-top: var(--border-w) solid var(--border);
+}
+.sync-copies .op-rows li {
+  padding: var(--s-2) 0;
 }

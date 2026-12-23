@@ -153,6 +153,12 @@ shell();
 installGlobalKeys({ '?': openShortcuts, g: () => void glossary(), '/': () => void globalSearch() });
 startRouter();
 if (import.meta.env.PROD) setupPwa();
+// Sincronização com o GitHub: o módulo só é baixado se estiver configurada neste aparelho.
+try {
+  if (localStorage.getItem('sofia:sync:config')) void import('./sync-runtime').then((m) => m.startSync());
+} catch {
+  /* armazenamento indisponível: sem sincronização */
+}
 export { go };
 
 /** Marca do Sofía: trecho 3×3 de tabuleiro com a casa central em dourado ("controle o centro"). */

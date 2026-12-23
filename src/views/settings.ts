@@ -7,6 +7,7 @@ import { playSound } from '../ui/sound';
 import { LEVELS } from '../core/puzzles';
 import type { Settings, StudyGoal } from '../core/storage';
 import type { View } from '../router';
+import { syncSection } from './sync-settings';
 
 /** Tira acentos e caixa, para a busca achar "animacao" em "Reduzir animações". */
 export function normalize(text: string): string {
@@ -109,6 +110,7 @@ export const settingsView: View = (root) => {
   const section = (id: string, title: string, ...children: (Node | null)[]) =>
     h('section', { class: 'card settings-section', 'aria-labelledby': `sec-${id}`, 'data-section': id }, h('h2', { id: `sec-${id}` }, title), ...children);
 
+  const sync = syncSection();
   const sections = [
     section(
       'aparencia',
@@ -203,6 +205,7 @@ export const settingsView: View = (root) => {
       h('p', { class: 'setting small' }, t('engine.offlineText')),
       h('div', { class: 'setting btn-row' }, engineBtn, engineStatus),
     ),
+    section('sincronizacao', 'Sincronização', sync.el),
     section(
       'dados',
       t('settings.data'),
@@ -255,4 +258,5 @@ export const settingsView: View = (root) => {
     h('form', { class: 'settings-form', onsubmit: (e: Event) => e.preventDefault() }, ...sections),
     empty,
   );
+  return () => sync.destroy();
 };
